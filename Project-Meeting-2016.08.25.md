@@ -1,4 +1,4 @@
-Employment data
+## Employment data
   - State attorney general interpretation that only employment department consultants can access ES202/QCEW data
   - Project team will continue to work on changing this
   - RSG to share other state employment data confidentiality / NDA forms
@@ -6,14 +6,14 @@ Employment data
   - Maybe mashup LEHD, QCEW, InfoUSA instead so source of data unknown?
   - Project will need best employment data at the parcel level by Nov/Dec
 
-Full model run
+## Full model run
   - RSG started working on getting the quick-and-dirty BKRCast model setup 
   - Using new zone system and network
   - PSRC shared latest model setup and inputs (except for parcel employment) with RSG
   - BKR still refining network so will need to batch in again at a later point
   - Will share with BKR once working
 
-Sampling plans
+## Sampling plans
   - Mark discussed draft plan for evaluating sampling, randomness variation
   - Three stages – spatial sampling, destination choice sampling, overall model feedback sampling
   - Spatial sampling
