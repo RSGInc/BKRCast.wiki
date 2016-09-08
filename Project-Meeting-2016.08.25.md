@@ -1,5 +1,3 @@
-Meeting notes 08/2916
-
 Employment data
   - State attorney general interpretation that only employment department consultants can access ES202/QCEW data
   - Project team will continue to work on changing this
