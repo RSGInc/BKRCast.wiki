@@ -5,7 +5,7 @@ Progress meetings via conference call shall be conducted on a bi-weekly basis.  
 
 A Project schedule shall be developed by the Consultant to establish Baseline Start and Baseline Finish dates for all tasks and deliverables under this AGREEMENT, and shall be submitted to the City for review and approval one week after the first model design workshop. The project schedule shall show a critical path leading to the project completion date.  The completion date shall be no later than June 30, 2017.  The schedule for this project shall be updated monthly and submitted with each Progress Report.  The updated schedule shall show Baseline, Actual and/or Projected Start and Finish dates that reflect the actual progress of the project.  The Consultant shall prepare and submit a Progress Report with each invoice.
 
-Deliverable(s): Conference call management, meeting notes, progress reports, schedule updates; Due throughout the project
+**Deliverable(s): Conference call management, meeting notes, progress reports, schedule updates; Due throughout the project**
 
 # TASK 2: FINALIZE MODEL DESIGN
 Consultant will meet onsite with the BKR model development team to finalize the model design.  The design should strive to keep the BKR and SoundCast code implementations synched up as much as possible. It is assumed that PSRC will participate in the meeting as well.  Ahead of the meeting, Consultant will prepare a draft recommended model design memo for review.  Key model design requirements to finalize include:
@@ -21,7 +21,7 @@ Consultant will meet onsite with the BKR model development team to finalize the 
     - Incorporate PSRC’s ongoing model development work within the project schedule and budget.  PSRC is planning to 1) calibrate and re-estimate the model using the 2014 household survey and 2015 university travel survey, 2) add bike assignment, and 3) update the supplemental demand models trucks, EI - IE, and special generators.  Depending on the state of these, as well as PSRC’s schedule for more completion, Consultant will discuss with the model development team the timing and how best to integrate these improvements.
     - Add taxi/ride-sharing as its own mode in the mode choice model as recommended by the Peer Review Panel. This will give the analysts flexibility later on to do scenario testing, such as different level of market penetration of autonomous vehicles. Data to develop the model can be asserted for the time being since there may not be enough data to properly estimate the coefficients.
 
-Deliverable(s): One-day Onsite Workshop, Model Design Memo, Due 4 weeks from NTP
+**Deliverable(s): One-day Onsite Workshop, Model Design Memo, Due 4 weeks from NTP**
 
 # TASK 3: IMPLEMENT MODEL IMPROVEMENTS
 Consultant will first test the revisions specified in the model design memo into the existing draft BKR version of SoundCast, which is the PSRC version but with the old BKR zone system and networks. Consultant will implement revisions into the new BKR zone system and networks when it is available.   The BKR SoundCast model is run through the same Python script as PSRC’s version - run_soundcast.py in the command console.  Network skimming, running of DaySim, running of additional demand models, and network assignment is fully automated.  PSRC’s synthetic population procedures will be used as well for population synthesis .Consultant will develop and implement the model improvements as follows:
@@ -35,7 +35,7 @@ Consultant will first test the revisions specified in the model design memo into
 
 Consultant will create a new private project site on GitHub and check-in the initial version of the model setup.  The model system will be revised in iterations and available to the BKR model development team via GitHub.  Consultant will document the model system with the linked GitHub project wiki using GitHub Markdown, similar to how SoundCast is documented.
 
-Deliverable(s):  Frontend routine for preparing land use data inputs with user instructions due six weeks from NTP; Revised Model Setup with Sampling and Stability Improvements along with tech memo documenting cause and effects of  results variation of all sub choice models and improvements made, Due 10 weeks from NTP; Revised Model Setup with Simplifications and New Zones and Networks, Due 16 weeks from NTP; Revised Model Setup with Completed PSRC Improvements along with tech memo documenting the revisions, Due 24 weeks from NTP
+**Deliverable(s):  Frontend routine for preparing land use data inputs with user instructions due six weeks from NTP; Revised Model Setup with Sampling and Stability Improvements along with tech memo documenting cause and effects of  results variation of all sub choice models and improvements made, Due 10 weeks from NTP; Revised Model Setup with Simplifications and New Zones and Networks, Due 16 weeks from NTP; Revised Model Setup with Completed PSRC Improvements along with tech memo documenting the revisions, Due 24 weeks from NTP**
 
 # TASK 4: MODEL CALIBRATION AND VALIDATION
 Consultant will calibrate and validate the revised model system to local conditions.  Consultant will ensure that the model results in the BKR region are consistent with the guidelines set in TMIP’s Travel Model Validation and Reasonableness Checking Manual Second Edition and that the results outside the region are reasonable as well.  
@@ -44,7 +44,7 @@ To begin with, Consultant will review the existing model calibration and validat
 To facilitate model calibration and application, the Consultant will develop and program summary routines to extract various model statistics by predefined geographic areas such as city, CBDs, Mobility Management Area, and screenlines. 
 A properly validated model ensures that it replicates current travel patterns and responds appropriately to its inputs.  Consultant will initially perform a loose calibration of the model system once all the model improvements are in place, and to compare to transit boarding and traffic count data in order to identify aspects of the model that need to be focused on for further attention. This way, we will better understand how the model performs early in the task in order to concentrate our efforts on calibrating and validating key model components as the project progresses.  Consultant will meet on-site with the BKR model development team to review and finalize the calibration/validation effort.
 
-Deliverable(s): One-day Onsite Workshop, Revised Model Setup with Final Calibration and Validation; Calibration and Validation Memo; Due 36 weeks from NTP
+**Deliverable(s): One-day Onsite Workshop, Revised Model Setup with Final Calibration and Validation; Calibration and Validation Memo; Due 36 weeks from NTP**
 
 # TASK 5: MODEL DOCUMENTATION AND STAFF TRAINING
 Consultant will develop a final BKR model development report by combining all technical memos and document all scripts and datasets used to calibrate/validate the model.  Consultant will also develop a User’s Guide that documents steps to:
@@ -55,4 +55,4 @@ Consultant will develop a final BKR model development report by combining all te
 
 City staff will work closely with Consultant throughout the model development process to assist and learn. Consultant will meet with project team on-site for one day to finalize knowledge transfer in the form of a training workshop. 
 
-Deliverable(s): Final Model Development Report, Final Online Model User’s Guide, One-day Onsite Training Workshop; Due 40 weeks from NTP
+**Deliverable(s): Final Model Development Report, Final Online Model User’s Guide, One-day Onsite Training Workshop; Due 40 weeks from NTP**
