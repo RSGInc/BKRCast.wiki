@@ -15,7 +15,9 @@
     - Utility = constant + HOV2 generalized cost (time, toll, auto operating cost * distance) + cost per mile + fixed cost + person age constants 
     - Tested with PSRC
     - Will look into 2014 survey data for trips in order to calculate calibration target mode shares
-
+    - Bellevue staffs are working on updating the zone and network attributes for the PM peak period such as parking cost, TAZ terminal time, link capacities, etc.  Shuming requested RSG to provide a complete list of data that are needed before model calibration.
+    - Highway and transit networks for other time periods are being developed.
+    - PSRC updated the allstreets network and shortest paths file and shared with RSG
 
 ## Documentation Sharing
   - For other projects, we're using GitHub for software and script management, and also documentation and project management
