@@ -16,6 +16,7 @@
     - Tested with PSRC
     - Will look into 2014 survey data for trips in order to calculate calibration target mode shares
 
+
 ## Documentation Sharing
   - For other projects, we're using GitHub for software and script management, and also documentation and project management
   - PSRC also using it for [SoundCast](https://github.com/psrc/soundcast/wiki)
@@ -26,6 +27,6 @@
 
 ## Employment Data
   - PSRC's model run with LEHD employment data looks promising; Stefan working on the comparison
-  - Shuming reviewed the legislation? and found a different section that seemed to suggest that agencies other than ESD could provide the data to contractors for business purposes
+  - Shuming reviewed the RCW and found a different section that seemed to suggest that agencies other than ESD could  provide the data to contractors for business purposes through a contract with OSD.
   - Shuming asked the PSRC and Redmond attorneys to review
   - We're waiting on their response; Stefan to check with Mark; Patrick on vacation
