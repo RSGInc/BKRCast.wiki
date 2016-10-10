@@ -2,7 +2,7 @@
   - Draft full model setup with new BKR zone and network system is complete
   - Ben to review and commit setup to this repo so we version "releases" that we send to the City
   - Will send the setup to the City by Friday the 14th so they can start getting familiar with it
-  - Initial results of the PSRC model run summaries look good, except for trip lengths are twice as long as they should be
+  - Initial results of the PSRC model run summaries look good, except for trip lengths are twice as long
     - Will check trip lengths by county to help identify differences
     - Random employment at the parcel level could be the problem
   - This setup is without zone over/under sampling and with 12 time periods instead of 4 (AM, PM, MD, EV+NI)
