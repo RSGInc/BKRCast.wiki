@@ -7,11 +7,13 @@
 - PSRC working on a revised approach to distributing supplemental trips; we will try and roll this change in after we complete the 12 time periods, pop sampler, and bike network updates
 
 # Employment data
-- Plan A - PSRC staff will introduce BKR staff to ESD staff so we can continue to make progress on the employment data issue
+- Plan A - PSRC staff will introduce BKR staff to ESD staff so we can continue to make progress on sharing ESD data with consultants
 - Plan B - The LODES data was missing self-employed data so PSRC is updating it
   - Stefan will make a new model run as a result
   - Will need to QA/QC data and results
   - PSRC planning to get ESD's approval for using their adjustments to the LODES data
+  - If so, PSRC will send us a LODES-based parcel file
+- Plan C - BKR approximates employment by type using parcel land use data
 - The BKR model development project will likely be on-hold in about a week or so until the employment data is resolved
 
 # Calibration data
