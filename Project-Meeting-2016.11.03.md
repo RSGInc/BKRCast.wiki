@@ -12,8 +12,7 @@
     - latest version of DaySim, which is much faster; PSRC model runs went from 180min to 40min
   - All inputs and setup scripts have been committed to GitHub
   - Model doesn't quite run yet; UPDATE - we fixed the issue!
-  - The issue was the HDF5SkimScaledAndCondensed = true setting was missing
-  - This was added with the clean-up related to moving the PSRC specific functionality into a PSRC.DLL
+  - The issue was the HDF5SkimScaledAndCondensed setting was missing, which was added with the clean-up related to moving the PSRC specific functionality into a PSRC.DLL
   - @Ben - send PSRC's machine specs to BKR
   - Bellevue maybe buy a new machine with lots of threads so DaySim and EMME run faster
 
