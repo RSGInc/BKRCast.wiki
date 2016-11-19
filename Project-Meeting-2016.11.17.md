@@ -2,7 +2,7 @@ This is a project update instead of meeting notes since we didn't actually have 
 
 ##Employment
   - Still waiting on the LODES-based employment data and buffered parcel file
-  -@PSRC - what's the current status?
+  - @PSRC - what's the current status?
 
 ##Model Update
   - The 4 time periods instead of 12 time periods model setup is just about done
