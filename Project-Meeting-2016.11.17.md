@@ -1,0 +1,11 @@
+This is a project update instead of meeting notes since we didn't actually have a meeting.
+
+##Employment
+  - Still waiting on the LODES-based employment data and buffered parcel file
+  -@PSRC - what's the current status?
+
+##Model Update
+  - The 4 time periods instead of 12 time periods model setup is just about done
+  - There appears to be an issue with the revised network and some inconsistencies that are resulting in the university supplemental trips not being able to be balanced in trip distribution.  @Nagendra is investigating.
+  - Once fixed, @Nagendra will commit to GitHub and notify @Hu
+  
