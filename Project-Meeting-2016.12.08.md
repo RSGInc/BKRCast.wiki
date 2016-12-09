@@ -5,16 +5,16 @@
      - Daysim household sample rate 10%, 50%, 100%
      - Includes running shadow pricing
      - Assignment/skimming takes around 35 minutes
-  - Bellevue to download and test on their machine
+  - @Bellevue to download and test on their machine
 
 # Employment data and AM network
-  - Bellevue to complete AM network by end of year
+  - @Bellevue to complete AM network by end of year
   - Most differences between AM and PM are outside BKR
   - PSRC almost done producing LODES-based parcel data set
   - SoundCast model runs with LODES data look pretty good on the aggregate
-  - Will send to Bellevue and RSG next week
-  - Bellevue to QA/QC against tax assessor database, especially in the BKR area
-  - RSG to run thru model and produce calibration/validation summaries
+  - @PSRC send to Bellevue and RSG next week
+  - @Bellevue to QA/QC against tax assessor database, especially in the BKR area
+  - @RSG to run thru model and produce calibration/validation summaries
   - Bellevue could also use the ESD-based parcel file for their own runs (and RSG just use LODES for calibration)
 
 # Calibration
