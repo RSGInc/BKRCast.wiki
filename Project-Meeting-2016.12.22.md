@@ -14,3 +14,4 @@
 
 # Employment Data
   - @Bellevue and @RSG working on getting VPN access to Bellevue's machines so we can run the model inhouse with the ESD data
+  - Using the ESD-based inputs will likely result in better local results so this is preferred 
