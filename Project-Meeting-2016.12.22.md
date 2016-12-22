@@ -3,7 +3,7 @@
   - LODES-based employment model run complete
   - Daysim versus survey summaries scripts are running
   - @Nagendra to commit updated setup to this repo and also to the BKRCastInputs repo
-  - @Hu to download and test
+  - @Nagendra to post to OneDrive for @Hu to download and test
 
 # Calibration
   - Inital summaries generally look ok, although there are some significant differences
