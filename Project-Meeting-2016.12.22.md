@@ -1,8 +1,8 @@
 # Model Setup
   - Parcel buffering procedures turned on and working
   - LODES-based employment model run complete
-  - Daysim results versus survey summaries scripts are running
-  - @Nagendra to commit updated setup to this repo and also the BKRCastInputs repo
+  - Daysim versus survey summaries scripts are running
+  - @Nagendra to commit updated setup to this repo and also to the BKRCastInputs repo
   - @Hu to download and test
 
 # Calibration
