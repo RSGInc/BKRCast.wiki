@@ -6,7 +6,8 @@
   - @Hu to download and test
 
 # Calibration
-  - Initial summaries look ok, @Ben will email ahead of the meeting
+  - Inital summaries generally look ok, although there are some significant differences
+  - @Ben will email ahead of the meeting
   - Network summaries on hold until @PSRC cleans-up the network summaries scripts and @BKR joins calibration target data to the new networks
 
 # Employment Data
