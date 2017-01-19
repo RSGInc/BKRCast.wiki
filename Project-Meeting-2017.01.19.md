@@ -20,7 +20,7 @@
   - We discussed different options for the format, including GitHub markdown, wiki, Word doc, etc.
   - GitHub wiki is the preferred option, assuming it can easily be converted to pdf and Word
   - @RSG to test converting the Oregon DOT statewide model GitHub wiki to pdf and Word to confirm
-  - Maybe use (pandoc)[pandoc.org]
+  - Maybe use [pandoc](pandoc.org)
 
 
 
