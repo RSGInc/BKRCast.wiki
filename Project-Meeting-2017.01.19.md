@@ -1,7 +1,7 @@
 # Employment Data
   - Still waiting on getting consultant access to the employment data
   - RSG may need to sign an agreement directly with ESD
-  - Waiting on decision about employment before proceeding any further with calibration
+  - Waiting on decision about employment before proceeding with additional calibration
 
 # Calibration
   - Latest SoundCast calibration coefficients now included and results look even better
