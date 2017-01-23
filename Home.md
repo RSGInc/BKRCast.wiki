@@ -7,7 +7,13 @@ The purpose of this project is to develop the next generation of the BKR travel 
 
 # User's Guide
 
-The BKRCast user's guide.
+#BKRCast
+
+BKRCast is based on PSRC's (Puget Sound Regional Council) [SoundCast](https://github.com/psrc/soundcast) activity-based regional transportation model.  Both BKRCast and SoundCast use the same EMME-based network procedures, Daysim for resident demand, and supplemental demand models for externals, trucks, etc.  BKRCast is different from SoundCast in three primary ways:
+    - BKRCast uses a BKR specific zone system and networks.  This zone system has more zones in the BKR region and less zones in the rest of the PSRC region
+  - BKRCast has four time periods for networks (AM, MD, PM, NT) in order to reduce runtimes and data needs.
+  - BKRCast has a population sampling procedure that oversamples households in the BKR region, while undersampling households outside the region, in order to increase model stability and decrease runtime
+  - (Still To Do) BKRCast was locally calibrated/validated.
 
 - [[Model Setup]]
 - [[Network Models]]
