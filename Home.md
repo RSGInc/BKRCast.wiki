@@ -19,4 +19,4 @@ BKRCast is based on PSRC's (Puget Sound Regional Council) [SoundCast](https://gi
 - [[Activity-Based Model]]
 - [[Other Demand Models]]
 - [[etc.]]
-- [[Convert Markdown to MSWord]]
+- [Convert Markdown to MSWord](https://github.com/RSGInc/BKRCast/wiki/Markdown-to-MSWord)
