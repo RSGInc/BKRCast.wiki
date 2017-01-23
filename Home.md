@@ -9,6 +9,7 @@ The purpose of this project is to develop the next generation of the BKR travel 
 
 The BKRCast user's guide.
 
+- [[Model Setup]]
 - [[Network Models]]
 - [[Activity-Based Model]]
 - [[Other Demand Models]]
