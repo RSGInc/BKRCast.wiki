@@ -2,11 +2,11 @@
 
 To prepare a machine for a BKRCast run, follow the following steps:
 
-### Setup Anaconda Python
+### Anaconda Python
 * Install 64-bit Anaconda Python 2.7 from http://www.continuum.io/downloads
 * Find your python install folder in windows file explorer and delete the folder ‘ply’ under ‘Ananconda2\Lib\site-packages’.
 
-### Setup EMME
+### EMME
 * Install 64-bit version of EMME 4.2.3 or higher. Choose NO to EMME Python as the System Python
 * Open EMME Desktop
 * Go to Tools --> Application Options --> Modeller.
@@ -16,7 +16,7 @@ To prepare a machine for a BKRCast run, follow the following steps:
 * Change ‘Python path’ to point to your Anaconda install folder and click “OK”.
 * Close EMME
 
-### Setup GitHub
+### GitHub
 * Install Git for Windows from https://git-scm.com/download/win
 * Install Git Large File Storage (LFS) from https://git-lfs.github.com/
 * Start Git LFS by entering “git lfs install” on a command line window:
