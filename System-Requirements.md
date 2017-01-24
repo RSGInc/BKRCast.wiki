@@ -1,5 +1,3 @@
-# System Requirements
-
 ## Hardware
 The following are recommended minimum hardware requirements for a BKRCast run:
 * 8 CPUs
