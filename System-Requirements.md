@@ -15,7 +15,7 @@ The following are recommended minimum hardware requirements for a BKRCast run:
 Emme is used to provide highway and transit network assignment and skimming procedures, and is also used to manipulate matrices of travel demand.
 
 ### Anaconda Python
-* Anaconda Python 2.7 or higher
+* Download and install Anaconda Python 2.7 or higher from [here](http://www.continuum.io/downloads)
 
 Anaconda python libraries are used to run EMME tools and also to perform various data manipulations.
 
