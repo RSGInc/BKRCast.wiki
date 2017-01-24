@@ -1,4 +1,3 @@
-# Overview
 The BKRCast model package includes all estimated and calibrated demand models and scripts to assign demand onto road and transit networks. As shown in the figure below, the demand models process land use, demographics, and network inputs to produce trip tables by user class and time of day. These trips (i.e., 'demand') are then assigned to travel networks using INRO's Emme software. If network assignment hasn't yet reached equilibrium, cost and time skims are sent back to the DaySim demand models to produce trip tables that incorporate network conditions from the latest model iteration. Upon convergence (specified as a configurable parameter) the model estimation is concluded and summary reports are produced.
 
 ![BKRCast Model Overview](images/model_overview.png)
