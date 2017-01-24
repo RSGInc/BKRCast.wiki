@@ -47,4 +47,4 @@ For example:
 
 ![Settings in input_configuration.py](images/settings_input_config.png)
 
-A full list of settings available are [here](Input Configuration Settings).
+A full list of the settings is available [here](Input Configuration Settings).
