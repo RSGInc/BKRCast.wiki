@@ -8,9 +8,15 @@
 # User's Guide
 - [[Overview]]
 - [[System Requirements]]
-- [[BKRCast Setup]]
+- [Model Setup](BKRCast Setup)
 - [[Run Model]]
-- [[Network Models]]
-- [[Activity-Based Model]]
-- [[Other Demand Models]]
+- [[Model Design]]
+  - [[Network Models]]
+  - [[Activity-Based Model]]
+  - [[Other Demand Models]]
+- [[Inputs]]
+- [[Outputs]]
+- [[Create a Scenario]]
+
+# Utilities
 - [Convert Markdown to MSWord](https://github.com/RSGInc/BKRCast/wiki/Markdown-to-MSWord )
