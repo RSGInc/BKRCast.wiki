@@ -20,7 +20,7 @@ Emme is used to provide highway and transit network assignment and skimming proc
 Anaconda python libraries are used to run EMME tools and also to perform various data manipulations.
 
 ### DaySim
-* get the latest DaySim from [here](https://github.com/RSGInc/DaySim)
+* Get the latest DaySim code from [here](https://github.com/RSGInc/DaySim)
 * Create an executable using instructions [here](https://github.com/RSGInc/DaySim/wiki#quick-start)
 * Copy the DaySim executable and other supporting files into the daysim folder under BKRCast working directory
 
@@ -28,10 +28,11 @@ DaySim is an activity based travel demand model. DaySim simulates 24-hour itiner
 
 
 ### R
+* Download R from [here](http://cran.revolutionanalytics.com/) and install by following [these](Install R) instructions.
+
 R is primarily used to process and summarize DaySim outputs. Various summaries are prepared for sub-model outputs such as auto ownership, tour/trip modes and times, etc. Summaries are written out to excel spreadsheets that are subsequently used in calibration and validation of the AB demand model.
 
-Download R from [here](http://cran.revolutionanalytics.com/) and install by following [these](Install R) instructions.
-
 ### GitHub
+* Download and install [Git for Windows](https://git-scm.com/download/win) and [Git Large File Storage (LFS)](https://git-lfs.github.com/)
 
-As the model setup and inputs are versioned in a GitHub repository (https://github.com/rsginc/bkrcast), it is recommended to have Git for Windows and Git Large File Storage (LFS) installed for downloading the latest model setup.
+As the model setup and inputs are versioned in a [GitHub repository] (https://github.com/rsginc/bkrcast), it is recommended to have Git for Windows and Git Large File Storage (LFS) installed for downloading the latest model setup.
