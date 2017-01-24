@@ -37,7 +37,7 @@ Follow the steps below to setup BKRCast on your machine:
   * Set ‘main_inputs_folder’ to the inputs folder on your machine
   * Set ‘daysim_code’ to the daysim folder on your machine
 
-  ![Update input_configuration](update_input_config.png)
+  ![Update input configuration](update_input_config.png)
 
   ![Update input_configuration_simple](update_input_config_simple.png)
 
