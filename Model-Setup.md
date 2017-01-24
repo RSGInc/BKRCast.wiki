@@ -1,63 +1,49 @@
 ## System Setup
 
-Hardware:
-  - 8 CPUs
-  - 32 GB RAM
-  - 120 GB disk space **per model run**
+To prepare a machine for a BKRCast run, follow the following steps:
 
-Software:
-  - Windows 7+, 64-bit only
-  - Anaconda Python 2.7
-  - Emme 4.2.3+
-  - Git for Windows and Git LFS for downloading the model setup only; not for running it
+### Setup Anaconda Python
+* Install 64-bit Anaconda Python 2.7 from http://www.continuum.io/downloads
+* Find your python install folder in windows file explorer and delete the folder ‘ply’ under ‘Ananconda2\Lib\site-packages’.
 
-The system setup steps are as follows:
+### Setup EMME
+* Install 64-bit version of EMME 4.2.3 or higher. Choose NO to EMME Python as the System Python
+* Open EMME Desktop
+* Go to Tools --> Application Options --> Modeller.
 
-  - Install 64-bit Anaconda Python 2.7 from http://www.continuum.io/downloads
-  - Find your Python install folder in File Explorer:
-    - Go to Anaconda2\Lib\site-packages
-    - Delete the folder 'ply'
-    - (This is for Emme Python compatibility)
-  - Install Emme 4.2.3+
-    - NO to Emme Python as the System Python
-    - Make sure you can open Emme Desktop and that your license is validated
-  - Run Emme Desktop:
-    - Go to Tools - App Options - Modeller.
-    - Change Python Path to point to your Anaconda install folder, and click "Install Modeller Package".
-    - Close Emme.
-  - Install [Git for Windows](https://git-scm.com/download/win)
-  - Install [Git Large File Storage (LFS)](https://git-lfs.github.com/) 
-  - Test git and git lfs:
-    - Open a DOS command window
-    - Run 'git lfs' to ensure Git for Windows and Git LFS are installed and available as command line tools
+![Setup EMME](images/setup_emme.png)
+
+* Change ‘Python path’ to point to your Anaconda install folder and click “OK”.
+* Close EMME
+
+### Setup GitHub
+* Install Git for Windows from https://git-scm.com/download/win
+* Install Git Large File Storage (LFS) from https://git-lfs.github.com/
+* Start Git LFS by entering “git lfs install” on a command line window:
+
+![Start Git LFS](images/start_git_lfs.png)
 
 ## Model Setup
+Follow the steps below to setup BKRCast on your machine:
 
-  - Clone this repository, which contain the programs and configuration files:
-    - Open a DOS command window and 'cd' into a folder to house the model run
-    - Run 'git clone https://github.com/RSGInc/BKRCast.git' to download this repository.
-  - Clone the private (limited access) inputs folder repository - https://github.com/RSGInc/BKRCastInputs:
-    - Open a DOS command window and 'cd' into a folder to house the model run inputs folder
-    - Run 'git clone https://github.com/RSGInc/BKRCastInputs.git' to download this repository.  This will take some time.   
-  - Copy the inputs\supplemental\trips\*.* files to outputs\supplemental since they are required in this location as well.
-  - Set the working folder in 'input_configuration.py':
-    - Set 'main_inputs_folder' to the working folder \inputs folder
-    - Set 'daysim_code' to the working folder \daysim2016 folder
-  - If desired, set various model run settings in 'input_configuration.py':
-      - pop_sample = [50, 100, 100] # household sample rate(50=50%) per overall model feedback loop
-      - max_iterations_list = [100, 100, 100] # assignment iterations per overall model feedback loop
+1. Download Setup
 
-## Running the Model
+  * Clone the BKRCast setup repository (https://github.com/rsginc/bkrcast). This is a public repository and primarily contains scripts/programs and configuration files.
+  * Clone the BKRCast inputs (https://github.com/RSGInc/BKRCastInputs) repository. Due to large file sizes this repository will take some time download all the files to your machine. This is a private repository and as name suggests contains input files.
 
-  - Open a DOS prompt in the working folder and run ```python run_bkrcast.py```
-  
-## SoundCast Documentation
-  
-  - [SoundCast](https://github.com/psrc/soundcast)
-  - http://www.psrc.org/data/models/abmodel/ for design documents and model calibration/validation summaries
-  - http://soundcast.readthedocs.org/en/dev/ for full documentation about running the model
-  - PSRC's fork of Daysim, the core model on which SoundCast is based, can be found at https://github.com/psrc/daysim
+1. Copy files under ‘inputs\supplemental\trips’ to ‘outputs\supplemental’
+1. Update ‘input_configuration.py’ and ‘input_configuration_simple.py’:
 
-## psrc_to_bkrcast_scripts
+  * Set ‘main_inputs_folder’ to the inputs folder on your machine
+  * Set ‘daysim_code’ to the daysim folder on your machine
 
-This folder contains scripts used to convert various SoundCast inputs to BKRCast inputs
+  ![Update input_configuration.py](update_input_config.png)
+
+  ![Update input_configuration_simple.py](update_input_config_simple.png)
+
+This would complete the setup, however, input_configuration.py contains several model run settings that can be changed as desired. For example:
+* DaySim household sampling rate can be updated in ‘pop_sample’. Where a sampling rate is represented as 1 in X (10 means 1/10 = 0.10). Sampling rates are provided for three feedback iterations.
+* Synthetic population sampling by districts can be changed using ‘sampling option’. Five sampling options are available and are provided in ‘pop_sample_district’ (each option is a column).
+* Number of assignment iterations per feedback iteration are provided through ‘max_iteration_list’. Values are provided for three feedback iterations.
+
+![Settings in input_configuration.py](settings_input_config.png)
