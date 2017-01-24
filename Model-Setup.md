@@ -37,13 +37,13 @@ Follow the steps below to setup BKRCast on your machine:
   * Set ‘main_inputs_folder’ to the inputs folder on your machine
   * Set ‘daysim_code’ to the daysim folder on your machine
 
-  ![Update input_configuration.py](update_input_config.png)
+  ![Update input_configuration](update_input_config.png)
 
-  ![Update input_configuration_simple.py](update_input_config_simple.png)
+  ![Update input_configuration_simple](update_input_config_simple.png)
 
 This would complete the setup, however, input_configuration.py contains several model run settings that can be changed as desired. For example:
 * DaySim household sampling rate can be updated in ‘pop_sample’. Where a sampling rate is represented as 1 in X (10 means 1/10 = 0.10). Sampling rates are provided for three feedback iterations.
 * Synthetic population sampling by districts can be changed using ‘sampling option’. Five sampling options are available and are provided in ‘pop_sample_district’ (each option is a column).
 * Number of assignment iterations per feedback iteration are provided through ‘max_iteration_list’. Values are provided for three feedback iterations.
 
-![Settings in input_configuration.py](settings_input_config.png)
+![Settings in input_configuration](settings_input_config.png)
