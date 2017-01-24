@@ -8,7 +8,7 @@
 # User's Guide
 - [[Overview]]
 - [[System Requirements]]
-- [[Model Setup]]
+- [[BKRCast Setup]]
 - [[Run Model]]
 - [[Network Models]]
 - [[Activity-Based Model]]
