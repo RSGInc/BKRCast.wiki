@@ -1,6 +1,6 @@
 ## How to Run
 * Open a command prompt and navigate to the BKRCast directory. 
-* Type: `python run_bkrcast.py` on the command line and enter.
+* Type `python run_bkrcast.py` on the command line and enter.
 
 ![Start a Model Run](images/start_model_run.png)
 
