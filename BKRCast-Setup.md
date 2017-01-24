@@ -24,7 +24,7 @@ Follow the steps below to setup BKRCast on your machine:
 
 1. Download setup
 
-  * Clone the [BKRCast setup repository] (https://github.com/rsginc/bkrcast). This is a public repository and primarily contains scripts/programs and configuration files.
+  * Clone the [BKRCast repository] (https://github.com/rsginc/bkrcast). This is a public repository and primarily contains scripts/programs and configuration files.
   * Clone the [BKRCast inputs repository] (https://github.com/RSGInc/BKRCastInputs). Due to large file sizes this repository will take some time download all the files to your machine. This is a private repository and as name suggests contains input files.
 
 1. Copy files under `inputs\supplemental\trips` to `outputs\supplemental`
