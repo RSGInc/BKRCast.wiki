@@ -7,6 +7,7 @@
 
 # User's Guide
 - [[Overview]]
+- [[System Requirements]]
 - [[Model Setup]]
 - [[Network Models]]
 - [[Activity-Based Model]]
