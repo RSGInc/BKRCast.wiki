@@ -1,3 +1,8 @@
+This section contains three sub-sections:
+- [System Setup](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#system-setup)
+- [Model Setup](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#model-setup)
+- [Run Settings](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#model-run-settings)
+
 ## System Setup
 
 To prepare a machine for a BKRCast run, follow the following steps:
