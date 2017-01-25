@@ -1,3 +1,7 @@
+There are two sets of system requirements to run BKRCast model:
+* [Hardware](https://github.com/RSGInc/BKRCast/wiki/System-Requirements#hardware)
+* [Software](https://github.com/RSGInc/BKRCast/wiki/System-Requirements#software)
+
 ## Hardware
 The following are recommended minimum hardware requirements for a BKRCast run:
 * 8 CPUs
