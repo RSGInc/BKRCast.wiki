@@ -1,7 +1,7 @@
 |Setting|Value|Description|
 |-------|-----|-----------|
-|project|'Projects/LoadTripTables/LoadTripTables.emp'|Project name in Emme database|
-|network_summary_project|'Projects/LoadTripTables/LoadTripTables.emp'|Project name in Emme database to be used in network summary|
+|project|'Projects/LoadTripTables/ LoadTripTables.emp'|Project name in Emme database|
+|network_summary_project|'Projects/LoadTripTables/ LoadTripTables.emp'|Project name in Emme database to be used in network summary|
 |tod_networks|['am', 'md', 'pm', 'ni']|Time period names|
 |sound_cast_net_dict|{'5to9' : 'am', '9to15' : 'md', '15to18' : 'pm', '18to5' : 'ni'}|Time period dictionary|
 |load_transit_tod|['5to9', '9to15', '15to18', '18to5']|Transit time periods|
@@ -27,17 +27,17 @@
 |HIGH_TAZ|1359|Maximum internal zone id|
 |LOW_PNR|1360 |Minimum park and ride zone id|
 |HIGH_PNR|1510|Maximum park and ride zone id|
-|SPECIAL_GENERATORS|{"SeaTac":1356,"Tacoma Dome":1357,"exhibition center":1359, "Seattle Center":1358}|Special generators, key=name, value=zone id|
-|feedback_list|['Banks/5to9/emmebank','Banks/15to18/emmebank']|
+|SPECIAL_GENERATORS|{"SeaTac":1356, "Tacoma Dome":1357, "exhibition center":1359, "Seattle Center":1358}|Special generators, key=name, value=zone id|
+|feedback_list|['Banks/5to9/emmebank', 'Banks/15to18/emmebank']|
 |hwy_tod|{'am':4,'md':6,'pm':3,'ni':11}|Duration for highway time periods, in hours|
 |tods|['5to9', '9to15', '15to18', '18to5']|Time period labels in Emme|
 |project_list|['Projects/' + tod + '/' + tod + '.emp' for tod in tods]|List of projects in Emme|
-|hdf5_maingroups|["Daysim","Emme","Truck Model","UrbanSim"]|Main group names in HDF5 files|
+|hdf5_maingroups|["Daysim", "Emme", "Truck Model", "UrbanSim"]|Main group names in HDF5 files|
 |hdf5_emme_subgroups|tods|Sub-groups in the Emme group|
 |emme_matrix_subgroups|["Highway", "Walk", "Bike", "Transit"]|Sub-groups in Emme matrix|
-|hdf5_urbansim_subgroups|["Households","Parcels","Persons"]|Sub-groups in the urbansim group|
-|hdf5_freight_subgroups|["Inputs","Outputs","Rates"]|Sub-groups in the freight(truck) group|
-|hdf5_daysim_subgroups|["Household","Person","Trip","Tour"]|Sub-groups in the DaySim group|
+|hdf5_urbansim_subgroups|["Households", "Parcels", "Persons"]|Sub-groups in the urbansim group|
+|hdf5_freight_subgroups|["Inputs", "Outputs", "Rates"]|Sub-groups in the freight(truck) group|
+|hdf5_daysim_subgroups|["Household", "Person", "Trip", "Tour"]|Sub-groups in the DaySim group|
 |skim_matrix_designation_all_tods| ['t','c'] |Time (t) and direct cost (c) skims|
 |skim_matrix_designation_limited|['d']|Distance skim|
 |distance_skim_tod|['5to9', '15to18']|Time periods to skim distance|
@@ -46,10 +46,10 @@
 |bike_walk_skim_tod|['5to9']|Time period for bike and walk skims|
 |transit_skim_tod|load_transit_tod|Time period for transit skims|
 |transit_submodes|['b', 'c', 'f', 'p', 'r']|Transit sub-modes
-|transit_node_attributes|{'headway_fraction' : {'name' : '@hdwfr', 'init_value': .5},'wait_time_perception' :  {'name' : '@wait', 'init_value': 2},'in_vehicle_time' :  {'name' : '@invt', 'init_value': 1}}|Transit stop attributes, key = attribute, value = dictionary of sub-attributes|
-|transit_node_constants|{'am':{'4943':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'},'4944':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'},'4945':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'},'4952':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'},'4961':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}},'pm':{'4943':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'},'4944':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'},'4945':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'},'4952':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'},'4961':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}}}|Transit stop constants, key = time period, value = dictionary of sub-constants| 
+|transit_node_attributes|{'headway_fraction' : {'name' : '@hdwfr', 'init_value': .5}, 'wait_time_perception' :  {'name' : '@wait', 'init_value': 2}, 'in_vehicle_time' :  {'name' : '@invt', 'init_value': 1}}|Transit stop attributes, key = attribute, value = dictionary of sub-attributes|
+|transit_node_constants|{'am':{'4943':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4944':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4945':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4952':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4961':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}},'pm':{'4943':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4944':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4945':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4952':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4961':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}}}|Transit stop constants, key = time period, value = dictionary of sub-constants| 
 |transit_network_tod_dict|sound_cast_net_dict|Transit network time periods and corresponding Emme labels|
-|transit_tod|{'5to9' : {'4k_tp' : 'am', 'num_of_hours' : 4},'9to15' : {'4k_tp' : 'md', 'num_of_hours' : 6},'15to18' : {'4k_tp' : 'pm', 'num_of_hours' : 3},'18to5' : {'4k_tp' : 'ni', 'num_of_hours' : 2}}|Transit time period labels and duration in hours|
+|transit_tod|{'5to9' : {'4k_tp' : 'am', 'num_of_hours' : 4}, '9to15' : {'4k_tp' : 'md', 'num_of_hours' : 6}, '15to18' : {'4k_tp' : 'pm', 'num_of_hours' : 3}, '18to5' : {'4k_tp' : 'ni', 'num_of_hours' : 2}}|Transit time period labels and duration in hours|
 |zone_file|'inputs/Fares/transit_fare_zones.grt'| transit fare by zone|
 |peak_fare_box|'inputs/Fares/am_fares_farebox.in'|
 |peak_monthly_pass|'inputs/Fares/am_fares_monthly_pass.in'|
