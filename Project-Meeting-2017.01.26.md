@@ -5,7 +5,7 @@
 
 # Networks
   - Bellevue updated the networks but can't test them since the model run is broken (above)
-  - @Bellevue Will test once model run works and then send to RSG
+  - @Bellevue will test once model run works and then send to RSG
   - @Bellevue will attached highway and transit counts as well 
 
 # Time-of-day
