@@ -27,7 +27,7 @@ The table below lists the directories and files in the inputs folder.
 |[node_index_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-index-file-node_index_2014txt)|File|node index file|
 |[node_to_node_distance_2014.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|node to node shortest distances|
 |[parcel_nodes_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|nearest all-street nodes for parcels|
-|TAZ_District_CrossWalk.csv|File|zone to district correspondence|
+|[TAZ_District_CrossWalk.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|zone to district correspondence|
 |taz_sample_rate.txt|File|zone sampling rate - intermediate output?|
 |**Auxiliary Models**|
 |supplemental|Directory|supplemental model inputs|
@@ -309,7 +309,19 @@ Relevant DaySim configuration parameters:
 ### Zone to District Correspondence (TAZ_District_CrossWalk.csv)
 This file is used by popsampler process to identify zones corresponding to a district. Seven districts are identified: BKR, Kitsap, Pierce, Rest of King, Seattle, and Snohomish.
 
+This is a comma-delimited file with a header record.
+
 |Field	        |Valid values	|Description|
 |:------        | :--------------:| :---------|
 |zone_id | 1-1355|Zone id|
 |district|'BKR' or 'Kitsap' or 'Pierce' or 'Rest of King' or 'Seattle' or 'Snohomish' |District name
+
+### Zone Popsampler Rate (taz_sample_rate.txt)
+This file is an intermediate output containing population sample rate for a zone.
+
+This is a tab-delimited file with a header record.
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|zone_id | 1-1355|Zone id|
+|sample_rate|0-1 |sample rate|
