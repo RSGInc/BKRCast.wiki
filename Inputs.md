@@ -17,9 +17,9 @@ The table below lists the directories and files in the inputs folder.
 |coefficients|Directory|daysim coefficient files|
 |shadow_pricing|Directory|starting shadow prices|
 |bkr_roster.csv|File|daysim roster file|
-|bkr_roster_more_no_toll.csv|File|DaySim impedance roster file|
+|[bkr_roster_more_no_toll.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-file-bkr_roster_more_no_tollcsv)|File|DaySim impedance roster file|
 |[bkr_worker_ixxifractions.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|zone-based shares of workers who are in-commuting and out-commuting| 
-|bkr-roster.combinations.csv|File|input for mode/path-type combinations in DaySim|
+|[bkr-roster.combinations.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|input for mode/path-type combinations in DaySim|
 |[buffered_parcels.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#buffered-parcel-file-buffered_parcelsdat)|File|buffered parcel file|
 |[hh_and_persons.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|synthetic population|
 |[TAZIndex.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt)|File|zone index file|
