@@ -10,13 +10,13 @@
 |base_net_name| '_roadway.in'|Roadway network file name to append to time period|
 |turns_name|'_turns.in'|Turns file name to append to time period|
 |transit_name|'_transit.in'| Transit network file name to append to time period|
-|shape_name|'_link_shape_1002.txt'|
+|shape_name|'_link_shape_1002.txt'|NA
 |no_toll_modes|['s', 'h', 'i', 'j']|No toll modes|
 |unit_of_length|'mi'|Units of length in Emme|
 |coord_unit_length|0.0001894|Network links measured in feet, converted to miles (1/5280)|
 |headway_file|'sc_headways.csv'|Transit headway file|
 |log_file_name|'skims_log.txt'|Log filename for skimming process|
-|STOP_THRESHOLD| 0.025|
+|STOP_THRESHOLD| 0.025|NA
 |parallel_instances|4|Number of simultaneous parallel processes. Must be a factor of 4.|
 |max_iter|50 |Assignment convergence criteria|
 |best_relative_gap|0.01 |Assignment convergence criteria|
@@ -28,7 +28,7 @@
 |LOW_PNR|1360 |Minimum park and ride zone id|
 |HIGH_PNR|1510|Maximum park and ride zone id|
 |SPECIAL_GENERATORS|{"SeaTac":1356, "Tacoma Dome":1357, "exhibition center":1359, "Seattle Center":1358}|Special generators, key=name, value=zone id|
-|feedback_list|['Banks/5to9/emmebank', 'Banks/15to18/emmebank']|
+|feedback_list|['Banks/5to9/emmebank', 'Banks/15to18/emmebank']|NA
 |hwy_tod|{'am':4,'md':6,'pm':3,'ni':11}|Duration for highway time periods, in hours|
 |tods|['5to9', '9to15', '15to18', '18to5']|Time period labels in Emme|
 |project_list|['Projects/' + tod + '/' + tod + '.emp' for tod in tods]|List of projects in Emme|
@@ -51,12 +51,12 @@
 |transit_network_tod_dict|sound_cast_net_dict|Transit network time periods and corresponding Emme labels|
 |transit_tod|{'5to9' : {'4k_tp' : 'am', 'num_of_hours' : 4}, '9to15' : {'4k_tp' : 'md', 'num_of_hours' : 6}, '15to18' : {'4k_tp' : 'pm', 'num_of_hours' : 3}, '18to5' : {'4k_tp' : 'ni', 'num_of_hours' : 2}}|Transit time period labels and duration in hours|
 |zone_file|'inputs/Fares/transit_fare_zones.grt'| transit fare by zone|
-|peak_fare_box|'inputs/Fares/am_fares_farebox.in'|
-|peak_monthly_pass|'inputs/Fares/am_fares_monthly_pass.in'|
-|offpeak_fare_box|'inputs/Fares/md_fares_farebox.in'|
-|offpeak_monthly_pass|'inputs/Fares/md_fares_monthly_pass.in'|
+|peak_fare_box|'inputs/Fares/am_fares_farebox.in'|NA
+|peak_monthly_pass|'inputs/Fares/am_fares_monthly_pass.in'|NA
+|offpeak_fare_box|'inputs/Fares/md_fares_farebox.in'|NA
+|offpeak_monthly_pass|'inputs/Fares/md_fares_monthly_pass.in'|NA
 |fare_matrices_tod|['5to9', '9to15']|Time periods for transit fare matrices|
-|intrazonal_dict| {'distance' : 'izdist', 'time auto' : 'izatim', 'time bike' : 'izbtim', 'time walk' : 'izwtim'}|
+|intrazonal_dict| {'distance' : 'izdist', 'time auto' : 'izatim', 'time bike' : 'izbtim', 'time walk' : 'izwtim'}|NA
 |taz_area_file|'inputs/intrazonals/taz_acres.in'|Zone area file|
 |origin_tt_file|'inputs/intrazonals/origin_tt.in'|Origin travel time file|
 |destination_tt_file|'inputs/intrazonals/destination_tt.in'|Destination travel time file|
@@ -68,7 +68,7 @@
 |supplemental_modes|['svtl2', 'trnst', 'bike', 'h2tl2', 'h3tl2', 'walk', 'lttrk','metrk','hvtrk']|Supplemental trip modes|
 |hh_trip_loc|'/supplemental/generation/rates/hh_triprates.in'|Household trip rates file|
 |nonhh_trip_loc|'/supplemental/generation/rates/nonhh_triprates.in'|Non-household trip rates file|
-|puma_taz_loc|'/supplemental/generation/ensembles/puma00.ens'|
+|puma_taz_loc|'/supplemental/generation/ensembles/puma00.ens'|NA
 |taz_data_loc|'/supplemental/generation/landuse/tazdata.in'|Zonal data file|
 |pums_data_loc|'/supplemental/generation/pums/' |Location of the PUMS data|
 |externals_loc|'/supplemental/generation/externals.csv'|External trips file|
@@ -81,8 +81,8 @@
 |ext_spg_dir|'outputs/supplemental/ext_spg'|Output directory for external and special generator trips (where is it used?)|
 |gq_directory|'outputs/supplemental/group_quarters'|Output directory for group quarter trips (where is it used?)|
 |gq_trips_loc|'outputs/gq_prod_att.csv'|Group quarter trips file|
-|supplemental_project|'projects/supplementals/supplementals.emp'|Supplemental trips project name|
-|bal_iters|5|
+|supplemental_project|'projects/supplementals/supplementals.emp'|Supplemental trips project name |
+|bal_iters|5|NA
 |autoop|16.75|Auto operation costs (in hundreds of cents per mile?)|
 |avotda|0.0303|Value of time (VOT) for drive-alone|
-|toll_modes_dict|{'asehdimjvutbpfl' : 'aedmvutbpfl', 'asehdimjvutbpwl' :'aedmvutbpwl', 'ahdimjbp' : 'admbp'}|
+|toll_modes_dict|{'asehdimjvutbpfl' : 'aedmvutbpfl', 'asehdimjvutbpwl' :'aedmvutbpwl', 'ahdimjbp' : 'admbp'}|NA|
