@@ -314,7 +314,7 @@ This is a comma-delimited file with a header record.
 |Field	        |Valid values	|Description|
 |:------        | :--------------:| :---------|
 |zone_id | 1-1355|Zone id|
-|district|'BKR' or 'Kitsap' or 'Pierce' or 'Rest of King' or 'Seattle' or 'Snohomish' |District name
+|district|'BKR', 'Kitsap', 'Pierce', 'Rest of King', 'Seattle', or 'Snohomish' |District name
 
 ### Zone Popsampler Rate (taz_sample_rate.txt)
 This file is an intermediate output containing population sample rate for a zone.
@@ -325,3 +325,44 @@ This is a tab-delimited file with a header record.
 |:------        | :--------------:| :---------|
 |zone_id | 1-1355|Zone id|
 |sample_rate|0-1 |sample rate|
+
+### DaySim Roster File (bkr_roster_more_no_toll.csv)
+The Roster file is a very convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables, for all times of day. 
+
+The file is a CSV file with a header record.
+
+|Field	      |Description|
+|:------      | :---------|
+|#variable	|Skim variable label, as referred to in the DaySim code
+|mode	        |Skim mode label, as referred to in the DaySim code and present in the Roster Combinations file (walk, bike, SOV, HOV2, HOV3, transit, park-and-ride, school-bus, or other)
+|path-type	|Path type label, as refereed to in the DaySim code, and the mode/path type combination must be TRUE in the Roster Combinations file (full-network, no-tolls, local-bus, light-rail, premium-bus, commuter-rail, or ferry)
+|vot-group	|Value of time class, with boundaries set in the properties file. Valid values are very-low, low, medium, high, very-high, or all. 
+|start-minute	|First minute for which skim applies, in minutes past midnight
+|end-minute	|Last minute for which skim applies, in minutes past midnight (if lower than start-minute, then period spans midnight
+|length	|The “zone” system used for the matrix. “maxzone” uses Zone, “transitstop” uses TransitStopArea, “null” just returns a value of 0 instead of reading in a matrix (in which case the “file-type” and “name” columns should also be “null”)|
+|File-type	|The format of the file (text-ij, transcad, cibe, emme, visum-binary, hdf5, omx, bin or null)
+|name	|The matrix file name (plus the table name for HDF5 or OMX files). The directory path is assumed to be the same as for the Roster file.
+|field	|The matrix number on the file for the particular variable. For “text-ij”, it is the column number. For “cube” it is the Cube matrix number.
+|transpose	|If TRUE, DaySim will use the transpose of the matrix that is read in. This indicates that the origin and destination zones for the matrix should be “switched” and the transpose used. 
+|blend-variable	|This is the variable to use for “short distance blending”. It is only relevant for the walk, bike and auto modes, but not for transit.  In practice, this should always be set as “distance”, which is what the DaySim code assumes.
+|blend-path-type	|This is the path type to use for “short distance blending”. If it is set to “null”, then DaySim assumes that the “blend-path-type” is the same as the “path-type” entry on the same row.
+|factor	|A factor to be applied to the matrix - e.g. 20 to turn walk distance to time. (If null, factor is 1)
+|scaling	|If TRUE, matrix is scaled by 100 before being stored as a 2-byte integer. (BIN matrices are assumed to already be scaled)
+
+### DaySim Roster Combinations File (bkr-roster.combinations.csv)
+The roster combinations file is used together with the Roster file, and tells which mode-path type combinations are valid in the Roster file.  A “path type” is essentially a “submode” in DaySim, such as tolled versus non-tolled networks for auto modes or local bus versus light rail (plus optional bus) networks for transit. The file has columns that enumerate the 9 modes used in the current model system (walk, bike, SOV, HOV2, HOV3, transit, park-and-ride, school-bus, and other) and 7 rows that enumerate the path types currently used (full-network, no-tolls, local-bus, light-rail, premium-bus, commuter rail, ferry). The cells are TRUE for valid combinations within DaySim and FALSE otherwise.
+
+Here is an example of the file:
+
+|#	        |walk	|bike	|sov	|hov2	|hov3	|transit |park-and-ride	|school-bus|other|
+|---------------|-------|-------|-------|-------|-------|--------|-------|-------|------|
+|full-network	|TRUE	|TRUE	|TRUE	|TRUE	|TRUE	|FALSE	 |FALSE	|TRUE	|FALSE
+|no-tolls	|FALSE	|FALSE	|TRUE	|TRUE	|TRUE	|FALSE	 |FALSE	|FALSE	|FALSE
+|local-bus	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
+|light-rail	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
+|premium-bus	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
+|commuter-rail	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
+|ferry	        |FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
+
+
+
