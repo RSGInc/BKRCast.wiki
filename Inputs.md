@@ -7,17 +7,6 @@ The table below lists the directories and files in the inputs folder.
 |vdfs|Directory|volume-delay functions|
 |Fares|Directory|transit fare files|
 |tolls|Directory|toll inputs|
-|**Supplemental Models**|
-|bikes|Directory|bike model inputs|
-|trucks|Directory|truck model inputs|
-|supplemental|Directory|supplemental model inputs|
-|4k|Directory|
-|etc|Directory|
-|**Skim And Assignment**|
-|IntraZonals|Directory|input files for intra-zonal travel time calculations|
-|skim_params|Directory|parameter settings for skimming and assignment|
-|daysim_outputs_seed_trips.h5|File|DaySim seed trips for initial assignment|
-|skim_flags.csv|File|
 |**Land Use**|
 |landuse|Directory|land use inputs|
 |2014|Directory|land use and skim inputs for 2014 scenario|
@@ -40,6 +29,17 @@ The table below lists the directories and files in the inputs folder.
 |parcel_nodes_2014.txt|File|
 |TAZ_District_CrossWalk.csv|File|zone to district correspondence|
 |taz_sample_rate.txt|File|zone sampling rate - intermediate output?|
+|**Auxiliary Models**|
+|supplemental|Directory|supplemental model inputs|
+|bikes|Directory|bike model inputs|
+|trucks|Directory|truck model inputs|
+|4k|Directory|
+|etc|Directory|
+|**Skim And Assignment**|
+|IntraZonals|Directory|input files for intra-zonal travel time calculations|
+|skim_params|Directory|parameter settings for skimming and assignment|
+|daysim_outputs_seed_trips.h5|File|DaySim seed trips for initial assignment|
+|skim_flags.csv|File|
 |**Validation**|
 |observed|Directory|observed highway counts|
 |corridors|Directory|corridor definition files for validation purposes (needed?)|
