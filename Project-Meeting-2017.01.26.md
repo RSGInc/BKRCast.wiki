@@ -6,11 +6,11 @@
 # Networks
   - Bellevue updated the networks but can't test them since the model run is broken (above)
   - @Bellevue will test once model run works and then send to RSG
-  - @Bellevue will attached highway and transit counts as well 
+  - @Bellevue will attach highway and transit counts as well 
 
 # Time-of-day
   - @RSG to change AM time period to 6 to 9 and PM from 3:30 to 6:30
-  - @RSG to make sure this is done correctly everywhere, including transit, truck, supplementals, link capacities, skims, etc.
+  - @RSG to make sure this is done correctly everywhere - transit, truck, supplemental, link capacities, skims, etc.
 
 # Documentation
   - GitHub wiki site coming along and conversion to Word docx using pandoc looks good
@@ -21,8 +21,8 @@
 # Employment
   - LEHD/LODES-based data is our alternative to the ESD-based data
   - PSRC can create the Daysim parcel input file with either - the format is the same
-  - Maybe RSG uses LEHD and BKR uses ESD
-  - Still waiting on ESD decision about RSG getting access to the ESD data
+  - Maybe RSG uses LEHD and BKR uses ESD?
+  - @ESD - we are still waiting on their decision about RSG getting access to their data
 
 # Calibration
   - We compared PSRC's latest results to BKR's and the survey
