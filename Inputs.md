@@ -305,3 +305,11 @@ Relevant DaySim configuration parameters:
 Relevant DaySim configuration parameters:
 * RawPersonPath  (string file name and path)
 * RawPersonDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+
+### Zone to District Correspondence (TAZ_District_CrossWalk.csv)
+This file is used by popsampler process to identify zones corresponding to a district. Seven districts are identified: BKR, Kitsap, Pierce, Rest of King, Seattle, and Snohomish.
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|zone_id | 1-1355|Zone id|
+|district|'BKR' or 'Kitsap' or 'Pierce' or 'Rest of King' or 'Seattle' or 'Snohomish' |District name
