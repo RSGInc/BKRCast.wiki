@@ -18,15 +18,15 @@ The table below lists the directories and files in the inputs folder.
 |shadow_pricing|Directory|starting shadow prices|
 |bkr_roster.csv|File|daysim roster file|
 |bkr_roster_more_no_toll.csv|File|DaySim impedance roster file|
-|[bkr_worker_ixxifractions.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#bkr_worker_ixxifractionsdat)|File|zone-based shares of workers who are in-commuting and out-commuting| 
+|[bkr_worker_ixxifractions.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|zone-based shares of workers who are in-commuting and out-commuting| 
 |bkr-roster.combinations.csv|File|input for mode/path-type combinations in DaySim|
-|[buffered_parcels.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#buffered_parcelsdat)|File|buffered parcel file|
-|[hh_and_persons.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#hh_and_personsh5)|File|synthetic population|
-|[TAZIndex.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#tazindextxt)|File|zone index file|
-|[p_r_nodes.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#p_r_nodescsv)|File|park and ride locations|
-|[node_index_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#node_index_2014txt)|File|node index file|
-|[node_to_node_distance_2014.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#node_to_node_distance_2014h5)|File|node to node shortest distances|
-|[parcel_nodes_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#parcel_nodes_2014txt)|File|nearest all-street nodes for parcels|
+|[buffered_parcels.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#buffered-parcel-file-buffered_parcelsdat)|File|buffered parcel file|
+|[hh_and_persons.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|synthetic population|
+|[TAZIndex.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt)|File|zone index file|
+|[p_r_nodes.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv)|File|park and ride locations|
+|[node_index_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-index-file-node_index_2014txt)|File|node index file|
+|[node_to_node_distance_2014.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|node to node shortest distances|
+|[parcel_nodes_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|nearest all-street nodes for parcels|
 |TAZ_District_CrossWalk.csv|File|zone to district correspondence|
 |taz_sample_rate.txt|File|zone sampling rate - intermediate output?|
 |**Auxiliary Models**|
