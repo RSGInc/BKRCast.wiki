@@ -20,13 +20,13 @@ The table below lists the directories and files in the inputs folder.
 |bkr_roster_more_no_toll.csv|File|DaySim impedance roster file|
 |bkr_worker_ixxifractions.dat|File|zone-based shares of workers who are in-commuting and out-commuting| 
 |bkr-roster.combinations.csv|File|input for mode/path-type combinations in DaySim|
-|buffered_parcels.dat|File|buffered parcel file|
+|[buffered_parcels.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#buffered_parcelsdat)|File|buffered parcel file|
 |hh_and_persons.h5|File|synthetic population|
 |TAZIndex.txt|File|zone index file|
 |p_r_nodes.csv|File|park and ride locations|
-|node_index_2014.txt|File|node index file|
+|[node_index_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#node_index_2014txt)|File|node index file|
 |node_to_node_distance_2014.h5|File|node to node shortest distances|
-|parcel_nodes_2014.txt|File|
+|parcel_nodes_2014.txt|File|nearest all-street nodes for parcels|
 |TAZ_District_CrossWalk.csv|File|zone to district correspondence|
 |taz_sample_rate.txt|File|zone sampling rate - intermediate output?|
 |**Auxiliary Models**|
@@ -140,3 +140,116 @@ empoth_p	|Real >=0	|The number of other sector employees working on a parcel. Ty
 |dist_fry	|Real >=0	|The distance to the nearest ferry terminal in miles (999 If no stops within 3 miles)
 |dist_lrt	|Real >=0	|The distance to the nearest light rail stop in miles (999 If no stops within 3 miles)
 |dist_park	|Real >=0	|The distance to the edge of the nearest public open space area (999 If no areas within 3 miles, or if no open space file supplied)
+
+### node_index_2014.txt
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|ANodeID	|1-9999999	|The ANode ID, from the all-streets network. For efficiency, should be a node present in the ParcelNode file. 
+|FirstRecord	|1-999999999	|The position in the NodeNodeDistances file for the first record with ANodeID as the A node
+|LastRecord	|1-999999999	|The position in the NodeNodeDistances file for the last record with ANodeID as the A node (LastRecord >= FirstRecord)
+
+### node_to_node_distance_2014.h5
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|ANodeID	|1-9999999	|The ANode ID, from the all-streets network. For efficiency, should be a node present in the ParcelNode file. 
+|BNodeID	|1-9999999	|The BNode ID, from the all-streets network. For efficiency, should be a node present in the ParcelNode file.  The file must be sorted first by ANodeID and then by BNodeID within ANodeID.
+|Distance	|1-999999999	|The node-node shortest path distance, in length units (typically feet)  
+
+### parcel_nodes_2014.txt
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|parcelid	|1-9999999	|The parcel ID number.  This file must have the same number of records as the raw parcel file, with the parcel IDs in the same order.
+|node_id	|1-999999999	|The id of the nearest all-streets network node. This is an integer that does not need to be unique in this file. (Two or more parcels may share the same nearest node.)  
+
+
+### p_r_Nodes.csv
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|Node_ID	|1-9999999	|The park and ride node ID number.  Values must be unique positive integers, in ascending order.
+|Zone_ID	|1-9999999	|The zone that the lot is associated in. Must be a zone ID present in the raw Zone file. May be either an internal (destination-eligible zone) or a special park and ride zone, which allows more accurate zone-to-zone skims for park and ride  
+|xcoord	        |1–9999999	|The x coordinate of the lot, in integer length units (typically SPF).   
+|ycoord	        |1–9999999	|The y coordinate of the lot, in integer length units (typically SPF).   
+|capacity	|0–9999999	|The number of parking spaces in the lot. A value of 0 makes the lot unavailable as a choice option, but can be useful for including a lot as a placeholder for future/alternative scenarios   
+|cost	        |0–9999999	|The daily parking cost for the lot, in hundredths of monetary units (typically this is cents)  
+
+
+### bkr_worker_ixxifractions.dat
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|Zone_ID	|1-9999999	|The zone ID number.  Values must be unique positive integers, in ascending order. There must be the same number of records in the same order as in the raw Zone file.
+|ix_frac	|0.00 – 1.00	|The fraction of workers living in the zone that have a usual work location outside the modeled region (not in a destination-eligible zone)  
+|xi_frac	|0.00 – 1.00	|The fraction of jobs in the zone that are filled by workers living outside of the region (not in a destination-eligible zone)  
+
+### TAZIndex.txt
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|Zone_ID	|1 – 9999999	|The zone ID number used in the network software that produces skims.  Values must be unique positive integers, in ascending order.
+|Zone_ordinal	|1 – 9999999	 |A zone index number internal to DaySim, which is mapped to Zone_id. Values must be unique positive integers in ascending order. Value will generally begin at 1 with no gaps in numbering, although gaps are allowed.  
+|Dest_eligible	|0 or 1	|A binary variable indicating whether or not a zone is eligible as a destination in Daysim. Zones that are not eligible as destinations are external zones or special park and ride lot zones. 
+|External	|0 – 99	|This variable was originally used as a binary variable to indicate external zones, but was not used in the DaySim code, so it is now used to indicate a District mapping of the zones.  Including a district mapping is optional – only necessary if ODShadowPricing is used, or other region-specific variables that are District-based
+|xcoord	|1 – 9999999	|OPTIONAL –only needed if Transit Stop Areas are used for transit skims. The x coordinate of the zone centroid, in integer length units (typically SPF).   
+|ycoord	|1 – 9999999	|OPTIONAL –only needed if Transit Stop Areas are used for transit skims. The x coordinate of the zone centroid, in integer length units (typically SPF).   
+
+
+
+
+### hh_and_persons.h5
+
+**Household**
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|hhno	|1 - 9999999	|The household ID number.  Values must be unique positive integers, and should be in ascending order.
+|hhsize	|1 – 99	|The number of persons in the household. Must equal the number of person records for the household in the raw person file  
+|hhvehs	|0 - 99	|The number of autos in the household. (This could be made optional as input, as it is predicted by DaySim.)
+|hhwkrs	|0 – 99	|The number of workers in the household.   (This could be made optional as input, as it is computed by DaySim from the person records.)
+|hhftw	|0 – 99	|The number of HH members with person type=full-time worker.   (This could be optional as input, as it is computed by DaySim.)
+|hhptw	|0 – 99	|The number of HH members with person type=part-time worker.   (This could be optional as input, as it is computed by DaySim.)
+|hhret	|0 – 99	|The number of HH members with person type=retired adult.   (This could be optional as input, as it is computed by DaySim.)
+|hhoad	|0 – 99	|The number of HH members with person type=other non-working adult.   (This could be optional as input, as it is computed by DaySim.)
+|hhuni	|0 – 99	|The number of HH members with person type=university student.   (This could be optional as input, as it is computed by DaySim.)
+|hhhsc	|0 – 99	|The number of HH members with person type=grade school student age 16+.   (This could be optional as input, as it is computed by DaySim.)
+|hh515	|0 – 99	|The number of HH members with person type=child age 5-15.   (This could be optional as input, as it is computed by DaySim.)
+|hhcu5	|0 – 99	|The number of HH members with person type=child age 0-4.   (This could be optional as input, as it is computed by DaySim.)
+|hhincome	|-1  – 9999999	|The household annual income, in integer dollars. (A negative value is interpreted as missing data in DaySim estimation mode.)
+|hhownrent	|1 – 9	|Household own versus rent status. (This could be optional as input, as it is not currently used in the DaySim model code.)  
+|hhrestype	|1 – 9	|Household residence building type. (This could be optional as input, as it is not currently used in the DaySim model code.)  
+|hhparcel	|1 – 9999999	|The ID of the parcel on which the household lives.  Must be a parcel ID found in the raw parcel file.
+|hhhtaz	|1 – 9999999	|The ID of the zone in which the household lives.  (This could be optional as input, as the Parcel file has the parcel-zone correspondence.)
+|hhexpfac	|Real >= 0	|The expansion factor for the household – a non-negative real number. (Is typically 1.0 in a synthetic population.)
+|samptype	|0 - 99	|The type of sample used. (This could be optional as input, as it is not used in the DaySim model code, but can be useful with survey data in model estimation to identify different sample types.)
+
+**Person**
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|hhno	|1 - 9999999	|The household ID number.  Values must be unique positive integers, and should be in ascending order. Must be present in the Household file.
+|pno	|1 – 99	|The person sequence number within the household. Values must be unique positive integers within a household, and in ascending order from 1 up to “hhsize” on the Household file.  
+|pptyp	|1 - 8	|Person type (1= full time worker, 2 =part time worker, 3=non-worker age 65+, 4 = other non-working adult, 5 = university student, 6 = grade school student/child age 16+, 7 = child age 5-15, 8 = child age 0-4. (There could be a switch to make this optional and compute it within DaySim for synthetic populations based on ACS PUMS. For other survey data, the coding and rules may be more variable and better done outside DaySim.)
+|pagey	|0 – 99	|Age in years (integer)
+|pgend	|1 – 9	|Gender (1=male, 2=female, 9=missing data for estimation)
+|pwtyp	|0 - 2	|Worker type (0=non-worker, 1=full time worker, 2=part time worker)
+|pwpcl	|-1 - 9999999	|Usual work location parcel ID. -1 for none/missing, otherwise must be a valid parcel ID present in the Parcel file. 
+|pwtaz	|-1 - 9999999	|Usual work location zone ID.  (This could be optional as input, as the Parcel file has the parcel-zone correspondence.)  
+|pwautime	|-1 - 9999999	|The 1-way peak auto travel time between the residence and usual work parcels (a real number of minutes, -1 if no usual work location. Could be optional as input, used as output for calibration.)
+|pwautime	|-1 - 9999999	|The 1-way peak auto travel distance between the residence and usual work parcels (a real number of miles, -1 if no usual work location. Could be optional as input, used as output for calibration.)
+|pstyp	|0 - 2	|Worker type (0=non-student, 1=full time student, 2=part time student if known – part-time distinction not used in DaySim code)
+|pspcl	|-1 - 9999999	|Usual school location parcel ID. -1 for none/missing, otherwise must be a valid parcel ID present in the Parcel file. 
+|pstaz	|-1 - 9999999	|Usual school location zone ID.  (This could be optional as input, as the Parcel file has the parcel-zone correspondence.)  
+|psautime	|-1 - 9999999	|The 1-way peak auto travel time between the residence and usual school parcels (a real number of minutes, -1 if no usual school location. Could be optional as input, used as output for calibration.)
+|psautime	|-1 - 9999999	|The 1-way peak auto travel distance between the residence and usual school parcels (a real number of miles, -1 if no usual school location. Could be optional as input, used as output for calibration.)
+|puwmode	|-1 – 9	|The usual mode used to work. (This is optional, as it is a placeholder for possible models that may be added to DaySim in the future.)
+|puwarrp	|-1 – 9	|The usual arrival period at work. (This is optional, as it is a placeholder for possible models that may be added to DaySim in the future.)
+|puwdepp	|-1 – 9	|The usual departure period from work. (This is optional, as a placeholder for possible models that may be added to DaySim in the future.)
+|ptpass	|0 – 1	|Transit pass ownership (0=no, 1=yes.   This is predicted by DaySim, so could be an optional input in application mode.)
+|ppaidprk	|0 – 1	|Worker has to pay to park at work (0=no, 1=yes.   This is predicted by DaySim, so could be an optional input in application mode.)
+|pdiary	|0 – 1	|Survey respondent used their diary? (0=no, 1=yes. This is only relevant for survey data in estimation, so could be optional in application mode.)
+|pproxy	|0 – 1	|Survey responses by proxy? (1=no, 2=yes, 3=by mail, 9=missing. This is only relevant for survey data in estimation, so could be optional in application mode.)
+|psexpfac	|Real >= 0	|The expansion factor for the person – a non-negative real number. (In application mode, this could be optional, since it is set equal to hhexpfac)
+
