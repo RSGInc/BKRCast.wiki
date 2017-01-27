@@ -38,8 +38,7 @@ Follow the steps below to setup BKRCast on your machine:
 1. Copy files under `inputs\supplemental\trips` to `outputs\supplemental`
 1. Update [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py) and [input_configuration_simple.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration_simple.py):
 
-  * Set ‘main_inputs_folder’ to the inputs folder on your machine
-  * Set ‘daysim_code’ to the daysim folder on your machine
+  * Set ‘project_folder’ to the BKRCast folder on your machine
 
   ![Update input_configuration.py](images/update_input_config.png)
 
