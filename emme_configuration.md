@@ -1,5 +1,5 @@
 |Setting|Value|Description|
-|-------|-----|-----------|
+|:-------|:-----|:-----------|
 |project|'Projects/LoadTripTables/LoadTripTables.emp'|Project name in Emme database|
 |network_summary_project|'Projects/LoadTripTables/LoadTripTables.emp'|Project name in Emme database to be used in network summary|
 |tod_networks|['am', 'md', 'pm', 'ni']|Time period names|
