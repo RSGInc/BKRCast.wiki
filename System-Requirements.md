@@ -20,6 +20,7 @@ Emme is used to provide highway and transit network assignment and skimming proc
 
 ### Anaconda Python
 * Download and install Anaconda Python 2.7 or higher from [here](http://www.continuum.io/downloads)
+* Install `pandana` using `pip install pandana` on a command prompt
 
 Anaconda python libraries are used to run EMME tools and also to perform various data manipulations.
 
