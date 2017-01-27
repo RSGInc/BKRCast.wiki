@@ -28,7 +28,7 @@ The table below lists the directories and files in the inputs folder.
 |[node_to_node_distance_2014.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|node to node shortest distances|
 |[parcel_nodes_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|nearest all-street nodes for parcels|
 |[TAZ_District_CrossWalk.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|zone to district correspondence|
-|taz_sample_rate.txt|File|zone sampling rate - intermediate output?|
+|[taz_sample_rate.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-popsampler-rate-taz_sample_ratetxt)|File|zone sampling rate - intermediate output?|
 |**Auxiliary Models**|
 |supplemental|Directory|supplemental model inputs|
 |bikes|Directory|bike model inputs|
