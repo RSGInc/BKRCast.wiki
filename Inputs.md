@@ -364,5 +364,45 @@ Here is an example of the file:
 |commuter-rail	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
 |ferry	        |FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
 
+### Coefficients
+This directory contains 23 file providing coefficients for different DaySim models. The coefficient files are in *.F12 format and can be edited by the user for calibration purpose.
+
+Here is a list of coefficient files in the directory:
+
+|Coefficient File| Model|
+|----------------|------------|
+|[AutoOwnershipModel_psrcper1.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/AutoOwnershipModel_psrcper1.F12)| Auto ownership model
+|EscortTourModeModel.F12| Escort tour mode model
+|IndividualPersonDayPatternModel.F12| Individual person day pattern model
+|IntermediateStopGenerationModel_psrcper1.F12|Intermediate stop generation model
+|IntermediateStopLocationModel_psrcper1.F12| Intermediate stop location model
+|OtherHomeBasedTourModeModel.F12|Other home based tour mode model
+|OtherHomeBasedTourTimeModel.F12|Other home based tour time model
+|OtherTourDestinationModel.F12|Other tour destination model
+|PayToParkAtWorkplaceModel_psrcper1.F12|Pay to park at workplace model
+|PersonExactNumberOfToursModel_psrcper1.F12|Person exact number of tours model
+|SchoolLocationModel.F12|School location model
+|SchoolTourModeModel.F12|School tour mode model
+|SchoolTourTimeModel.F12|Schoo tour time model
+|TransitPassOwnershipModel.F12|Transit pass ownership model
+|TripModeModel.F12|Trip mode model
+|TripTimeModel.F12|Trip time model
+|WorkbasedSubtourGenerationCoefficients_SACOG-v1.5.F12|Work-based sub-tour generation model
+|WorkBasedSubtourModeModel.F12|Work-based sub-tour mode model
+|WorkBasedSubtourTimeModel.F12|Work-based sub-tour time model
+|WorkLocationModel.F12|Work lcoation model
+|WorkTourDestinationModel_psrcper1.F12|Work tour destination model
+|WorkTourModeModel.F12|Work tour mode model
+|WorkTourTimeModel.F12|Work tour time model
+
+
+
+
+
+
+
+
+
+
 
 
