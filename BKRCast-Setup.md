@@ -10,6 +10,7 @@ To prepare a machine for a BKRCast run, follow the following steps:
 
 ### Anaconda Python
 * Find your python install folder in windows file explorer and delete the folder ‘ply’ under `Ananconda2\Lib\site-packages`.
+* Copy the file `[Emme Path]\Python27\Lib\site-packages\Inro.pth` to Anaconda python install : `Anaconda2\Lib\site-packages`
 
 Emme's Python libraries can conflict with the Anaconda install used to run Python. As of Emme release 4.2.3, there is a known conflict with the Anaconda libraries. The "ply" library from Anaconda clashes with Emme. INRO's solution is to remove this library from the Anaconda install and rely on the Emme version instead. This can be done from the command prompt with `conda uninstall ply`. When this library is removed from Anaconda, Emme will look to its local install of these packages, which should have no conflicts.
 
