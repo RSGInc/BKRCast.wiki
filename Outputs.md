@@ -65,6 +65,10 @@ mode	|1 - 8	|Trip mode (1=walk, 2=bike, 3=sov, 4=hov 2, 5=hov 3+, 6=walk to tran
 |travdist	|-1 - 9999999	|The network distance between the trip origin and destination (a real number of miles, SOV distance used for transit trips)
 |trexpfac	|Real >= 0	|The expansion factor for the trip – a non-negative real number. (Is set equal to hhexpfac in application mode)
 
+Relevant DaySim configuration parameters:
+* OutputTripPath (string file name and path)
+* OutputTripDelimiter (ASCII code, 9=tab, 32=space, 44=comma)
+
 ### Tour File (_tour.tsv)
 
 |Field	        |Valid values	|Description|
@@ -100,7 +104,12 @@ mode	|1 - 8	|Trip mode (1=walk, 2=bike, 3=sov, 4=hov 2, 5=hov 3+, 6=walk to tran
 |fhtindx2	|0 - 99	|Links to the sequence number of the second half tour in the FullHalfTour file records for the HouseholdDay. (Only relevant for the H version of the models.)
 |toexpfac	|Real >= 0	|The expansion factor for the tour – a non-negative real number. (Is set equal to hhexpfac in application mode)
 
+Relevant DaySim configuration parameters:
+* OutputTourPath (string file name and path)
+* OutputTourDelimiter (ASCII code, 9=tab, 32=space, 44=comma)
+
 ### Person Day File (_person_day.tsv)
+The file is ASCII delimited with a header record.
 
 |Field	        |Valid values	|Description|
 |:------        | :--------------:| :---------|
@@ -133,10 +142,14 @@ mode	|1 - 8	|Trip mode (1=walk, 2=bike, 3=sov, 4=hov 2, 5=hov 3+, 6=walk to tran
 |wkathome	|0 – 1439	|The number of minutes spent working at home during the day. (Is only predicted by the H version of the models.)
 |pdexpfac	|Real >= 0	|The expansion factor for the household-day – a non-negative real number. (Is set equal to hhexpfac in application mode)
 
-
-
+Relevant DaySim configuration parameters:
+* OutputPersonDayPath (string file name and path)
+* OutputPersonDayDelimiter (ASCII code, 9=tab, 32=space, 44=comma)
 
 ### Household Day File (_household_day.tsv)
+This file is mainly relevant for the “H” version of the DaySim models which has models of joint tour and half tour generation that do not belong to single persons in the household. This file is still produced in the Default version of the models, but contains no useful information.
+
+The file is ASCII delimited with a header record.
 
 |Field	        |Valid values	|Description|
 |:------        | :--------------:| :---------|
@@ -147,3 +160,7 @@ mode	|1 - 8	|Trip mode (1=walk, 2=bike, 3=sov, 4=hov 2, 5=hov 3+, 6=walk to tran
 |phtours	|0 - 99	|The number of partially joint half tour records output for the household. (Is set only in the H version of the DaySim models.)
 |fhtours	|0 - 99	|The number of fully joint half tour records output for the household. (Is set only in the H version of the DaySim models.)
 |hdexpfac	|Real >= 0	|The expansion factor for the household-day – a non-negative real number. (Is set equal to hhexpfac in application mode)
+
+Relevant DaySim configuration parameters:
+* OutputHouseholdDayPath (string file name and path)
+* OutputHouseholdDayDelimiter (ASCII code, 9=tab, 32=space, 44=comma)
