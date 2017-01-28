@@ -32,3 +32,25 @@ Here is a list of files produced by the model:
 |DayPatternReport.xlsx|day pattern model summary|
 |DaysimReport.xlsx|daysim demand summary|
 |landuse_summary.xlsx|landuse data (buffered parcel file) and sythetic population summary|
+
+##DaySim
+
+### Trip File (_trip.tsv)
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+
+### Tour File (_tour.tsv)
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+
+### Person Day File (_person_day.tsv)
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+
+### Household Day File (_household_day.tsv)
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
