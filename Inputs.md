@@ -14,8 +14,8 @@ The table below lists the directories and files in the inputs folder.
 |parcel_buffer|Directory|inputs for parcel buffering|
 |lu_type.csv|File|land use type definitions|
 |**DaySim**|
-|coefficients|Directory|daysim coefficient files|
-|shadow_pricing|Directory|starting shadow prices|
+|[coefficients](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients)|Directory|daysim coefficient files|
+|[shadow_pricing]()|Directory|starting shadow prices|
 |bkr_roster.csv|File|daysim roster file|
 |[bkr_roster_more_no_toll.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-file-bkr_roster_more_no_tollcsv)|File|DaySim impedance roster file|
 |[bkr_worker_ixxifractions.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|zone-based shares of workers who are in-commuting and out-commuting| 
@@ -395,9 +395,8 @@ Here is a list of coefficient files in the directory:
 |[WorkTourModeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/WorkTourModeModel.F12)|Work tour mode model
 |[WorkTourTimeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/WorkTourTimeModel.F12)|Work tour time model
 
-
-
-
+### Shadow Pricing
+This directory contains "shadow_pricing.txt" file. The file is used to constrain employment and enrollment in a parcel by it’s actual capacity. This file is used as a strating shadow prices in order to get stable results. Also, having fixed starting shadow prices is helpful in replicating an ABM run with same inputs. The shadow prices are intermediate outputs of a DaySim run. 
 
 
 
