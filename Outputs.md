@@ -36,6 +36,7 @@ Here is a list of files produced by the model:
 ##DaySim
 
 ### Trip File (_trip.tsv)
+The file is ASCII delimited with a header record.
 
 |Field	        |Valid values	|Description|
 |:------        | :--------------:| :---------|
@@ -70,6 +71,7 @@ Relevant DaySim configuration parameters:
 * OutputTripDelimiter (ASCII code, 9=tab, 32=space, 44=comma)
 
 ### Tour File (_tour.tsv)
+The file is ASCII delimited with a header record.
 
 |Field	        |Valid values	|Description|
 |:------        | :--------------:| :---------|
