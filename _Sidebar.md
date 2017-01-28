@@ -11,9 +11,9 @@
 - [Setup](BKRCast Setup)
 - [[Run Model]]
 - [[Model Design]]
-  - [[Network Models]]
   - [[Activity-Based Model]]
   - [[Other Demand Models]]
+  - [[Network Models]]
 - [[Inputs]]
 - [[Outputs]]
 - [[Create a Scenario]]
