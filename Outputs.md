@@ -3,15 +3,15 @@ Here is a list of files produced by the model:
 |File Name|Description|
 |----|-----------|
 |**DaySim**|
-|_full_half_tour.tsv|full half tours (empty)|
-|_joint_tour.tsv|joint tours (empty)|
-|_partial_half_tour.tsv|partial half tours (empty)
 |[_trip.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#trip-file-_triptsv)|trips|
 |[_tour.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#tour-file-_tourtsv)|tours|
 |[_person_day.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#person-day-file-_person_daytsv)|person day pattern|
 |[_household_day.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#household-day-file-_household_daytsv)|household day pattern|
 |[_person.tsv](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|persons|
 |[_household.tsv](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|households|
+|_full_half_tour.tsv|full half tours (empty)|
+|_joint_tour.tsv|joint tours (empty)|
+|_partial_half_tour.tsv|partial half tours (empty)
 |daysim_outputs.h5|daysim outputs in HDF5 format|
 |aggregate_logsums.*.dat|aggregate logsum files|
 |archive_daysim_configuration.properties|daysim configuration file|
