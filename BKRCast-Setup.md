@@ -78,3 +78,4 @@ In addition, inputs, outputs, and parameters settings can also be updated using 
 * [bike_configuration.py](bike_configuration) - settings for bike model
 * [truck_configuration.py](truck_configuration) - settings for truck model
 * [accessibility_configuration.py](accessibility_configuration) - settings for accessibility calculations
+* [daysim_configuration_template.properties](daysim_configuration) - DaySim settings
