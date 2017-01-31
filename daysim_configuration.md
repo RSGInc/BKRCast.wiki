@@ -1,3 +1,5 @@
+Here are the settings available in [daysim_configuration_template.properties](https://github.com/RSGInc/BKRCast/blob/master/daysim_configuration_template.properties). Note that a setting with a value starting with `$` is set during a model run.
+
 |Setting|Value|Description|
 |-----|----|------|
 |**Sampling**| | |
