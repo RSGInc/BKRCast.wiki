@@ -126,82 +126,82 @@
 |OutputSamplingWeightsPath | sampling_weights.dat |File name write out sampling weights
 |WorkLocationModelSampleSize | 30 |The maximum number of destinations to be sampled for this model
 |**Model Coefficients**|
-|WorkLocationModelCoefficients| coefficients/ WorkLocationModel.F12 |File path of the coefficient file for the work location model
-|ShouldRunWorkLocationModel| true |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|WorkLocationModelCoefficients| coefficients/ WorkLocationModel.F12 |Path of the coefficient file for the work location model
+|ShouldRunWorkLocationModel| true |A toggle switch to run the work location model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeWorkLocationModel| true|FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
 |SchoolLocationModelSampleSize | 30 |The maximum number of destinations to be sampled for this model
-|SchoolLocationModelCoefficients | coefficients/ SchoolLocationModel.F12 | File path of the coefficient file for the school location model
-|ShouldRunSchoolLocationModel | true |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|SchoolLocationModelCoefficients | coefficients/ SchoolLocationModel.F12 | Path of the coefficient file for the school location model
+|ShouldRunSchoolLocationModel | true |A toggle switch to run the school location model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeSchoolLocationModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
-|PayToParkAtWorkplaceModelCoefficients | coefficients/ PayToParkAtWorkplaceModel_psrcper1.F12 |File path of the coefficient file for the pay to park and workplace model
-|ShouldRunPayToParkAtWorkplaceModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|PayToParkAtWorkplaceModelCoefficients | coefficients/ PayToParkAtWorkplaceModel_psrcper1.F12 |Path of the coefficient file for the pay to park and workplace model
+|ShouldRunPayToParkAtWorkplaceModel | $RUN_ALL |A toggle switch to run the pay to park and workplace model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludePayToParkAtWorkplaceModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
-|TransitPassOwnershipModelCoefficients | coefficients/TransitPassOwnershipModel.f12 |File path of the coefficient file for the transit pass ownership model
-|ShouldRunTransitPassOwnershipModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|TransitPassOwnershipModelCoefficients | coefficients/TransitPassOwnershipModel.f12 |Path of the coefficient file for the transit pass ownership model
+|ShouldRunTransitPassOwnershipModel | $RUN_ALL |A toggle switch to run the transit pass ownership model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeTransitPassOwnershipModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
-|AutoOwnershipModelCoefficients | coefficients/ AutoOwnershipModel_psrcper1.f12 |File path of the coefficient file for the auto ownership model
-|ShouldRunAutoOwnershipModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|IndividualPersonDayPatternModelCoefficients | coefficients/ IndividualPersonDayPatternModel.f12 |File path of the coefficient file for the individual person day pattern model
-|ShouldRunIndividualPersonDayPatternModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|PersonExactNumberOfToursModelCoefficients | coefficients/ PersonExactNumberOfToursModel_psrcper1.F12 |File path of the coefficient file for the person exact number of tours model
-|ShouldRunPersonExactNumberOfToursModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|WorkTourDestinationModelSampleSize | 20 |The maximum number of destinations to be sampled for work tour destination model
-|WorkTourDestinationModelCoefficients | coefficients/ WorkTourDestinationModel_psrcper1.F12 |File path of the coefficient file for the work tour destination model
+|AutoOwnershipModelCoefficients | coefficients/ AutoOwnershipModel_psrcper1.f12 |Path of the coefficient file for the auto ownership model
+|ShouldRunAutoOwnershipModel | $RUN_ALL |A toggle switch to run the auto ownership model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|IndividualPersonDayPatternModelCoefficients | coefficients/ IndividualPersonDayPatternModel.f12 |Path of the coefficient file for the individual person day pattern model
+|ShouldRunIndividualPersonDayPatternModel | $RUN_ALL |A toggle switch to run the individual person day pattern model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|PersonExactNumberOfToursModelCoefficients | coefficients/ PersonExactNumberOfToursModel_psrcper1.F12 |Path of the coefficient file for the person exact number of tours model
+|ShouldRunPersonExactNumberOfToursModel | $RUN_ALL |A toggle switch to run the person exact number of tours model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|WorkTourDestinationModelSampleSize | 20 |Maximum number of destinations to be sampled forthe  work tour destination model
+|WorkTourDestinationModelCoefficients | coefficients/ WorkTourDestinationModel_psrcper1.F12 |Path of the coefficient file for the work tour destination model
 |ShouldRunWorkTourDestinationModel | $RUN_ALL |
-|OtherTourDestinationModelSampleSize | 20 |The maximum number of destinations to be sampled for other tour destination model
-|OtherTourDestinationModelCoefficients | coefficients/ OtherTourDestinationModel.F12 |File path of the coefficient file for the tour destination model
-|ShouldRunOtherTourDestinationModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|WorkBasedSubtourGenerationModelCoefficients | coefficients/ WorkbasedSubtourGenerationCoefficients_SACOG-v1.5.F12 |File path of the coefficient file for the work-based sub-tour generation model
-|ShouldRunWorkBasedSubtourGenerationModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|WorkTourModeModelCoefficients | coefficients/ WorkTourModeModel.F12 |File path of the coefficient file for the work tour model model
-|ShouldRunWorkTourModeModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|SchoolTourModeModelCoefficients | coefficients/ SchoolTourModeModel.F12 |File path of the coefficient file for the school tour model model
-|ShouldRunSchoolTourModeModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|WorkBasedSubtourModeModelCoefficients | coefficients/ WorkBasedSubtourModeModel.F12 |File path of the coefficient file for the work-based sub-tour mode model
-|ShouldRunWorkBasedSubtourModeModel | $RUN_ALL |
-|EscortTourModeModelCoefficients | coefficients/EscortTourModeModel.F12 |File path of the coefficient file for the escort tour model model
-|ShouldRunEscortTourModeModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|OtherHomeBasedTourModeModelCoefficients | coefficients/OtherHomeBasedTourModeModel.F12 |File path of the coefficient file for the other home based tour mode model
-|ShouldRunOtherHomeBasedTourModeModel | $RUN_ALL |
-|WorkTourTimeModelCoefficients | coefficients/ WorkTourTimeModel.F12 |File path of the coefficient file for the work tour time model
-|ShouldRunWorkTourTimeModel | $RUN_ALL| A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|SchoolTourTimeModelCoefficients | coefficients/ SchoolTourTimeModel.F12 |File path of the coefficient file for the school tour time model
-|ShouldRunSchoolTourTimeModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|OtherHomeBasedTourTimeModelCoefficients | coefficients/ OtherHomeBasedTourTimeModel.F12 |File path of the coefficient file for the other home-based tour time model
-|ShouldRunOtherHomeBasedTourTimeModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|WorkBasedSubtourTimeModelCoefficients | coefficients/ WorkbasedSubtourTimeModel.F12 |File path of the coefficient file for the work-based sub-tour time model
-|ShouldRunWorkBasedSubtourTimeModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|IntermediateStopGenerationModelCoefficients | coefficients/ IntermediateStopGenerationModel_psrcper1.F12 |File path of the coefficient file for the intermediate stop generation model
-|ShouldRunIntermediateStopGenerationModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|OtherTourDestinationModelSampleSize | 20 |Maximum number of destinations to be sampled for the other tour destination model
+|OtherTourDestinationModelCoefficients | coefficients/ OtherTourDestinationModel.F12 |Path of the coefficient file for the tour destination model
+|ShouldRunOtherTourDestinationModel | $RUN_ALL |A toggle switch to run the tour destination model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|WorkBasedSubtourGenerationModelCoefficients | coefficients/ WorkbasedSubtourGenerationCoefficients_SACOG-v1.5.F12 |Path of the coefficient file for the work-based sub-tour generation model
+|ShouldRunWorkBasedSubtourGenerationModel | $RUN_ALL |A toggle switch to run the work-based sub-tour generation model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|WorkTourModeModelCoefficients | coefficients/ WorkTourModeModel.F12 |Path of the coefficient file for the work tour mode model
+|ShouldRunWorkTourModeModel | $RUN_ALL |A toggle switch to run the work tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|SchoolTourModeModelCoefficients | coefficients/ SchoolTourModeModel.F12 |Path of the coefficient file for the school tour mode model
+|ShouldRunSchoolTourModeModel | $RUN_ALL |A toggle switch to run the school tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|WorkBasedSubtourModeModelCoefficients | coefficients/ WorkBasedSubtourModeModel.F12 |Path of the coefficient file for the work-based sub-tour mode model
+|ShouldRunWorkBasedSubtourModeModel | $RUN_ALL |A toggle switch to run the work-based sub-tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|EscortTourModeModelCoefficients | coefficients/EscortTourModeModel.F12 |Path of the coefficient file for the escort tour model model
+|ShouldRunEscortTourModeModel | $RUN_ALL |A toggle switch to run the escort tour model model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|OtherHomeBasedTourModeModelCoefficients | coefficients/OtherHomeBasedTourModeModel.F12 |Path of the coefficient file for the other home based tour mode model
+|ShouldRunOtherHomeBasedTourModeModel | $RUN_ALL |A toggle switch to run the other home based tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|WorkTourTimeModelCoefficients | coefficients/ WorkTourTimeModel.F12 |Path of the coefficient file for the work tour time model
+|ShouldRunWorkTourTimeModel | $RUN_ALL| A toggle switch to run the work tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|SchoolTourTimeModelCoefficients | coefficients/ SchoolTourTimeModel.F12 |Path of the coefficient file for the school tour time model
+|ShouldRunSchoolTourTimeModel | $RUN_ALL |A toggle switch to run the school tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|OtherHomeBasedTourTimeModelCoefficients | coefficients/ OtherHomeBasedTourTimeModel.F12 |Path of the coefficient file for the other home-based tour time model
+|ShouldRunOtherHomeBasedTourTimeModel | $RUN_ALL |A toggle switch to run the home-based tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|WorkBasedSubtourTimeModelCoefficients | coefficients/ WorkbasedSubtourTimeModel.F12 |Path of the coefficient file for the work-based sub-tour time model
+|ShouldRunWorkBasedSubtourTimeModel | $RUN_ALL |A toggle switch to run the work-based sub-tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|IntermediateStopGenerationModelCoefficients | coefficients/ IntermediateStopGenerationModel_psrcper1.F12 |Path of the coefficient file for the intermediate stop generation model
+|ShouldRunIntermediateStopGenerationModel | $RUN_ALL |A toggle switch to run the intermediate stop generation model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IntermediateStopLocationModelSampleSize | 20 |The maximum number of destinations to be sampled for the intermediate stop location model
-|IntermediateStopLocationModelCoefficients | coefficients/ IntermediateStopLocationModel_psrcper1.F12 |File path of the coefficient file for the intermediate stop location model
-|ShouldRunIntermediateStopLocationModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|TripModeModelCoefficients | coefficients/TripModeModel.f12 |File path of the coefficient file for the trip mode model
-|ShouldRunTripModeModel | $RUN_ALL |A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|TripTimeModelCoefficients | coefficients/TripTimeModel.f12 |File path of the coefficient file for the trip time model
-|ShouldRunTripTimeModel | $RUN_ALL| A toggle switch to run this model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|IntermediateStopLocationModelCoefficients | coefficients/ IntermediateStopLocationModel_psrcper1.F12 |Path of the coefficient file for the intermediate stop location model
+|ShouldRunIntermediateStopLocationModel | $RUN_ALL |A toggle switch to run the intermediate stop location model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|TripModeModelCoefficients | coefficients/TripModeModel.f12 |Path of the coefficient file for the trip mode model
+|ShouldRunTripModeModel | $RUN_ALL |A toggle switch to run the trip mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|TripTimeModelCoefficients | coefficients/TripTimeModel.f12 |Path of the coefficient file for the trip time model
+|ShouldRunTripTimeModel | $RUN_ALL| A toggle switch to run the trip time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |**Path Impedance Parameters**|
 |PathImpedance_PathChoiceScaleFactor | 1.5 |A scale factor for the coefficients of the path type models (the inverse of a logsum coefficient in upper level models)
-|PathImpedance_AutoOperatingCostPerMile | 0.10 |The auto operating cost, in Monetary Units per Distance Unit
-|PathImpedance_TransitInVehicleTimeWeight | 1.0 |The relative weight on transit in-vehicle time in the transit and park and ride path type models
-|PathImpedance_TransitFirstWaitTimeWeight | 2.0 |The relative weight on transit first wait time in the transit and park and ride path type models
-|PathImpedance_TransitTransferWaitTimeWeight | 2.0 |The relative weight on transit transfer wait time in the transit and park and ride path type models
-|PathImpedance_TransitNumberBoardingsWeight | 8.0 |The relative weight on transit number of boardings in the transit and park and ride path type models
-|PathImpedance_TransitDriveAccessTimeWeight | 2.0 |The relative weight on transit drive access in-vehicle time in the park and ride path type models
-|PathImpedance_TransitWalkAccessTimeWeight | 2.0 |The relative weight on transit walk access and egress times in the transit and park and ride path type models
-|PathImpedance_WalkTimeWeight | 2.5 |The relative weight on walk mode time in the walk path type model
-|PathImpedance_BikeTimeWeight | 2.5 |The relative weight on bike mode time in the bike path type model
-|PathImpedance_WalkMinutesPerMile | 20.0 |The factor to convert parcel-based transit walk access/egress distance into time (in minutes per distance unit)
-|PathImpedance_TransitWalkAccessDistanceLimit | 1.0 |The maximum parcel-based transit walk access or egress distance allowed for available transit paths
-|PathImpedance_TransitWalkAccessDirectLimit | 1.0 |The maximum parcel-based transit walk access or egress distance allowed for direct transit paths to be chosen over mixed paths
-|PathImpedance_TransitSingleBoardingLimit | 1.1 |The maximum number of parcel for a transit path to be considered a "direct path" (no transfers)
-|PathImpedance_AutoTolledPathConstant | 0.0 |The path type constant for an auto path that includes a non-zero toll cost (reflects extra resistance to paying tolls)
-|PathImpedance_AvailablePathUpperTimeLimit | 200.0 |The maximum total (unweighted) path travel time for a path to be considered as an available option
-|PathImpedance_TransitLocalBusPathConstant | 0.00 |The path type constant for transit local bus only paths
-|PathImpedance_TransitPremiumBusPathConstant | 0.0 |The path type constant for transit premium bus (possibly plus feeder) paths
-|PathImpedance_TransitLightRailPathConstant | 0.0 |The path type constant for transit light rail (possibly plus feeder) paths
-|PathImpedance_TransitCommuterRailPathConstant | 0.0 |The path type constant for transit commuter rail (possibly plus feeder) paths
-|PathImpedance_TransitFerryPathConstant | 0.0 |The path type constant for transit passenger ferry (possibly plus feeder) paths
+|PathImpedance_AutoOperatingCostPerMile | 0.10 |Auto operating cost, in Monetary Units per Distance Unit
+|PathImpedance_TransitInVehicleTimeWeight | 1.0 |Relative weight on transit in-vehicle time in the transit and park and ride path type models
+|PathImpedance_TransitFirstWaitTimeWeight | 2.0 |Relative weight on transit first wait time in the transit and park and ride path type models
+|PathImpedance_TransitTransferWaitTimeWeight | 2.0 |Relative weight on transit transfer wait time in the transit and park and ride path type models
+|PathImpedance_TransitNumberBoardingsWeight | 8.0 |Relative weight on transit number of boardings in the transit and park and ride path type models
+|PathImpedance_TransitDriveAccessTimeWeight | 2.0 |Relative weight on transit drive access in-vehicle time in the park and ride path type models
+|PathImpedance_TransitWalkAccessTimeWeight | 2.0 |Relative weight on transit walk access and egress times in the transit and park and ride path type models
+|PathImpedance_WalkTimeWeight | 2.5 |Relative weight on walk mode time in the walk path type model
+|PathImpedance_BikeTimeWeight | 2.5 |Relative weight on bike mode time in the bike path type model
+|PathImpedance_WalkMinutesPerMile | 20.0 |Factor to convert parcel-based transit walk access/egress distance into time (in minutes per distance unit)
+|PathImpedance_TransitWalkAccessDistanceLimit | 1.0 |Maximum parcel-based transit walk access or egress distance allowed for available transit paths
+|PathImpedance_TransitWalkAccessDirectLimit | 1.0 |Maximum parcel-based transit walk access or egress distance allowed for direct transit paths to be chosen over mixed paths
+|PathImpedance_TransitSingleBoardingLimit | 1.1 |Maximum number of parcel for a transit path to be considered a "direct path" (no transfers)
+|PathImpedance_AutoTolledPathConstant | 0.0 |Path type constant for an auto path that includes a non-zero toll cost (reflects extra resistance to paying tolls)
+|PathImpedance_AvailablePathUpperTimeLimit | 200.0 |Maximum total (unweighted) path travel time for a path to be considered as an available option
+|PathImpedance_TransitLocalBusPathConstant | 0.00 |Path type constant for transit local bus only paths
+|PathImpedance_TransitPremiumBusPathConstant | 0.0 |Path type constant for transit premium bus (possibly plus feeder) paths
+|PathImpedance_TransitLightRailPathConstant | 0.0 |Path type constant for transit light rail (possibly plus feeder) paths
+|PathImpedance_TransitCommuterRailPathConstant | 0.0 |Path type constant for transit commuter rail (possibly plus feeder) paths
+|PathImpedance_TransitFerryPathConstant | 0.0 |Path type constant for transit passenger ferry (possibly plus feeder) paths
 |PathImpedance_TransitUsePathTypeSpecificTime | true |A switch to use additional skims and weights to reflect transit submode-specific in-vehicle times (SACOG-specific)
 |PathImpedance_TransitPremiumBusTimeAdditiveWeight | 0.00 |An additive weight on premium bus submode-specific in-vehicle time (adds to TransitInVehicleTimeWeight)
 |PathImpedance_TransitLightRailTimeAdditiveWeight | -0.15|An additive weight on light rail submode-specific in-vehicle time (adds to TransitInVehicleTimeWeight)
@@ -212,26 +212,26 @@
 |PathImpedance_BikeType2DistanceFractionAdditiveWeight | 0.0 |An additive weight on bike distance on Class 2 bike paths (adds to BikeTimeWeight, distance is converted to time)
 |PathImpedance_BikeType3DistanceFractionAdditiveWeight | 0.0 |An additive weight on bike distance on Class 3 bike paths (adds to BikeTimeWeight, distance is converted to time)
 |PathImpedance_BikeType4DistanceFractionAdditiveWeight | 0.0 |An additive weight on bike distance on Class 4 bike paths (adds to BikeTimeWeight, distance is converted to time)
-|PathImpedance_TransitUseFareDiscountFractions | true |A switch to use transit fare discount fractions based on person type and age
+|PathImpedance_TransitUseFareDiscountFractions | true |A switch (true/false) to use transit fare discount fractions based on person type and age
 |PathImpedance_TransitFareDiscountFractionChildUnder5 | 0.8 |Transit fare discount fraction for children under age 5
 |PathImpedance_TransitFareDiscountFractionChild5To15 | 0.5 |Transit fare discount fraction for children age 5 to 15
 |PathImpedance_TransitFareDiscountFractionHighSchoolStudent | 0.5 |Transit fare discount fraction for high school students (children age 16+)
 |PathImpedance_TransitFareDiscountFractionUniverityStudent | 0.5 |Transit fare discount fraction for college students
 |PathImpedance_TransitFareDiscountFractionAge65Up | 0.5 |Transit fare discount fraction for adults age 65+
-|PathImpedance_TransitPassCostPercentChangeVersusBase | 0 |Policy input variable to change the cost of transit passes with respect to the base year
+|PathImpedance_TransitPassCostPercentChangeVersusBase | 0 |Policy input variable to change the cost of transit passes with respect to base year|
 |**Path-type impedance coefficients**|
-|Coefficients_BaseCostCoefficientPerDollar | -0.15 |A base cost coefficient (per monetary unit), when income = BaseCostCoefficientIncomeLevel
-|Coefficients_BaseCostCoefficientIncomeLevel | 30000 |The household income level (monetary units per year) where the cost coefficient is the BaseCostCoefficient
-|Coefficients_CostCoefficientIncomePower_Work | 0.6 |The power function exponent to use for adjusting the cost coefficient for income, for work tours
-|Coefficients_CostCoefficientIncomePower_Other | 0.3 |The power function exponent to use for adjusting the cost coefficient for income, for non-work tours
-|Coefficients_MeanTimeCoefficient_Work | -0.03 |The mean time coefficient (/minute) for work tours
-|Coefficients_MeanTimeCoefficient_Other | -0.015 |The mean time coefficient (/minute) for non-work tours
-|Coefficients_StdDeviationTimeCoefficient_Work | 0.8 |The standard deviation of the time coefficient (/minute) for work tours, when using random VOT distribution
-|Coefficients_StdDeviationTimeCoefficient_Other | 1.0 |The standard deviation of the time coefficient (/minute) for non-work tours, when using random VOT distribution
-|Coefficients_HOV2CostDivisor_Work | 1.741 |The divisor for the cost coefficient for the HOV2 mode for work tours (to reflect cost-sharing)
-|Coefficients_HOV2CostDivisor_Other | 1.741 |The divisor for the cost coefficient for the HOV2 mode for non-work tours (to reflect cost-sharing)
-|Coefficients_HOV3CostDivisor_Work | 2.408 |The divisor for the cost coefficient for the HOV3+ mode for work tours (to reflect cost-sharing)
-|Coefficients_HOV3CostDivisor_Other | 2.158 |The divisor for the cost coefficient for the HOV3+ mode for non-work tours (to reflect cost-sharing)
+|Coefficients_BaseCostCoefficientPerDollar | -0.15 |Base cost coefficient (per monetary unit), when income = BaseCostCoefficientIncomeLevel
+|Coefficients_BaseCostCoefficientIncomeLevel | 30000 |Household income level (monetary units per year) where the cost coefficient is the BaseCostCoefficient
+|Coefficients_CostCoefficientIncomePower_Work | 0.6 |Power function exponent to use for adjusting the cost coefficient for income, for work tours
+|Coefficients_CostCoefficientIncomePower_Other | 0.3 |Power function exponent to use for adjusting the cost coefficient for income, for non-work tours
+|Coefficients_MeanTimeCoefficient_Work | -0.03 |Mean time coefficient (/minute) for work tours
+|Coefficients_MeanTimeCoefficient_Other | -0.015 |Mean time coefficient (/minute) for non-work tours
+|Coefficients_StdDeviationTimeCoefficient_Work | 0.8 |Standard deviation of the time coefficient (/minute) for work tours, when using random VOT distribution
+|Coefficients_StdDeviationTimeCoefficient_Other | 1.0 |Standard deviation of the time coefficient (/minute) for non-work tours, when using random VOT distribution
+|Coefficients_HOV2CostDivisor_Work | 1.741 |Divisor for the cost coefficient for the HOV2 mode for work tours (to reflect cost-sharing)
+|Coefficients_HOV2CostDivisor_Other | 1.741 |Divisor for the cost coefficient for the HOV2 mode for non-work tours (to reflect cost-sharing)
+|Coefficients_HOV3CostDivisor_Work | 2.408 |Divisor for the cost coefficient for the HOV3+ mode for work tours (to reflect cost-sharing)
+|Coefficients_HOV3CostDivisor_Other | 2.158 |Divisor for the cost coefficient for the HOV3+ mode for non-work tours (to reflect cost-sharing)
 |UseRandomVotDistribution | true|TRUE to randomly simulate a time coefficient for each tour, using a log-normal distribution 
 |**Policy Testing Settings**|
 |Policy_TestMilageBasedPricing|false|
