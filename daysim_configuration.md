@@ -1,19 +1,19 @@
 Setting|Value|Description|
 |-----|----|------|
-|**sampling**| | |
+|**Sampling**| | |
 |HouseholdSamplingRateOneInX|$SAMPLE|The denominator of the fraction of households in the input sample to be simulated (e.g. 100 is for 1 / 100)
 |HouseholdSamplingStartWithY|1|The household number to simulate first (e.g. 2, in combination with 100 above would simulate HH 2, 102, 202, etc.)
 |SamplingWeightsSettingsType|SamplingWeightsSettingsSimple|
-|**general path settings**| | |
+|**General Path Settings**| | |
 |BasePath|inputs|
 |OutputSubpath|..\outputs|
 |WorkingDirectory|..\working|
 |WorkingSubpath| ..\working|
 |EstimationSubpath|..\estimation|
-|**threading settings**|
+|**Threading Settings**|
 |NProcessors|48|
 |NBatches|50|
-|**PSRC and HDF5**|
+|**Region Specific and HDF5**|
 |ShouldRunInputTester|true|
 |CustomizationDll|PSRC.dll|
 |HDF5SkimScaledAndCondensed|true|
@@ -24,9 +24,10 @@ Setting|Value|Description|
 |ImportParcels|true |
 |RawParcelPath|buffered_parcels.dat |
 |RawParcelDelimiter|32 |
-|**roster impedance**|
+|**Roster Impedance**|
 |RosterPath|bkr_roster_more_no_toll.csv|
 |RosterCombinationsPath|bkr-roster.combinations.csv|
+|**All-Street Distance**|
 |UseShortDistanceNodeToNodeMeasures|true |
 |UseShortDistanceCircuityMeasures|false|
 |NodeDistanceReaderType|HDF5|
@@ -36,16 +37,16 @@ Setting|Value|Description|
 |MaximumBlendingDistance|3|
 |RawParcelNodePath | parcel_nodes_2014.txt|
 |RawParcelNodeDelimiter | 32 |
-|**value of time**|
+|**Value of Time**|
 |VotVeryLowLow | 12 |
 |VotLowMedium | 24 |
 |VotMediumHigh | 30| 
 |VotHighVeryHigh | 40|
-|**global settings**|
+|**Global Settings**|
 |DataType | Default|
 |ChoiceModelRunner | Default|
 |Settings | DefaultSettings|
-| **debug settings**|
+| **Debug Settings**|
 |TraceSimulatedChoiceOutcomes | false|
 |TraceModelResultValidity | false|
 |InvalidAttemptsBeforeTrace | 100 | 
@@ -68,7 +69,7 @@ Setting|Value|Description|
 |ParkAndRideShadowPriceMaximumPenalty| -3.0 |
 |ParkAndRideShadowPriceTimeSpread| 20 |
 |ParkAndRideShadowPriceStepSize| 0.15 |
-|**models to run**|
+|**Model Run Flags**|
 |ShouldRunChoiceModels | true |
 |ShouldRunHouseholdModels | $RUN_ALL|
 |ShouldRunPersonModels | true |
@@ -76,25 +77,25 @@ Setting|Value|Description|
 |ShouldRunTourModels |  $RUN_ALL |
 |ShouldRunTourTripModels | $RUN_ALL|
 |ShouldRunSubtourModels | $RUN_ALL|
-|ShouldRunSubtourTripModels = $RUN_ALL |
+|ShouldRunSubtourTripModels | $RUN_ALL |
 |DestinationScale | 0 |
 |ShowRunChoiceModelsStatus | true |
 |ShouldRunRawConversion | true |
-| **random seed settings**|
+| **Random Seed Settings**|
 |RandomSeed| 9 |
 |ShouldSynchronizeRandomSeed| true |
 |IxxiPath | bkr_worker_ixxifractions.dat |
 |IxxiDelimiter | 9 |
 |IxxiFirstLineIsHeader | false |
-|**zone list, district lookup**|
+|**Zones**|
 |ImportZones | true |
 |RawZonePath | TAZIndex.txt |
 |RawZoneDelimiter | 9 |
-| **park and ride nodes**|
+| **Park and Ride Nodes**|
 |ImportParkAndRideNodes | true |
 |RawParkAndRideNodePath | p_r_nodes.csv |
 |RawParkAndRideNodeDelimiter | 44 |
-| **daysim output text files**|
+|**DaySim Output Files**|
 |ImportHouseholds | true |
 |OutputHouseholdPath | _household.tsv |
 |OutputHouseholdDelimiter| 9 |
@@ -116,6 +117,7 @@ Setting|Value|Description|
 |OutputPartialHalfTourPath | _partial_half_tour.tsv |
 |OutputPartialHalfTourDelimiter | 9 |
 |ShouldOutputTDMTripList | false|
+|**Logsums**|
 |ShouldLoadAggregateLogsumsFromFile | false |
 |ShouldOutputAggregateLogsums | true |
 |OutputAggregateLogsumsPath | aggregate_logsums.dat |
@@ -123,6 +125,7 @@ Setting|Value|Description|
 |ShouldOutputSamplingWeights |false |
 |OutputSamplingWeightsPath | sampling_weights.dat |
 |WorkLocationModelSampleSize | 30 |
+|**Model Coefficients**|
 |WorkLocationModelCoefficients| coefficients/ WorkLocationModel.F12 |
 |ShouldRunWorkLocationModel| true |
 |IncludeWorkLocationModel| true|
@@ -216,6 +219,7 @@ Setting|Value|Description|
 |PathImpedance_TransitFareDiscountFractionUniverityStudent | 0.5 |
 |PathImpedance_TransitFareDiscountFractionAge65Up | 0.5 |
 |PathImpedance_TransitPassCostPercentChangeVersusBase | 0 |
+|**Path-type impedance coefficients**|
 |Coefficients_BaseCostCoefficientPerDollar | -0.15 |
 |Coefficients_BaseCostCoefficientIncomeLevel | 30000 |
 |Coefficients_CostCoefficientIncomePower_Work | 0.6 |
@@ -229,8 +233,7 @@ Setting|Value|Description|
 |Coefficients_HOV3CostDivisor_Work | 2.408 |
 |Coefficients_HOV3CostDivisor_Other | 2.158 |
 |UseRandomVotDistribution | true|
-|**policy testing settings**|
-|**mileage-based pricing**|
+|**Policy Testing Settings**|
 |Policy_TestMilageBasedPricing|false|
 |Policy_CentsPerMileInAMPeak|30|
 |Policy_CentsPerMileInPMPeak|30|
@@ -240,9 +243,7 @@ Setting|Value|Description|
 |Policy_AMPricingPeriodEnd|539|
 |Policy_PMPricingPeriodStart|900|
 |Policy_PMPricingPeriodEnd|1079|
-|**work at home share**|
 |Policy_FractionIncreaseInWorkAtHomeShare|0.0|
-|**transit pass **|
 |Policy_UniversalTransitPassOwnership|false|
 |Policy_UniversalTransitFareDiscountFraction|0.0|
 |UrbanThreshold| 500 |
