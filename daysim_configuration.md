@@ -11,7 +11,7 @@
 |WorkingSubpath| ..\working|Working directory path
 |EstimationSubpath|..\estimation|If estimation mode, estimation directory path
 |**Threading Settings**|
-|NProcessors|48|
+|NProcessors|48|Number of processors to be used
 |NBatches|50|
 |**Region Specific and HDF5**|
 |ShouldRunInputTester|true|Flag to run DaySim input checks
@@ -61,61 +61,61 @@
 |UsualWorkAbsoluteTolerance | 25| Absolute tolerance to trigger work parcel shadow price adjustment
 |UsualSchoolPercentTolerance | 5 |Percentage tolerance to trigger school parcel shadow price adjustment
 |UsualSchoolAbsoluteTolerance | 25 |Absolute tolerance to trigger school parcel shadow price adjustment
-|UsualUniversityPercentTolerance | 5 |
-|UsualUniversityAbsoluteTolerance |25 |
-|ShadowPriceDelimiter | 9 |
-|ShouldUseParkAndRideShadowPricing| true |
-|ParkAndRideShadowPriceDelimiter| 9 |
+|UsualUniversityPercentTolerance | 5 |Percentage tolerance to trigger university parcel shadow price adjustment
+|UsualUniversityAbsoluteTolerance |25 |Absolute tolerance to trigger university parcel shadow price adjustment
+|ShadowPriceDelimiter | 9 |The delimiter for the shadow price files (9=TAB, 32=space, 44=comma)
+|ShouldUseParkAndRideShadowPricing| true |If, True park and ride shadow pricing would be used in the model
+|ParkAndRideShadowPriceDelimiter| 9 |The delimiter for the park and ride shadow pricing file (9=TAB, 32=space, 44=comma)
 |ParkAndRideShadowPriceMaximumPenalty| -3.0 |
 |ParkAndRideShadowPriceTimeSpread| 20 |
 |ParkAndRideShadowPriceStepSize| 0.15 |
 |**Model Run Flags**|
-|ShouldRunChoiceModels | true |
-|ShouldRunHouseholdModels | $RUN_ALL|
-|ShouldRunPersonModels | true |
-|ShouldRunPersonDayModels |  $RUN_ALL |
-|ShouldRunTourModels |  $RUN_ALL |
-|ShouldRunTourTripModels | $RUN_ALL|
-|ShouldRunSubtourModels | $RUN_ALL|
-|ShouldRunSubtourTripModels | $RUN_ALL |
+|ShouldRunChoiceModels | true |A toggle switch to run all choice models (TRUE can be overridden by switches below and by individual model switches)
+|ShouldRunHouseholdModels | $RUN_ALL|A toggle switch to run household level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRunPersonModels | true |A toggle switch to run person level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRunPersonDayModels |  $RUN_ALL |A toggle switch to run person-day level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRunTourModels |  $RUN_ALL |A toggle switch to run tour level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRunTourTripModels | $RUN_ALL|A toggle switch to run trip level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRunSubtourModels | $RUN_ALL|A toggle switch to run sub-tour level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRunSubtourTripModels | $RUN_ALL |A toggle switch to run trip level models for sub-tours (used to perform partial runs, TRUE can be overridden by individual model switches)
 |DestinationScale | 0 |
-|ShowRunChoiceModelsStatus | true |
-|ShouldRunRawConversion | true |
+|ShowRunChoiceModelsStatus | true |TRUE to show percent of households simulated on the screen during simulation
+|ShouldRunRawConversion | true |If true, DAYSIM will convert and input all of the raw data files
 | **Random Seed Settings**|
 |RandomSeed| 9 |Initial seed value for the random number generator
 |ShouldSynchronizeRandomSeed| true |If true, Daysim will use a seed for each person/tour/trip/model combination that depends only on the initial seed
-|IxxiPath | bkr_worker_ixxifractions.dat |
-|IxxiDelimiter | 9 |
-|IxxiFirstLineIsHeader | false |
+|IxxiPath | bkr_worker_ixxifractions.dat |Input worker IXXI fractions file name|
+|IxxiDelimiter | 9 |Delimiter for the input file (9=TAB, 32=space, 44=comma)
+|IxxiFirstLineIsHeader | false |If true, DaySim expects a header record for this file (all other raw data' files have headers)
 |**Zones**|
-|ImportZones | true |
-|RawZonePath | TAZIndex.txt |
-|RawZoneDelimiter | 9 |
+|ImportZones | true |If `true`, the zone file should be imported (always `true` if `ShouldRunRawConversion=true`)
+|RawZonePath | TAZIndex.txt |Input zone index file name
+|RawZoneDelimiter | 9 |The delimiter for the input zone index file (9=TAB, 32=space, 44=comma)
 | **Park and Ride Nodes**|
-|ImportParkAndRideNodes | true |
-|RawParkAndRideNodePath | p_r_nodes.csv |
-|RawParkAndRideNodeDelimiter | 44 |
+|ImportParkAndRideNodes | true |If `true`, the raw file should be imported (always `true` if `ShouldRunRawConversion=true`)
+|RawParkAndRideNodePath | p_r_nodes.csv |Input park and ride node file (If none given, the park and ride mode will not be available)|
+|RawParkAndRideNodeDelimiter | 44 |The delimiter for the input file (9=TAB, 32=space, 44=comma)
 |**DaySim Output Files**|
 |ImportHouseholds | true |
-|OutputHouseholdPath | _household.tsv |
-|OutputHouseholdDelimiter| 9 |
+|OutputHouseholdPath | _household.tsv |The full path name for the household output file
+|OutputHouseholdDelimiter| 9 |Delimiter for the household output file (9=TAB, 32=space, 44=comma)
 |ImportPersons | true |
-|OutputPersonPath| _person.tsv |
-|OutputPersonDelimiter| 9 |
+|OutputPersonPath| _person.tsv |Person output filename
+|OutputPersonDelimiter| 9 |Delimiter for the person output file (9=TAB, 32=space, 44=comma)
 |OutputHouseholdDayPath | _household_day.tsv |
-|OutputHouseholdDayDelimiter | 9 |
-|OutputPersonDayPath | _person_day.tsv |
-|OutputPersonDayDelimiter | 9 |
-|OutputTourPath | _tour.tsv |
-|OutputTourDelimiter | 9 |
-|OutputTripPath | _trip.tsv |
-|OutputTripDelimiter | 9 |
-|OutputJointTourDelimiter | 9 |
-|OutputJointTourPath | _joint_tour.tsv |
-|OutputFullHalfTourPath | _full_half_tour.tsv |
-|OutputFullHalfTourDelimiter | 9 |
-|OutputPartialHalfTourPath | _partial_half_tour.tsv |
-|OutputPartialHalfTourDelimiter | 9 |
+|OutputHouseholdDayDelimiter | 9 |Household day output filename
+|OutputPersonDayPath | _person_day.tsv |Person day output filename
+|OutputPersonDayDelimiter | 9 |Delimiter for the person day output file (9=TAB, 32=space, 44=comma)
+|OutputTourPath | _tour.tsv |Tour output filename
+|OutputTourDelimiter | 9 |Delimiter for the tour output file (9=TAB, 32=space, 44=comma)
+|OutputTripPath | _trip.tsv |Trip output filename
+|OutputTripDelimiter | 9 |Delimiter for the trip output file (9=TAB, 32=space, 44=comma)
+|OutputJointTourDelimiter | 9 |Delimiter for the join tour output file (9=TAB, 32=space, 44=comma)
+|OutputJointTourPath | _joint_tour.tsv |Joint tour output filename
+|OutputFullHalfTourPath | _full_half_tour.tsv | Full half tour output filename
+|OutputFullHalfTourDelimiter | 9 |Delimiter for the full half tour output file (9=TAB, 32=space, 44=comma)
+|OutputPartialHalfTourPath | _partial_half_tour.tsv |Partial half tour filename
+|OutputPartialHalfTourDelimiter | 9 |Delimiter for the partial half tour output file (9=TAB, 32=space, 44=comma)
 |ShouldOutputTDMTripList | false|
 |**Logsums**|
 |ShouldLoadAggregateLogsumsFromFile | false |TRUE to read the aggregate logsums from a file generated by a previous run (otherwise they are re-calculated)
