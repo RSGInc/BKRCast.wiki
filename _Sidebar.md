@@ -10,8 +10,8 @@
 - [[System Requirements]]
 - [Setup](BKRCast Setup)
 - [[Run Model]]
-- Model Design
-  - [[Model System]]
+- Model System
+  - [[Model Design]]
   - [[Activity-Based Model]]
   - [[Other Demand Models]]
   - [[Network Models]]
