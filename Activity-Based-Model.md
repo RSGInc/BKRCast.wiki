@@ -6,4 +6,6 @@ DaySim is comprised of a number of subcomponents and structured as a series of h
 
 Note that the general flow is down from the long term models to the short term models.  Moving down from top to bottom, the choices from the long term models influence or constrain choices in lower level models.  For example, household auto ownership affects both day pattern and tour (and trip) mode choice, by including auto ownership variables in those component models.  In addition to these direct influences, utilities from lower level models flow upward to higher level models.  “Logsums” (expected utilities) from tour destination and tour mode choice models affect other short term models, as well as the upper level, longer term models.  Some of the logsums from lower level models are aggregated for use in the long term models, in order to reduce the computational load of using fully detailed disaggregate logsums in such a complex nesting structure.
 
+Details of DaySim inputs and outputs are provided here: [inputs](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim) and [outputs](https://github.com/RSGInc/BKRCast/wiki/Outputs#daysim).
+
 For more information about DaySim, go to [DaySim Wiki](https://github.com/RSGInc/DaySim/wiki).
