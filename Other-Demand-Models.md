@@ -1,6 +1,6 @@
 The supplemental models in the BKRCast are:
 * Bike Model
-* Truck Model
+* [Truck Model](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#truck-model)
 * External Demand
 * Special Generators 
 * Group Quarters
