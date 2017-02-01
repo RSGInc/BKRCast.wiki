@@ -1,9 +1,9 @@
 The supplemental models in the BKRCast are:
 * Bike Model
 * [Truck Model](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#truck-model)
-* External Demand
-* Special Generators 
-* Group Quarters
+* [External Demand](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#external-demand)
+* [Special Generators](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#special-generators)
+* [Group Quarters](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#group-quarters)
 
 ## Truck Model
 The truck model defines a truck based on relative weight classes and separates light, medium, and heavy trucks for analysis purposes. The following general categories of trucks are used:
