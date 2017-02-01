@@ -87,7 +87,43 @@ The distribution of truck trips relies upon an exponential friction factor for t
 |Heavy | 0 | -0.00001| AM/PM Cost/Dist
 
 ## External Demand
+External demand can be categorized into three types:
+
+1. Internal-external (II)
+1. External-internal (EI)
+1. External-external (EE)
+
+Of the three categories, DaySim estimates only II and EI demand. EE trips for the 18 external stations around the BKR region (coded as TAZs 1511 to 1528) are provided as input to the model system. The EE trips are developed based on the latest set of 2010 average weekday traffic counts from the Washington State Department of Transportation. The input EE trips by external stations can be found [here](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/supplemental/generation/externals.csv).
 
 ## Special Generators
+Special Generators are used in the model to account for locations that are not captured by standard trip generation inputs and rates. There are currently four special generators in the model system:
+
+1. SeaTac Airport (TAZ 1356)
+1. Tacoma Dome (TAZ 1357)
+1. Seattle Center (TAZ 1358)
+1. Exhibition Center (TAZ 1359)
+
+SeaTac Airport special generator trips are split as 75% home-based other and 25% non-home based work to other trips. The other three special generators are all added to the home-based other trip purpose. These special generators are all added to the overall attractions for the respective trip purpose and are included before trip balancing occurs. Since non-home based and home based other trips are balanced to productions, the impact of the special generators is not an increase in overall trips but instead a redistribution in the number of attractions to these four zones.
 
 ## Group Quarters
+Trip generation rates are developed for three non-institutional group quarters:
+
+1. College Dormitories
+1. Military Quarters
+1. Retirement Homes
+
+The table below shows group quarters trip generation rates per person by trip purpose and group quarter type:
+
+**Group Quarters Trip Rates (per Person)**
+
+|Trip Purpose| College Dormitories| Military Quarters| Retirement Homes
+|:-----|----:|----:|----:|
+|Home-Based Work| -| 0.37| 0.10
+|Home-Based College| 1.18| -| -
+|Home-Based School| -| -| 0.03
+|Home-Based Shop| 0.40| 0.74| 0.70
+|Home-Based Other| 1.24| 1.09| 1.49
+|Non-Home-Based| 1.00| 0.76| 1.04
+|Total| 3.82| 2.97| 3.37
+
+To read more details about how these trip rates are developed, refer Page 33 of [PSRC 4K Model Documentation]().
