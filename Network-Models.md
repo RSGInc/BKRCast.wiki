@@ -8,16 +8,26 @@ A network assignment model estimates volume on each link in the transportation s
 ## Highway Assignment
 BKRCast has four highway assignment period:
 
-|Period|Start Time| End Time|Label in Emme|
-|:-----|:------|:------|:-----------|
-|AM |6:00 AM| 9:00 AM| 6to9
-|MD |9:00 AM| 3:30 PM| 9to1530
-|PM |3:30 PM| 6:30 PM| 1530to1830
-|EV |6:30 PM| 6:00 AM| 1830to6
+|Period|Duration (hr)|Start Time| End Time|Label in Emme|
+|:-----|:------|:------|:------|:-----------|
+|AM | 3 |6:00 AM| 9:00 AM| 6to9
+|MD | 6.5 |9:00 AM| 3:30 PM| 9to1530
+|PM | 3 |3:30 PM| 6:30 PM| 1530to1830
+|EV | 11.5 |6:30 PM| 6:00 AM| 1830to6
 
 
 
 ## Transit Assignment
+BKRCast has four transit assignment period:
+
+|Period|Duration (hr)|Start Time| End Time|Label in Emme|
+|:-----|:------|:------|:------|:-----------|
+|AM | 3 |6:00 AM| 9:00 AM| 6to9
+|MD | 6.5 |9:00 AM| 3:30 PM| 9to1530
+|PM | 3 |3:30 PM| 6:30 PM| 1530to1830
+|EV | 3.5 |6:30 PM| 6:00 AM| 1830to6
+
+The evening period is assumed to have only 3.5 hours of service, till 10:00 PM.
 
 # Network Skimming
 
