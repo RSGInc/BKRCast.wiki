@@ -8,6 +8,11 @@ This section contains four sub-sections:
 
 To prepare a machine for a BKRCast run, follow the following steps:
 
+### Anaconda Installation
+* Anaconda can be downloaded from https://www.continuum.io/downloads. Choose 64bit version with Python 2.7.
+* Open Anaconda prompt window, install Pandana by `pip install pandana`.
+* Open Windows Environment variables setting, find system variable Path. Click Edit button. Move all Anaconda related paths (most like at the very end) to the very beginning. Save your change.
+
 ### Anaconda Python
 * Find your python install folder in windows file explorer and delete the folder ‘ply’ under `Ananconda2\Lib\site-packages`.
 * Copy the file `[Emme Path]\Python27\Lib\site-packages\Inro.pth` to Anaconda python install : `Anaconda2\Lib\site-packages`
@@ -23,7 +28,9 @@ Emme's Python libraries can conflict with the Anaconda install used to run Pytho
 * Change ‘Python path’ to point to your Anaconda install folder and click “OK”.
 * Close EMME
 
-### GitHub
+### GitHub Installation
+* Download and install Github desktop from https://desktop.github.com/. 
+* Download and install git-lfs from https://git-lfs.github.com/. 
 * Start Git LFS by entering `git lfs install` on a command line window.
 
 ![Start Git LFS](images/start_git_lfs.png)
