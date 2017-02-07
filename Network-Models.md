@@ -3,9 +3,11 @@ This section describes two common network models used in a travel model:
 * [Network Skimming]()
 
 # Network Assignment
-A network assignment model estimates volume on each link in the transportation system for both highway and transit modes. In addition, the model generates specific performance measures, such as congested speed or travel time on a highway link or the boardings and alightings on a transit roue. 
+A network assignment model estimates volume on each link in the transportation system for both highway and transit modes. In addition, the model generates specific performance measures, such as congested speed or travel time on a highway link or the boardings and alightings on a transit route. 
 
 Network assignment is performed separately for each mode (auto and transit) and time period. The model system has four assignment periods, as below:
+
+**Assignment Time Periods**
 
 |Period|Label|Start Time| End Time|Label in Emme|Highway Duration (hr)| Transit Duration (hr)
 |:-----|:----|:------|:------|:------|:-----------:|:-----------:|
@@ -70,7 +72,24 @@ these turn movements. The current model includes turn penalty functions to prohi
 |tp 2| Prohibited Turns| Turn Delay = 0 |0
 
 ## Transit Assignment
-The model system performs a frequency-based transit assignment using optimal strategies and variants in Emme. 
+The model system uses Emme to perform a frequency-based transit assignment using optimal strategies and variants. The assignment results are saved in Emme database. The following network results are available:
+* Transit times on segments (`timtr`), in minutes. The transit time is the sum of the travel time (given by the transit time function) plus the dwell time at the J-node.
+* Transit boardings (`board`) and alightings (`alight`) at I-node of segments.
+* Transit volumes on segments (`voltr`).
+* Initial boardings (`inboaj`) and final alightings (`fialij`) at nodes.
+* Auxiliary transit volumes on links (`volax`).
+
+The transit mode contains five transit sub-modes:
+
+**Transit Sub-modes**
+
+|Sub-mode|Description|
+|----|-----------|
+|b| Local bus
+|p| Express bus
+|r| Light rail
+|c| Commuter rail
+|f| Passenger ferry
 
 # Network Skimming
 Network skims are produced by time period in HDF5 format and are stored here: `inputs/[tod].h5`. The files contain both highway and transit skims.
@@ -119,7 +138,7 @@ The table below presents a list of transit skims produced by the model:
 |ivtwa	|actual ivts all modes
 |mfafarbx |transit fare
 
-*transit sub-modes: bus(b), (c), ferry(f), premium(p), rail(r)
+*transit sub-modes: local bus(b), express bus (p), commuter rail (c), light rail (r), passenger ferry (f)
 
 ## Other
 The model also produces travel time skims for bike and walk modes. The skims are produced only for the AM period and are shown in the table below.
