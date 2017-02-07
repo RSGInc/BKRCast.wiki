@@ -126,7 +126,7 @@ Note:
 * Distance (d) and generalized cost (g) skims are produced only for AM and PM period
 
 ## Transit
-The table below presents a list of transit skims produced by the model:
+Transit skims are produced for all four time periods. The table below presents a list of transit skims produced by the model:
 
 |Skim|Description|
 |------|--------|
@@ -141,7 +141,7 @@ The table below presents a list of transit skims produced by the model:
 *transit sub-modes: local bus(b), express bus (p), commuter rail (c), light rail (r), passenger ferry (f)
 
 ## Other
-The model also produces travel time skims for bike and walk modes. The skims are produced only for the AM period and are shown in the table below.
+The model also produces travel time skims for bike and walk modes. The skims are produced only for the AM period and are as shown in the table below.
 
 |Skim|Description|
 |------|--------|
