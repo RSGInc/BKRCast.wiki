@@ -9,13 +9,13 @@ Network assignment is performed separately for each mode (auto and transit) and 
 
 **Assignment Time Periods**
 
-|Period|Label|Start Time| End Time|Label in Emme|Highway Duration (hr)| Transit Duration (hr)
+|Period|Description|Start Time| End Time|Label in Emme|Highway Duration (hr)| Transit Duration (hr)
 |:-----|:----|:------|:------|:------|:-----------:|:-----------:|
-|AM Peak| AM |6:00 AM| 9:00 AM| 6to9|3|3
-|Mid Day|MD |9:00 AM| 3:30 PM| 9to1530|6.5|6.5
-|PM Peak|PM |3:30 PM| 6:30 PM| 1530to1830|3|3
-|Night*|NI |6:30 PM| 6:00 AM| 1830to6|11.5|3.5
-*The night period is assumed to have only 3.5 hours of transit service, till 10:00 PM.
+|AM| AM Peak |6:00 AM| 9:00 AM| 6to9|3|3
+|MD|Mid Day |9:00 AM| 3:30 PM| 9to1530|6.5|6.5
+|PM|PM Peak |3:30 PM| 6:30 PM| 1530to1830|3|3
+|NI|Night |6:30 PM| 6:00 AM| 1830to6|11.5|3.5
+*The night period has only 3.5 hours of transit service, till 10:00 PM.
 
 ## Highway Assignment
 The highway assignment uses an equilibrium procedure to assign vehicle trips to the roadway network for different time periods. This is a user optimal procedure that is based on the assumption that each traveler chooses a route that is the shortest time path. The highway assignment is performed in the Emme software and utilizes the gradient based path analysis.
