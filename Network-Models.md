@@ -1,6 +1,6 @@
 This section describes two common network models used in a travel model:
-* [Network Assignment]()
-* [Network Skimming]()
+* [Network Assignment](https://github.com/RSGInc/BKRCast/wiki/Network-Models#network-assignment)
+* [Network Skimming](https://github.com/RSGInc/BKRCast/wiki/Network-Models#network-skimming)
 
 # Network Assignment
 A network assignment model estimates volume on each link in the transportation system for both highway and transit modes. In addition, the model generates specific performance measures, such as congested speed or travel time on a highway link or the boardings and alightings on a transit route. 
