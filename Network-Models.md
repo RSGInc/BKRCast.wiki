@@ -3,21 +3,24 @@ This section describes two common network models used in a travel model:
 * [Network Skimming]()
 
 # Network Assignment
-A network assignment model estimates volume on each link in the transportation system for both highway and transit modes. In addition, the model generates specific performance measures, such as congested speed or travel time on a highway link or the boardings and alightings on a transit roue. Network assignment is performed separately for each mode (auto and transit) and time period.
+A network assignment model estimates volume on each link in the transportation system for both highway and transit modes. In addition, the model generates specific performance measures, such as congested speed or travel time on a highway link or the boardings and alightings on a transit roue. 
+
+Network assignment is performed separately for each mode (auto and transit) and time period. The model system has four assignment periods, as below:
+
+|Period|Label|Start Time| End Time|Label in Emme|Highway Duration (hr)| Transit Duration (hr)
+|:-----|:----|:------|:------|:------|:-----------:|:-----------:|
+|AM Peak| AM |6:00 AM| 9:00 AM| 6to9|3|3
+|Mid Day|MD |9:00 AM| 3:30 PM| 9to1530|6.5|6.5
+|PM Peak|PM |3:30 PM| 6:30 PM| 1530to1830|3|3
+|Night*|NI |6:30 PM| 6:00 AM| 1830to6|11.5|3.5
+*The night period is assumed to have only 3.5 hours of transit service, till 10:00 PM.
 
 ## Highway Assignment
-BKRCast has four highway assignment period:
-
-|Period|Label|Duration (hr)|Start Time| End Time|Label in Emme|
-|:-----|:----|:------|:------|:------|:-----------|
-|AM Peak| AM |3 |6:00 AM| 9:00 AM| 6to9
-|Mid Day|MD | 6.5 |9:00 AM| 3:30 PM| 9to1530
-|PM Peak|PM | 3 |3:30 PM| 6:30 PM| 1530to1830
-|Evening|EV | 11.5 |6:30 PM| 6:00 AM| 1830to6
-
 The highway assignment uses an equilibrium procedure to assign vehicle trips to the roadway network for different time periods. This is a user optimal procedure that is based on the assumption that each traveler chooses a route that is the shortest time path. The highway assignment is performed in the Emme software and utilizes the gradient based path analysis.
 
 The multi-class assignment is performed for 21 vehicle classes, developed based on mode and income group:
+
+**Highway Vehicle Classes**
 
 |Name|Description|Value-of-Time (unit?)|
 |:------|:--------|:------------|
@@ -52,7 +55,7 @@ All volume-delay functions use a time period factor (TPF) to convert daily volum
 
 **Time Period Factors for Highway Assignment**
 
-|AM | MD | PM | EV|
+|AM | MD | PM | NI|
 |-------|----|-----|------|
 |0.350| 0.184| 0.350| 0.354| 0.255
 
@@ -67,28 +70,63 @@ these turn movements. The current model includes turn penalty functions to prohi
 |tp 2| Prohibited Turns| Turn Delay = 0 |0
 
 ## Transit Assignment
-BKRCast has four transit assignment period:
 
-|Period|Duration (hr)|Start Time| End Time|Label in Emme|
-|:-----|:------|:------|:------|:-----------|
-|AM | 3 |6:00 AM| 9:00 AM| 6to9
-|MD | 6.5 |9:00 AM| 3:30 PM| 9to1530
-|PM | 3 |3:30 PM| 6:30 PM| 1530to1830
-|EV | 3.5 |6:30 PM| 6:00 AM| 1830to6
-
-The evening period is assumed to have only 3.5 hours of service, till 10:00 PM.
 
 # Network Skimming
+Network skims are produced by time period in HDF5 format and are stored here: `inputs/[tod].h5`. The files contain both highway and transit skims.
 
 ## Highway
+For every highway vehicle class, four travel attributes are skimmed: travel time (t), distance (d), cost (c), and generalized cost (g). The table below presents highway skims produced by the model. In the table, a `x` represents availability of the attribute for the vehicle class. For example, for svtl1, three skims are available: travel time (svtl1t), travel distance (svtl1d), and travel cost (svtl1c).
+
+|Mode|Description|Time(t)|Distance(d)|Cost(c)|Generalized Cost(g)|
+|------|--------|----|----|-----|------|
+|svtl1	 |SOV Toll Income Level 1     |	x|	x|	x|	
+|svtl2	 |SOV Toll Income Level 2     |	x|	x|	x|	x|
+|svtl3	 |SOV Toll Income Level 3     |	x|	x|	x|	
+|svnt1	 |SOV No Toll Income Level 1  |	x|	x|	x|	
+|svnt2	 |SOV No Toll Income Level 2  |	x|	x|	x|	
+|svnt3	 |SOV No Toll Income Level 3  |	x|	x|	x|	
+|h2tl1	 |HOV 2 Toll Income Level 1   |	x|	x|	x|	
+|h2tl2	 |HOV 2 Toll Income Level 2   |	x|	x|	x|	
+|h2tl3	 |HOV 2 Toll Income Level 3   |	x|	x|	x|	
+|h2nt1	 |HOV 2 No Toll Income Level 1|	x|	x|	x|	
+|h2nt2	 |HOV 2 No Toll Income Level 2|	x|	x|	x|	
+|h2nt3	 |HOV 2 No Toll Income Level 3|	x|	x|	x|	
+|h3tl1	 |HOV 3 Toll Income Level 1   |	x|	x|	x|	
+|h3tl2	 |HOV 3 Toll Income Level 2   |	x|	x|	x|	
+|h3tl3	 |HOV 3 Toll Income Level 3   |	x|	x|	x|	
+|h3nt1	 |HOV 3 No Toll Income Level 1|	x|	x|	x|	
+|h3nt2	 |HOV 3 No Toll Income Level 2|	x|	x|	x|	
+|h3nt3	 |HOV 3 No Toll Income Level 3|	x|	x|	x|	
+|lttrk	 |Light Trucks                |	x|	x|	x|	x|
+|metrk	 |Medium Trucks               | x|	x|	x|	x|
+|hvtrk	 |Heavy Trucks                |	x|	x|	x|	x|
+
+Note:
+* Travel time (t) and cost (c) skims are produced for all four time periods
+* Distance (d) and generalized cost (g) skims are produced only for AM and PM period
 
 ## Transit
-Transit skims comprised of seven measures:
+The table below presents a list of transit skims produced by the model:
 
-1. In-vehicle travel time
-1. Auxiliary travel time for both access and egress combined
-1. Total wait time
-1. Boarding time for transfers
-1. Initial wait time
-1. Number of boardings
-1. Total transit time
+|Skim|Description|
+|------|--------|
+|ivtwa[sub-mode]*	|in-vehicle time by mode	
+|xfrwa	|transfer wait time
+|ndbwa	|avg boardings all mode
+|iwtwa	|first wait time all modes
+|twtwa	|total wait time all modes
+|ivtwa	|actual ivts all modes
+|mfafarbx |transit fare
+
+*transit sub-modes: bus(b), (c), ferry(f), premium(p), rail(r)
+
+## Other
+The model also produces travel time skims for bike and walk modes. The skims are produced only for the AM period and are shown in the table below.
+
+|Skim|Description|
+|------|--------|
+|biket| bike travel time
+|walkt| walk travel time
+|mfbkat	|actual aux transit times
+|mfbkpt	|	
