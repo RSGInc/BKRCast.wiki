@@ -70,7 +70,7 @@ these turn movements. The current model includes turn penalty functions to prohi
 |tp 2| Prohibited Turns| Turn Delay = 0 |0
 
 ## Transit Assignment
-
+The model system performs a frequency-based transit assignment using optimal strategies and variants in Emme. 
 
 # Network Skimming
 Network skims are produced by time period in HDF5 format and are stored here: `inputs/[tod].h5`. The files contain both highway and transit skims.
