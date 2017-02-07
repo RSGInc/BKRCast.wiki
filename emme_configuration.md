@@ -3,8 +3,8 @@
 |project|'Projects/LoadTripTables/LoadTripTables.emp'|Project name in Emme database|
 |network_summary_project|'Projects/LoadTripTables/LoadTripTables.emp'|Project name in Emme database to be used in network summary|
 |tod_networks|['am', 'md', 'pm', 'ni']|Time period names|
-|sound_cast_net_dict|{'5to9' : 'am', '9to15' : 'md', '15to18' : 'pm', '18to5' : 'ni'}|Time period dictionary|
-|load_transit_tod|['5to9', '9to15', '15to18', '18to5']|Transit time periods|
+|sound_cast_net_dict|{'6to9' : 'am', '9to1530' : 'md', '1530to1830' : 'pm', '1830to6' : 'ni'}|Time period dictionary|
+|load_transit_tod|['6to9', '9to1530', '1530to1830', '1830to6']|Transit time periods|
 |mode_file|'modes.txt'|Network mode filename|
 |transit_vehicle_file|'vehicles.txt' |Transit vehicle filename to append to time period|
 |base_net_name| '_roadway.in'|Roadway network file name to append to time period|
@@ -28,9 +28,9 @@
 |LOW_PNR|1360 |Minimum park and ride zone id|
 |HIGH_PNR|1510|Maximum park and ride zone id|
 |SPECIAL_GENERATORS|{"SeaTac":1356, "Tacoma Dome":1357, "exhibition center":1359, "Seattle Center":1358}|Special generators, key=name, value=zone id|
-|feedback_list|['Banks/5to9/emmebank', 'Banks/15to18/emmebank']|NA
+|feedback_list|['Banks/6to9/emmebank', 'Banks/1530to1830/emmebank']|NA
 |hwy_tod|{'am':4,'md':6,'pm':3,'ni':11}|Duration for highway time periods, in hours|
-|tods|['5to9', '9to15', '15to18', '18to5']|Time period labels in Emme|
+|tods|['6to9', '9to1530', '1530to1830', '1830to6']|Time period labels in Emme|
 |project_list|['Projects/' + tod + '/' + tod + '.emp' for tod in tods]|List of projects in Emme|
 |hdf5_maingroups|["Daysim", "Emme", "Truck Model", "UrbanSim"]|Main group names in HDF5 files|
 |hdf5_emme_subgroups|tods|Sub-groups in the Emme group|
@@ -40,22 +40,22 @@
 |hdf5_daysim_subgroups|["Household", "Person", "Trip", "Tour"]|Sub-groups in the DaySim group|
 |skim_matrix_designation_all_tods| ['t','c'] |Time (t) and direct cost (c) skims|
 |skim_matrix_designation_limited|['d']|Distance skim|
-|distance_skim_tod|['5to9', '15to18']|Time periods to skim distance|
-|generalized_cost_tod|['5to9', '15to18']|Time periods to skim cost|
+|distance_skim_tod|['6to9', '1530to1830']|Time periods to skim distance|
+|generalized_cost_tod|['6to9', '1530to1830']|Time periods to skim cost|
 |gc_skims|{'light_trucks' : 'lttrk', 'medium_trucks' : 'metrk', 'heavy_trucks' : 'hvtrk', 'sov' : 'svtl2'}|Sub-modes within modes to skim generalized cost, key=mode, value=sub-mode|
-|bike_walk_skim_tod|['5to9']|Time period for bike and walk skims|
+|bike_walk_skim_tod|['6to9']|Time period for bike and walk skims|
 |transit_skim_tod|load_transit_tod|Time period for transit skims|
-|transit_submodes|['b', 'c', 'f', 'p', 'r']|Transit sub-modes
+|transit_submodes|['b', 'c', 'f', 'p', 'r']|Transit sub-modes: local bus(b), commuter rail (c), passenger ferry (f), express bus (p), and light rail (r)
 |transit_node_attributes|{'headway_fraction' : {'name' : '@hdwfr', 'init_value': .5}, 'wait_time_perception' :  {'name' : '@wait', 'init_value': 2}, 'in_vehicle_time' :  {'name' : '@invt', 'init_value': 1}}|Transit stop attributes, key = attribute, value = dictionary of sub-attributes|
 |transit_node_constants|{'am': {'4943': {'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4944': {'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4945': {'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4952': {'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4961':{'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}}, 'pm': {'4943': {'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4944': {'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4945': {'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4952': {'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}, '4961': {'@hdwfr': '.1', '@wait' : '1', '@invt' : '.70'}}}|Transit stop constants, key = time period, value = dictionary of sub-constants| 
 |transit_network_tod_dict|sound_cast_net_dict|Transit network time periods and corresponding Emme labels|
-|transit_tod|{'5to9' : {'4k_tp' : 'am', 'num_of_hours' : 4}, '9to15' : {'4k_tp' : 'md', 'num_of_hours' : 6}, '15to18' : {'4k_tp' : 'pm', 'num_of_hours' : 3}, '18to5' : {'4k_tp' : 'ni', 'num_of_hours' : 2}}|Transit time period labels and duration in hours|
+|transit_tod|{'6to9' : {'4k_tp' : 'am', 'num_of_hours' : 3}, '9to1530' : {'4k_tp' : 'md', 'num_of_hours' : 6.5}, '1530to1830' : {'4k_tp' : 'pm', 'num_of_hours' : 3}, '1830to6' : {'4k_tp' : 'ni', 'num_of_hours' : 3.5}}|Transit time period labels and duration in hours|
 |zone_file|'inputs/Fares/transit_fare_zones.grt'| transit fare by zone|
 |peak_fare_box|'inputs/Fares/am_fares_farebox.in'|NA
 |peak_monthly_pass|'inputs/Fares/am_fares_monthly_pass.in'|NA
 |offpeak_fare_box|'inputs/Fares/md_fares_farebox.in'|NA
 |offpeak_monthly_pass|'inputs/Fares/md_fares_monthly_pass.in'|NA
-|fare_matrices_tod|['5to9', '9to15']|Time periods for transit fare matrices|
+|fare_matrices_tod|['6to9', '9to1530']|Time periods for transit fare matrices|
 |intrazonal_dict| {'distance' : 'izdist', 'time auto' : 'izatim', 'time bike' : 'izbtim', 'time walk' : 'izwtim'}|NA
 |taz_area_file|'inputs/intrazonals/taz_acres.in'|Zone area file|
 |origin_tt_file|'inputs/intrazonals/origin_tt.in'|Origin travel time file|
@@ -74,8 +74,8 @@
 |externals_loc|'/supplemental/generation/externals.csv'|External trips file|
 |spg_general|{1357: 1682,1359: 7567,1358: 14013}|Special generators - general, key = zone id, value = number of trips|
 |spg_airport|{1356: 101838}|Special generators - airport, key = zone id, value = number of trips|
-|am_skim_file_loc|'inputs/5to9.h5'|Location of the AM skim file|
-|pm_skim_file_loc|'inputs/15to18.h5'|Location of the PM skim file|
+|am_skim_file_loc|'inputs/6to9.h5'|Location of the AM skim file|
+|pm_skim_file_loc|'inputs/1530to1830.h5'|Location of the PM skim file|
 |trip_table_loc|'outputs/prod_att.csv'|Production and attraction trip table file|
 |output_dir|'outputs/supplemental/'|Output directory for supplemental trips|
 |ext_spg_dir|'outputs/supplemental/ext_spg'|Output directory for external and special generator trips (where is it used?)|
