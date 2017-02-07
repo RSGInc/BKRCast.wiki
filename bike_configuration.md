@@ -1,6 +1,6 @@
 |Settings|Value|Description|
 |-------|---------|--------|
-|bike_assignment_tod|['5to9']|Time period for bike assignment|
+|bike_assignment_tod|['6to9']|Time period for bike assignment|
 |aadt_dict|{'volume_wt': {1: 0.368, 2: 1.40, 3: 7.157}}|Distance perception penalties for link AADT from Broach et al., 2012. 1 is AADT 10k-20k, 2 is 20k-30k, 3 is 30k+. No penalty applied for AADT < 10k|
 |aadt_bins|[0,10000,20000,30000,9999999]|AADT segmentation breaks to apply volume penalties
 |aadt_labels|[0,1,2,3]|Corresponding "bucket" labels for AADT segmentation for aadt_dict|
