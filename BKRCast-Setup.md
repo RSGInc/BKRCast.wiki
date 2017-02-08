@@ -1,4 +1,4 @@
-This section contains four sub-sections:
+This section contains two sub-sections:
 - [System Setup](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#system-setup)
 - [Model Setup](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#model-setup)
 
