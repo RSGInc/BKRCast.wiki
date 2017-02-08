@@ -3,15 +3,14 @@ The table below lists the directories and files in the inputs folder.
 |Name|Type|Description|
 |:----|:----|:-----------|
 |**Network**|
-|networks|Directory|Network inputs|
-|vdfs|Directory|Volume-delay functions|
-|Fares|Directory|Transit fare files|
-|tolls|Directory|Toll inputs|
+|[networks](https://github.com/RSGInc/BKRCast/wiki/Inputs#networks)|Directory|Network inputs|
+|[vdfs](https://github.com/RSGInc/BKRCast/wiki/Inputs#vdfs)|Directory|Volume-delay functions|
+|[Fares](https://github.com/RSGInc/BKRCast/wiki/Inputs#fares)|Directory|Transit fare files|
+|[tolls](https://github.com/RSGInc/BKRCast/wiki/Inputs#tolls)|Directory|Toll inputs|
 |**Land Use**|
-|landuse|Directory|Land use inputs|
-|2014|Directory|Land use and skim inputs for 2014 scenario|
 |accessibility|Directory|Parcel accessibility (buffer) inputs|
 |parcel_buffer|Directory|Inputs for parcel buffering|
+|2014|Directory|Land use and skim inputs for 2014 scenario|
 |lu_type.csv|File|Land use type definitions|
 |**DaySim**|
 |[coefficients](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients)|Directory|DaySim coefficient files|
@@ -101,6 +100,54 @@ This directory contains input files providing cost (tolls or fare) to use roadwa
 |[tod]_roadway_tolls.in| Roadway tolls by time of day (tod): am, md, pm, ni. The files do not have a header and structured in the following format: fromnode, tonode, sov toll, hov2 toll, hov3 toll, light truck toll, medium truck toll, heavy truck toll.
 |ferry_vehicle_fares.in|Fare for vehicles on ferry. The file does not have a header and structured in the following format: fromnode, tonode, sov fare, hov2 fare, hov3 fare, light truck fare, medium truck fare, heavy truck fare.
 |bridge_ferry_flags.in| Bridge and ferry flags (not being used?)
+
+## Land Use
+
+### 2014
+This directory contains land use and seed skim inputs for 2014 scenario. In the beginning of a model run, these inputs are copied to appropriate directories. The directory contains two sub-directories:
+* landuse
+* seed_skims
+
+The `landuse` sub-directory contains files for accessibility calculations, as below:
+
+|File|Description|
+|----|----|
+|daily_parking_costs.csv|Daily parking cost in format: ensemble, avg. daily cost
+|hourly_parking_costs.csv|Hourly parking cost in format: ensemble, avg. hourly cost
+|hh_and_persons.h5|Sythetic population in HDF5 format. The file contains `Household` and `Person` data.
+|distribute_jblm_jobs.csv|format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
+|parcels_urbansum.txt|Input parcel file with landuse data
+|parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
+
+The `seed_skims` sub-directory contains seed skims for four time periods, as below:
+
+|File|Description|
+|----|----|
+|6to9.h5|Skims for AM period (6am to 9am)
+|9to1530.h5|Skims for MD period (9am to 3:30pm)
+|1530to1830.h5|Skims for AM period (3:30pm to 6:30pm)
+|1830to6.h5|Skims for AM period (6:30pm to 6am)
+
+### accessibility
+This directory contains input files for parcel accessibility calculations. The accessibility calculations involve generating a buffered parcel file.
+
+|File|Description|
+|----|----|
+|all_streets_links_2014.csv|All street network links in format: from_node, to_node, length
+|all_streets_nodes_2014.csv|All street nodes in format: node_id, x_coord (feet), y_coord (feet)
+|distribute_jblm_jobs.csv|format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
+|enlisted_personnel.csv| not needed?
+|parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
+|parcels_urbansum.txt|Input parcel file with landuse data
+|PugetSoundNetwork.h5|not needed?
+|PugetSoundNetworkAddons.h5|not needed?
+|transit_stops_2014.csv|A list of transit stops with sub-mode flags. The file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
+
+### parcel_buffer
+Inputs for parcel buffering
+
+### lu_type.csv
+Land use type definitions
 
 ## DaySim
 
@@ -445,9 +492,35 @@ Here is a list of coefficient files in the directory:
 This directory contains "shadow_pricing.txt" file. The file is used to constrain employment and enrollment in a parcel by it’s actual capacity. This file is used as a starting shadow prices in order to get stable results. Also, having fixed starting shadow prices is helpful in replicating an ABM run with same inputs. The shadow prices are intermediate outputs of a DaySim run. 
 
 
+## Auxiliary Models
 
+### supplemental
+Supplemental model inputs
 
+### bikes
+Bike model inputs
 
+### trucks
+Truck model inputs
 
+### 4k
+Truck model inputs based on estimates from trip-based 4k model
 
+### etc
+Other inputs - sees trips and household survey file
+
+## Skim And Assignment
+
+### IntraZonals
+Input files for intra-zonal travel time calculations
+
+### skim_params
+Parameter settings for skimming and assignment
+
+### daysim_outputs_seed_trips.h5
+DaySim seed trips for initial assignment
+
+### skim_flags.csv
+
+## Validation
 
