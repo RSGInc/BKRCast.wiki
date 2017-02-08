@@ -8,10 +8,10 @@ The table below lists the directories and files in the inputs folder.
 |[Fares](https://github.com/RSGInc/BKRCast/wiki/Inputs#fares)|Directory|Transit fare files|
 |[tolls](https://github.com/RSGInc/BKRCast/wiki/Inputs#tolls)|Directory|Toll inputs|
 |**Land Use**|
-|accessibility|Directory|Parcel accessibility (buffer) inputs|
-|parcel_buffer|Directory|Inputs for parcel buffering|
-|2014|Directory|Land use and skim inputs for 2014 scenario|
-|lu_type.csv|File|Land use type definitions|
+|[accessibility](https://github.com/RSGInc/BKRCast/wiki/Inputs#accessibility)|Directory|Parcel accessibility (buffer) inputs|
+|[parcel_buffer](https://github.com/RSGInc/BKRCast/wiki/Inputs#parcel_buffer)|Directory|Inputs for parcel buffering|
+|[2014](https://github.com/RSGInc/BKRCast/wiki/Inputs#2014)|Directory|Land use and skim inputs for 2014 scenario|
+|[lu_type.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#lu_typecsv)|File|Land use type definitions|
 |**DaySim**|
 |[coefficients](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients)|Directory|DaySim coefficient files|
 |[shadow_pricing](https://github.com/RSGInc/BKRCast/wiki/Inputs#shadow-pricing)|Directory|starting shadow prices|
@@ -29,16 +29,16 @@ The table below lists the directories and files in the inputs folder.
 |[TAZ_District_CrossWalk.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone to district correspondence|
 |[taz_sample_rate.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-popsampler-rate-taz_sample_ratetxt)|File|Zone sampling rate - intermediate output?|
 |**Auxiliary Models**|
-|supplemental|Directory|Supplemental model inputs|
-|bikes|Directory|Bike model inputs|
-|trucks|Directory|Truck model inputs|
-|4k|Directory|Truck model inputs based on estimates from trip-based 4k model
-|etc|Directory|Other inputs - sees trips and household survey file
+|[supplemental](https://github.com/RSGInc/BKRCast/wiki/Inputs#supplemental)|Directory|Supplemental model inputs|
+|[bikes](https://github.com/RSGInc/BKRCast/wiki/Inputs#bikes)|Directory|Bike model inputs|
+|[trucks](https://github.com/RSGInc/BKRCast/wiki/Inputs#trucks)|Directory|Truck model inputs|
+|[4k](https://github.com/RSGInc/BKRCast/wiki/Inputs#4k)|Directory|Truck model inputs based on estimates from trip-based 4k model
+|[etc](https://github.com/RSGInc/BKRCast/wiki/Inputs#etc)|Directory|Other inputs - sees trips and household survey file
 |**Skim And Assignment**|
-|IntraZonals|Directory|Input files for intra-zonal travel time calculations|
-|skim_params|Directory|Parameter settings for skimming and assignment|
-|daysim_outputs_seed_trips.h5|File|DaySim seed trips for initial assignment|
-|skim_flags.csv|File|
+|[IntraZonals](https://github.com/RSGInc/BKRCast/wiki/Inputs#intrazonals)|Directory|Input files for intra-zonal travel time calculations|
+|[skim_params](https://github.com/RSGInc/BKRCast/wiki/Inputs#skim_params)|Directory|Parameter settings for skimming and assignment|
+|[daysim_outputs_seed_trips.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim_outputs_seed_tripsh5)|File|DaySim seed trips for initial assignment|
+|[skim_flags.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#skim_flagscsv)|File|
 |**Validation**|
 |observed|Directory|Observed highway counts|
 |corridors|Directory|Corridor definition files for validation purposes (needed?)|
