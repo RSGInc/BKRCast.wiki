@@ -61,7 +61,7 @@ The table below lists the directories and files in the inputs folder.
 The directory contains network related inputs, as below:
 
 |Name|Type| Description|
-|----|-----|----|
+|:----|:-----|:----|
 |[tod]_roadway.in|File|roadway network file by time of day (tod): am, md, pm, ni
 |[tod]_transit.in|File|transit network file by time of day (tod): am, md, pm, ni
 |[tod]_turns.in|File|turns network file by time of day (tod): am, md, pm, ni
@@ -75,7 +75,7 @@ The directory contains network related inputs, as below:
 This directory contains text files by time period describing volume-delay functions (vdfs) for both roadway and transit assignments, as below.
 
 |File|Description|
-|----|------|
+|:----|:------|
 |vdfs6to9.txt|volume-delay functions for AM period (6am to 9am)
 |vdfs9to1530.txt|volume-delay functions for MD period (9am to 3:30pm)
 |vdfs1530to1830.txt|volume-delay functions for PM period (3:30pm to 6:30pm)
@@ -85,7 +85,7 @@ This directory contains text files by time period describing volume-delay functi
 This directory contains inputs files providing transit fares by transit zones, as below. 
 
 |File|Description|
-|----|------|
+|:----|:------|
 |am_fares_farebox.in| AM off-peak farebox fares (2010 dollars). The structure of the file: origin zone, destination zone, fare($)
 |md_fares_farebox.in| MD off-peak farebox fares (2010 dollars). The structure of the file: origin zone, destination zone, fare($)
 |am_fares_monthly_pass.in| AM peak monthly pass cost (2010 dollars). The structure of the file: origin zone, destination zone, pass cost($)
@@ -96,7 +96,7 @@ This directory contains inputs files providing transit fares by transit zones, a
 This directory contains input files providing cost (tolls or fare) to use roadway system including ferries, as below.
 
 |File|Description|
-|----|------|
+|:----|:------|
 |[tod]_roadway_tolls.in| Roadway tolls by time of day (tod): am, md, pm, ni. The files do not have a header and structured in the following format: fromnode, tonode, sov toll, hov2 toll, hov3 toll, light truck toll, medium truck toll, heavy truck toll.
 |ferry_vehicle_fares.in|Fare for vehicles on ferry. The file does not have a header and structured in the following format: fromnode, tonode, sov fare, hov2 fare, hov3 fare, light truck fare, medium truck fare, heavy truck fare.
 |bridge_ferry_flags.in| Bridge and ferry flags (not being used?)
@@ -111,7 +111,7 @@ This directory contains land use and seed skim inputs for 2014 scenario. In the 
 The `landuse` sub-directory contains files for accessibility calculations, as below:
 
 |File|Description|
-|----|----|
+|:----|:----|
 |daily_parking_costs.csv|Daily parking cost in format: ensemble, avg. daily cost
 |hourly_parking_costs.csv|Hourly parking cost in format: ensemble, avg. hourly cost
 |hh_and_persons.h5|Sythetic population in HDF5 format. The file contains `Household` and `Person` data.
@@ -122,7 +122,7 @@ The `landuse` sub-directory contains files for accessibility calculations, as be
 The `seed_skims` sub-directory contains seed skims for four time periods, as below:
 
 |File|Description|
-|----|----|
+|:----|:----|
 |6to9.h5|Skims for AM period (6am to 9am)
 |9to1530.h5|Skims for MD period (9am to 3:30pm)
 |1530to1830.h5|Skims for AM period (3:30pm to 6:30pm)
@@ -132,7 +132,7 @@ The `seed_skims` sub-directory contains seed skims for four time periods, as bel
 This directory contains input files for parcel accessibility calculations. The accessibility calculations involve generating a buffered parcel file.
 
 |File|Description|
-|----|----|
+|:----|:----|
 |all_streets_links_2014.csv|All street network links in format: from_node, to_node, length
 |all_streets_nodes_2014.csv|All street nodes in format: node_id, x_coord (feet), y_coord (feet)
 |distribute_jblm_jobs.csv|format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
@@ -144,10 +144,24 @@ This directory contains input files for parcel accessibility calculations. The a
 |transit_stops_2014.csv|A list of transit stops with sub-mode flags. The file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
 
 ### parcel_buffer
-Inputs for parcel buffering
+This directory contains inputs for parcel buffering process. In the beginning of a model run, these inputs are copied to appropriate directories.
+
+|File|Description|
+|:----|:----|
+|daily_parking_costs.csv|Daily parking cost in format: ensemble, avg. daily cost
+|hourly_parking_costs.csv|Hourly parking cost in format: ensemble, avg. hourly cost
+|parcels_urbansum.txt|Primary parcel file with land-use data
 
 ### lu_type.csv
-Land use type definitions
+The file contains land-use type definitions.
+
+|Field|Description|
+|:----|:----|
+|description|Land-use description
+|generic_land_use_type_id|Generic land-use id
+|land_use_name|Land-use type
+|land_use_type_id|Land-use id
+|unit_name|Unit: building_sqft or parcel_sqft
 
 ## DaySim
 
