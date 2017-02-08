@@ -3,58 +3,104 @@ The table below lists the directories and files in the inputs folder.
 |Name|Type|Description|
 |:----|:----|:-----------|
 |**Network**|
-|networks|Directory|network inputs|
-|vdfs|Directory|volume-delay functions|
-|Fares|Directory|transit fare files|
-|tolls|Directory|toll inputs|
+|networks|Directory|Network inputs|
+|vdfs|Directory|Volume-delay functions|
+|Fares|Directory|Transit fare files|
+|tolls|Directory|Toll inputs|
 |**Land Use**|
-|landuse|Directory|land use inputs|
-|2014|Directory|land use and skim inputs for 2014 scenario|
-|accessibility|Directory|parcel accessibility (buffer) inputs|
-|parcel_buffer|Directory|inputs for parcel buffering|
-|lu_type.csv|File|land use type definitions|
+|landuse|Directory|Land use inputs|
+|2014|Directory|Land use and skim inputs for 2014 scenario|
+|accessibility|Directory|Parcel accessibility (buffer) inputs|
+|parcel_buffer|Directory|Inputs for parcel buffering|
+|lu_type.csv|File|Land use type definitions|
 |**DaySim**|
-|[coefficients](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients)|Directory|daysim coefficient files|
+|[coefficients](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients)|Directory|DaySim coefficient files|
 |[shadow_pricing](https://github.com/RSGInc/BKRCast/wiki/Inputs#shadow-pricing)|Directory|starting shadow prices|
-|bkr_roster.csv|File|daysim roster file|
+|bkr_roster.csv|File|DaySim roster file|
 |[bkr_roster_more_no_toll.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-file-bkr_roster_more_no_tollcsv)|File|DaySim impedance roster file|
-|[bkr_worker_ixxifractions.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|zone-based shares of workers who are in-commuting and out-commuting| 
-|[bkr-roster.combinations.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|input for mode/path-type combinations in DaySim|
-|[buffered_parcels.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#buffered-parcel-file-buffered_parcelsdat)|File|buffered parcel file|
-|[hh_and_persons.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|synthetic population|
-|[TAZIndex.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt)|File|zone index file|
-|[p_r_nodes.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv)|File|park and ride locations|
-|[node_index_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-index-file-node_index_2014txt)|File|node index file|
-|[node_to_node_distance_2014.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|node to node shortest distances|
-|[parcel_nodes_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|nearest all-street nodes for parcels|
-|[TAZ_District_CrossWalk.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|zone to district correspondence|
-|[taz_sample_rate.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-popsampler-rate-taz_sample_ratetxt)|File|zone sampling rate - intermediate output?|
+|[bkr_worker_ixxifractions.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| 
+|[bkr-roster.combinations.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|
+|[buffered_parcels.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#buffered-parcel-file-buffered_parcelsdat)|File|Buffered parcel file|
+|[hh_and_persons.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|Synthetic population|
+|[TAZIndex.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt)|File|Zone index file|
+|[p_r_nodes.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv)|File|Park and ride locations|
+|[node_index_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-index-file-node_index_2014txt)|File|Node index file|
+|[node_to_node_distance_2014.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node to node shortest distances|
+|[parcel_nodes_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|
+|[TAZ_District_CrossWalk.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone to district correspondence|
+|[taz_sample_rate.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-popsampler-rate-taz_sample_ratetxt)|File|Zone sampling rate - intermediate output?|
 |**Auxiliary Models**|
-|supplemental|Directory|supplemental model inputs|
-|bikes|Directory|bike model inputs|
-|trucks|Directory|truck model inputs|
-|4k|Directory|
-|etc|Directory|
+|supplemental|Directory|Supplemental model inputs|
+|bikes|Directory|Bike model inputs|
+|trucks|Directory|Truck model inputs|
+|4k|Directory|Truck model inputs based on estimates from trip-based 4k model
+|etc|Directory|Other inputs - sees trips and household survey file
 |**Skim And Assignment**|
-|IntraZonals|Directory|input files for intra-zonal travel time calculations|
-|skim_params|Directory|parameter settings for skimming and assignment|
+|IntraZonals|Directory|Input files for intra-zonal travel time calculations|
+|skim_params|Directory|Parameter settings for skimming and assignment|
 |daysim_outputs_seed_trips.h5|File|DaySim seed trips for initial assignment|
 |skim_flags.csv|File|
 |**Validation**|
-|observed|Directory|observed highway counts|
-|corridors|Directory|corridor definition files for validation purposes (needed?)|
+|observed|Directory|Observed highway counts|
+|corridors|Directory|Corridor definition files for validation purposes (needed?)|
 |observed_screenline_volumes.json|File|
 |observed_travel_times.json|File|
-|ObservedBoardings.xlsx|File|observed transit boardings|
-|ObservedTravelTimes.xlsx|File|observed transit travel times|
+|ObservedBoardings.xlsx|File|Observed transit boardings|
+|ObservedTravelTimes.xlsx|File|Observed transit travel times|
 |TAZ_TAD_County.csv|File|
 |parking_gz.csv|File|
 |screenline_dict.json|File|
-|transit_agency_dict.json|File|transi agencies dictionary|
-|transit_counts.csv|File|transit counts|
-|transit_stops.csv|File|transit stops|
+|transit_agency_dict.json|File|Transit agencies dictionary|
+|transit_counts.csv|File|Transit counts|
+|transit_stops.csv|File|Transit stops|
 |TransitRouteKey.xlsx|File|
 |worker_jobs.csv|File|
+
+## Network
+
+### networks
+The directory contains network related inputs, as below:
+
+|Name|Type| Description|
+|----|-----|----|
+|[tod]_roadway.in|File|roadway network file by time of day (tod): am, md, pm, ni
+|[tod]_transit.in|File|transit network file by time of day (tod): am, md, pm, ni
+|[tod]_turns.in|File|turns network file by time of day (tod): am, md, pm, ni
+|vehicles.txt|File|List of transit vehicles and characteristics
+|modes.txt|File|List of modes and their characteristics
+|sc_headways.csv|File|Transit headways by route and time period
+|rdly|Directory|contains `[tod]_rdly.txt` files - road delays by time of day (tod): am, md, pm, ni
+|fixes|Directory|contains a sub-directory `ferries` that contains `[tod]_roadway.in` files - roadway network changes for ferries by time of day (tod): am, md, pm, ni
+
+### vdfs
+This directory contains text files by time period describing volume-delay functions (vdfs) for both roadway and transit assignments, as below.
+
+|File|Description|
+|----|------|
+|vdfs6to9.txt|volume-delay functions for AM period (6am to 9am)
+|vdfs9to1530.txt|volume-delay functions for MD period (9am to 3:30pm)
+|vdfs1530to1830.txt|volume-delay functions for PM period (3:30pm to 6:30pm)
+|vdfs1830to6.txt|volume-delay functions for NI period (6:30pm to 6am)
+
+### fares
+This directory contains inputs files providing transit fares by transit zones, as below. 
+
+|File|Description|
+|----|------|
+|am_fares_farebox.in| AM off-peak farebox fares (2010 dollars). The structure of the file: origin zone, destination zone, fare($)
+|md_fares_farebox.in| MD off-peak farebox fares (2010 dollars). The structure of the file: origin zone, destination zone, fare($)
+|am_fares_monthly_pass.in| AM peak monthly pass cost (2010 dollars). The structure of the file: origin zone, destination zone, pass cost($)
+|md_fares_monthly_pass.in| MD off-peak monthly pass cost (2010 dollars). The structure of the file: origin zone, destination zone, pass cost($)
+|transit_fare_zones.grt| Transit fare zones: gt1(seattle ride free), gt2 (seattle), gt3 (king county), gt4 (everett transit), gt5 (snohomish county), gt6 (pierce county), gt7 (kitsap county), gt8 (kitsap - walk to ferry)
+
+### tolls
+This directory contains input files providing cost (tolls or fare) to use roadway system including ferries, as below.
+
+|File|Description|
+|----|------|
+|[tod]_roadway_tolls.in| Roadway tolls by time of day (tod): am, md, pm, ni. The files do not have a header and structured in the following format: fromnode, tonode, sov toll, hov2 toll, hov3 toll, light truck toll, medium truck toll, heavy truck toll.
+|ferry_vehicle_fares.in|Fare for vehicles on ferry. The file does not have a header and structured in the following format: fromnode, tonode, sov fare, hov2 fare, hov3 fare, light truck fare, medium truck fare, heavy truck fare.
+|bridge_ferry_flags.in| Bridge and ferry flags (not being used?)
 
 ## DaySim
 
