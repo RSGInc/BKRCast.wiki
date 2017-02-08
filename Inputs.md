@@ -505,36 +505,148 @@ Here is a list of coefficient files in the directory:
 ### Shadow Pricing
 This directory contains "shadow_pricing.txt" file. The file is used to constrain employment and enrollment in a parcel by it’s actual capacity. This file is used as a starting shadow prices in order to get stable results. Also, having fixed starting shadow prices is helpful in replicating an ABM run with same inputs. The shadow prices are intermediate outputs of a DaySim run. 
 
-
 ## Auxiliary Models
 
 ### supplemental
-Supplemental model inputs
+This directory contains inputs used in supplemental models (external, group quarters and special generators).
+
+|Name|Type|Description|
+|:----|:----|:-----------|
+|distribution|Directory|inputs for supplemental trip distribution (empty)
+|generation|Directory|inputs for supplemental trip generation
+|trips|Directory|Seed supplemental trips
+|gravity_model.json|File|Gravity model coefficients by purpose, used in calculations of friction factors
+|inc_college_dict.json|File|
+|inc_k12_dict.json|File|
+|inc_size_workers_dict.json|File|
+|inc_veh_dict.json|File|
+|matrix_balancing_spec.json|File|
+|mode_dict.json|File|
+|purp_tod_dict.json|File|
+|time_dict.json|File|
 
 ### bikes
-Bike model inputs
+This directory contains inputs for bike model.
+
+|Name|Description|
+|----|-----------|
+|bike_counts.csv|Bike counts in roadway network in format: inode, jnode, bike facility class, count
+|emme_attr.in|bike attributes in roadway network in format: inode, jnode, bike facility class, slope
+|bkwt.in|Intermediate output with bike weights for roadway links in format: inode, jnode, bike weight
 
 ### trucks
-Truck model inputs
+This directory contains data and settings for the truck model.
+
+|Name|Description|
+|----|-----------|
+|tazdata.in|land use variables - households by income, employment, group quarter population, college (full-time) enrollment
+|hhemp|Household and employment data
+|trucks.in|Zones with industrial use allowed
+|district19_ga.ens|zone partions: ga01 (Bellevue), ga02(Kirkland), ga03(Redmond), ga04(Bellevue Fringe), ga05(Kirkland Fringe), ga06(Redmond Fringe), ga07(External), ga08(External Stations), ga09(Park and Ride)
+|agshar.in|Agricultural/forestry/fishing employment share in taz
+|equipshar.in|Manufacturing (equipment) employment share in taz
+|minshar.in|Mining share in taz
+|prodshar.in|Manufacturing (products) employment share in taz
+|tcushar.in|Transportation/communication/utilities employment share in taz
+|whlsshar.in|Wholesale employment share in taz
+|const.in|Construction employment in taz
+|medium_trucks_ee.in|External-external medium truck trips (2014)
+|medium_trucks_ei.in|External-internal medium truck trips (2014)
+|medium_trucks_ie.in|Internal-external medium truck trips (2014)
+|heavy_trucks_ee.in|External-external heavy truck trips (2014)
+|heavy_trucks_ei.in|External-internal heavy truck trips (2014)
+|heavy_trucks_ie.in|Internal-external heavy truck trips (2014)
+|heavy_trucks_reeb_ee.in|needed?
+|heavy_trucks_reeb_ei.in|needed?
+|heavy_trucks_reeb_ie.in|needed?
+|special_gen_light_trucks.in|Light truck trips to special generators
+|special_gen_medium_trucks.in|Medium truck trips to special generators
+|special_gen_heavy_trucks.in|Heavy truck trips to special generators
+|truck_operating_costs.in|Truck operating cost (cents per mile) by truck type
+|matrix_balancing_spec.txt|Matrix balancing specifications for Emme module
+|matrix_calc_spec.txt|Matrix calculation specifications for Emme module
+|origin_emp_dict.txt|
+|parcels_allowable_lu.txt|
+|truck_emp_dict.txt|
+|truck_gen_calc_dict.txt|
+|truck_matrices_dict.txt|
+|truck_tod_factor_dict.txt|
+|input_skims.txt|
 
 ### 4k
-Truck model inputs based on estimates from trip-based 4k model
+This directory contains truck model inputs based on estimates from trip-based 4k model.
+
+|File Name|Description|
+|----|------|
+|auto.h5|trips by four time periods|
 
 ### etc
-Other inputs - sees trips and household survey file
+This directory contains other inputs such as seed trips for DaySim and survey file for daysim outputs validation.
+
+|File Name|Description|
+|----|------|
+|daysim_output_seed_trips.h5|Seed trips to use in first iteration of DaySim|
+|survey.h5|Household travel survey for DaySim estimation validation summaries|
 
 ## Skim And Assignment
 
 ### IntraZonals
-Input files for intra-zonal travel time calculations
+This directory contains files for intra-zonal travel time calculations.
+
+|File Name|Description|
+|----|------|
+|destination_tt.in|Terminal times (in minutes) destination/attraction trip end
+|origin_tt.in|Terminal times (in minutes) origin/production trip end
+|taz_acres.in|Zone area in acres
 
 ### skim_params
-Parameter settings for skimming and assignment
+This directory contains settings for skimming and assignment.
+
+|File Name|Description|
+|----|------|
+|time_of_day.json|
+|time_of_day_crosswalk_ab_4k_dictionary.json|
+|transit_fare_dictionary.json|
+|emme_bank_dimensions.json|
+|matrix_balancing_spec.json|
+|temp_link_Calculation.json|
+|bike_assignment.json|
+|bike_network_setup.json|
+|bike_skim_setup.json|
+|bike_walk_assignment.json|
+|bike_walk_matrix_dict.json|
+|demand_crosswalk_ab_4k_dictionary.json|
+|demand_matrix_dictionary.json|
+|extended_transit_assignment.json|
+|general_attribute_based_skim.json|
+|general_generalized_cost_skim.json|
+|general_path_based_assignment.json|
+|general_path_based_volume.json|
+|intrazonal_dictionary.json|
+|link_calculation.json|
+|matrix_calc_spec.json|
+|matrix_calculation.json|
+|node_calculation.json|
+|tolls.json|
+|transit_line_calculation.json|
+|transit_line_definition.json|
+|transit_segment_calculation.json|
+|transit_skim_aggregate_matrix_names.json|
+|transit_skim_setup.json|
+|truck_model.json|
+|user_classes.json|
 
 ### daysim_outputs_seed_trips.h5
-DaySim seed trips for initial assignment
+This HDF5 format file contains seed trips to use in first iteration of DaySim. The file contains following data:
 
-### skim_flags.csv
+|Name|Description|
+|----|------|
+|[Trip](https://github.com/RSGInc/BKRCast/wiki/Outputs#trip-file-_triptsv)|Trips
+|[Tour](https://github.com/RSGInc/BKRCast/wiki/Outputs#tour-file-_tourtsv)|Tours
+|[Person](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|Persons
+|[PersonDay](https://github.com/RSGInc/BKRCast/wiki/Outputs#person-day-file-_person_daytsv)|Person day pattern
+|[Household](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|Households
+|[HouseholdDay](https://github.com/RSGInc/BKRCast/wiki/Outputs#household-day-file-_household_daytsv)|Household day pattern
 
 ## Validation
 
