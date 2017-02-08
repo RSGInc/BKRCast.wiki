@@ -30,3 +30,9 @@ BKRCast is based on PSRC's (Puget Sound Regional Council) [SoundCast](https://gi
   - [[Inputs]]
   - [[Outputs]]
 - [[Create a Scenario]]
+
+# Utilities
+This section provides additional procedures and tools that may be useful while working with BKRCast.
+
+- [Convert Markdown to MSWord](https://github.com/RSGInc/BKRCast/wiki/Markdown-to-MSWord )
+- [[Troubleshooting]]
