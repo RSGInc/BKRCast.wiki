@@ -15,8 +15,11 @@
   - [[Activity-Based Model]]
   - [[Other Demand Models]]
   - [[Network Models]]
-- [[Inputs]]
-- [[Outputs]]
+- Model Directory
+  - [[Master Model Directory]]
+  - [[Scripts]]
+  - [[Inputs]]
+  - [[Outputs]]
 - [[Create a Scenario]]
 
 # Utilities
