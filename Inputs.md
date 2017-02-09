@@ -14,7 +14,7 @@ The table below lists the directories and files in `inputs` folder under the mas
 |[lu_type.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#lu_typecsv)|File|Land use type definitions|
 |**DaySim**|
 |[coefficients](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients)|Directory|DaySim coefficient files|
-|[shadow_pricing](https://github.com/RSGInc/BKRCast/wiki/Inputs#shadow-pricing)|Directory|starting shadow prices|
+|[shadow_pricing](https://github.com/RSGInc/BKRCast/wiki/Inputs#shadow-pricing)|Directory|Starting shadow prices|
 |bkr_roster.csv|File|DaySim roster file|
 |[bkr_roster_more_no_toll.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-file-bkr_roster_more_no_tollcsv)|File|DaySim impedance roster file|
 |[bkr_worker_ixxifractions.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| 
@@ -62,24 +62,24 @@ The directory contains network related inputs, as below:
 
 |Name|Type| Description|
 |:----|:-----|:----|
-|[tod]_roadway.in|File|roadway network file by time of day (tod): am, md, pm, ni
-|[tod]_transit.in|File|transit network file by time of day (tod): am, md, pm, ni
-|[tod]_turns.in|File|turns network file by time of day (tod): am, md, pm, ni
+|[tod]_roadway.in|File|Roadway network file by time of day (tod): am, md, pm, ni
+|[tod]_transit.in|File|Transit network file by time of day (tod): am, md, pm, ni
+|[tod]_turns.in|File|Turns network file by time of day (tod): am, md, pm, ni
 |vehicles.txt|File|List of transit vehicles and characteristics
 |modes.txt|File|List of modes and their characteristics
 |sc_headways.csv|File|Transit headways by route and time period
-|rdly|Directory|contains `[tod]_rdly.txt` files - road delays by time of day (tod): am, md, pm, ni
-|fixes|Directory|contains a sub-directory `ferries` that contains `[tod]_roadway.in` files - roadway network changes for ferries by time of day (tod): am, md, pm, ni
+|rdly|Directory|Contains `[tod]_rdly.txt` files - road delays by time of day (tod): am, md, pm, ni
+|fixes|Directory|Contains a sub-directory `ferries` that contains `[tod]_roadway.in` files - roadway network changes for ferries by time of day (tod): am, md, pm, ni
 
 ### vdfs
 This directory contains text files by time period describing volume-delay functions (vdfs) for both roadway and transit assignments, as below.
 
 |File|Description|
 |:----|:------|
-|vdfs6to9.txt|volume-delay functions for AM period (6am to 9am)
-|vdfs9to1530.txt|volume-delay functions for MD period (9am to 3:30pm)
-|vdfs1530to1830.txt|volume-delay functions for PM period (3:30pm to 6:30pm)
-|vdfs1830to6.txt|volume-delay functions for NI period (6:30pm to 6am)
+|vdfs6to9.txt|Volume-delay functions for AM period (6am to 9am)
+|vdfs9to1530.txt|Volume-delay functions for MD period (9am to 3:30pm)
+|vdfs1530to1830.txt|Volume-delay functions for PM period (3:30pm to 6:30pm)
+|vdfs1830to6.txt|Volume-delay functions for NI period (6:30pm to 6am)
 
 ### fares
 This directory contains inputs files providing transit fares by transit zones, as below. 
@@ -115,7 +115,7 @@ The `landuse` sub-directory contains files for accessibility calculations, as be
 |daily_parking_costs.csv|Daily parking cost in format: ensemble, avg. daily cost
 |hourly_parking_costs.csv|Hourly parking cost in format: ensemble, avg. hourly cost
 |hh_and_persons.h5|Sythetic population in HDF5 format. The file contains `Household` and `Person` data.
-|distribute_jblm_jobs.csv|format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
+|distribute_jblm_jobs.csv|Format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
 |parcels_urbansum.txt|Input parcel file with landuse data
 |parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
 
@@ -135,12 +135,12 @@ This directory contains input files for parcel accessibility calculations. The a
 |:----|:----|
 |all_streets_links_2014.csv|All street network links in format: from_node, to_node, length
 |all_streets_nodes_2014.csv|All street nodes in format: node_id, x_coord (feet), y_coord (feet)
-|distribute_jblm_jobs.csv|format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-|enlisted_personnel.csv| not needed?
+|distribute_jblm_jobs.csv|Format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
+|enlisted_personnel.csv| Not needed?
 |parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
 |parcels_urbansim.txt|Input parcel file with landuse data
-|PugetSoundNetwork.h5|not needed?
-|PugetSoundNetworkAddons.h5|not needed?
+|PugetSoundNetwork.h5|Not needed?
+|PugetSoundNetworkAddons.h5|Not needed?
 |transit_stops_2014.csv|A list of transit stops with sub-mode flags. The file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
 
 ### parcel_buffer
