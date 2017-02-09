@@ -2,9 +2,9 @@ The folder `psrc_to_bkrcast_scripts` provides several python scripts that are us
 
 |Name|Description|
 |----|-----|
-|psrc2bkr_trucks.py|Converts truck inputs (`inputs/trucks`): `trucks.in`, `special_gen_light_trucks.in`, `special_gen_medium_trucks.in`, `medium_trucks_ei.in`, `medium_trucks_ie.in`, `medium_trucks_ee.in`, `heavy_trucks_ei.in`, `heavy_trucks_ie.in`, `heavy_trucks_ee.in`, `special_gen_heavy_trucks.in`, `agshar.in,minshar.in`, `prodshar.in`, `equipshar.in`, `tcushar.in`, `whlsshar.in`, `hhemp,const.in`
-|psrc2bkr_parcel.py|Converts zones in primary parcel file: `inputs/accessibility/parcels_urbansim.txt`
-|psrc2bkr_calibration.py|Converts calibration summary input files (`scripts/summarize/inputs/calibration`): `survey.h5`, `TAZ_TAD_County.csv`, `FAZ_TAZ.xlsx`
+|psrc2bkr_trucks.py|Updates zones in truck inputs (`inputs/trucks`): `trucks.in`, `special_gen_light_trucks.in`, `special_gen_medium_trucks.in`, `medium_trucks_ei.in`, `medium_trucks_ie.in`, `medium_trucks_ee.in`, `heavy_trucks_ei.in`, `heavy_trucks_ie.in`, `heavy_trucks_ee.in`, `special_gen_heavy_trucks.in`, `agshar.in,minshar.in`, `prodshar.in`, `equipshar.in`, `tcushar.in`, `whlsshar.in`, `hhemp,const.in`
+|psrc2bkr_parcel.py|Updates zones in primary parcel file: `inputs/accessibility/parcels_urbansim.txt`
+|psrc2bkr_calibration.py|Updates zones in calibration summary input files (`scripts/summarize/inputs/calibration`): `survey.h5`, `TAZ_TAD_County.csv`, `FAZ_TAZ.xlsx`
 |psrc2bkr_hhs.py|Updates household zone in synthetic population: `inputs/hh_and_person.h5`
 |psrc2bkr_auto.py|Updatess origin and destination zones in truck model input: `inputs/4k/auto.h5`
 |psrc2bkr_daysimtrips.py|Updates origin and destination zones in daysim seed trips: `inputs/daysim_outputs_seed_trips.h5`
