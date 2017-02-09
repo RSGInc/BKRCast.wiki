@@ -47,7 +47,7 @@
 |transit_skim_tod|load_transit_tod|Time period for transit skims|
 |transit_submodes|['b', 'c', 'f', 'p', 'r']|Transit sub-modes: local bus(b), commuter rail (c), passenger ferry (f), express bus (p), and light rail (r)
 |transit_node_attributes|{'headway_fraction': {'name':'@hdwfr', 'init_value':.5}, 'wait_time_perception':  {'name':'@wait', 'init_value':2}, 'in_vehicle_time':  {'name':'@invt', 'init_value':1}}|Transit stop attributes, key = attribute, value = dictionary of sub-attributes|
-|transit_node_constants||Transit stop constants, key = time period, value = dictionary of sub-constants| 
+|transit_node_constants|{'am': {'4943': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4944': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4945': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4952': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4961':{'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}}, 'pm': {'4943': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4944': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4945': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4952': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4961': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}}}|Transit stop constants, key = time period, value = dictionary of sub-constants| 
 |transit_network_tod_dict|sound_cast_net_dict|Transit network time periods and corresponding Emme labels|
 |transit_tod|{'6to9': {'4k_tp':'am', 'num_of_hours':3}, '9to1530': {'4k_tp':'md', 'num_of_hours':6.5}, '1530to1830': {'4k_tp':'pm', 'num_of_hours':3}, '1830to6': {'4k_tp':'ni', 'num_of_hours':3.5}}|Transit time period labels and duration in hours|
 |zone_file|'inputs/Fares/ transit_fare_zones.grt'| transit fare by zone|
