@@ -1,5 +1,4 @@
 The supplemental models in the BKRCast are:
-* Bike Model
 * [Truck Model](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#truck-model)
 * [External Demand](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#external-demand)
 * [Special Generators](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#special-generators)
