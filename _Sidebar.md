@@ -17,7 +17,7 @@
   - [[Other Demand Models]]
   - [[Network Models]]
 - Model Directory
-  - [[Master Model Directory]]
+  - [[Master Directory]]
   - [[Scripts]]
   - [[Inputs]]
   - [[Outputs]]
