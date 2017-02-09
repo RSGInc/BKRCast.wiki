@@ -57,7 +57,7 @@ The model settings available in `input_configuration.py` are listed below:
 |h5_results_name|'DaysimOutputs'|Name of the output|
 |h5_comparison_file|'scripts/summarize/inputs/ calibration/survey.h5'|Data in HDF5 format to compare with the model|
 |h5_comparison_name|'Survey'|Name of the data|
-|guidefile|'scripts/summarize/inputs/calibration/ CatVarDict.xlsx'|
-|districtfile|'scripts/summarize/inputs/calibration/ TAZ_TAD_County.csv'|Zone to district and county correspondence
+|guidefile|'scripts/summarize/inputs/ calibration/CatVarDict.xlsx'|
+|districtfile|'scripts/summarize/inputs/ calibration/TAZ_TAD_County.csv'|Zone to district and county correspondence
 |report_output_location|'outputs'|Location to output reports|
 |bc_outputs_file|'outputs/BenefitCost.xlsx'|Output of the benefit cost analysis|
