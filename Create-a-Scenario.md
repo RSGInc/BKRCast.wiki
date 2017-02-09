@@ -1,1 +1,33 @@
-This page contains information on how to create a scenario in BKRCast model system.
+This section provides guidance on steps necessary to perform in order to reflect the changes in existing model conditions such as transportation infrastructure, land use, or household/person socio-economics. Following are a few such scenarios:
+
+* [Network Changes](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#network-changes)
+* [Employment Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#employment-change)
+* [Population Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#population-changes)
+
+## Network Changes
+In the instances where there are new highway or transit network developments, the changes can be reflected by editing the networks in Emme environment. 
+Highway network could see addition/deletion of roads, or change in road attributes such as number of lanes, speed, HOV lanes etc. Transit network could see updates to a route, addition/deletion of a transit service, updates to fare, updates to headway etc. 
+
+Depending on the nature of changes, following network related files need to be updated:
+
+|Name|Type| Description|
+|:----|:-----|:----|
+|[tod]_roadway.in|File|roadway network file by time of day (tod): am, md, pm, ni
+|[tod]_transit.in|File|transit network file by time of day (tod): am, md, pm, ni
+|[tod]_turns.in|File|turns network file by time of day (tod): am, md, pm, ni
+|vehicles.txt|File|List of transit vehicles and characteristics
+|modes.txt|File|List of modes and their characteristics
+|sc_headways.csv|File|Transit headways by route and time period
+|rdly|Directory|contains `[tod]_rdly.txt` files - road delays by time of day (tod): am, md, pm, ni
+|fixes|Directory|contains a sub-directory `ferries` that contains `[tod]_roadway.in` files - roadway network changes for ferries by time of day (tod): am, md, pm, ni
+
+## Employment Change
+In future, some areas may see growth/decline in employment due to increase/decrease in business establishments or some other reasons. In addition, the distribution of different employment types could change over the years. 
+In order to reflect those changes in the model, following DaySim input file needs to be updated: 
+* Primary parcel file (`inputs/parcel_buffer/`parcels_urbansim.txt)
+
+## Population Change
+Population is likely to increase in future, however, it may not increase proportionately geographically. A change in employment may also alter the existing geographic distribution of the population. To accommodate a change in population following two input files need to be updated:
+
+1. Primary parcel file (`inputs/parcel_buffer/`parcels_urbansim.txt)
+1. Synthetic population (`inputs/`hh_and_persons.h5)
