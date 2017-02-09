@@ -7,8 +7,8 @@ BKRCast uses various python scripts to access Emme software modules and perform 
 |emme_configuration.py|Master|Emme configuration settings file|
 |input_configuration.py|Master|Model configuration settings file|
 |input_configuration_simple.py|Master|Model configuration settings file - simple version|
-|daysim_configuration_template.properties|Master|daysim configuration settings template file|
 |**Activity-Based Model (DaySim)**|
+|daysim_configuration_template.properties|Master|DaySim configuration settings template file|
 |popsampler.py|`scripts`|DaySim population sampler
 |shadow_pricing_check.py|`scripts`|Checks shadow pricing convergence
 |daysim_zone_input.py|`scripts/network`|Creates DaySim inputs: TAZ index file (`TAZIndex.txt`) and park and ride file (`p_r_nodes.csv`)
