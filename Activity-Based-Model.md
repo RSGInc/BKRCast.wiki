@@ -8,4 +8,6 @@ Note that the general flow is down from the long term models to the short term m
 
 Details of DaySim inputs and outputs are provided here: [inputs](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim) and [outputs](https://github.com/RSGInc/BKRCast/wiki/Outputs#daysim).
 
+Configuration settings available for a DaySim run are [here](https://github.com/RSGInc/BKRCast/wiki/daysim_configuration).
+
 For more information about DaySim, go to [DaySim Wiki](https://github.com/RSGInc/DaySim/wiki).
