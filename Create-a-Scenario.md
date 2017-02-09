@@ -12,14 +12,14 @@ Depending on the nature of changes, following network related files need to be u
 
 |Name|Type| Description|
 |:----|:-----|:----|
-|[tod]_roadway.in|File|roadway network file by time of day (tod): am, md, pm, ni
-|[tod]_transit.in|File|transit network file by time of day (tod): am, md, pm, ni
-|[tod]_turns.in|File|turns network file by time of day (tod): am, md, pm, ni
+|[tod]_roadway.in|File|Roadway network file by time of day (tod): am, md, pm, ni
+|[tod]_transit.in|File|Transit network file by time of day (tod): am, md, pm, ni
+|[tod]_turns.in|File|Turns network file by time of day (tod): am, md, pm, ni
 |vehicles.txt|File|List of transit vehicles and characteristics
 |modes.txt|File|List of modes and their characteristics
 |sc_headways.csv|File|Transit headways by route and time period
-|rdly|Directory|contains `[tod]_rdly.txt` files - road delays by time of day (tod): am, md, pm, ni
-|fixes|Directory|contains a sub-directory `ferries` that contains `[tod]_roadway.in` files - roadway network changes for ferries by time of day (tod): am, md, pm, ni
+|rdly|Directory|Contains `[tod]_rdly.txt` files - road delays by time of day (tod): am, md, pm, ni
+|fixes|Directory|Contains a sub-directory `ferries` that contains `[tod]_roadway.in` files - roadway network changes for ferries by time of day (tod): am, md, pm, ni
 
 ## Employment Change
 In future, some areas may see growth/decline in employment due to increase/decrease in business establishments or some other reasons. In addition, the distribution of different employment types could change over the years. 
