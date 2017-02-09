@@ -138,7 +138,7 @@ This directory contains input files for parcel accessibility calculations. The a
 |distribute_jblm_jobs.csv|format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
 |enlisted_personnel.csv| not needed?
 |parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-|parcels_urbansum.txt|Input parcel file with landuse data
+|parcels_urbansim.txt|Input parcel file with landuse data
 |PugetSoundNetwork.h5|not needed?
 |PugetSoundNetworkAddons.h5|not needed?
 |transit_stops_2014.csv|A list of transit stops with sub-mode flags. The file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
@@ -150,7 +150,7 @@ This directory contains inputs for parcel buffering process. In the beginning of
 |:----|:----|
 |daily_parking_costs.csv|Daily parking cost in format: ensemble, avg. daily cost
 |hourly_parking_costs.csv|Hourly parking cost in format: ensemble, avg. hourly cost
-|parcels_urbansum.txt|Primary parcel file with land-use data
+|parcels_urbansim.txt|Primary parcel file with land-use data
 
 ### lu_type.csv
 The file contains land-use type definitions.
