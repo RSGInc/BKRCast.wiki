@@ -46,17 +46,17 @@
 |bike_walk_skim_tod|['6to9']|Time period for bike and walk skims|
 |transit_skim_tod|load_transit_tod|Time period for transit skims|
 |transit_submodes|['b', 'c', 'f', 'p', 'r']|Transit sub-modes: local bus(b), commuter rail (c), passenger ferry (f), express bus (p), and light rail (r)
-|transit_node_attributes|{'headway_fraction' : {'name' : '@hdwfr', 'init_value': .5}, 'wait_time_perception' :  {'name' : '@wait', 'init_value': 2}, 'in_vehicle_time' :  {'name' : '@invt', 'init_value': 1}}|Transit stop attributes, key = attribute, value = dictionary of sub-attributes|
+|transit_node_attributes|{'headway_fraction': {'name':'@hdwfr', 'init_value':.5}, 'wait_time_perception':  {'name':'@wait', 'init_value':2}, 'in_vehicle_time':  {'name':'@invt', 'init_value':1}}|Transit stop attributes, key = attribute, value = dictionary of sub-attributes|
 |transit_node_constants||Transit stop constants, key = time period, value = dictionary of sub-constants| 
 |transit_network_tod_dict|sound_cast_net_dict|Transit network time periods and corresponding Emme labels|
-|transit_tod|{'6to9' : {'4k_tp' : 'am', 'num_of_hours' : 3}, '9to1530' : {'4k_tp' : 'md', 'num_of_hours' : 6.5}, '1530to1830' : {'4k_tp' : 'pm', 'num_of_hours' : 3}, '1830to6' : {'4k_tp' : 'ni', 'num_of_hours' : 3.5}}|Transit time period labels and duration in hours|
-|zone_file|'inputs/Fares/transit_fare_zones.grt'| transit fare by zone|
-|peak_fare_box|'inputs/Fares/am_fares_farebox.in'|NA
-|peak_monthly_pass|'inputs/Fares/am_fares_monthly_pass.in'|NA
-|offpeak_fare_box|'inputs/Fares/md_fares_farebox.in'|NA
-|offpeak_monthly_pass|'inputs/Fares/md_fares_monthly_pass.in'|NA
+|transit_tod|{'6to9': {'4k_tp':'am', 'num_of_hours':3}, '9to1530': {'4k_tp':'md', 'num_of_hours':6.5}, '1530to1830': {'4k_tp':'pm', 'num_of_hours':3}, '1830to6': {'4k_tp':'ni', 'num_of_hours':3.5}}|Transit time period labels and duration in hours|
+|zone_file|'inputs/Fares/ transit_fare_zones.grt'| transit fare by zone|
+|peak_fare_box|'inputs/Fares/ am_fares_farebox.in'|NA
+|peak_monthly_pass|'inputs/Fares/ am_fares_monthly_pass.in'|NA
+|offpeak_fare_box|'inputs/Fares/ md_fares_farebox.in'|NA
+|offpeak_monthly_pass|'inputs/Fares/ md_fares_monthly_pass.in'|NA
 |fare_matrices_tod|['6to9', '9to1530']|Time periods for transit fare matrices|
-|intrazonal_dict| {'distance' : 'izdist', 'time auto' : 'izatim', 'time bike' : 'izbtim', 'time walk' : 'izwtim'}|NA
+|intrazonal_dict| {'distance':'izdist', 'time auto':'izatim', 'time bike':'izbtim', 'time walk':'izwtim'}|NA
 |taz_area_file|'inputs/intrazonals /taz_acres.in'|Zone area file|
 |origin_tt_file|'inputs/intrazonals/ origin_tt.in'|Origin travel time file|
 |destination_tt_file|'inputs/intrazonals/ destination_tt.in'|Destination travel time file|
@@ -66,12 +66,12 @@
 |group_quarters_trips|'outputs/supplemental/ group_quarters/'|Group quarter trips label in Emme databank|
 |ext_spg_trips|'outputs/supplemental/ ext_spg/'|External and special generator trips label in Emme databank|
 |supplemental_modes|['svtl2', 'trnst', 'bike', 'h2tl2', 'h3tl2', 'walk', 'lttrk', 'metrk', 'hvtrk']|Supplemental trip modes|
-|hh_trip_loc|'/supplemental/generation/rates/hh_triprates.in'|Household trip rates file|
-|nonhh_trip_loc|'/supplemental/generation/rates/nonhh_triprates.in'|Non-household trip rates file|
-|puma_taz_loc|'/supplemental/generation/ensembles/puma00.ens'|NA
-|taz_data_loc|'/supplemental/generation/landuse/tazdata.in'|Zonal data file|
+|hh_trip_loc|'/supplemental/generation/ rates/ hh_triprates.in'|Household trip rates file|
+|nonhh_trip_loc|'/supplemental/generation/ rates/ nonhh_triprates.in'|Non-household trip rates file|
+|puma_taz_loc|'/supplemental/generation/ ensembles/ puma00.ens'|NA
+|taz_data_loc|'/supplemental/generation/ landuse/ tazdata.in'|Zonal data file|
 |pums_data_loc|'/supplemental/generation/pums/' |Location of the PUMS data|
-|externals_loc|'/supplemental/generation/externals.csv'|External trips file|
+|externals_loc|'/supplemental/generation/ externals.csv'|External trips file|
 |spg_general|{1357:1682, 1359:7567, 1358:14013}|Special generators - general, key = zone id, value = number of trips|
 |spg_airport|{1356:101838}|Special generators - airport, key = zone id, value = number of trips|
 |am_skim_file_loc|'inputs/6to9.h5'|Location of the AM skim file|
