@@ -2,7 +2,7 @@ Here is list of some common problems faced by users:
 * [Import Error: No module named inro.emme.desktop.app](https://github.com/RSGInc/BKRCast/wiki/Troubleshooting#import-error-no-module-named-inroemmedesktopapp)
 
 ## Import Error: No module named inro.emme.desktop.app
-This problem generally occurs due to incomplete python setup, see [here](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#anaconda-python) for python setup instructions. 
+This problem generally occurs due to incomplete python setup, see python setup instructions [here](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#anaconda-python). 
 
 In summary, make sure that:
  
