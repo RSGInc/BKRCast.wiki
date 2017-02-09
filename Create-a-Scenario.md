@@ -2,7 +2,7 @@ This section provides guidance on steps necessary to perform in order to reflect
 
 * [Network Changes](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#network-changes)
 * [Employment Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#employment-change)
-* [Population Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#population-changes)
+* [Population Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#population-change)
 
 ## Network Changes
 In the instances where there are new highway or transit network developments, the changes can be reflected by editing the networks in Emme environment. 
