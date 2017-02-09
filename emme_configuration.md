@@ -1,7 +1,7 @@
 |Setting|Value|Description|
 |:-------|:-----|:-----------|
-|project|'Projects/LoadTripTables/LoadTripTables.emp'|Project name in Emme database|
-|network_summary_project|'Projects/LoadTripTables/LoadTripTables.emp'|Project name in Emme database to be used in network summary|
+|project|'Projects/LoadTripTables/ LoadTripTables.emp'|Project name in Emme database|
+|network_summary_project|'Projects/LoadTripTables/ LoadTripTables.emp'|Project name in Emme database to be used in network summary|
 |tod_networks|['am', 'md', 'pm', 'ni']|Time period names|
 |sound_cast_net_dict|{'6to9' : 'am', '9to1530' : 'md', '1530to1830' : 'pm', '1830to6' : 'ni'}|Time period dictionary|
 |load_transit_tod|['6to9', '9to1530', '1530to1830', '1830to6']|Transit time periods|
