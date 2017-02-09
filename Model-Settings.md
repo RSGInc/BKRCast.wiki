@@ -1,5 +1,5 @@
 The following two files contains primary settings for the model system:
-* [input_configuration.py](Input Configuration Settings) - model run settings such as data directory, what components to runs, number iterations etc. 
+* [input_configuration.py](input_configuration) - model run settings such as data directory, what components to runs, number iterations etc. 
 * [emme_configuration.py](emme_configuration) - settings for Emme procedures such as inputs, outputs, time periods, zones etc.
 
 In addition, some model components have seperate confuguration files, as below:
