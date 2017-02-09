@@ -1,4 +1,4 @@
-Here is a list of files produced by the model:
+Here is a list of files produced by the model in `outputs` folder under the master model directory:
 
 |File Name|Description|
 |----|-----------|
