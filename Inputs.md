@@ -1,4 +1,4 @@
-The table below lists the directories and files in the inputs folder.
+The table below lists the directories and files in `inputs` folder under the master model directory.
 
 |Name|Type|Description|
 |:----|:----|:-----------|
