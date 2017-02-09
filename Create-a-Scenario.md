@@ -5,21 +5,21 @@ This section provides guidance on steps necessary to perform in order to reflect
 * [Population Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#population-change)
 
 ## Network Changes
-In the instances where there are new highway or transit network developments, the changes can be reflected by editing the networks in Emme environment. 
-Highway network could see addition/deletion of roads, or change in road attributes such as number of lanes, speed, HOV lanes etc. Transit network could see updates to a route, addition/deletion of a transit service, updates to fare, updates to headway etc. 
+In the instances where there are new highway or transit network developments, the changes can be reflected by editing the networks in Emme environment and exporting the networks in formats required in the model system. 
 
-Depending on the nature of changes, following network related files need to be updated:
+Highway network could see addition/deletion of roads, or change in road attributes such as number of lanes, speed, HOV lanes etc. Transit network could see addition/deletion of a transit service or transit stops, modification to a route, fare updates, headway updates etc. Depending on the nature of network change, one or multiple of the following network related files are required to be updated:
 
-|Name|Type| Description|
-|:----|:-----|:----|
-|[tod]_roadway.in|File|Roadway network file by time of day (tod): am, md, pm, ni
-|[tod]_transit.in|File|Transit network file by time of day (tod): am, md, pm, ni
-|[tod]_turns.in|File|Turns network file by time of day (tod): am, md, pm, ni
-|vehicles.txt|File|List of transit vehicles and characteristics
-|modes.txt|File|List of modes and their characteristics
-|sc_headways.csv|File|Transit headways by route and time period
-|rdly|Directory|Contains `[tod]_rdly.txt` files - road delays by time of day (tod): am, md, pm, ni
-|fixes|Directory|Contains a sub-directory `ferries` that contains `[tod]_roadway.in` files - roadway network changes for ferries by time of day (tod): am, md, pm, ni
+|Name|Type|
+|:----|:-----|
+|`inputs/networks/`[tod]_roadway.in|Roadway network file by time of day (tod): am, md, pm, ni
+|`inputs/networks/`[tod]_transit.in|Transit network file by time of day (tod): am, md, pm, ni
+|`inputs/networks/`[tod]_turns.in|Turns network file by time of day (tod): am, md, pm, ni
+|`inputs/networks/`vehicles.txt|List of transit vehicles and characteristics
+|`inputs/networks/`modes.txt|List of modes and their characteristics
+|`inputs/networks/`sc_headways.csv|Transit headways by route and time period
+|`inputs/networks/rdly/`[tod]_rdly.txt|Road delays by time of day (tod): am, md, pm, ni
+|`inputs/networks/fixes/`[tod]_roadway.in|Roadway network changes for ferries by time of day (tod): am, md, pm, ni
+|`inputs/accessibility/`transit_stops_2014.csv|A list of transit stops with sub-mode flags. The file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
 
 ## Employment Change
 In future, some areas may see growth/decline in employment due to increase/decrease in business establishments or some other reasons. In addition, the distribution of different employment types could change over the years. 
