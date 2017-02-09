@@ -1,4 +1,4 @@
-The model settings available in [input_configuration.py]() are listed below:
+The model settings available in `input_configuration.py` are listed below:
 
 |Setting|Value|Description|
 |-------|-----|-----------|
@@ -40,7 +40,7 @@ The model settings available in [input_configuration.py]() are listed below:
 |run_landuse_summary|True|Flag to run landuse summaries|
 |pop_sample|[10, 2, 1]|DaySim population sampling rate by feedback loop, used in pop sampler|
 |sampling_option|1|District sampling option to be picked from five options available in pop_sample_district below.
-|pop_sample_district|{'BKR':[1,4,4,2,2],'Seattle':[1,0.50,0.25,0.50,0.25],'Rest of King':[1,0.20,0.10,0.20,0.10],'Pierce':[1,0.10,0.05,0.10,0.05],'Snohomish':[1,0.10,0.05,0.10,0.05],'Kitsap':[1,0.10,0.05,0.10,0.05]}|Five population sampling options. each column represent an option|
+|pop_sample_district|{'BKR':[1,4,4,2,2], 'Seattle':[1,0.50,0.25,0.50,0.25], 'Rest of King':[1,0.20,0.10,0.20,0.10], 'Pierce':[1,0.10,0.05,0.10,0.05], 'Snohomish':[1,0.10,0.05,0.10,0.05], 'Kitsap':[1,0.10,0.05,0.10,0.05]}|Five population sampling options. each column represent an option|
 |zone_district_file|TAZ_District_CrossWalk.csv|Zone to district correspondence|
 |taz_sample_rate_file|taz_sample_rate.txt|Sample rate by zone - intermediate output|
 |max_iterations_list|[10, 100, 100]|Assignment iterations by feedback loop|
@@ -51,13 +51,13 @@ The model settings available in [input_configuration.py]() are listed below:
 |parcel_decay_file|'inputs/buffered_parcels.dat'|Buffered parcel file|
 |main_log_file|bkrcast_log.txt|Main log file|
 |network_summary_files|['5to9_transit', '9to15_transit','counts_output', 'network_summary']|Network summary files
-|good_thing|["cookie", "run", "puppy", "seal sighting",  "beer", "snack", "nap","venti cinnamon dolce latte"]|List of strings to print out at the end of a successful run|
+|good_thing|["cookie", "run", "puppy", "seal sighting",  "beer", "snack", "nap", "venti cinnamon dolce latte"]|List of strings to print out at the end of a successful run|
 |commonly_missing_files|['buffered_parcels.dat', 'tazdata.in']|Files that are usually missing|
 |h5_results_file|'outputs/daysim_outputs.h5'|Filename for daysim output in HDF5 format|
 |h5_results_name|'DaysimOutputs'|Name of the output|
-|h5_comparison_file|'scripts/summarize/inputs/calibration/survey.h5'|Data in HDF5 format to compare with the model|
+|h5_comparison_file|'scripts/summarize/inputs/ calibration/survey.h5'|Data in HDF5 format to compare with the model|
 |h5_comparison_name|'Survey'|Name of the data|
-|guidefile|'scripts/summarize/inputs/calibration/CatVarDict.xlsx'|
-|districtfile|'scripts/summarize/inputs/calibration/TAZ_TAD_County.csv'|Zone to district and county correspondence
+|guidefile|'scripts/summarize/inputs/calibration/ CatVarDict.xlsx'|
+|districtfile|'scripts/summarize/inputs/calibration/ TAZ_TAD_County.csv'|Zone to district and county correspondence
 |report_output_location|'outputs'|Location to output reports|
 |bc_outputs_file|'outputs/BenefitCost.xlsx'|Output of the benefit cost analysis|
