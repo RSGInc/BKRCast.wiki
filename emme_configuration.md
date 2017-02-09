@@ -79,7 +79,7 @@
 |trip_table_loc|'outputs/prod_att.csv'|Production and attraction trip table file|
 |output_dir|'outputs/supplemental/'|Output directory for supplemental trips|
 |ext_spg_dir|'outputs/supplemental/ext_spg'|Output directory for external and special generator trips (where is it used?)|
-|gq_directory|'outputs/supplemental/group_quarters'|Output directory for group quarter trips (where is it used?)|
+|gq_directory|'outputs/supplemental/ group_quarters'|Output directory for group quarter trips (where is it used?)|
 |gq_trips_loc|'outputs/gq_prod_att.csv'|Group quarter trips file|
 |supplemental_project|'projects/supplementals/ supplementals.emp'|Supplemental trips project name |
 |bal_iters|5|NA
