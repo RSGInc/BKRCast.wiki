@@ -1,0 +1,19 @@
+The folder psrc_to_bkrcast_scripts provides several python scripts that are used to convert SoundCast data to BKRCast format. Here is a list of scripts available in the folder:
+
+|Name|Description|
+|----|-----|
+|psrc2bkr_trucks.py|Converts truck inputs (`inputs/trucks`): `trucks.in`, `special_gen_light_trucks.in`, `special_gen_medium_trucks.in`, `medium_trucks_ei.in`, `medium_trucks_ie.in`, `medium_trucks_ee.in`, `heavy_trucks_ei.in`, `heavy_trucks_ie.in`, `heavy_trucks_ee.in`, `special_gen_heavy_trucks.in`, `agshar.in,minshar.in`,`prodshar.in`,`equipshar.in`,`tcushar.in`,`whlsshar.in`,`hhemp,const.in`
+|psrc2bkr_parcel.py|Converts zones in primary parcel file: `inputs/accessibility/parcels_urbansim.txt`
+|psrc2bkr_calibration.py|Converts calibration summary input files (`scripts/summarize/inputs/calibration`): `survey.h5`, `TAZ_TAD_County.csv`, `FAZ_TAZ.xlsx`
+|psrc2bkr_hhs.py|Updates household zone in synthetic population: `inputs/hh_and_person.h5`
+|batchRepackH5.py|Repacks HDF5 files into smaller size
+|daysiminputcheck.py|Checks consistency between daysim parcel file and network skims
+|psrc2bkr_auto.py|Updatess origin and destination zones in truck model input: `inputs/4k/auto.h5`
+|psrc2bkr_daysimtrips.py|Updates origin and destination zones in daysim seed trips: `inputs/daysim_outputs_seed_trips.h5`
+|psrc2bkr_intrazonal.py|Updates from/to zones for intra-zonal inputs (inputs/IntraZonals): `origin_tt.in`, `destination_tt.in` 
+|psrc2bkr_skims.py|Updates zones in seed skims: `inputs/[tod].h5`
+|psrc2bkr_tazdistricts.py|Updates district correspondence in the TAZ index file: `inputs/TAZIndex.txt`
+|psrc2bkr_trips.py|Updates zones in supplemental trips: `inputs/supplemental/trips/[tod].h5`
+|psrc2bkr_trips_tod.py|Updates group name in time of day trip files: inputs/[tod].h5
+|psrc2bkr_zonedata.py|Updates zones in supplemental model zone data: `inputs/supplemental/generation/landuse/tazdata.in`
+|psrc2bkr_zonegroups.py|Updates puma zone groups and transit zones: `inputs/fares/transit_fare_zones.grt`, `inputs/supplemental/generation/ensembles/puma00.ens`
