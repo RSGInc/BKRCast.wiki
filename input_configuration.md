@@ -10,7 +10,7 @@ The model settings available in `input_configuration.py` are listed below:
 |base_inputs|main_inputs_folder + scenario_name|
 |run_update_parking|False|Flag to update parking|
 |run_convert_hhinc_2000_2010|False|Flag to convert household income from 2000 dollars to 2010 dollars|
-|run_accessibility_calcs|True| Flag to run accessibility (parcel buffering) calculations|
+|run_accessibility_calcs|True| Flag to run accessibility (parcel buffering) calculations. Need to set to true if land use is changed|
 |run_copy_daysim_code|True|Flag to copy DaySim code to the DaySim directory used in the model|
 |run_setup_emme_project_folders|True|Flag to set up Emme project folders|
 |run_setup_emme_bank_folders|True|Flag to set up Emme bank folder|
