@@ -14,7 +14,8 @@ The model settings available in `input_configuration.py` are listed below:
 |run_copy_daysim_code|True|Flag to copy DaySim code to the DaySim directory used in the model|
 |run_setup_emme_project_folders|True|Flag to set up Emme project folders|
 |run_setup_emme_bank_folders|True|Flag to set up Emme bank folder|
-|run_copy_large_inputs|False|Flag to copy large inputs to appropriate directories|
+|run_copy_large_inputs|False|Flag to copy large inputs to appropriate directories. Set to `True` if scenario inputs are stored in `based_inputs` folder|
+|run_copy_seed_supplemental_trips|True|Flag to copy seed supplemental trips. Generally set to True unless you already have trips under `outputs/supplemental`|
 |run_import_networks|True|Flag to import network|
 |run_copy_seed_skims|False|Flag to copy seed skims|
 |create_no_toll_network|True|Flag to create no toll network|
