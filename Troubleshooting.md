@@ -8,5 +8,6 @@ In summary, make sure that:
  
 * You have deleted 'ply' folder under Ananconda python install. 
 * The file `inro.pth` is present under Anaconda python install `Anaconda2\Lib\site-packages`.
+* Anaconda paths are at the first of path variable in your Windows environment.
 
 If issue still persists, contact Nagendra S Dhakar at nagendra.dhakar@rsginc.com for help.
