@@ -22,6 +22,8 @@ Highway network could see addition/deletion of roads, or change in road attribut
 |`inputs/networks/fixes/`[tod]_roadway.in|Roadway network changes for ferries by time of day (tod): am, md, pm, ni
 |`inputs/accessibility/`transit_stops_2014.csv|A list of transit stops with sub-mode flags. The file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
 
+If network changes resulted in changes to park-and-ride locations then the daysim input file `inputs/p_r_nodes.csv` should be updated. The details of the fields in the file are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv) 
+
 ## Employment Change
 In future, some areas may see growth/decline in employment due to increase/decrease in business establishments or some other reasons. In addition, the distribution of different employment types could change over the years. 
 In order to reflect those changes in the model, following DaySim input file needs to be updated: 
