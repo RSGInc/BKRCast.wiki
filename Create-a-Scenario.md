@@ -12,6 +12,7 @@ Highway network could see addition/deletion of roads, or change in road attribut
 |Name|Type|
 |:----|:-----|
 |`inputs/networks/`[tod]_roadway.in|Roadway network file by time of day (tod): am, md, pm, ni
+|`inputs/networks/`[tod]_linkshape.in|Roadway network shape by time of day (tod): am, md, pm, ni
 |`inputs/networks/`[tod]_transit.in|Transit network file by time of day (tod): am, md, pm, ni
 |`inputs/networks/`[tod]_turns.in|Turns network file by time of day (tod): am, md, pm, ni
 |`inputs/networks/`vehicles.txt|List of transit vehicles and characteristics
