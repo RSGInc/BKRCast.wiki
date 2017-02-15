@@ -19,7 +19,7 @@ Highway network could see addition/deletion of roads, or change in road attribut
 |`inputs/networks/`modes.txt|List of modes and their characteristics
 |`inputs/networks/`sc_headways.csv|Transit headways by route and time period
 |`inputs/networks/rdly/`[tod]_rdly.txt|Road delays by time of day (tod): am, md, pm, ni
-|`inputs/networks/fixes/`[tod]_roadway.in|Roadway network changes for ferries by time of day (tod): am, md, pm, ni
+|`inputs/networks/fixes/`[tod]_roadway.in|Roadway network changes for ferries by time of day (tod): am, md, pm, ni. These files provide changes on top of what is already in the network.
 |`inputs/accessibility/`transit_stops_2014.csv|A list of transit stops with sub-mode flags. The file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
 
 If network changes resulted in changes to park-and-ride locations then the daysim input file `inputs/p_r_nodes.csv` should be updated. The details of the fields in the file are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv) 
