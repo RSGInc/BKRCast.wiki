@@ -9,17 +9,14 @@ The table below lists the directories and files in `inputs` folder under the mas
 |[tolls](https://github.com/RSGInc/BKRCast/wiki/Inputs#tolls)|Directory|Toll inputs|
 |**Land Use**|
 |[accessibility](https://github.com/RSGInc/BKRCast/wiki/Inputs#accessibility)|Directory|Parcel accessibility (buffer) inputs|
-|[parcel_buffer](https://github.com/RSGInc/BKRCast/wiki/Inputs#parcel_buffer)|Directory|Inputs for parcel buffering|
 |[2014](https://github.com/RSGInc/BKRCast/wiki/Inputs#2014)|Directory|Land use and skim inputs for 2014 scenario|
 |[lu_type.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#lu_typecsv)|File|Land use type definitions|
 |**DaySim**|
 |[coefficients](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients)|Directory|DaySim coefficient files|
 |[shadow_pricing](https://github.com/RSGInc/BKRCast/wiki/Inputs#shadow-pricing)|Directory|Starting shadow prices|
-|bkr_roster.csv|File|DaySim roster file|
 |[bkr_roster_more_no_toll.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-file-bkr_roster_more_no_tollcsv)|File|DaySim impedance roster file|
 |[bkr_worker_ixxifractions.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| 
 |[bkr-roster.combinations.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|
-|[buffered_parcels.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#buffered-parcel-file-buffered_parcelsdat)|File|Buffered parcel file|
 |[hh_and_persons.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|Synthetic population|
 |[TAZIndex.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt)|File|Zone index file|
 |[p_r_nodes.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv)|File|Park and ride locations|
@@ -27,7 +24,6 @@ The table below lists the directories and files in `inputs` folder under the mas
 |[node_to_node_distance_2014.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node to node shortest distances|
 |[parcel_nodes_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|
 |[TAZ_District_CrossWalk.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone to district correspondence|
-|[taz_sample_rate.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-popsampler-rate-taz_sample_ratetxt)|File|Zone sampling rate - intermediate output?|
 |**Auxiliary Models**|
 |[supplemental](https://github.com/RSGInc/BKRCast/wiki/Inputs#supplemental)|Directory|Supplemental model inputs|
 |[bikes](https://github.com/RSGInc/BKRCast/wiki/Inputs#bikes)|Directory|Bike model inputs|
@@ -41,7 +37,6 @@ The table below lists the directories and files in `inputs` folder under the mas
 |[skim_flags.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#skim_flagscsv)|File|
 |**Validation**|
 |observed|Directory|Observed highway counts|
-|corridors|Directory|Corridor definition files for validation purposes (needed?)|
 |observed_screenline_volumes.json|File|
 |observed_travel_times.json|File|
 |ObservedBoardings.xlsx|File|Observed transit boardings|
@@ -142,15 +137,6 @@ This directory contains input files for parcel accessibility calculations. The a
 |PugetSoundNetwork.h5|Not needed?
 |PugetSoundNetworkAddons.h5|Not needed?
 |transit_stops_2014.csv|A list of transit stops with sub-mode flags. The file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
-
-### parcel_buffer
-This directory contains inputs for parcel buffering process. In the beginning of a model run, these inputs are copied to appropriate directories.
-
-|File|Description|
-|:----|:----|
-|daily_parking_costs.csv|Daily parking cost in format: ensemble, avg. daily cost
-|hourly_parking_costs.csv|Hourly parking cost in format: ensemble, avg. hourly cost
-|parcels_urbansim.txt|Primary parcel file with land-use data
 
 ### lu_type.csv
 The file contains land-use type definitions.
@@ -422,16 +408,6 @@ This is a comma-delimited file with a header record.
 |:------        | :--------------:| :---------|
 |zone_id | 1-1355|Zone id|
 |district|'BKR', 'Kitsap', 'Pierce', 'Rest of King', 'Seattle', or 'Snohomish' |District name
-
-### Zone Popsampler Rate (taz_sample_rate.txt)
-This file is an intermediate output containing population sample rate for a zone.
-
-This is a tab-delimited file with a header record.
-
-|Field	        |Valid values	|Description|
-|:------        | :--------------:| :---------|
-|zone_id | 1-1355|Zone id|
-|sample_rate|0-1 |sample rate|
 
 ### DaySim Roster File (bkr_roster_more_no_toll.csv)
 The Roster file is a very convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables, for all times of day. 
