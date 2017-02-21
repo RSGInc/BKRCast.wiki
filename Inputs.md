@@ -423,7 +423,7 @@ The file is a CSV file with a header record.
 |start-minute	|First minute for which skim applies, in minutes past midnight
 |end-minute	|Last minute for which skim applies, in minutes past midnight (if lower than start-minute, then period spans midnight
 |length	|The “zone” system used for the matrix. “maxzone” uses Zone, “transitstop” uses TransitStopArea, “null” just returns a value of 0 instead of reading in a matrix (in which case the “file-type” and “name” columns should also be “null”)|
-|File-type	|The format of the file (text-ij, transcad, cibe, emme, visum-binary, hdf5, omx, bin or null)
+|File-type	|The format of the file (text-ij, transcad, cube, emme, visum-binary, hdf5, omx, bin or null)
 |name	|The matrix file name (plus the table name for HDF5 or OMX files). The directory path is assumed to be the same as for the Roster file.
 |field	|The matrix number on the file for the particular variable. For “text-ij”, it is the column number. For “cube” it is the Cube matrix number.
 |transpose	|If TRUE, DaySim will use the transpose of the matrix that is read in. This indicates that the origin and destination zones for the matrix should be “switched” and the transpose used. 
