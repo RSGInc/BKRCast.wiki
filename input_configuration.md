@@ -8,8 +8,8 @@ The model settings available in `input_configuration.py` are listed below:
 |base_year|'2014'|Base year|
 |scenario_name|'2014'|Scenario name|
 |**Settings Automatically Set**|||
-|daysim_code|'[working_folder]/daysim_2016'|Path of the folder with DaySim executable|
-|main_inputs_folder|'[working_folder]/inputs'|Path of the inputs folder|
+|daysim_code|'[working_folder]/ daysim_2016'|Path of the folder with DaySim executable|
+|main_inputs_folder|'[working_folder]/ inputs'|Path of the inputs folder|
 |base_inputs|main_inputs_folder + scenario_name|
 |master_project|'LoadTripTables'|Master project name|
 |**Sub-process Flags**|
@@ -93,7 +93,7 @@ The model settings available in `input_configuration.py` are listed below:
 |slope_labels|[0,1,2,3]|Labels|                
 |avg_bike_speed|10|Average bike speed in miles per hour|
 |bike_link_vol|'outputs/bike_volumes.csv'|Output file for bike volumes|
-|bike_count_data|'inputs/bikes/bike_counts.csv'|Output file for bike counts|
+|bike_count_data|'inputs/bikes/ bike_counts.csv'|Output file for bike counts|
 |bike_skim_mult|100|Multiplier for storing skim results|
 |**Truck Model Settings**|||
 |truck_model_project|'Projects/TruckModel/ TruckModel.emp'|Emme project name for truck model|
@@ -106,12 +106,12 @@ The model settings available in `input_configuration.py` are listed below:
 |EXTERNAL_DISTRICT|'ga08'|External district label|
 |truck_adjustment_factor|{'ltpro':0.544, 'mtpro':0.545, 'htpro':0.530, 'ltatt':0.749, 'mtatt':0.75, 'htatt':1.0}|Truck adjustment factors by truck class (light, medium, and heavy) and production/attraction. key=truck class by prod/att, value = adjustment factor|
 |**Calibration/Validation Settings**|||
-|h5_results_file|'outputs/daysim_outputs.h5'|Filename for daysim output in HDF5 format|
+|h5_results_file|'outputs/ daysim_outputs.h5'|Filename for daysim output in HDF5 format|
 |h5_results_name|'DaysimOutputs'|Name of the output|
-|h5_comparison_file|'scripts/summarize/inputs/ calibration/ survey.h5'|Data in HDF5 format to compare with the model|
+|h5_comparison_file|'scripts/summarize/ inputs/ calibration/ survey.h5'|Data in HDF5 format to compare with the model|
 |h5_comparison_name|'Survey'|Name of the data|
-|guidefile|'scripts/summarize/inputs/ calibration/ CatVarDict.xlsx'|
-|districtfile|'scripts/summarize/inputs/ calibration/ TAZ_TAD_County.csv'|Zone to district and county correspondence
+|guidefile|'scripts/summarize/ inputs/ calibration/ CatVarDict.xlsx'|
+|districtfile|'scripts/summarize/ inputs/ calibration/ TAZ_TAD_County.csv'|Zone to district and county correspondence
 |FAZ_TAZ|'scripts/summarize/inputs/ calibration/ FAZ_TAZ.xlsx'|FAZ to TAZ correspondence
 |LEHD_work_flows|'scripts/summarize/ inputs/ calibration/ HFAZ_WFAZ_LEHD2014.xlsx'|LEHD worker flows
 |acs_data|'scripts/summarize/inputs/ calibration/ ACS_2014.xlsx'|ACS 2014 data file
@@ -129,7 +129,7 @@ The model settings available in `input_configuration.py` are listed below:
 |net_summary_file|'network_summary.csv'|
 |counts_output_file|'counts_output.csv'|
 |screenlines_file|'screenline_volumes.csv'|
-|daily_network_fname|'outputs/daily_network_results.csv'|
+|daily_network_fname|'outputs/ daily_network_results.csv'|
 |uc_list|['@svtl1', '@svtl2', '@svtl3', '@h2tl1', '@h2tl2', '@h2tl3','@h3tl1', '@h3tl2', '@h3tl3', '@lttrk', '@mveh', '@hveh', '@bveh']|User classes
 |output_list|['prod_att.csv', 'gq_prod_att.csv', 'network_summary.csv', 'counts_output.csv', 'daysim_outputs.h5', 'screenline_volumes']|
 |**Benefit Cost Tool Settings**|||
