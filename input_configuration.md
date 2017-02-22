@@ -4,7 +4,7 @@ The model settings available in `input_configuration.py` are listed below:
 |-------|-----|-----------|
 |**Primary Settings**|||
 |project_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new'|BKRCast directory
-|parcels_file_folder|'E:/Projects/Clients/ bkr/ model/bkrcast_tod_new/ inputs/2014/landuse'| primary parcel file location
+|parcels_file_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new/ inputs/ 2014/landuse'| primary parcel file location
 |base_year|'2014'|Base year|
 |scenario_name|'2014'|Scenario name|
 |**Settings Automatically Set**|||
@@ -57,7 +57,7 @@ The model settings available in `input_configuration.py` are listed below:
 |**Accessibility Calculations**|||
 |parcels_file_name|'parcels_urbansim.txt'|Primary parcel file with landuse data|
 |buffered_parcels|'buffered_parcels.dat'|Buffered parcel file name|
-|output_parcels|'inputs/buffered_parcels.dat'|Output buffered parcel file|
+|output_parcels|'inputs/ buffered_parcels.dat'|Output buffered parcel file|
 |transit_stops_name|'inputs/accessibility/ transit_stops_2014.csv'|Transit stops file|
 |nodes_file_name|'inputs/accessibility/ all_streets_nodes_2014.csv'|All street nodes file|
 |links_file_name|'inputs/accessibility/ all_streets_links_2014.csv'|All street links file|
@@ -76,7 +76,7 @@ The model settings available in `input_configuration.py` are listed below:
 |**Input Checks**|||
 |commonly_missing_files|['buffered_parcels.dat', 'tazdata.in']|Files that are usually missing|
 |**DaySim**|||
-|households_persons_file|r'inputs\hh_and_persons.h5'|Synthetic population file
+|households_persons_file|r'inputs\ hh_and_persons.h5'|Synthetic population file
 |sampling_option|1|District sampling option to be picked from five options available in pop_sample_district below.
 |pop_sample_district|{'BKR':[1,4,4,2,2], 'Seattle':[1,0.50,0.25,0.50,0.25], 'Rest of King':[1,0.20,0.10,0.20,0.10], 'Pierce':[1,0.10,0.05,0.10,0.05], 'Snohomish':[1,0.10,0.05,0.10,0.05], 'Kitsap':[1,0.10,0.05,0.10,0.05]}|Five population sampling options. each column represent an option|
 |zone_district_file|TAZ_District_CrossWalk.csv|Zone to district correspondence|
@@ -89,16 +89,16 @@ The model settings available in `input_configuration.py` are listed below:
 |bike_facility_crosswalk|{'@bkfac': {  0:'none', 1:'premium', 2:'standard',3:'standard', 4:'standard'}}| bike facility classification|
 |facility_dict|{'facility_wt': {'premium': -0.160,'standard': -0.108, 'none': 0}}|Perception factor values corresponding to these tiers, from Broch et al., 2012|
 |slope_dict|{'slope_wt': {1: .371,2: 1.203,3: 3.239}}|Perception factor values for 3-tiered measure of elevation gain per link gain per link. 1=between 2-4% grade, 2=between 4-6% grade, 3=greater than 6% grade|
-|slope_bins|[-1,0.02,0.04,0.06,1]|Bin definition of total elevation gain (per link)|
+|slope_bins|[-1, 0.02, 0.04, 0.06, 1]|Bin definition of total elevation gain (per link)|
 |slope_labels|[0,1,2,3]|Labels|                
 |avg_bike_speed|10|Average bike speed in miles per hour|
-|bike_link_vol|'outputs/bike_volumes.csv'|Output file for bike volumes|
+|bike_link_vol|'outputs/ bike_volumes.csv'|Output file for bike volumes|
 |bike_count_data|'inputs/bikes/ bike_counts.csv'|Output file for bike counts|
 |bike_skim_mult|100|Multiplier for storing skim results|
 |**Truck Model Settings**|||
 |truck_model_project|'Projects/TruckModel/ TruckModel.emp'|Emme project name for truck model|
 |districts_file|'districts19_ga.ens'|District file name|
-|truck_trips_h5_filename|'inputs/4k/auto.h5'|Truck trips file name|
+|truck_trips_h5_filename|'inputs/4k/ auto.h5'|Truck trips file name|
 |truck_base_net_name|'am_roadway.in'|Base network file name for truck model|
 |truck_generalized_cost_tod|{'5to9':'am', '15to18':'pm'}|Time periods for truck generalized cost|
 |LOW_STATION|1511|Minimum external zone id|
@@ -114,7 +114,7 @@ The model settings available in `input_configuration.py` are listed below:
 |districtfile|'scripts/summarize/ inputs/ calibration/ TAZ_TAD_County.csv'|Zone to district and county correspondence
 |FAZ_TAZ|'scripts/summarize/inputs/ calibration/ FAZ_TAZ.xlsx'|FAZ to TAZ correspondence
 |LEHD_work_flows|'scripts/summarize/ inputs/ calibration/ HFAZ_WFAZ_LEHD2014.xlsx'|LEHD worker flows
-|acs_data|'scripts/summarize/inputs/ calibration/ ACS_2014.xlsx'|ACS 2014 data file
+|acs_data|'scripts/summarize/ inputs/ calibration/ ACS_2014.xlsx'|ACS 2014 data file
 |report_output_location|'outputs'|Location to output reports|
 |network_summary_files|['5to9_transit', '9to15_transit','counts_output', 'network_summary']|Network summary files
 |fac_type_dict|{'highway' : 'ul3 = 1 or ul3 = 2', 'arterial' : 'ul3 = 3 or ul3 = 4 or ul3 = 6','connectors' : 'ul3 = 5'}|
@@ -125,7 +125,7 @@ The model settings available in `input_configuration.py` are listed below:
 |observed_boardings_file|'scripts/summarize/ inputs/ network_summary/ transit_boardings_2014.csv'|Observed transit boardings
 |aadt_counts_file|'soundcast_aadt.csv'|AADT counts
 |tptt_counts_file|'soundcast_tptt.csv'|TPTT counts
-|out_lu_summary|r'outputs/landuse_summary.xlsx'|
+|out_lu_summary|r'outputs/ landuse_summary.xlsx'|
 |net_summary_file|'network_summary.csv'|
 |counts_output_file|'counts_output.csv'|
 |screenlines_file|'screenline_volumes.csv'|
@@ -133,7 +133,7 @@ The model settings available in `input_configuration.py` are listed below:
 |uc_list|['@svtl1', '@svtl2', '@svtl3', '@h2tl1', '@h2tl2', '@h2tl3','@h3tl1', '@h3tl2', '@h3tl3', '@lttrk', '@mveh', '@hveh', '@bveh']|User classes
 |output_list|['prod_att.csv', 'gq_prod_att.csv', 'network_summary.csv', 'counts_output.csv', 'daysim_outputs.h5', 'screenline_volumes']|
 |**Benefit Cost Tool Settings**|||
-|bc_outputs_file|'outputs/BenefitCost.xlsx'|Output of the benefit cost analysis|
+|bc_outputs_file|'outputs/ BenefitCost.xlsx'|Output of the benefit cost analysis|
 |output_name|'TransFu2010'|Output
 |pollutant_file|'scripts/summarize/ inputs/ benefit_cost/ pollutant_rates.csv'|
 |injury_file|'scripts/summarize/ inputs/ benefit_cost/ injury_rates.csv'|
