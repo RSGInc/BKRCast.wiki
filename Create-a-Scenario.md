@@ -28,6 +28,7 @@ If network changes resulted in changes to park-and-ride locations then the daysi
 In future, some areas may see growth/decline in employment due to increase/decrease in business establishments or some other reasons. In addition, the distribution of different employment types could change over the years. 
 In order to reflect those changes in the model, following DaySim input file needs to be updated: 
 * Primary parcel file (`inputs/parcel_buffer/`parcels_urbansim.txt)
+  If PSRC provides parcel files, make sure to check its TAZ_P field. If it is based on SoundCast TAZ system, it has to be converted to the BKRCast TAZ system. Utility script `psrc2bkr_parcel.py` is the tool needed for conversion.
 
 ## Population Change
 Population is likely to increase in future, however, it may not increase proportionately geographically. A change in employment may also alter the existing geographic distribution of the population. To accommodate a change in population following two input files need to be updated:
