@@ -3,8 +3,8 @@ The model settings available in `input_configuration.py` are listed below:
 |Setting|Value|Description|
 |-------|-----|-----------|
 |**Primary Settings**|||
-|project_folder|'E:/Projects/Clients/bkr/model/bkrcast_tod_new'|BKRCast directory
-|parcels_file_folder|'E:/Projects/Clients/bkr/model/bkrcast_tod_new/inputs/2014/landuse'| primary parcel file location
+|project_folder|'E:/Projects/Clients/ bkr/ model/bkrcast_tod_new'|BKRCast directory
+|parcels_file_folder|'E:/Projects/Clients/ bkr/ model/bkrcast_tod_new/inputs/2014/landuse'| primary parcel file location
 |base_year|'2014'|Base year|
 |scenario_name|'2014'|Scenario name|
 |**Settings Automatically Set**|||
@@ -112,17 +112,17 @@ The model settings available in `input_configuration.py` are listed below:
 |h5_comparison_name|'Survey'|Name of the data|
 |guidefile|'scripts/summarize/inputs/ calibration/ CatVarDict.xlsx'|
 |districtfile|'scripts/summarize/inputs/ calibration/ TAZ_TAD_County.csv'|Zone to district and county correspondence
-|FAZ_TAZ|'scripts/summarize/inputs/calibration/FAZ_TAZ.xlsx'|FAZ to TAZ correspondence
-|LEHD_work_flows|'scripts/summarize/inputs/calibration/HFAZ_WFAZ_LEHD2014.xlsx'|LEHD worker flows
-|acs_data|'scripts/summarize/inputs/calibration/ACS_2014.xlsx'|ACS 2014 data file
+|FAZ_TAZ|'scripts/summarize/inputs/ calibration/ FAZ_TAZ.xlsx'|FAZ to TAZ correspondence
+|LEHD_work_flows|'scripts/summarize/ inputs/ calibration/HFAZ_WFAZ_LEHD2014.xlsx'|LEHD worker flows
+|acs_data|'scripts/summarize/inputs/ calibration/ ACS_2014.xlsx'|ACS 2014 data file
 |report_output_location|'outputs'|Location to output reports|
 |network_summary_files|['5to9_transit', '9to15_transit','counts_output', 'network_summary']|Network summary files
 |fac_type_dict|{'highway' : 'ul3 = 1 or ul3 = 2', 'arterial' : 'ul3 = 3 or ul3 = 4 or ul3 = 6','connectors' : 'ul3 = 5'}|
 |extra_attributes_dict|{'@tveh' : 'total vehicles', '@mveh' : 'medium trucks', '@hveh' : 'heavy trucks','@vmt' : 'vmt', '@vht' : 'vht', '@trnv' : 'buses in auto equivalents', '@ovol' : 'observed volume', '@bveh' : 'number of buses'}|
 |transit_extra_attributes_dict|{'@board' : 'total boardings', '@timtr' : 'transit line time'}|
 |counts_file|'TrafficCounts_Mid.txt'|Highway counts
-|truck_counts_file|r'scripts/summarize/inputs/network_summary/truck_counts_2014.csv'|Truck counts
-|observed_boardings_file|'scripts/summarize/inputs/network_summary/transit_boardings_2014.csv'|Observed transit boardings
+|truck_counts_file|r'scripts/summarize/ inputs/ network_summary/truck_counts_2014.csv'|Truck counts
+|observed_boardings_file|'scripts/summarize/ inputs/ network_summary/transit_boardings_2014.csv'|Observed transit boardings
 |aadt_counts_file|'soundcast_aadt.csv'|AADT counts
 |tptt_counts_file|'soundcast_tptt.csv'|TPTT counts
 |out_lu_summary|r'outputs/landuse_summary.xlsx'|
@@ -135,8 +135,8 @@ The model settings available in `input_configuration.py` are listed below:
 |**Benefit Cost Tool Settings**|||
 |bc_outputs_file|'outputs/BenefitCost.xlsx'|Output of the benefit cost analysis|
 |output_name|'TransFu2010'|Output
-|pollutant_file|'scripts/summarize/inputs/benefit_cost/pollutant_rates.csv'|
-|injury_file|'scripts/summarize/inputs/benefit_cost/injury_rates.csv'|
+|pollutant_file|'scripts/summarize/ inputs/ benefit_cost/pollutant_rates.csv'|
+|injury_file|'scripts/summarize/ inputs/ benefit_cost/injury_rates.csv'|
 |HOUSEHOLD_VOT|25|Household value of time (cents per min?)
 |TRUCK_VOT|50|Truck value of time (cents per min?)
 |MINS_HR|60|Number of minutes in an hour
@@ -164,7 +164,7 @@ The model settings available in `input_configuration.py` are listed below:
 |TRUCK_NOISE_COST|0.015|Truck noise cost ($) per VMT
 |REPORT_ROW_GAP|20|Write the tables every report_row_gap number of rows apart
 |Map Configuration Settings||
-|map_daysim_alt|r'R:\SoundCast\releases\TransportationFutures2010\outputs\daysim_outputs.h5'|Alternative run output for map comparisons
+|map_daysim_alt|r'R:\SoundCast\ releases\ TransportationFutures2010\ outputs\daysim_outputs.h5'|Alternative run output for map comparisons
 |hightaz|1530|Max TAZ for mapping
 |max_trav_time|30|Threshold travel time for accessibility calculation
 
