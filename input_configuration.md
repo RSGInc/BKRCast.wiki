@@ -3,8 +3,8 @@ The model settings available in `input_configuration.py` are listed below:
 |Setting|Value|Description|
 |-------|-----|-----------|
 |**Primary Settings**|||
-|project_folder|'E:/Projects/Clients/ bkr/ model/bkrcast_tod_new'|BKRCast directory
-|parcels_file_folder|'E:/Projects/Clients/ bkr/ model/bkrcast_tod_new/inputs/2014/landuse'| primary parcel file location
+|project_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new'|BKRCast directory
+|parcels_file_folder|'E:/Projects/Clients/ bkr/ model/bkrcast_tod_new/ inputs/2014/landuse'| primary parcel file location
 |base_year|'2014'|Base year|
 |scenario_name|'2014'|Scenario name|
 |**Settings Automatically Set**|||
@@ -58,13 +58,13 @@ The model settings available in `input_configuration.py` are listed below:
 |parcels_file_name|'parcels_urbansim.txt'|Primary parcel file with landuse data|
 |buffered_parcels|'buffered_parcels.dat'|Buffered parcel file name|
 |output_parcels|'inputs/buffered_parcels.dat'|Output buffered parcel file|
-|transit_stops_name|'inputs/accessibility/transit_stops_2014.csv'|Transit stops file|
-|nodes_file_name|'inputs/accessibility/all_streets_nodes_2014.csv'|All street nodes file|
-|links_file_name|'inputs/accessibility/all_streets_links_2014.csv'|All street links file|
-|military_file|'inputs\\accessibility\\parcels_military.csv'|Parcels with military employment
-|jblm_file|'inputs\\accessibility\\\distribute_jblm_jobs.csv'|
-|daily_parking_cost|'inputs\\accessibility\\daily_parking_costs.csv'|Daily parking cost
-|hourly_parking_cost|'inputs\\accessibility\\hourly_parking_costs.csv'|Hourly parking cost
+|transit_stops_name|'inputs/accessibility/ transit_stops_2014.csv'|Transit stops file|
+|nodes_file_name|'inputs/accessibility/ all_streets_nodes_2014.csv'|All street nodes file|
+|links_file_name|'inputs/accessibility/ all_streets_links_2014.csv'|All street links file|
+|military_file|'inputs\\accessibility\\ parcels_military.csv'|Parcels with military employment
+|jblm_file|'inputs\\accessibility\\\ distribute_jblm_jobs.csv'|
+|daily_parking_cost|'inputs\\accessibility\\ daily_parking_costs.csv'|Daily parking cost
+|hourly_parking_cost|'inputs\\accessibility\\ hourly_parking_costs.csv'|Hourly parking cost
 |input_ensemble|'inputs\\parking_gz.csv'|
 |max_dist|24140.2|Maximum buffered distance in meters (15 miles?)|
 |distances|{1: 2640,2: 5280}|Buffer distances, key=buffer type (1 or 2), value=distance in feets|
@@ -84,7 +84,7 @@ The model settings available in `input_configuration.py` are listed below:
 |**Bike Model Settings**|||
 |bike_assignment_tod|['6to9']|Time period for bike assignment|
 |aadt_dict|{'volume_wt': {1: 0.368, 2: 1.40, 3: 7.157}}|Distance perception penalties for link AADT from Broach et al., 2012. 1 is AADT 10k-20k, 2 is 20k-30k, 3 is 30k+. No penalty applied for AADT < 10k|
-|aadt_bins|[0,10000,20000,30000,9999999]|AADT segmentation breaks to apply volume penalties
+|aadt_bins|[0, 10000, 20000, 30000, 9999999]|AADT segmentation breaks to apply volume penalties
 |aadt_labels|[0,1,2,3]|Corresponding "bucket" labels for AADT segmentation for aadt_dict|
 |bike_facility_crosswalk|{'@bkfac': {  0:'none', 1:'premium', 2:'standard',3:'standard', 4:'standard'}}| bike facility classification|
 |facility_dict|{'facility_wt': {'premium': -0.160,'standard': -0.108, 'none': 0}}|Perception factor values corresponding to these tiers, from Broch et al., 2012|
@@ -113,7 +113,7 @@ The model settings available in `input_configuration.py` are listed below:
 |guidefile|'scripts/summarize/inputs/ calibration/ CatVarDict.xlsx'|
 |districtfile|'scripts/summarize/inputs/ calibration/ TAZ_TAD_County.csv'|Zone to district and county correspondence
 |FAZ_TAZ|'scripts/summarize/inputs/ calibration/ FAZ_TAZ.xlsx'|FAZ to TAZ correspondence
-|LEHD_work_flows|'scripts/summarize/ inputs/ calibration/HFAZ_WFAZ_LEHD2014.xlsx'|LEHD worker flows
+|LEHD_work_flows|'scripts/summarize/ inputs/ calibration/ HFAZ_WFAZ_LEHD2014.xlsx'|LEHD worker flows
 |acs_data|'scripts/summarize/inputs/ calibration/ ACS_2014.xlsx'|ACS 2014 data file
 |report_output_location|'outputs'|Location to output reports|
 |network_summary_files|['5to9_transit', '9to15_transit','counts_output', 'network_summary']|Network summary files
@@ -121,8 +121,8 @@ The model settings available in `input_configuration.py` are listed below:
 |extra_attributes_dict|{'@tveh' : 'total vehicles', '@mveh' : 'medium trucks', '@hveh' : 'heavy trucks','@vmt' : 'vmt', '@vht' : 'vht', '@trnv' : 'buses in auto equivalents', '@ovol' : 'observed volume', '@bveh' : 'number of buses'}|
 |transit_extra_attributes_dict|{'@board' : 'total boardings', '@timtr' : 'transit line time'}|
 |counts_file|'TrafficCounts_Mid.txt'|Highway counts
-|truck_counts_file|r'scripts/summarize/ inputs/ network_summary/truck_counts_2014.csv'|Truck counts
-|observed_boardings_file|'scripts/summarize/ inputs/ network_summary/transit_boardings_2014.csv'|Observed transit boardings
+|truck_counts_file|r'scripts/summarize/ inputs/ network_summary/ truck_counts_2014.csv'|Truck counts
+|observed_boardings_file|'scripts/summarize/ inputs/ network_summary/ transit_boardings_2014.csv'|Observed transit boardings
 |aadt_counts_file|'soundcast_aadt.csv'|AADT counts
 |tptt_counts_file|'soundcast_tptt.csv'|TPTT counts
 |out_lu_summary|r'outputs/landuse_summary.xlsx'|
@@ -135,8 +135,8 @@ The model settings available in `input_configuration.py` are listed below:
 |**Benefit Cost Tool Settings**|||
 |bc_outputs_file|'outputs/BenefitCost.xlsx'|Output of the benefit cost analysis|
 |output_name|'TransFu2010'|Output
-|pollutant_file|'scripts/summarize/ inputs/ benefit_cost/pollutant_rates.csv'|
-|injury_file|'scripts/summarize/ inputs/ benefit_cost/injury_rates.csv'|
+|pollutant_file|'scripts/summarize/ inputs/ benefit_cost/ pollutant_rates.csv'|
+|injury_file|'scripts/summarize/ inputs/ benefit_cost/ injury_rates.csv'|
 |HOUSEHOLD_VOT|25|Household value of time (cents per min?)
 |TRUCK_VOT|50|Truck value of time (cents per min?)
 |MINS_HR|60|Number of minutes in an hour
@@ -164,7 +164,7 @@ The model settings available in `input_configuration.py` are listed below:
 |TRUCK_NOISE_COST|0.015|Truck noise cost ($) per VMT
 |REPORT_ROW_GAP|20|Write the tables every report_row_gap number of rows apart
 |Map Configuration Settings||
-|map_daysim_alt|r'R:\SoundCast\ releases\ TransportationFutures2010\ outputs\daysim_outputs.h5'|Alternative run output for map comparisons
+|map_daysim_alt|r'R:\SoundCast\ releases\ TransportationFutures2010\ outputs\ daysim_outputs.h5'|Alternative run output for map comparisons
 |hightaz|1530|Max TAZ for mapping
 |max_trav_time|30|Threshold travel time for accessibility calculation
 
