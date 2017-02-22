@@ -7,7 +7,6 @@ The model settings available in `input_configuration.py` are listed below:
 |parcels_file_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new/ inputs/ 2014/landuse'| primary parcel file location
 |base_year|'2014'|Base year|
 |scenario_name|'2014'|Scenario name|
-|**Settings Automatically Set**|||
 |daysim_code|'[working_folder]/ daysim_2016'|Path of the folder with DaySim executable|
 |main_inputs_folder|'[working_folder]/ inputs'|Path of the inputs folder|
 |base_inputs|main_inputs_folder + scenario_name|
