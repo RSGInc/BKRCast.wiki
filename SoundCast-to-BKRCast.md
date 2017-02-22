@@ -17,3 +17,4 @@ The folder `psrc_to_bkrcast_scripts` provides several python scripts that are us
 |psrc2bkr_zonegroups.py|Updates puma zone groups and transit zones: `inputs/fares/transit_fare_zones.grt`, `inputs/supplemental/generation/ensembles/puma00.ens`
 |daysiminputcheck.py|Checks consistency between daysim parcel file and network skims
 |batchRepackH5.py|Repacks HDF5 files into smaller size
+|run_bkr_sampling_tests.py|Runs sampling test runs|
