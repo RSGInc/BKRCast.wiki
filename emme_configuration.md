@@ -1,6 +1,8 @@
 |Setting|Value|Description|
 |:-------|:-----|:-----------|
-|project|'Projects/LoadTripTables/ LoadTripTables.emp'|Project name in Emme database|
+|**Network Importer**|
+|master_project|'LoadTripTables'|Master project name in Emme database|
+|project|'Projects/LoadTripTables/ LoadTripTables.emp'|Path of the master project in Emme database|
 |network_summary_project|'Projects/LoadTripTables/ LoadTripTables.emp'|Project name in Emme database to be used in network summary|
 |tod_networks|['am', 'md', 'pm', 'ni']|Time period names|
 |sound_cast_net_dict|{'6to9' : 'am', '9to1530' : 'md', '1530to1830' : 'pm', '1830to6' : 'ni'}|Time period dictionary|
@@ -15,6 +17,7 @@
 |unit_of_length|'mi'|Units of length in Emme|
 |coord_unit_length|0.0001894|Network links measured in feet, converted to miles (1/5280)|
 |headway_file|'sc_headways.csv'|Transit headway file|
+|**Skims and Paths**|
 |log_file_name|'skims_log.txt'|Log filename for skimming process|
 |STOP_THRESHOLD| 0.025|NA
 |parallel_instances|4|Number of simultaneous parallel processes. Must be a factor of 4.|
@@ -60,6 +63,7 @@
 |taz_area_file|'inputs/intrazonals /taz_acres.in'|Zone area file|
 |origin_tt_file|'inputs/intrazonals/ origin_tt.in'|Origin travel time file|
 |destination_tt_file|'inputs/intrazonals/ destination_tt.in'|Destination travel time file|
+|**Supplemental Model**|
 |supplemental_loc|'outputs/supplemental/'|Location of supplemental trip files| 
 |hdf_auto_filename|'inputs/4k/auto.h5'|Auto file name|
 |hdf_transit_filename|'inputs/4k/transit.h5'|Transit file name (not used?)|
