@@ -43,3 +43,8 @@ Population is likely to increase in future, however, it may not increase proport
 1. Synthetic population (`inputs/`hh_and_persons.h5)
 
 After updating the primary parcel file and before starting a model run, make sure to have `run_accessibility_calcs=True` in the input configuration file ([input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py)).
+
+## Update Model Coefficients
+The model system may need to be calibrated and validated with the availability of new data sets or to further improve representation of current travel patterns in the region. A calibration of the resident travel pattern will result in updated DaySim coefficient files. The updated coefficients file should be replaced in the [coefficients folder] (https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/coefficients) under the inputs directory.
+
+A description of the coefficient files is provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients).
