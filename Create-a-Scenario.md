@@ -3,6 +3,8 @@ This section provides guidance on steps necessary to perform in order to reflect
 * [Network Changes](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#network-changes)
 * [Employment Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#employment-change)
 * [Population Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#population-change)
+* [Adding/Splitting a Zone]()
+* [Update Model Coefficients]()
 
 ## Network Changes
 In the instances where there are new highway or transit network developments, the changes can be reflected by editing the networks in Emme environment and exporting the networks in formats required in the model system. 
@@ -27,11 +29,17 @@ If network changes resulted in changes to park-and-ride locations then the daysi
 ## Employment Change
 In future, some areas may see growth/decline in employment due to increase/decrease in business establishments or some other reasons. In addition, the distribution of different employment types could change over the years. 
 In order to reflect those changes in the model, following DaySim input file needs to be updated: 
+
 * Primary parcel file (`inputs/parcel_buffer/`parcels_urbansim.txt)
-  If PSRC provides parcel files, make sure to check its TAZ_P field. If it is based on SoundCast TAZ system, it has to be converted to the BKRCast TAZ system. Utility script `psrc2bkr_parcel.py` is the tool needed for conversion.
+
+If PSRC provides the parcel file, make sure to check the `taz_p` field. If it is based on the SoundCast TAZ system, it has to be converted to the BKRCast TAZ system. A utility script `psrc2bkr_parcel.py` can be used to for this conversion.
+
+After updating the primary parcel file and before starting a model run, make sure to have `run_accessibility=True` in the input configuration file (input_configuration.py).
 
 ## Population Change
 Population is likely to increase in future, however, it may not increase proportionately geographically. A change in employment may also alter the existing geographic distribution of the population. To accommodate a change in population following two input files need to be updated:
 
 1. Primary parcel file (`inputs/parcel_buffer/`parcels_urbansim.txt)
 1. Synthetic population (`inputs/`hh_and_persons.h5)
+
+After updating the primary parcel file and before starting a model run, make sure to have `run_accessibility=True` in the input configuration file (input_configuration.py).
