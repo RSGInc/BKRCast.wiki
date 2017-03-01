@@ -1,21 +1,47 @@
-Here are the settings available in [daysim_configuration_template.properties](https://github.com/RSGInc/BKRCast/blob/master/daysim_configuration_template.properties). Note that a setting with a value starting with `$` is set during a model run.
+# Overview
+This file contains settings for running DaySim. The settings are available in [daysim_configuration_template.properties](https://github.com/RSGInc/BKRCast/blob/master/daysim_configuration_template.properties). Here is a summary of settings available in the file:
 
+* [sampling](#sampling) - sampling rates
+* [general path settings](#generalpathsettings) - general path settings such working directory, output directory etc.
+* [threading settings](#threadingsettings) - number of processes and batches
+* [region specific and hdf5](#regionspecificandhdf5) - region specific settings and enabling hdf5 format inputs
+* [roster impedance](#rosterimpedance) - roster and roster combination settings
+* [all-street distance](#allstreetdistance) - all-street distance settings
+* [value of time](#valueoftime) - value of time bins
+* [global settings](#globalsettings) - global settings for a daysim run
+* [debug settings](#debugsettings) - settings for debugging
+* [shadow price settings](#shadowpricesettings) - settings for work and school locations, and park and ride lots shadow prices
+* [model run flags](#modelrunflags) - switches to run daysim sub-models
+* [random seed settings](#randomseedsettings) - settings for random seeds
+* [internal-external workers settings](#internalexternalworkerssettings) - settings for internal-external worker fractions for living and working
+* [zones](#zones) - zone lists and district lookup
+* [park and ride nodes](#parkandridenodes) - settings for park and ride nodes
+* [daysim output files](#daysimoutputfiles) - daysim output text files
+* [logsums](#logsums)
+* [model coefficients](#modelcoefficients) - model coefficients and which models to run
+* [path impedance parameters](#pathimpedanceparameters) - path impedance parameters
+* [path-type impedance coefficients](#pathtypeimpedancecoefficients) - path-type model impedance function coefficients
+* [policy testing settings](#policytestingsettings) - policy testing settings such as mileage-based pricing, work at home share,, transit pass etc.
+
+A complete list of settings and their description is below. Note that a setting with a value starting with `$` is set before starting a daysim run.
+
+#File Content
 |Setting|Value|Description|
 |-----|----|------|
-|**Sampling**| | |
+|**<a name="sampling">Sampling</a>**| | |
 |HouseholdSamplingRateOneInX|$SAMPLE|The denominator of the fraction of households in the input sample to be simulated (e.g. 100 is for 1 / 100)
 |HouseholdSamplingStartWithY|1|The household number to simulate first (e.g. 2, in combination with 100 above would simulate HH 2, 102, 202, etc.)
 |SamplingWeightsSettingsType|SamplingWeightsSettingsSimple|
-|**General Path Settings**| | |
+|**<a name="generalpathsettings">General Path Settings</a>**| | |
 |BasePath|inputs|
 |OutputSubpath|..\outputs|
 |WorkingDirectory|..\working|Working directory path
 |WorkingSubpath| ..\working|Working directory path
 |EstimationSubpath|..\estimation|If estimation mode, estimation directory path
-|**Threading Settings**|
+|**<a name="threadingsettings">Threading Settings</a>**|
 |NProcessors|48|Number of processors to be used
 |NBatches|50|
-|**Region Specific and HDF5**|
+|**<a name="regionspecificandhdf5">Region Specific and HDF5</a>**|
 |ShouldRunInputTester|true|Flag to run DaySim input checks
 |CustomizationDll|PSRC.dll|Region specific DLL
 |HDF5SkimScaledAndCondensed|true|
@@ -26,10 +52,10 @@ Here are the settings available in [daysim_configuration_template.properties](ht
 |ImportParcels|true| Flag to import parcel file
 |RawParcelPath|buffered_parcels.dat |Buffered parcel file name
 |RawParcelDelimiter|32 |Buffered parcel file delimiter
-|**Roster Impedance**|
+|**<a name="rosterimpedance">Roster Impedance</a>**|
 |RosterPath|bkr_roster_more_no_toll.csv|Name of roster CSV file, including full directory path
 |RosterCombinationsPath|bkr-roster.combinations.csv|Name of valid roster combinations CSV file, including full directory path
-|**All-Street Distance**|
+|**<a name="allstreetdistance">All-Street Distance</a>**|
 |UseShortDistanceNodeToNodeMeasures|true |TRUE to use node-to-node distance in accessibility measures calculations
 |UseShortDistanceCircuityMeasures|false|TRUE to use circuity distance in accessibility measures calculations
 |NodeDistanceReaderType|HDF5|Reader type for reading node-to-node distances
@@ -39,16 +65,16 @@ Here are the settings available in [daysim_configuration_template.properties](ht
 |MaximumBlendingDistance|3|The maximum (network) distance for which short-distance blending should be used, in miles
 |RawParcelNodePath | parcel_nodes_2014.txt|File name providing the nearest node id for a parcel
 |RawParcelNodeDelimiter | 32 |The delimiter for the input file (9=TAB, 32=space, 44=comma)
-|**Value of Time**|
+|**<a name="valueoftime">Value of Time</a>**|
 |VotVeryLowLow | 12 |Boundary between VeryLow and Low VOT groups, in Monetary units per hour
 |VotLowMedium | 24 |Boundary between Low and Medium VOT groups, in Monetary units per hour
 |VotMediumHigh | 30| Boundary between Medium and High VOT groups, in Monetary units per hour
 |VotHighVeryHigh | 40|Boundary between High and VeryHigh VOT groups, in Monetary units per hour
-|**Global Settings**|
+|**<a name="globalsettings">Global Settings</a>**|
 |DataType | Default|Identifies the presence of client-specific household input data (currently only used for Actum)
 |ChoiceModelRunner | Default| Type of choice model runner
 |Settings | DefaultSettings|
-| **Debug Settings**|
+| **<a name="debugsettings">Debug Settings</a>**|
 |TraceSimulatedChoiceOutcomes | false|
 |TraceModelResultValidity | false|
 |InvalidAttemptsBeforeTrace | 100 | 
@@ -71,7 +97,7 @@ Here are the settings available in [daysim_configuration_template.properties](ht
 |ParkAndRideShadowPriceMaximumPenalty| -3.0 |
 |ParkAndRideShadowPriceTimeSpread| 20 |
 |ParkAndRideShadowPriceStepSize| 0.15 |
-|**Model Run Flags**|
+|**<a name="modelrunflags">Model Run Flags</a>**|
 |ShouldRunChoiceModels | true |A toggle switch to run all choice models (TRUE can be overridden by switches below and by individual model switches)
 |ShouldRunHouseholdModels | $RUN_ALL|A toggle switch to run household level models (used to perform partial runs, TRUE can be overridden by individual model switches)
 |ShouldRunPersonModels | true |A toggle switch to run person level models (used to perform partial runs, TRUE can be overridden by individual model switches)
@@ -83,21 +109,21 @@ Here are the settings available in [daysim_configuration_template.properties](ht
 |DestinationScale | 0 |
 |ShowRunChoiceModelsStatus | true |TRUE to show percent of households simulated on the screen during simulation
 |ShouldRunRawConversion | true |If true, DAYSIM will convert and input all of the raw data files
-| **Random Seed Settings**|
+| **<a name="sandomseedsettings">Random Seed Settings</a>**|
 |RandomSeed| 9 |Initial seed value for the random number generator
 |ShouldSynchronizeRandomSeed| true |If true, Daysim will use a seed for each person/tour/trip/model combination that depends only on the initial seed
 |IxxiPath | bkr_worker_ixxifractions.dat |Input worker IXXI fractions file name|
 |IxxiDelimiter | 9 |Delimiter for the input file (9=TAB, 32=space, 44=comma)
 |IxxiFirstLineIsHeader | false |If true, DaySim expects a header record for this file (all other raw data' files have headers)
-|**Zones**|
+|**<a name="zones">Zones</a>**|
 |ImportZones | true |If `true`, the zone file should be imported (always `true` if `ShouldRunRawConversion=true`)
 |RawZonePath | TAZIndex.txt |Input zone index file name
 |RawZoneDelimiter | 9 |The delimiter for the input zone index file (9=TAB, 32=space, 44=comma)
-| **Park and Ride Nodes**|
+| **<a name="parkandridenodes">Park and Ride Nodes</a>**|
 |ImportParkAndRideNodes | true |If `true`, the raw file should be imported (always `true` if `ShouldRunRawConversion=true`)
 |RawParkAndRideNodePath | p_r_nodes.csv |Input park and ride node file (If none given, the park and ride mode will not be available)|
 |RawParkAndRideNodeDelimiter | 44 |The delimiter for the input file (9=TAB, 32=space, 44=comma)
-|**DaySim Output Files**|
+|**<a name="daysimoutputfiles">DaySim Output Files</a>**|
 |ImportHouseholds | true |
 |OutputHouseholdPath | _household.tsv |The full path name for the household output file
 |OutputHouseholdDelimiter| 9 |Delimiter for the household output file (9=TAB, 32=space, 44=comma)
@@ -119,7 +145,7 @@ Here are the settings available in [daysim_configuration_template.properties](ht
 |OutputPartialHalfTourPath | _partial_half_tour.tsv |Partial half tour filename
 |OutputPartialHalfTourDelimiter | 9 |Delimiter for the partial half tour output file (9=TAB, 32=space, 44=comma)
 |ShouldOutputTDMTripList | false|
-|**Logsums**|
+|**<a name="logsums">Logsums</a>**|
 |ShouldLoadAggregateLogsumsFromFile | false |TRUE to read the aggregate logsums from a file generated by a previous run (otherwise they are re-calculated)
 |ShouldOutputAggregateLogsums | true |TRUE to write the aggregate logsums to a file for a subsequent run 
 |OutputAggregateLogsumsPath | aggregate_logsums.dat |File name to write out aggregate logsums 
@@ -127,7 +153,7 @@ Here are the settings available in [daysim_configuration_template.properties](ht
 |ShouldOutputSamplingWeights |false |TRUE to write the pre-calculated sampling weights to a file for a subsequent run 
 |OutputSamplingWeightsPath | sampling_weights.dat |File name write out sampling weights
 |WorkLocationModelSampleSize | 30 |The maximum number of destinations to be sampled for this model
-|**Model Coefficients**|
+|**<a name="modelcoefficients">Model Coefficients</a>**|
 |WorkLocationModelCoefficients| coefficients/ WorkLocationModel.F12 |Path of the coefficient file for the work location model
 |ShouldRunWorkLocationModel| true |A toggle switch to run the work location model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeWorkLocationModel| true|FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
@@ -182,7 +208,7 @@ Here are the settings available in [daysim_configuration_template.properties](ht
 |ShouldRunTripModeModel | $RUN_ALL |A toggle switch to run the trip mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |TripTimeModelCoefficients | coefficients/TripTimeModel.f12 |Path of the coefficient file for the trip time model
 |ShouldRunTripTimeModel | $RUN_ALL| A toggle switch to run the trip time model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|**Path Impedance Parameters**|
+|**<a name="pathimpedanceparameters">Path Impedance Parameters</a>**|
 |PathImpedance_PathChoiceScaleFactor | 1.5 |A scale factor for the coefficients of the path type models (the inverse of a logsum coefficient in upper level models)
 |PathImpedance_AutoOperatingCostPerMile | 0.10 |Auto operating cost, in Monetary Units per Distance Unit
 |PathImpedance_TransitInVehicleTimeWeight | 1.0 |Relative weight on transit in-vehicle time in the transit and park and ride path type models
@@ -221,7 +247,7 @@ Here are the settings available in [daysim_configuration_template.properties](ht
 |PathImpedance_TransitFareDiscountFractionUniverityStudent | 0.5 |Transit fare discount fraction for college students
 |PathImpedance_TransitFareDiscountFractionAge65Up | 0.5 |Transit fare discount fraction for adults age 65+
 |PathImpedance_TransitPassCostPercentChangeVersusBase | 0 |Policy input variable to change the cost of transit passes with respect to base year|
-|**Path-type impedance coefficients**|
+|**<a name="pathtypeimpedancecoefficients">Path-type Impedance Coefficients</a>**|
 |Coefficients_BaseCostCoefficientPerDollar | -0.15 |Base cost coefficient (per monetary unit), when income = BaseCostCoefficientIncomeLevel
 |Coefficients_BaseCostCoefficientIncomeLevel | 30000 |Household income level (monetary units per year) where the cost coefficient is the BaseCostCoefficient
 |Coefficients_CostCoefficientIncomePower_Work | 0.6 |Power function exponent to use for adjusting the cost coefficient for income, for work tours
@@ -235,7 +261,7 @@ Here are the settings available in [daysim_configuration_template.properties](ht
 |Coefficients_HOV3CostDivisor_Work | 2.408 |Divisor for the cost coefficient for the HOV3+ mode for work tours (to reflect cost-sharing)
 |Coefficients_HOV3CostDivisor_Other | 2.158 |Divisor for the cost coefficient for the HOV3+ mode for non-work tours (to reflect cost-sharing)
 |UseRandomVotDistribution | true|TRUE to randomly simulate a time coefficient for each tour, using a log-normal distribution 
-|**Policy Testing Settings**|
+|**<a name="policytestingsettings">Policy Testing Settings</a>**|
 |Policy_TestMilageBasedPricing|false|
 |Policy_CentsPerMileInAMPeak|30|
 |Policy_CentsPerMileInPMPeak|30|
