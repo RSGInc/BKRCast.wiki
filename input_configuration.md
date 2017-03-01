@@ -1,8 +1,9 @@
-The model settings available in `input_configuration.py` are listed below:
+# Overview
+This file contains overall model run settings such as data directory, what components to runs, number iterations etc.  The best place to start is the [primary settings](#primarysettings).  The model settings available in `input_configuration.py` are listed below:
 
 |Setting|Value|Description|
 |-------|-----|-----------|
-|**Primary Settings**|||
+|**<a name="primarysettings">Primary Settings</a>**|||
 |project_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new'|BKRCast directory
 |parcels_file_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new/ inputs/ 2014/landuse'| primary parcel file location
 |base_year|'2014'|Base year|
