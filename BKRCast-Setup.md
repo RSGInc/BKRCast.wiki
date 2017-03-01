@@ -50,7 +50,7 @@ Follow the steps below to setup BKRCast on your machine:
 
   ![Update input_configuration_simple.py](images/update_input_config_simple.png)
 
-The master model directory contains following directories/files:
+The completed model setup (master model directory) shall contain following directories/files:
 
 |Name|Type|Description |
 |----|----|------------|
