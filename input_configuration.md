@@ -1,6 +1,7 @@
 # Overview
 This file contains overall model run settings such as data directory, what components to runs, number iterations etc.  The best place to start is the [primary settings](#primarysettings).  The model settings available in `input_configuration.py` are listed below:
 
+# File Content
 |Setting|Value|Description|
 |-------|-----|-----------|
 |**<a name="primarysettings">Primary Settings</a>**|||
