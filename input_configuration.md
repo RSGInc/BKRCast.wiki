@@ -1,5 +1,19 @@
 # Overview
-This file contains overall model run settings such as data directory, what components to runs, number iterations etc.  The best place to start is the [primary settings](#primarysettings).  The model settings available in `input_configuration.py` are listed below:
+This file contains overall model run settings such as data directory, what components to runs, number iterations etc.  The best place to start is the [primary settings](#primarysettings). Here is a summary of settings available in the file:
+
+* [primary settings](#primarysettings) - settings required to be updated for a new setup
+* [sub-process flags](#subprocessflags) - switches to turn on/off a particular model sub-component 
+* [feedback loops settings](#feedbackloopsettings) - settings related to feedback iterations 
+* [accessibility calculations](#accessibilitycalculations) - settings for accessibility calculations sub-process
+* [input checks](#inputchecks) - settings for input-checks
+* [daysim](#daysim) - settings related to a daysim run
+* [bike model settings](#bikemodelsettings) - settings for bike model
+* [truck model settings](#truckmodelsettings) - settings for truck model
+* [calibration/validation settings](#calibrationvalidationsettings) - settings for generating calibration and validation summaries
+* [benefit cost tool settings](#benefitcosttoolsettings) - settings for benefit cost tool
+* [map configuration settings](#mapconfigurationsettings) - settings for map comparisons
+
+A complete list of settings and their description is below:
 
 # File Content
 |Setting|Value|Description|
@@ -13,7 +27,7 @@ This file contains overall model run settings such as data directory, what compo
 |main_inputs_folder|'[working_folder]/ inputs'|Path of the inputs folder|
 |base_inputs|main_inputs_folder + scenario_name|
 |master_project|'LoadTripTables'|Master project name|
-|**Sub-process Flags**|
+|**<a name="subprocessflags">Sub-process Flags</a>**|
 |run_update_parking|False|Flag to update parking. Set to `True` if new parking data or a future-year scenario|
 |run_convert_hhinc_2000_2010|False|Flag to convert household income from 2000 dollars to 2010 dollars. Set to `True` if running year 2010 scenario and using year 2000 household data|
 |run_accessibility_calcs|True| Flag to run accessibility (parcel buffering) calculations. Set to `True` if an updated primary parcel file with new land use data|
@@ -46,7 +60,7 @@ This file contains overall model run settings such as data directory, what compo
 |run_district_summary_report|True|Flag to run district summaries|
 |run_landuse_summary|True|Flag to run landuse summaries|
 |run_tableau_db|False|Flag to run tableau software to display results on web
-|**Feedback Loop Settings**|||
+|**<a name="feedbackloopsettings">Feedback Loop Settings</a>**|||
 |pop_sample|[10, 2, 1]|DaySim population sampling rate by feedback loop, used in pop sampler|
 |max_iterations_list|[10, 100, 100]|Assignment iterations by feedback loop|
 |min_pop_sample_convergence_test|10|
@@ -55,7 +69,7 @@ This file contains overall model run settings such as data directory, what compo
 |Log File Settings|||
 |main_log_file|'bkrcast_log.txt'|primary log file
 |good_thing|["cookie", "run", "puppy", "seal sighting",  "beer", "snack", "nap", "venti cinnamon dolce latte"]|A list of strings to print out at the end of a successful run
-|**Accessibility Calculations**|||
+|**<a name="accessibilitycalculations">Accessibility Calculations</a>**|||
 |parcels_file_name|'parcels_urbansim.txt'|Primary parcel file with landuse data|
 |buffered_parcels|'buffered_parcels.dat'|Buffered parcel file name|
 |output_parcels|'inputs/ buffered_parcels.dat'|Output buffered parcel file|
@@ -69,20 +83,20 @@ This file contains overall model run settings such as data directory, what compo
 |input_ensemble|'inputs\\parking_gz.csv'|
 |max_dist|24140.2|Maximum buffered distance in meters (15 miles?)|
 |distances|{1: 2640,2: 5280}|Buffer distances, key=buffer type (1 or 2), value=distance in feets|
-|parcel_attributes|{"sum": ["HH_P", "STUGRD_P", "STUHGH_P", "STUUNI_P", "EMPMED_P", "EMPOFC_P", "EMPEDU_P", "EMPFOO_P", "EMPGOV_P", "EMPIND_P","EMPSVC_P", "EMPOTH_P", "EMPTOT_P", "EMPRET_P","PARKDY_P", "PARKHR_P", "NPARKS", "aparks", "daily_weighted_spaces", "hourly_weighted_spaces"],"ave": [ "PPRICDYP", "PPRICHRP"],}|Attributes of the input parcel file. Key = functions applied when aggregating over buffers, value = fields|
+|parcel_attributes|{"sum": ["HH_P", "STUGRD_P", "STUHGH_P", "STUUNI_P", "EMPMED_P", "EMPOFC_P", "EMPEDU_P", "EMPFOO_P", "EMPGOV_P", "EMPIND_P","EMPSVC_P", "EMPOTH_P", "EMPTOT_P", "EMPRET_P","PARKDY_P", "PARKHR_P", "NPARKS", "aparks", "daily_weighted_spaces", "hourly_weighted_spaces"], "ave": [ "PPRICDYP", "PPRICHRP"],}|Attributes of the input parcel file. Key = functions applied when aggregating over buffers, value = fields|
 |col_order|[u'parcelid', u'xcoord_p', u'ycoord_p', u'sqft_p', u'taz_p', u'lutype_p', u'hh_p',u'stugrd_p', u'stuhgh_p', u'stuuni_p', u'empedu_p', u'empfoo_p',u'empgov_p', u'empind_p', u'empmed_p', u'empofc_p', u'empret_p',u'empsvc_p', u'empoth_p', u'emptot_p', u'parkdy_p', u'parkhr_p',u'ppricdyp', u'pprichrp', u'hh_1', u'stugrd_1', u'stuhgh_1',u'stuuni_1', u'empedu_1', u'empfoo_1', u'empgov_1', u'empind_1',u'empmed_1', u'empofc_1', u'empret_1', u'empsvc_1', u'empoth_1',u'emptot_1', u'parkdy_1', u'parkhr_1', u'ppricdy1', u'pprichr1',u'nodes1_1', u'nodes3_1', u'nodes4_1', u'tstops_1', u'nparks_1',u'aparks_1', u'hh_2', u'stugrd_2', u'stuhgh_2', u'stuuni_2',u'empedu_2', u'empfoo_2', u'empgov_2', u'empind_2', u'empmed_2',u'empofc_2', u'empret_2', u'empsvc_2', u'empoth_2', u'emptot_2',u'parkdy_2', u'parkhr_2', u'ppricdy2', u'pprichr2', u'nodes1_2',u'nodes3_2', u'nodes4_2', u'tstops_2', u'nparks_2', u'aparks_2',u'dist_lbus', u'dist_ebus', u'dist_crt', u'dist_fry', u'dist_lrt', u'dist_park']|Column names in the output buffered parcel file|
 |transit_attributes|["tstops"]|Attribute in the transit file|
 |intersections|["nodes1", "nodes3", "nodes4"]|Attributes in the intersection file|
 |transit_modes|{"lbus": "bus", "ebus": "express","fry": "ferry", "crt": "commuter_rail", "lrt": "light_rail"}|Transit modes, would compute nearest distance to these. Key=resulting parcel columns (minus suffix), value=names in the add-on dataset|
-|**Input Checks**|||
+|**<a name="inputchecks">Input Checks</a>**|||
 |commonly_missing_files|['buffered_parcels.dat', 'tazdata.in']|Files that are usually missing|
-|**DaySim**|||
+|**<a name="daysim">DaySim</a>**|||
 |households_persons_file|r'inputs\ hh_and_persons.h5'|Synthetic population file
 |sampling_option|1|District sampling option to be picked from five options available in pop_sample_district below.
 |pop_sample_district|{'BKR':[1,4,4,2,2], 'Seattle':[1,0.50,0.25,0.50,0.25], 'Rest of King':[1,0.20,0.10,0.20,0.10], 'Pierce':[1,0.10,0.05,0.10,0.05], 'Snohomish':[1,0.10,0.05,0.10,0.05], 'Kitsap':[1,0.10,0.05,0.10,0.05]}|Five population sampling options. each column represent an option|
 |zone_district_file|TAZ_District_CrossWalk.csv|Zone to district correspondence|
 |taz_sample_rate_file|taz_sample_rate.txt|Intermediate output|
-|**Bike Model Settings**|||
+|**<a name="bikemodelsettings">Bike Model Settings</a>**|||
 |bike_assignment_tod|['6to9']|Time period for bike assignment|
 |aadt_dict|{'volume_wt': {1: 0.368, 2: 1.40, 3: 7.157}}|Distance perception penalties for link AADT from Broach et al., 2012. 1 is AADT 10k-20k, 2 is 20k-30k, 3 is 30k+. No penalty applied for AADT < 10k|
 |aadt_bins|[0, 10000, 20000, 30000, 9999999]|AADT segmentation breaks to apply volume penalties
@@ -96,7 +110,7 @@ This file contains overall model run settings such as data directory, what compo
 |bike_link_vol|'outputs/ bike_volumes.csv'|Output file for bike volumes|
 |bike_count_data|'inputs/bikes/ bike_counts.csv'|Output file for bike counts|
 |bike_skim_mult|100|Multiplier for storing skim results|
-|**Truck Model Settings**|||
+|**<a name="truckmodelsettings">Truck Model Settings</a>**|||
 |truck_model_project|'Projects/TruckModel/ TruckModel.emp'|Emme project name for truck model|
 |districts_file|'districts19_ga.ens'|District file name|
 |truck_trips_h5_filename|'inputs/4k/ auto.h5'|Truck trips file name|
@@ -106,7 +120,7 @@ This file contains overall model run settings such as data directory, what compo
 |HIGH_STATION|1528|Maximum external zone id|
 |EXTERNAL_DISTRICT|'ga08'|External district label|
 |truck_adjustment_factor|{'ltpro':0.544, 'mtpro':0.545, 'htpro':0.530, 'ltatt':0.749, 'mtatt':0.75, 'htatt':1.0}|Truck adjustment factors by truck class (light, medium, and heavy) and production/attraction. key=truck class by prod/att, value = adjustment factor|
-|**Calibration/Validation Settings**|||
+|**<a name="calibrationvalidationsettings">Calibration/Validation Settings</a>**|||
 |h5_results_file|'outputs/ daysim_outputs.h5'|Filename for daysim output in HDF5 format|
 |h5_results_name|'DaysimOutputs'|Name of the output|
 |h5_comparison_file|'scripts/summarize/ inputs/ calibration/ survey.h5'|Data in HDF5 format to compare with the model|
@@ -117,9 +131,9 @@ This file contains overall model run settings such as data directory, what compo
 |LEHD_work_flows|'scripts/summarize/ inputs/ calibration/ HFAZ_WFAZ_LEHD2014.xlsx'|LEHD worker flows
 |acs_data|'scripts/summarize/ inputs/ calibration/ ACS_2014.xlsx'|ACS 2014 data file
 |report_output_location|'outputs'|Location to output reports|
-|network_summary_files|['5to9_transit', '9to15_transit','counts_output', 'network_summary']|Network summary files
-|fac_type_dict|{'highway' : 'ul3 = 1 or ul3 = 2', 'arterial' : 'ul3 = 3 or ul3 = 4 or ul3 = 6','connectors' : 'ul3 = 5'}|
-|extra_attributes_dict|{'@tveh' : 'total vehicles', '@mveh' : 'medium trucks', '@hveh' : 'heavy trucks','@vmt' : 'vmt', '@vht' : 'vht', '@trnv' : 'buses in auto equivalents', '@ovol' : 'observed volume', '@bveh' : 'number of buses'}|
+|network_summary_files|['5to9_transit', '9to15_transit', 'counts_output', 'network_summary']|Network summary files
+|fac_type_dict|{'highway' : 'ul3 = 1 or ul3 = 2', 'arterial' : 'ul3 = 3 or ul3 = 4 or ul3 = 6', 'connectors' : 'ul3 = 5'}|
+|extra_attributes_dict|{'@tveh' : 'total vehicles', '@mveh' : 'medium trucks', '@hveh' : 'heavy trucks', '@vmt' : 'vmt', '@vht' : 'vht', '@trnv' : 'buses in auto equivalents', '@ovol' : 'observed volume', '@bveh' : 'number of buses'}|
 |transit_extra_attributes_dict|{'@board' : 'total boardings', '@timtr' : 'transit line time'}|
 |counts_file|'TrafficCounts_Mid.txt'|Highway counts
 |truck_counts_file|r'scripts/summarize/ inputs/ network_summary/ truck_counts_2014.csv'|Truck counts
@@ -133,7 +147,7 @@ This file contains overall model run settings such as data directory, what compo
 |daily_network_fname|'outputs/ daily_network_results.csv'|
 |uc_list|['@svtl1', '@svtl2', '@svtl3', '@h2tl1', '@h2tl2', '@h2tl3','@h3tl1', '@h3tl2', '@h3tl3', '@lttrk', '@mveh', '@hveh', '@bveh']|User classes
 |output_list|['prod_att.csv', 'gq_prod_att.csv', 'network_summary.csv', 'counts_output.csv', 'daysim_outputs.h5', 'screenline_volumes']|
-|**Benefit Cost Tool Settings**|||
+|**<a name="benefitcosttoolsettings">Benefit Cost Tool Settings</a>**|||
 |bc_outputs_file|'outputs/ BenefitCost.xlsx'|Output of the benefit cost analysis|
 |output_name|'TransFu2010'|Output
 |pollutant_file|'scripts/summarize/ inputs/ benefit_cost/ pollutant_rates.csv'|
@@ -164,7 +178,7 @@ This file contains overall model run settings such as data directory, what compo
 |CAR_NOISE_COST|0.0012|Car noise cost ($) per VMT
 |TRUCK_NOISE_COST|0.015|Truck noise cost ($) per VMT
 |REPORT_ROW_GAP|20|Write the tables every report_row_gap number of rows apart
-|Map Configuration Settings||
+|**<a name="mapconfigurationsettings">Map Configuration Settings</a>**||
 |map_daysim_alt|r'R:\SoundCast\ releases\ TransportationFutures2010\ outputs\ daysim_outputs.h5'|Alternative run output for map comparisons
 |hightaz|1530|Max TAZ for mapping
 |max_trav_time|30|Threshold travel time for accessibility calculation
