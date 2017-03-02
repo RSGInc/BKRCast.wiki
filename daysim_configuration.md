@@ -31,7 +31,7 @@ A complete list of settings and their description is below. Note that a setting 
 |**<a name="sampling">Sampling</a>**| | |
 |HouseholdSamplingRate OneInX|$SAMPLE|The denominator of the fraction of households in the input sample to be simulated (e.g. 100 is for 1 / 100)
 |HouseholdSampling StartWithY|1|The household number to simulate first (e.g. 2, in combination with 100 above would simulate HH 2, 102, 202, etc.)
-|SamplingWeightsSettings Type|SamplingWeightsSettingsSimple|
+|SamplingWeightsSettings Type|SamplingWeights SettingsSimple|
 |**<a name="generalpathsettings">General Path Settings</a>**| | |
 |BasePath|inputs|
 |OutputSubpath|..\outputs|
@@ -61,7 +61,7 @@ A complete list of settings and their description is below. Note that a setting 
 |NodeDistanceReader Type|HDF5|Reader type for reading node-to-node distances
 |NodeIndexPath|node_index_2014.txt|file name for the file providing, for every node id, starting and end record indices in node short distance file (NodeDistancePath)
 |NodeIndexDelimiter|32|The delimiter for the input file (9=TAB, 32=space, 44=comma)
-|NodeDistances Path|node_to_node_distance_2014.h5|File name for the file providing short distances for node pairs
+|NodeDistances Path|node_to_node_distance _2014.h5|File name for the file providing short distances for node pairs
 |MaximumBlending Distance|3|The maximum (network) distance for which short-distance blending should be used, in miles
 |RawParcelNode Path | parcel_nodes_2014.txt|File name providing the nearest node id for a parcel
 |RawParcelNode Delimiter | 32 |The delimiter for the input file (9=TAB, 32=space, 44=comma)
@@ -156,59 +156,59 @@ A complete list of settings and their description is below. Note that a setting 
 |OutputSamplingWeights Path | sampling_weights.dat |File name write out sampling weights
 |WorkLocationModel SampleSize | 30 |The maximum number of destinations to be sampled for this model
 |**<a name="modelcoefficients">Model Coefficients</a>**|
-|WorkLocationModel Coefficients| coefficients/ WorkLocationModel.F12 |Path of the coefficient file for the work location model
+|WorkLocationModel Coefficients| coefficients/ WorkLocation Model.F12 |Path of the coefficient file for the work location model
 |ShouldRunWorkLocation Model| true |A toggle switch to run the work location model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeWorkLocation Model| true|FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
 |SchoolLocationModel SampleSize | 30 |The maximum number of destinations to be sampled for this model
-|SchoolLocationModel Coefficients | coefficients/ SchoolLocationModel.F12 | Path of the coefficient file for the school location model
+|SchoolLocationModel Coefficients | coefficients/ SchoolLocation Model.F12 | Path of the coefficient file for the school location model
 |ShouldRunSchool LocationModel | true |A toggle switch to run the school location model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeSchool LocationModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
-|PayToParkAtWorkplace ModelCoefficients | coefficients/ PayToParkAtWorkplace Model_psrcper1.F12 |Path of the coefficient file for the pay to park and workplace model
+|PayToParkAtWorkplace ModelCoefficients | coefficients/ PayToParkAt WorkplaceModel _psrcper1.F12 |Path of the coefficient file for the pay to park and workplace model
 |ShouldRunPayTo ParkAtWorkplaceModel | $RUN_ALL |A toggle switch to run the pay to park and workplace model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludePayTo ParkAtWorkplaceModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
-|TransitPassOwnership ModelCoefficients | coefficients/TransitPassOwnership Model.f12 |Path of the coefficient file for the transit pass ownership model
+|TransitPassOwnership ModelCoefficients | coefficients/TransitPass OwnershipModel.f12 |Path of the coefficient file for the transit pass ownership model
 |ShouldRunTransit PassOwnershipModel | $RUN_ALL |A toggle switch to run the transit pass ownership model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeTransit PassOwnershipModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
 |AutoOwnership ModelCoefficients | coefficients/ AutoOwnershipModel _psrcper1.f12 |Path of the coefficient file for the auto ownership model
 |ShouldRun AutoOwnershipModel | $RUN_ALL |A toggle switch to run the auto ownership model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IndividualPerson DayPatternModel Coefficients | coefficients/ IndividualPerson DayPatternModel.f12 |Path of the coefficient file for the individual person day pattern model
 |ShouldRunIndividual PersonDayPattern Model | $RUN_ALL |A toggle switch to run the individual person day pattern model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|PersonExactNumberOf ToursModelCoefficients | coefficients/ PersonExactNumberOfTours Model_psrcper1.F12 |Path of the coefficient file for the person exact number of tours model
+|PersonExactNumberOf ToursModelCoefficients | coefficients/ PersonExactNumber OfToursModel _psrcper1.F12 |Path of the coefficient file for the person exact number of tours model
 |ShouldRunPerson ExactNumberOfTours Model | $RUN_ALL |A toggle switch to run the person exact number of tours model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkTourDestination ModelSampleSize | 20 |Maximum number of destinations to be sampled forthe  work tour destination model
-|WorkTourDestination ModelCoefficients | coefficients/ WorkTourDestination Model_psrcper1.F12 |Path of the coefficient file for the work tour destination model
+|WorkTourDestination ModelCoefficients | coefficients/ WorkTour DestinationModel _psrcper1.F12 |Path of the coefficient file for the work tour destination model
 |ShouldRunWorkTour DestinationModel | $RUN_ALL |
 |OtherTourDestination ModelSampleSize | 20 |Maximum number of destinations to be sampled for the other tour destination model
-|OtherTourDestination ModelCoefficients | coefficients/ OtherTourDestinationModel.F12 |Path of the coefficient file for the tour destination model
+|OtherTourDestination ModelCoefficients | coefficients/ OtherTour DestinationModel.F12 |Path of the coefficient file for the tour destination model
 |ShouldRunOtherTour DestinationModel | $RUN_ALL |A toggle switch to run the tour destination model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|WorkBasedSubtour GenerationModel Coefficients | coefficients/ WorkbasedSubtourGeneration Coefficients_SACOG-v1.5.F12 |Path of the coefficient file for the work-based sub-tour generation model
+|WorkBasedSubtour GenerationModel Coefficients | coefficients/ Workbased SubtourGeneration Coefficients_SACOG -v1.5.F12 |Path of the coefficient file for the work-based sub-tour generation model
 |ShouldRunWorkBased SubtourGenerationModel | $RUN_ALL |A toggle switch to run the work-based sub-tour generation model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|WorkTourMode ModelCoefficients | coefficients/ WorkTourModeModel.F12 |Path of the coefficient file for the work tour mode model
+|WorkTourMode ModelCoefficients | coefficients/ WorkTourMode Model.F12 |Path of the coefficient file for the work tour mode model
 |ShouldRunWorkTour ModeModel | $RUN_ALL |A toggle switch to run the work tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|SchoolTourMode ModelCoefficients | coefficients/ SchoolTourModeModel.F12 |Path of the coefficient file for the school tour mode model
+|SchoolTourMode ModelCoefficients | coefficients/ SchoolTour ModeModel.F12 |Path of the coefficient file for the school tour mode model
 |ShouldRunSchool TourModeModel | $RUN_ALL |A toggle switch to run the school tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkBasedSubtour ModeModelCoefficients | coefficients/ WorkBasedSubtour ModeModel.F12 |Path of the coefficient file for the work-based sub-tour mode model
 |ShouldRunWorkBased SubtourModeModel | $RUN_ALL |A toggle switch to run the work-based sub-tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|EscortTourMode ModelCoefficients | coefficients/EscortTourModeModel.F12 |Path of the coefficient file for the escort tour model model
+|EscortTourMode ModelCoefficients | coefficients/EscortTourMode Model.F12 |Path of the coefficient file for the escort tour model model
 |ShouldRunEscort TourModeModel | $RUN_ALL |A toggle switch to run the escort tour model model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |OtherHomeBased TourModeModelCoefficients | coefficients/OtherHomeBasedTour ModeModel.F12 |Path of the coefficient file for the other home based tour mode model
 |ShouldRunOther HomeBasedTourModeModel | $RUN_ALL |A toggle switch to run the other home based tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|WorkTourTime ModelCoefficients | coefficients/ WorkTourTimeModel.F12 |Path of the coefficient file for the work tour time model
+|WorkTourTime ModelCoefficients | coefficients/ WorkTourTime Model.F12 |Path of the coefficient file for the work tour time model
 |ShouldRunWorkTour TimeModel | $RUN_ALL| A toggle switch to run the work tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|SchoolTourTime ModelCoefficients | coefficients/ SchoolTourTimeModel.F12 |Path of the coefficient file for the school tour time model
+|SchoolTourTime ModelCoefficients | coefficients/ SchoolTourTime Model.F12 |Path of the coefficient file for the school tour time model
 |ShouldRunSchool TourTimeModel | $RUN_ALL |A toggle switch to run the school tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|OtherHomeBasedTour TimeModelCoefficients | coefficients/ OtherHomeBasedTour TimeModel.F12 |Path of the coefficient file for the other home-based tour time model
+|OtherHomeBasedTour TimeModelCoefficients | coefficients/ OtherHomeBased TourTimeModel.F12 |Path of the coefficient file for the other home-based tour time model
 |ShouldRunOther HomeBasedTourTimeModel | $RUN_ALL |A toggle switch to run the home-based tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkBasedSubtour TimeModelCoefficients | coefficients/ WorkbasedSubtour TimeModel.F12 |Path of the coefficient file for the work-based sub-tour time model
 |ShouldRunWorkBased SubtourTimeModel | $RUN_ALL |A toggle switch to run the work-based sub-tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|IntermediateStop GenerationModel Coefficients | coefficients/ IntermediateStopGeneration Model_psrcper1.F12 |Path of the coefficient file for the intermediate stop generation model
+|IntermediateStop GenerationModel Coefficients | coefficients/ IntermediateStop GenerationModel _psrcper1.F12 |Path of the coefficient file for the intermediate stop generation model
 |ShouldRunIntermediate StopGenerationModel | $RUN_ALL |A toggle switch to run the intermediate stop generation model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IntermediateStopLocation ModelSampleSize | 20 |The maximum number of destinations to be sampled for the intermediate stop location model
-|IntermediateStopLocation ModelCoefficients | coefficients/ IntermediateStopLocation Model_psrcper1.F12 |Path of the coefficient file for the intermediate stop location model
+|IntermediateStopLocation ModelCoefficients | coefficients/ IntermediateStop LocationModel _psrcper1.F12 |Path of the coefficient file for the intermediate stop location model
 |ShouldRunIntermediate StopLocationModel | $RUN_ALL |A toggle switch to run the intermediate stop location model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|TripModeModel Coefficients | coefficients/TripModeModel.f12 |Path of the coefficient file for the trip mode model
+|TripModeModel Coefficients | coefficients/TripMode Model.f12 |Path of the coefficient file for the trip mode model
 |ShouldRunTripMode Model | $RUN_ALL |A toggle switch to run the trip mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|TripTimeModel Coefficients | coefficients/TripTimeModel.f12 |Path of the coefficient file for the trip time model
+|TripTimeModel Coefficients | coefficients/TripTime Model.f12 |Path of the coefficient file for the trip time model
 |ShouldRunTripTime Model | $RUN_ALL| A toggle switch to run the trip time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |**<a name="pathimpedanceparameters">Path Impedance Parameters</a>**|
 |PathImpedance_ PathChoiceScaleFactor | 1.5 |A scale factor for the coefficients of the path type models (the inverse of a logsum coefficient in upper level models)
