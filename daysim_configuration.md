@@ -112,7 +112,7 @@ A complete list of settings and their description is below. Note that a setting 
 |ShouldRunRawConversion | true |If true, DAYSIM will convert and input all of the raw data files
 | **<a name="randomseedsettings">Random Seed Settings</a>**|
 |RandomSeed| 9 |Initial seed value for the random number generator
-|ShouldSynchronizeRandomSeed| true |If true, Daysim will use a seed for each person/tour/trip/model combination that depends only on the initial seed
+|ShouldSynchronize RandomSeed| true |If true, Daysim will use a seed for each person/tour/trip/model combination that depends only on the initial seed
 | **<a name="internalexternalworkerssettings">Inernal-external Workers Settings</a>**|
 |IxxiPath | bkr_worker_ixxifractions.dat |Input worker IXXI fractions file name|
 |IxxiDelimiter | 9 |Delimiter for the input file (9=TAB, 32=space, 44=comma)
@@ -182,7 +182,7 @@ A complete list of settings and their description is below. Note that a setting 
 |OtherTourDestination ModelCoefficients | coefficients/ OtherTour DestinationModel.F12 |Path of the coefficient file for the tour destination model
 |ShouldRunOtherTour DestinationModel | $RUN_ALL |A toggle switch to run the tour destination model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkBasedSubtour GenerationModel Coefficients | coefficients/ Workbased SubtourGeneration Coefficients_SACOG -v1.5.F12 |Path of the coefficient file for the work-based sub-tour generation model
-|ShouldRunWorkBased SubtourGenerationModel | $RUN_ALL |A toggle switch to run the work-based sub-tour generation model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|ShouldRunWorkBased SubtourGeneration Model | $RUN_ALL |A toggle switch to run the work-based sub-tour generation model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkTourMode ModelCoefficients | coefficients/ WorkTourMode Model.F12 |Path of the coefficient file for the work tour mode model
 |ShouldRunWorkTour ModeModel | $RUN_ALL |A toggle switch to run the work tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |SchoolTourMode ModelCoefficients | coefficients/ SchoolTour ModeModel.F12 |Path of the coefficient file for the school tour mode model
@@ -191,14 +191,14 @@ A complete list of settings and their description is below. Note that a setting 
 |ShouldRunWorkBased SubtourModeModel | $RUN_ALL |A toggle switch to run the work-based sub-tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |EscortTourMode ModelCoefficients | coefficients/EscortTourMode Model.F12 |Path of the coefficient file for the escort tour model model
 |ShouldRunEscort TourModeModel | $RUN_ALL |A toggle switch to run the escort tour model model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|OtherHomeBased TourModeModelCoefficients | coefficients/OtherHomeBasedTour ModeModel.F12 |Path of the coefficient file for the other home based tour mode model
-|ShouldRunOther HomeBasedTourModeModel | $RUN_ALL |A toggle switch to run the other home based tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|OtherHomeBased TourModeModel Coefficients | coefficients/OtherHomeBasedTour ModeModel.F12 |Path of the coefficient file for the other home based tour mode model
+|ShouldRunOther HomeBasedTour ModeModel | $RUN_ALL |A toggle switch to run the other home based tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkTourTime ModelCoefficients | coefficients/ WorkTourTime Model.F12 |Path of the coefficient file for the work tour time model
 |ShouldRunWorkTour TimeModel | $RUN_ALL| A toggle switch to run the work tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |SchoolTourTime ModelCoefficients | coefficients/ SchoolTourTime Model.F12 |Path of the coefficient file for the school tour time model
 |ShouldRunSchool TourTimeModel | $RUN_ALL |A toggle switch to run the school tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |OtherHomeBasedTour TimeModelCoefficients | coefficients/ OtherHomeBased TourTimeModel.F12 |Path of the coefficient file for the other home-based tour time model
-|ShouldRunOther HomeBasedTourTimeModel | $RUN_ALL |A toggle switch to run the home-based tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|ShouldRunOther HomeBasedTour TimeModel | $RUN_ALL |A toggle switch to run the home-based tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkBasedSubtour TimeModelCoefficients | coefficients/ WorkbasedSubtour TimeModel.F12 |Path of the coefficient file for the work-based sub-tour time model
 |ShouldRunWorkBased SubtourTimeModel | $RUN_ALL |A toggle switch to run the work-based sub-tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IntermediateStop GenerationModel Coefficients | coefficients/ IntermediateStop GenerationModel _psrcper1.F12 |Path of the coefficient file for the intermediate stop generation model
