@@ -56,7 +56,7 @@ A complete list of settings and their description is below. Note that a setting 
 |RosterPath|bkr_roster_more_no_toll.csv|Name of roster CSV file, including full directory path
 |RosterCombinations Path|bkr-roster.combinations.csv|Name of valid roster combinations CSV file, including full directory path
 |**<a name="allstreetdistance">All-Street Distance</a>**|
-|UseShortDistance NodeToNodeMeasures|true |TRUE to use node-to-node distance in accessibility measures calculations
+|UseShortDistance NodeToNode Measures|true |TRUE to use node-to-node distance in accessibility measures calculations
 |UseShortDistance CircuityMeasures|false|TRUE to use circuity distance in accessibility measures calculations
 |NodeDistanceReader Type|HDF5|Reader type for reading node-to-node distances
 |NodeIndexPath|node_index_2014.txt|file name for the file providing, for every node id, starting and end record indices in node short distance file (NodeDistancePath)
@@ -93,17 +93,17 @@ A complete list of settings and their description is below. Note that a setting 
 |UsualUniversity AbsoluteTolerance |25 |Absolute tolerance to trigger university parcel shadow price adjustment
 | **<a name="shadowpricesettings">Shadow Price Settings</a>**|
 |ShadowPriceDelimiter | 9 |The delimiter for the shadow price files (9=TAB, 32=space, 44=comma)
-|ShouldUseParkAndRide ShadowPricing| true |If, True park and ride shadow pricing would be used in the model
+|ShouldUse ParkAndRide ShadowPricing| true |If, True park and ride shadow pricing would be used in the model
 |ParkAndRide ShadowPrice Delimiter| 9 |The delimiter for the park and ride shadow pricing file (9=TAB, 32=space, 44=comma)
-|ParkAndRide ShadowPriceMaximum Penalty| -3.0 |
+|ParkAndRide ShadowPrice MaximumPenalty| -3.0 |
 |ParkAndRide ShadowPriceTime Spread| 20 |
 |ParkAndRide ShadowPriceStep Size| 0.15 |
 |**<a name="modelrunflags">Model Run Flags</a>**|
 |ShouldRunChoice Models | true |A toggle switch to run all choice models (TRUE can be overridden by switches below and by individual model switches)
-|ShouldRunHousehold Models | $RUN_ALL|A toggle switch to run household level models (used to perform partial runs, TRUE can be overridden by individual model switches)
-|ShouldRunPerson Models | true |A toggle switch to run person level models (used to perform partial runs, TRUE can be overridden by individual model switches)
-|ShouldRunPersonDay Models |  $RUN_ALL |A toggle switch to run person-day level models (used to perform partial runs, TRUE can be overridden by individual model switches)
-|ShouldRunTourModels |  $RUN_ALL |A toggle switch to run tour level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRun HouseholdModels | $RUN_ALL|A toggle switch to run household level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRun PersonModels | true |A toggle switch to run person level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRun PersonDayModels |  $RUN_ALL |A toggle switch to run person-day level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRunTour Models |  $RUN_ALL |A toggle switch to run tour level models (used to perform partial runs, TRUE can be overridden by individual model switches)
 |ShouldRunTour TripModels | $RUN_ALL|A toggle switch to run trip level models (used to perform partial runs, TRUE can be overridden by individual model switches)
 |ShouldRunSubtour Models | $RUN_ALL|A toggle switch to run sub-tour level models (used to perform partial runs, TRUE can be overridden by individual model switches)
 |ShouldRunSubtour TripModels | $RUN_ALL |A toggle switch to run trip level models for sub-tours (used to perform partial runs, TRUE can be overridden by individual model switches)
@@ -123,7 +123,7 @@ A complete list of settings and their description is below. Note that a setting 
 |RawZoneDelimiter | 9 |The delimiter for the input zone index file (9=TAB, 32=space, 44=comma)
 | **<a name="parkandridenodes">Park and Ride Nodes</a>**|
 |ImportParkAndRide Nodes | true |If `true`, the raw file should be imported (always `true` if `ShouldRunRawConversion=true`)
-|RawParkAndRideNode Path | p_r_nodes.csv |Input park and ride node file (If none given, the park and ride mode will not be available)|
+|RawParkAndRide NodePath | p_r_nodes.csv |Input park and ride node file (If none given, the park and ride mode will not be available)|
 |RawParkAndRide NodeDelimiter | 44 |The delimiter for the input file (9=TAB, 32=space, 44=comma)
 |**<a name="daysimoutputfiles">DaySim Output Files</a>**|
 |ImportHouseholds | true |
@@ -131,9 +131,9 @@ A complete list of settings and their description is below. Note that a setting 
 |OutputHousehold Delimiter| 9 |Delimiter for the household output file (9=TAB, 32=space, 44=comma)
 |ImportPersons | true |
 |OutputPersonPath| _person.tsv |Person output filename
-|OutputPersonDelimiter| 9 |Delimiter for the person output file (9=TAB, 32=space, 44=comma)
-|OutputHouseholdDay Path | _household_day.tsv |
-|OutputHouseholdDay Delimiter | 9 |Household day output filename
+|OutputPerson Delimiter| 9 |Delimiter for the person output file (9=TAB, 32=space, 44=comma)
+|OutputHousehold DayPath | _household_day.tsv |
+|OutputHousehold DayDelimiter | 9 |Household day output filename
 |OutputPersonDay Path | _person_day.tsv |Person day output filename
 |OutputPersonDay Delimiter | 9 |Delimiter for the person day output file (9=TAB, 32=space, 44=comma)
 |OutputTourPath | _tour.tsv |Tour output filename
@@ -141,31 +141,31 @@ A complete list of settings and their description is below. Note that a setting 
 |OutputTripPath | _trip.tsv |Trip output filename
 |OutputTripDelimiter | 9 |Delimiter for the trip output file (9=TAB, 32=space, 44=comma)
 |OutputJointTour Delimiter | 9 |Delimiter for the join tour output file (9=TAB, 32=space, 44=comma)
-|OutputJointTourPath | _joint_tour.tsv |Joint tour output filename
+|OutputJointTour Path | _joint_tour.tsv |Joint tour output filename
 |OutputFullHalfTour Path | _full_half_tour.tsv | Full half tour output filename
 |OutputFullHalfTour Delimiter | 9 |Delimiter for the full half tour output file (9=TAB, 32=space, 44=comma)
-|OutputPartialHalfTour Path | _partial_half_tour.tsv |Partial half tour filename
-|OutputPartialHalfTour Delimiter | 9 |Delimiter for the partial half tour output file (9=TAB, 32=space, 44=comma)
-|ShouldOutputTDMTrip List | false|
+|OutputPartialHalf TourPath | _partial_half_tour.tsv |Partial half tour filename
+|OutputPartialHalf TourDelimiter | 9 |Delimiter for the partial half tour output file (9=TAB, 32=space, 44=comma)
+|ShouldOutputTDM TripList | false|
 |**<a name="logsums">Logsums</a>**|
 |ShouldLoadAggregate LogsumsFromFile | false |TRUE to read the aggregate logsums from a file generated by a previous run (otherwise they are re-calculated)
 |ShouldOutput AggregateLogsums | true |TRUE to write the aggregate logsums to a file for a subsequent run 
 |OutputAggregate LogsumsPath | aggregate_logsums.dat |File name to write out aggregate logsums 
 |ShouldLoadSampling WeightsFromFile | false |TRUE to read the pre-calculated sampling weights from a file generated by a previous run (otherwise they are re-calculated)
 |ShouldOutputSampling Weights |false |TRUE to write the pre-calculated sampling weights to a file for a subsequent run 
-|OutputSamplingWeights Path | sampling_weights.dat |File name write out sampling weights
+|OutputSampling WeightsPath | sampling_weights.dat |File name write out sampling weights
 |WorkLocationModel SampleSize | 30 |The maximum number of destinations to be sampled for this model
 |**<a name="modelcoefficients">Model Coefficients</a>**|
 |WorkLocationModel Coefficients| coefficients/ WorkLocation Model.F12 |Path of the coefficient file for the work location model
-|ShouldRunWorkLocation Model| true |A toggle switch to run the work location model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|ShouldRunWork LocationModel| true |A toggle switch to run the work location model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeWorkLocation Model| true|FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
 |SchoolLocationModel SampleSize | 30 |The maximum number of destinations to be sampled for this model
 |SchoolLocationModel Coefficients | coefficients/ SchoolLocation Model.F12 | Path of the coefficient file for the school location model
 |ShouldRunSchool LocationModel | true |A toggle switch to run the school location model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeSchool LocationModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
 |PayToParkAtWorkplace ModelCoefficients | coefficients/ PayToParkAt WorkplaceModel _psrcper1.F12 |Path of the coefficient file for the pay to park and workplace model
-|ShouldRunPayTo ParkAtWorkplaceModel | $RUN_ALL |A toggle switch to run the pay to park and workplace model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|IncludePayTo ParkAtWorkplaceModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
+|ShouldRunPayTo ParkAtWorkplace Model | $RUN_ALL |A toggle switch to run the pay to park and workplace model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|IncludePayTo ParkAtWorkplace Model | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
 |TransitPassOwnership ModelCoefficients | coefficients/TransitPass OwnershipModel.f12 |Path of the coefficient file for the transit pass ownership model
 |ShouldRunTransit PassOwnershipModel | $RUN_ALL |A toggle switch to run the transit pass ownership model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeTransit PassOwnershipModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
@@ -173,8 +173,8 @@ A complete list of settings and their description is below. Note that a setting 
 |ShouldRun AutoOwnershipModel | $RUN_ALL |A toggle switch to run the auto ownership model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IndividualPerson DayPatternModel Coefficients | coefficients/ IndividualPerson DayPatternModel.f12 |Path of the coefficient file for the individual person day pattern model
 |ShouldRunIndividual PersonDayPattern Model | $RUN_ALL |A toggle switch to run the individual person day pattern model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|PersonExactNumberOf ToursModelCoefficients | coefficients/ PersonExactNumber OfToursModel _psrcper1.F12 |Path of the coefficient file for the person exact number of tours model
-|ShouldRunPerson ExactNumberOfTours Model | $RUN_ALL |A toggle switch to run the person exact number of tours model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|PersonExactNumberOf ToursModel Coefficients | coefficients/ PersonExactNumber OfToursModel _psrcper1.F12 |Path of the coefficient file for the person exact number of tours model
+|ShouldRunPerson ExactNumberOf Tours Model | $RUN_ALL |A toggle switch to run the person exact number of tours model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkTourDestination ModelSampleSize | 20 |Maximum number of destinations to be sampled forthe  work tour destination model
 |WorkTourDestination ModelCoefficients | coefficients/ WorkTour DestinationModel _psrcper1.F12 |Path of the coefficient file for the work tour destination model
 |ShouldRunWorkTour DestinationModel | $RUN_ALL |
