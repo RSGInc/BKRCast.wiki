@@ -1,27 +1,27 @@
 # Overview
 This file contains settings for running DaySim. The settings are available in [daysim_configuration_template.properties](https://github.com/RSGInc/BKRCast/blob/master/daysim_configuration_template.properties). Here is a summary of settings available in the file:
 
-* [sampling](#sampling) - sampling rates
-* [general path settings](#generalpathsettings) - general path settings such working directory, output directory etc.
+* [sampling](#sampling) - household sampling
+* [general path settings](#generalpathsettings) - general path settings such as working directory, output directory etc.
 * [threading settings](#threadingsettings) - number of processes and batches
-* [region specific and hdf5](#regionspecificandhdf5) - region specific settings and enabling hdf5 format inputs
-* [roster impedance](#rosterimpedance) - roster and roster combination settings
-* [all-street distance](#allstreetdistance) - all-street distance settings
+* [region specific and hdf5](#regionspecificandhdf5) - region specific dlls and turning on/off inputs in hdf5 format
+* [roster impedance](#rosterimpedance) - roster and roster combination
+* [all-street distance](#allstreetdistance) - all-street distance inputs
 * [value of time](#valueoftime) - value of time bins
-* [global settings](#globalsettings) - global settings for a daysim run
-* [debug settings](#debugsettings) - settings for debugging
-* [shadow price settings](#shadowpricesettings) - settings for work and school locations, and park and ride lots shadow prices
-* [model run flags](#modelrunflags) - switches to run daysim sub-models
-* [random seed settings](#randomseedsettings) - settings for random seeds
-* [internal-external workers settings](#internalexternalworkerssettings) - settings for internal-external worker fractions for living and working
+* [global settings](#globalsettings) - global settings for a DaySim run
+* [debug settings](#debugsettings) - debug settings
+* [shadow price settings](#shadowpricesettings) - work and school locations, and park and ride lots shadow prices
+* [model run flags](#modelrunflags) - switches to run DaySim sub-models
+* [random seed settings](#randomseedsettings) - random seeds
+* [internal-external workers settings](#internalexternalworkerssettings) -  internal-external worker fractions for living and working
 * [zones](#zones) - zone lists and district lookup
-* [park and ride nodes](#parkandridenodes) - settings for park and ride nodes
-* [daysim output files](#daysimoutputfiles) - daysim output text files
-* [logsums](#logsums)
-* [model coefficients](#modelcoefficients) - model coefficients and which models to run
+* [park and ride nodes](#parkandridenodes) - park and ride nodes
+* [daysim output files](#daysimoutputfiles) - DaySim output text files
+* [logsums](#logsums) - logsums
+* [model coefficients](#modelcoefficients) - model coefficients and switches for which models to run
 * [path impedance parameters](#pathimpedanceparameters) - path impedance parameters
 * [path-type impedance coefficients](#pathtypeimpedancecoefficients) - path-type model impedance function coefficients
-* [policy testing settings](#policytestingsettings) - policy testing settings such as mileage-based pricing, work at home share,, transit pass etc.
+* [policy testing settings](#policytestingsettings) - policy testing settings such as mileage-based pricing, work at home share, transit pass etc.
 
 A complete list of settings and their description is below. Note that a setting with a value starting with `$` is set before starting a daysim run.
 
