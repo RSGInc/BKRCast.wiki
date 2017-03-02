@@ -54,7 +54,7 @@ A complete list of settings and their description is below. Note that a setting 
 |RawParcelDelimiter|32 |Buffered parcel file delimiter
 |**<a name="rosterimpedance">Roster Impedance</a>**|
 |RosterPath|bkr_roster_more_no_toll.csv|Name of roster CSV file, including full directory path
-|RosterCombinations Path|bkr-roster.combinations.csv|Name of valid roster combinations CSV file, including full directory path
+|RosterCombinations Path|bkr-roster .combinations.csv|Name of valid roster combinations CSV file, including full directory path
 |**<a name="allstreetdistance">All-Street Distance</a>**|
 |UseShortDistance NodeToNode Measures|true |TRUE to use node-to-node distance in accessibility measures calculations
 |UseShortDistance CircuityMeasures|false|TRUE to use circuity distance in accessibility measures calculations
