@@ -114,7 +114,7 @@ A complete list of settings and their description is below. Note that a setting 
 |RandomSeed| 9 |Initial seed value for the random number generator
 |ShouldSynchronize RandomSeed| true |If true, Daysim will use a seed for each person/tour/trip/model combination that depends only on the initial seed
 | **<a name="internalexternalworkerssettings">Inernal-external Workers Settings</a>**|
-|IxxiPath | bkr_worker_ixxifractions.dat |Input worker IXXI fractions file name|
+|IxxiPath | bkr_worker _ixxifractions.dat |Input worker IXXI fractions file name|
 |IxxiDelimiter | 9 |Delimiter for the input file (9=TAB, 32=space, 44=comma)
 |IxxiFirstLineIsHeader | false |If true, DaySim expects a header record for this file (all other raw data' files have headers)
 |**<a name="zones">Zones</a>**|
