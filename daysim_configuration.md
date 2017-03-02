@@ -29,9 +29,9 @@ A complete list of settings and their description is below. Note that a setting 
 |Setting|Value|Description|
 |-----|----|------|
 |**<a name="sampling">Sampling</a>**| | |
-|HouseholdSamplingRate OneInX|$SAMPLE|The denominator of the fraction of households in the input sample to be simulated (e.g. 100 is for 1 / 100)
+|HouseholdSampling RateOneInX|$SAMPLE|The denominator of the fraction of households in the input sample to be simulated (e.g. 100 is for 1 / 100)
 |HouseholdSampling StartWithY|1|The household number to simulate first (e.g. 2, in combination with 100 above would simulate HH 2, 102, 202, etc.)
-|SamplingWeightsSettings Type|SamplingWeights SettingsSimple|
+|SamplingWeights SettingsType|SamplingWeights SettingsSimple|
 |**<a name="generalpathsettings">General Path Settings</a>**| | |
 |BasePath|inputs|
 |OutputSubpath|..\outputs|
@@ -94,22 +94,22 @@ A complete list of settings and their description is below. Note that a setting 
 | **<a name="shadowpricesettings">Shadow Price Settings</a>**|
 |ShadowPriceDelimiter | 9 |The delimiter for the shadow price files (9=TAB, 32=space, 44=comma)
 |ShouldUseParkAndRide ShadowPricing| true |If, True park and ride shadow pricing would be used in the model
-|ParkAndRide ShadowPriceDelimiter| 9 |The delimiter for the park and ride shadow pricing file (9=TAB, 32=space, 44=comma)
-|ParkAndRide ShadowPriceMaximumPenalty| -3.0 |
-|ParkAndRide ShadowPriceTimeSpread| 20 |
-|ParkAndRide ShadowPriceStepSize| 0.15 |
+|ParkAndRide ShadowPrice Delimiter| 9 |The delimiter for the park and ride shadow pricing file (9=TAB, 32=space, 44=comma)
+|ParkAndRide ShadowPriceMaximum Penalty| -3.0 |
+|ParkAndRide ShadowPriceTime Spread| 20 |
+|ParkAndRide ShadowPriceStep Size| 0.15 |
 |**<a name="modelrunflags">Model Run Flags</a>**|
 |ShouldRunChoice Models | true |A toggle switch to run all choice models (TRUE can be overridden by switches below and by individual model switches)
 |ShouldRunHousehold Models | $RUN_ALL|A toggle switch to run household level models (used to perform partial runs, TRUE can be overridden by individual model switches)
 |ShouldRunPerson Models | true |A toggle switch to run person level models (used to perform partial runs, TRUE can be overridden by individual model switches)
 |ShouldRunPersonDay Models |  $RUN_ALL |A toggle switch to run person-day level models (used to perform partial runs, TRUE can be overridden by individual model switches)
 |ShouldRunTourModels |  $RUN_ALL |A toggle switch to run tour level models (used to perform partial runs, TRUE can be overridden by individual model switches)
-|ShouldRunTourTrip Models | $RUN_ALL|A toggle switch to run trip level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRunTour TripModels | $RUN_ALL|A toggle switch to run trip level models (used to perform partial runs, TRUE can be overridden by individual model switches)
 |ShouldRunSubtour Models | $RUN_ALL|A toggle switch to run sub-tour level models (used to perform partial runs, TRUE can be overridden by individual model switches)
-|ShouldRunSubtourTrip Models | $RUN_ALL |A toggle switch to run trip level models for sub-tours (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRunSubtour TripModels | $RUN_ALL |A toggle switch to run trip level models for sub-tours (used to perform partial runs, TRUE can be overridden by individual model switches)
 |DestinationScale | 0 |
-|ShowRunChoiceModels Status | true |TRUE to show percent of households simulated on the screen during simulation
-|ShouldRunRawConversion | true |If true, DAYSIM will convert and input all of the raw data files
+|ShowRunChoice Models Status | true |TRUE to show percent of households simulated on the screen during simulation
+|ShouldRunRaw Conversion | true |If true, DAYSIM will convert and input all of the raw data files
 | **<a name="randomseedsettings">Random Seed Settings</a>**|
 |RandomSeed| 9 |Initial seed value for the random number generator
 |ShouldSynchronize RandomSeed| true |If true, Daysim will use a seed for each person/tour/trip/model combination that depends only on the initial seed
@@ -124,7 +124,7 @@ A complete list of settings and their description is below. Note that a setting 
 | **<a name="parkandridenodes">Park and Ride Nodes</a>**|
 |ImportParkAndRide Nodes | true |If `true`, the raw file should be imported (always `true` if `ShouldRunRawConversion=true`)
 |RawParkAndRideNode Path | p_r_nodes.csv |Input park and ride node file (If none given, the park and ride mode will not be available)|
-|RawParkAndRideNode Delimiter | 44 |The delimiter for the input file (9=TAB, 32=space, 44=comma)
+|RawParkAndRide NodeDelimiter | 44 |The delimiter for the input file (9=TAB, 32=space, 44=comma)
 |**<a name="daysimoutputfiles">DaySim Output Files</a>**|
 |ImportHouseholds | true |
 |OutputHousehold Path | _household.tsv |The full path name for the household output file
@@ -149,8 +149,8 @@ A complete list of settings and their description is below. Note that a setting 
 |ShouldOutputTDMTrip List | false|
 |**<a name="logsums">Logsums</a>**|
 |ShouldLoadAggregate LogsumsFromFile | false |TRUE to read the aggregate logsums from a file generated by a previous run (otherwise they are re-calculated)
-|ShouldOutputAggregate Logsums | true |TRUE to write the aggregate logsums to a file for a subsequent run 
-|OutputAggregateLogsums Path | aggregate_logsums.dat |File name to write out aggregate logsums 
+|ShouldOutput AggregateLogsums | true |TRUE to write the aggregate logsums to a file for a subsequent run 
+|OutputAggregate LogsumsPath | aggregate_logsums.dat |File name to write out aggregate logsums 
 |ShouldLoadSampling WeightsFromFile | false |TRUE to read the pre-calculated sampling weights from a file generated by a previous run (otherwise they are re-calculated)
 |ShouldOutputSampling Weights |false |TRUE to write the pre-calculated sampling weights to a file for a subsequent run 
 |OutputSamplingWeights Path | sampling_weights.dat |File name write out sampling weights
@@ -245,23 +245,23 @@ A complete list of settings and their description is below. Note that a setting 
 |PathImpedance_ TransitUseFareDiscount Fractions | true |A switch (true/false) to use transit fare discount fractions based on person type and age
 |PathImpedance_ TransitFareDiscount FractionChildUnder5 | 0.8 |Transit fare discount fraction for children under age 5
 |PathImpedance_ TransitFareDiscount FractionChild5To15 | 0.5 |Transit fare discount fraction for children age 5 to 15
-|PathImpedance_ TransitFareDiscount FractionHighSchoolStudent | 0.5 |Transit fare discount fraction for high school students (children age 16+)
-|PathImpedance_ TransitFareDiscount FractionUniverityStudent | 0.5 |Transit fare discount fraction for college students
+|PathImpedance_ TransitFareDiscount FractionHighSchool Student | 0.5 |Transit fare discount fraction for high school students (children age 16+)
+|PathImpedance_ TransitFareDiscount FractionUniverity Student | 0.5 |Transit fare discount fraction for college students
 |PathImpedance_ TransitFareDiscount FractionAge65Up | 0.5 |Transit fare discount fraction for adults age 65+
-|PathImpedance_ TransitPassCost PercentChangeVersusBase | 0 |Policy input variable to change the cost of transit passes with respect to base year|
+|PathImpedance_ TransitPassCost PercentChangeVersus Base | 0 |Policy input variable to change the cost of transit passes with respect to base year|
 |**<a name="pathtypeimpedancecoefficients">Path-type Impedance Coefficients</a>**|
 |Coefficients_ BaseCostCoefficient PerDollar | -0.15 |Base cost coefficient (per monetary unit), when income = BaseCostCoefficientIncomeLevel
 |Coefficients_ BaseCostCoefficient IncomeLevel | 30000 |Household income level (monetary units per year) where the cost coefficient is the BaseCostCoefficient
 |Coefficients_ CostCoefficient IncomePower_Work | 0.6 |Power function exponent to use for adjusting the cost coefficient for income, for work tours
 |Coefficients_ CostCoefficient IncomePower_Other | 0.3 |Power function exponent to use for adjusting the cost coefficient for income, for non-work tours
-|Coefficients_ MeanTimeCoefficient_Work | -0.03 |Mean time coefficient (/minute) for work tours
-|Coefficients_ MeanTimeCoefficient_Other | -0.015 |Mean time coefficient (/minute) for non-work tours
+|Coefficients_ MeanTimeCoefficient _Work | -0.03 |Mean time coefficient (/minute) for work tours
+|Coefficients_ MeanTimeCoefficient _Other | -0.015 |Mean time coefficient (/minute) for non-work tours
 |Coefficients_ StdDeviationTime Coefficient_Work | 0.8 |Standard deviation of the time coefficient (/minute) for work tours, when using random VOT distribution
 |Coefficients_ StdDeviationTime Coefficient_Other | 1.0 |Standard deviation of the time coefficient (/minute) for non-work tours, when using random VOT distribution
-|Coefficients_ HOV2CostDivisor_Work | 1.741 |Divisor for the cost coefficient for the HOV2 mode for work tours (to reflect cost-sharing)
-|Coefficients_ HOV2CostDivisor_Other | 1.741 |Divisor for the cost coefficient for the HOV2 mode for non-work tours (to reflect cost-sharing)
-|Coefficients_ HOV3CostDivisor_Work | 2.408 |Divisor for the cost coefficient for the HOV3+ mode for work tours (to reflect cost-sharing)
-|Coefficients_ HOV3CostDivisor_Other | 2.158 |Divisor for the cost coefficient for the HOV3+ mode for non-work tours (to reflect cost-sharing)
+|Coefficients_ HOV2CostDivisor _Work | 1.741 |Divisor for the cost coefficient for the HOV2 mode for work tours (to reflect cost-sharing)
+|Coefficients_ HOV2CostDivisor _Other | 1.741 |Divisor for the cost coefficient for the HOV2 mode for non-work tours (to reflect cost-sharing)
+|Coefficients_ HOV3CostDivisor _Work | 2.408 |Divisor for the cost coefficient for the HOV3+ mode for work tours (to reflect cost-sharing)
+|Coefficients_ HOV3CostDivisor _Other | 2.158 |Divisor for the cost coefficient for the HOV3+ mode for non-work tours (to reflect cost-sharing)
 |UseRandomVotDistribution | true|TRUE to randomly simulate a time coefficient for each tour, using a log-normal distribution 
 |**<a name="policytestingsettings">Policy Testing Settings</a>**|
 |Policy_ TestMilageBased Pricing|false|
