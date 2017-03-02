@@ -194,7 +194,7 @@ A complete list of settings and their description is below. Note that a setting 
 |OtherHomeBased TourModeModelCoefficients | coefficients/OtherHomeBasedTourModeModel.F12 |Path of the coefficient file for the other home based tour mode model
 |ShouldRunOther HomeBasedTourModeModel | $RUN_ALL |A toggle switch to run the other home based tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkTourTime ModelCoefficients | coefficients/ WorkTourTimeModel.F12 |Path of the coefficient file for the work tour time model
-|ShouldRunWorkTourTimeModel | $RUN_ALL| A toggle switch to run the work tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|ShouldRunWorkTour TimeModel | $RUN_ALL| A toggle switch to run the work tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |SchoolTourTime ModelCoefficients | coefficients/ SchoolTourTimeModel.F12 |Path of the coefficient file for the school tour time model
 |ShouldRunSchool TourTimeModel | $RUN_ALL |A toggle switch to run the school tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |OtherHomeBasedTour TimeModelCoefficients | coefficients/ OtherHomeBasedTourTimeModel.F12 |Path of the coefficient file for the other home-based tour time model
