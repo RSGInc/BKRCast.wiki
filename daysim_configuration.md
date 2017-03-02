@@ -91,6 +91,7 @@ A complete list of settings and their description is below. Note that a setting 
 |UsualSchoolAbsoluteTolerance | 25 |Absolute tolerance to trigger school parcel shadow price adjustment
 |UsualUniversityPercentTolerance | 5 |Percentage tolerance to trigger university parcel shadow price adjustment
 |UsualUniversityAbsoluteTolerance |25 |Absolute tolerance to trigger university parcel shadow price adjustment
+| **<a name="shadowpricesettings">Shadow Price Settings</a>**|
 |ShadowPriceDelimiter | 9 |The delimiter for the shadow price files (9=TAB, 32=space, 44=comma)
 |ShouldUseParkAndRideShadowPricing| true |If, True park and ride shadow pricing would be used in the model
 |ParkAndRideShadowPriceDelimiter| 9 |The delimiter for the park and ride shadow pricing file (9=TAB, 32=space, 44=comma)
@@ -112,6 +113,7 @@ A complete list of settings and their description is below. Note that a setting 
 | **<a name="sandomseedsettings">Random Seed Settings</a>**|
 |RandomSeed| 9 |Initial seed value for the random number generator
 |ShouldSynchronizeRandomSeed| true |If true, Daysim will use a seed for each person/tour/trip/model combination that depends only on the initial seed
+| **<a name="internalexternalsworkerssettings">Inernal-external Workers Settings</a>**|
 |IxxiPath | bkr_worker_ixxifractions.dat |Input worker IXXI fractions file name|
 |IxxiDelimiter | 9 |Delimiter for the input file (9=TAB, 32=space, 44=comma)
 |IxxiFirstLineIsHeader | false |If true, DaySim expects a header record for this file (all other raw data' files have headers)
