@@ -203,7 +203,7 @@ A complete list of settings and their description is below. Note that a setting 
 |ShouldRunWorkBased SubtourTimeModel | $RUN_ALL |A toggle switch to run the work-based sub-tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IntermediateStop GenerationModelCoefficients | coefficients/ IntermediateStopGenerationModel_psrcper1.F12 |Path of the coefficient file for the intermediate stop generation model
 |ShouldRunIntermediate StopGenerationModel | $RUN_ALL |A toggle switch to run the intermediate stop generation model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|IntermediateStopLocationModelSampleSize | 20 |The maximum number of destinations to be sampled for the intermediate stop location model
+|IntermediateStopLocation ModelSampleSize | 20 |The maximum number of destinations to be sampled for the intermediate stop location model
 |IntermediateStopLocation ModelCoefficients | coefficients/ IntermediateStopLocationModel_psrcper1.F12 |Path of the coefficient file for the intermediate stop location model
 |ShouldRunIntermediate StopLocationModel | $RUN_ALL |A toggle switch to run the intermediate stop location model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |TripModeModel Coefficients | coefficients/TripModeModel.f12 |Path of the coefficient file for the trip mode model
@@ -256,7 +256,7 @@ A complete list of settings and their description is below. Note that a setting 
 |Coefficients_ CostCoefficient IncomePower_Other | 0.3 |Power function exponent to use for adjusting the cost coefficient for income, for non-work tours
 |Coefficients_ MeanTimeCoefficient_Work | -0.03 |Mean time coefficient (/minute) for work tours
 |Coefficients_ MeanTimeCoefficient_Other | -0.015 |Mean time coefficient (/minute) for non-work tours
-|Coefficients_ StdDeviationTimeCoefficient_Work | 0.8 |Standard deviation of the time coefficient (/minute) for work tours, when using random VOT distribution
+|Coefficients_ StdDeviationTime Coefficient_Work | 0.8 |Standard deviation of the time coefficient (/minute) for work tours, when using random VOT distribution
 |Coefficients_ StdDeviationTime Coefficient_Other | 1.0 |Standard deviation of the time coefficient (/minute) for non-work tours, when using random VOT distribution
 |Coefficients_HOV2CostDivisor_Work | 1.741 |Divisor for the cost coefficient for the HOV2 mode for work tours (to reflect cost-sharing)
 |Coefficients_HOV2CostDivisor_Other | 1.741 |Divisor for the cost coefficient for the HOV2 mode for non-work tours (to reflect cost-sharing)
@@ -264,16 +264,16 @@ A complete list of settings and their description is below. Note that a setting 
 |Coefficients_HOV3CostDivisor_Other | 2.158 |Divisor for the cost coefficient for the HOV3+ mode for non-work tours (to reflect cost-sharing)
 |UseRandomVotDistribution | true|TRUE to randomly simulate a time coefficient for each tour, using a log-normal distribution 
 |**<a name="policytestingsettings">Policy Testing Settings</a>**|
-|Policy_ TestMilageBasedPricing|false|
-|Policy_ CentsPerMileInAMPeak|30|
-|Policy_ CentsPerMileInPMPeak|30|
-|Policy_ CentsPerMileBetweenPeaks|15|
-|Policy_ CentsPerMileOutsidePeaks|0|
-|Policy_ AMPricingPeriodStart|360|
-|Policy_ AMPricingPeriodEnd|539|
-|Policy_ PMPricingPeriodStart|900|
-|Policy_ PMPricingPeriodEnd|1079|
-|Policy_ FractionIncreaseInWorkAtHomeShare|0.0|
-|Policy_ UniversalTransitPassOwnership|false|
-|Policy_ UniversalTransitFareDiscountFraction|0.0|
+|Policy_ TestMilageBased Pricing|false|
+|Policy_ CentsPerMile InAMPeak|30|
+|Policy_ CentsPerMile InPMPeak|30|
+|Policy_ CentsPerMile BetweenPeaks|15|
+|Policy_ CentsPerMile OutsidePeaks|0|
+|Policy_ AMPricingPeriod Start|360|
+|Policy_ AMPricingPeriod End|539|
+|Policy_ PMPricingPeriod Start|900|
+|Policy_ PMPricingPeriod End|1079|
+|Policy_ FractionIncrease InWorkAtHomeShare|0.0|
+|Policy_ UniversalTransit PassOwnership|false|
+|Policy_ UniversalTransit FareDiscountFraction|0.0|
 |UrbanThreshold| 500 |
