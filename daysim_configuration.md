@@ -110,10 +110,10 @@ A complete list of settings and their description is below. Note that a setting 
 |DestinationScale | 0 |
 |ShowRunChoiceModelsStatus | true |TRUE to show percent of households simulated on the screen during simulation
 |ShouldRunRawConversion | true |If true, DAYSIM will convert and input all of the raw data files
-| **<a name="sandomseedsettings">Random Seed Settings</a>**|
+| **<a name="randomseedsettings">Random Seed Settings</a>**|
 |RandomSeed| 9 |Initial seed value for the random number generator
 |ShouldSynchronizeRandomSeed| true |If true, Daysim will use a seed for each person/tour/trip/model combination that depends only on the initial seed
-| **<a name="internalexternalsworkerssettings">Inernal-external Workers Settings</a>**|
+| **<a name="internalexternalworkerssettings">Inernal-external Workers Settings</a>**|
 |IxxiPath | bkr_worker_ixxifractions.dat |Input worker IXXI fractions file name|
 |IxxiDelimiter | 9 |Delimiter for the input file (9=TAB, 32=space, 44=comma)
 |IxxiFirstLineIsHeader | false |If true, DaySim expects a header record for this file (all other raw data' files have headers)
