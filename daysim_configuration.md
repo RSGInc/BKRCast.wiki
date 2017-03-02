@@ -212,43 +212,43 @@ A complete list of settings and their description is below. Note that a setting 
 |ShouldRunTripTimeModel | $RUN_ALL| A toggle switch to run the trip time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |**<a name="pathimpedanceparameters">Path Impedance Parameters</a>**|
 |PathImpedance_PathChoiceScaleFactor | 1.5 |A scale factor for the coefficients of the path type models (the inverse of a logsum coefficient in upper level models)
-|PathImpedance_AutoOperatingCostPerMile | 0.10 |Auto operating cost, in Monetary Units per Distance Unit
-|PathImpedance_TransitInVehicleTimeWeight | 1.0 |Relative weight on transit in-vehicle time in the transit and park and ride path type models
-|PathImpedance_TransitFirstWaitTimeWeight | 2.0 |Relative weight on transit first wait time in the transit and park and ride path type models
-|PathImpedance_TransitTransferWaitTimeWeight | 2.0 |Relative weight on transit transfer wait time in the transit and park and ride path type models
-|PathImpedance_TransitNumberBoardingsWeight | 8.0 |Relative weight on transit number of boardings in the transit and park and ride path type models
-|PathImpedance_TransitDriveAccessTimeWeight | 2.0 |Relative weight on transit drive access in-vehicle time in the park and ride path type models
-|PathImpedance_TransitWalkAccessTimeWeight | 2.0 |Relative weight on transit walk access and egress times in the transit and park and ride path type models
+|PathImpedance_ AutoOperatingCostPerMile | 0.10 |Auto operating cost, in Monetary Units per Distance Unit
+|PathImpedance_ TransitInVehicleTimeWeight | 1.0 |Relative weight on transit in-vehicle time in the transit and park and ride path type models
+|PathImpedance_ TransitFirstWaitTimeWeight | 2.0 |Relative weight on transit first wait time in the transit and park and ride path type models
+|PathImpedance_ TransitTransferWaitTimeWeight | 2.0 |Relative weight on transit transfer wait time in the transit and park and ride path type models
+|PathImpedance_ TransitNumberBoardingsWeight | 8.0 |Relative weight on transit number of boardings in the transit and park and ride path type models
+|PathImpedance_ TransitDriveAccessTimeWeight | 2.0 |Relative weight on transit drive access in-vehicle time in the park and ride path type models
+|PathImpedance_ TransitWalkAccessTimeWeight | 2.0 |Relative weight on transit walk access and egress times in the transit and park and ride path type models
 |PathImpedance_WalkTimeWeight | 2.5 |Relative weight on walk mode time in the walk path type model
 |PathImpedance_BikeTimeWeight | 2.5 |Relative weight on bike mode time in the bike path type model
 |PathImpedance_WalkMinutesPerMile | 20.0 |Factor to convert parcel-based transit walk access/egress distance into time (in minutes per distance unit)
-|PathImpedance_TransitWalkAccessDistanceLimit | 1.0 |Maximum parcel-based transit walk access or egress distance allowed for available transit paths
-|PathImpedance_TransitWalkAccessDirectLimit | 1.0 |Maximum parcel-based transit walk access or egress distance allowed for direct transit paths to be chosen over mixed paths
-|PathImpedance_TransitSingleBoardingLimit | 1.1 |Maximum number of parcel for a transit path to be considered a "direct path" (no transfers)
-|PathImpedance_AutoTolledPathConstant | 0.0 |Path type constant for an auto path that includes a non-zero toll cost (reflects extra resistance to paying tolls)
-|PathImpedance_AvailablePathUpperTimeLimit | 200.0 |Maximum total (unweighted) path travel time for a path to be considered as an available option
-|PathImpedance_TransitLocalBusPathConstant | 0.00 |Path type constant for transit local bus only paths
-|PathImpedance_TransitPremiumBusPathConstant | 0.0 |Path type constant for transit premium bus (possibly plus feeder) paths
-|PathImpedance_TransitLightRailPathConstant | 0.0 |Path type constant for transit light rail (possibly plus feeder) paths
-|PathImpedance_TransitCommuterRailPathConstant | 0.0 |Path type constant for transit commuter rail (possibly plus feeder) paths
-|PathImpedance_TransitFerryPathConstant | 0.0 |Path type constant for transit passenger ferry (possibly plus feeder) paths
-|PathImpedance_TransitUsePathTypeSpecificTime | true |A switch to use additional skims and weights to reflect transit submode-specific in-vehicle times (SACOG-specific)
-|PathImpedance_TransitPremiumBusTimeAdditiveWeight | 0.00 |An additive weight on premium bus submode-specific in-vehicle time (adds to TransitInVehicleTimeWeight)
-|PathImpedance_TransitLightRailTimeAdditiveWeight | -0.15|An additive weight on light rail submode-specific in-vehicle time (adds to TransitInVehicleTimeWeight)
-|PathImpedance_TransitCommuterRailTimeAdditiveWeight | -0.25|An additive weight on commuter rail submode-specific in-vehicle time (adds to TransitInVehicleTimeWeight)
+|PathImpedance_ TransitWalkAccessDistanceLimit | 1.0 |Maximum parcel-based transit walk access or egress distance allowed for available transit paths
+|PathImpedance_ TransitWalkAccessDirectLimit | 1.0 |Maximum parcel-based transit walk access or egress distance allowed for direct transit paths to be chosen over mixed paths
+|PathImpedance_ TransitSingleBoardingLimit | 1.1 |Maximum number of parcel for a transit path to be considered a "direct path" (no transfers)
+|PathImpedance_ AutoTolledPathConstant | 0.0 |Path type constant for an auto path that includes a non-zero toll cost (reflects extra resistance to paying tolls)
+|PathImpedance_ AvailablePathUpperTimeLimit | 200.0 |Maximum total (unweighted) path travel time for a path to be considered as an available option
+|PathImpedance_ TransitLocalBusPathConstant | 0.00 |Path type constant for transit local bus only paths
+|PathImpedance_ TransitPremiumBusPathConstant | 0.0 |Path type constant for transit premium bus (possibly plus feeder) paths
+|PathImpedance_ TransitLightRailPathConstant | 0.0 |Path type constant for transit light rail (possibly plus feeder) paths
+|PathImpedance_ TransitCommuterRailPathConstant | 0.0 |Path type constant for transit commuter rail (possibly plus feeder) paths
+|PathImpedance_ TransitFerryPathConstant | 0.0 |Path type constant for transit passenger ferry (possibly plus feeder) paths
+|PathImpedance_ TransitUsePathTypeSpecificTime | true |A switch to use additional skims and weights to reflect transit submode-specific in-vehicle times (SACOG-specific)
+|PathImpedance_ TransitPremiumBusTimeAdditiveWeight | 0.00 |An additive weight on premium bus submode-specific in-vehicle time (adds to TransitInVehicleTimeWeight)
+|PathImpedance_ TransitLightRailTimeAdditiveWeight | -0.15|An additive weight on light rail submode-specific in-vehicle time (adds to TransitInVehicleTimeWeight)
+|PathImpedance_ TransitCommuterRailTimeAdditiveWeight | -0.25|An additive weight on commuter rail submode-specific in-vehicle time (adds to TransitInVehicleTimeWeight)
 |PathImpedance_TransitFerryTimeAdditiveWeight | -0.40|An additive weight on passenger ferry submode-specific in-vehicle time (adds to TransitInVehicleTimeWeight)
-|PathImpedance_BikeUseTypeSpecificDistanceFractions | false |A switch to use additional skims and weights to reflect bicycle distances on specific facility types (SACOG-specific)
-|PathImpedance_BikeType1DistanceFractionAdditiveWeight | 0.0 |An additive weight on bike distance on Class 1 bike paths (adds to BikeTimeWeight, distance is converted to time)
-|PathImpedance_BikeType2DistanceFractionAdditiveWeight | 0.0 |An additive weight on bike distance on Class 2 bike paths (adds to BikeTimeWeight, distance is converted to time)
-|PathImpedance_BikeType3DistanceFractionAdditiveWeight | 0.0 |An additive weight on bike distance on Class 3 bike paths (adds to BikeTimeWeight, distance is converted to time)
-|PathImpedance_BikeType4DistanceFractionAdditiveWeight | 0.0 |An additive weight on bike distance on Class 4 bike paths (adds to BikeTimeWeight, distance is converted to time)
-|PathImpedance_TransitUseFareDiscountFractions | true |A switch (true/false) to use transit fare discount fractions based on person type and age
-|PathImpedance_TransitFareDiscountFractionChildUnder5 | 0.8 |Transit fare discount fraction for children under age 5
-|PathImpedance_TransitFareDiscountFractionChild5To15 | 0.5 |Transit fare discount fraction for children age 5 to 15
-|PathImpedance_TransitFareDiscountFractionHighSchoolStudent | 0.5 |Transit fare discount fraction for high school students (children age 16+)
-|PathImpedance_TransitFareDiscountFractionUniverityStudent | 0.5 |Transit fare discount fraction for college students
-|PathImpedance_TransitFareDiscountFractionAge65Up | 0.5 |Transit fare discount fraction for adults age 65+
-|PathImpedance_TransitPassCostPercentChangeVersusBase | 0 |Policy input variable to change the cost of transit passes with respect to base year|
+|PathImpedance_ BikeUseTypeSpecificDistanceFractions | false |A switch to use additional skims and weights to reflect bicycle distances on specific facility types (SACOG-specific)
+|PathImpedance_ BikeType1DistanceFractionAdditiveWeight | 0.0 |An additive weight on bike distance on Class 1 bike paths (adds to BikeTimeWeight, distance is converted to time)
+|PathImpedance_ BikeType2DistanceFractionAdditiveWeight | 0.0 |An additive weight on bike distance on Class 2 bike paths (adds to BikeTimeWeight, distance is converted to time)
+|PathImpedance_ BikeType3DistanceFractionAdditiveWeight | 0.0 |An additive weight on bike distance on Class 3 bike paths (adds to BikeTimeWeight, distance is converted to time)
+|PathImpedance_ BikeType4DistanceFractionAdditiveWeight | 0.0 |An additive weight on bike distance on Class 4 bike paths (adds to BikeTimeWeight, distance is converted to time)
+|PathImpedance_ TransitUseFareDiscountFractions | true |A switch (true/false) to use transit fare discount fractions based on person type and age
+|PathImpedance_ TransitFareDiscountFractionChildUnder5 | 0.8 |Transit fare discount fraction for children under age 5
+|PathImpedance_ TransitFareDiscountFractionChild5To15 | 0.5 |Transit fare discount fraction for children age 5 to 15
+|PathImpedance_ TransitFareDiscountFractionHighSchoolStudent | 0.5 |Transit fare discount fraction for high school students (children age 16+)
+|PathImpedance_ TransitFareDiscountFractionUniverityStudent | 0.5 |Transit fare discount fraction for college students
+|PathImpedance_ TransitFareDiscountFractionAge65Up | 0.5 |Transit fare discount fraction for adults age 65+
+|PathImpedance_ TransitPassCostPercentChangeVersusBase | 0 |Policy input variable to change the cost of transit passes with respect to base year|
 |**<a name="pathtypeimpedancecoefficients">Path-type Impedance Coefficients</a>**|
 |Coefficients_BaseCostCoefficientPerDollar | -0.15 |Base cost coefficient (per monetary unit), when income = BaseCostCoefficientIncomeLevel
 |Coefficients_BaseCostCoefficientIncomeLevel | 30000 |Household income level (monetary units per year) where the cost coefficient is the BaseCostCoefficient
