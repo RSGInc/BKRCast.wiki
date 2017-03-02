@@ -6,11 +6,11 @@ Here is a list of scripts used in the model system:
 |:----|:--------|
 |**Main**|
 |run_bkrcast.py|Primary BKRCast run file|
-|emme_configuration.py|Emme configuration settings file|
-|input_configuration.py|Model configuration settings file|
+|[emme_configuration.py](emme_configuration)|Emme configuration settings file|
+|[input_configuration.py](input_configuration)|Model configuration settings file|
 |input_configuration_simple.py|Model configuration settings file - simple version|
 |**Activity-Based Model (DaySim)**|
-|daysim_configuration_template.properties|DaySim configuration settings template file|
+|[daysim_configuration_template.properties](daysim_configuration)|DaySim configuration settings template file|
 |`scripts/` popsampler.py|DaySim population sampler
 |`scripts/network/` daysim_zone_input.py|Creates DaySim inputs: TAZ index file (`TAZIndex.txt`) and park and ride file (`p_r_nodes.csv`)
 |`scripts/accessibility/` accessibility.py|Runs accessibility calculations
