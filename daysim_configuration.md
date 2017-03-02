@@ -163,48 +163,48 @@ A complete list of settings and their description is below. Note that a setting 
 |SchoolLocationModelCoefficients | coefficients/ SchoolLocationModel.F12 | Path of the coefficient file for the school location model
 |ShouldRunSchoolLocationModel | true |A toggle switch to run the school location model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeSchoolLocationModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
-|PayToParkAtWorkplaceModelCoefficients | coefficients/ PayToParkAtWorkplaceModel_psrcper1.F12 |Path of the coefficient file for the pay to park and workplace model
-|ShouldRunPayToParkAtWorkplaceModel | $RUN_ALL |A toggle switch to run the pay to park and workplace model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|IncludePayToParkAtWorkplaceModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
-|TransitPassOwnershipModelCoefficients | coefficients/TransitPassOwnershipModel.f12 |Path of the coefficient file for the transit pass ownership model
-|ShouldRunTransitPassOwnershipModel | $RUN_ALL |A toggle switch to run the transit pass ownership model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|PayToParkAtWorkplace ModelCoefficients | coefficients/ PayToParkAtWorkplaceModel_psrcper1.F12 |Path of the coefficient file for the pay to park and workplace model
+|ShouldRunPayTo ParkAtWorkplaceModel | $RUN_ALL |A toggle switch to run the pay to park and workplace model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|IncludePayTo ParkAtWorkplaceModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
+|TransitPassOwnership ModelCoefficients | coefficients/TransitPassOwnershipModel.f12 |Path of the coefficient file for the transit pass ownership model
+|ShouldRunTransit PassOwnershipModel | $RUN_ALL |A toggle switch to run the transit pass ownership model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IncludeTransitPassOwnershipModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
 |AutoOwnershipModelCoefficients | coefficients/ AutoOwnershipModel_psrcper1.f12 |Path of the coefficient file for the auto ownership model
 |ShouldRunAutoOwnershipModel | $RUN_ALL |A toggle switch to run the auto ownership model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|IndividualPersonDayPatternModelCoefficients | coefficients/ IndividualPersonDayPatternModel.f12 |Path of the coefficient file for the individual person day pattern model
-|ShouldRunIndividualPersonDayPatternModel | $RUN_ALL |A toggle switch to run the individual person day pattern model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|PersonExactNumberOfToursModelCoefficients | coefficients/ PersonExactNumberOfToursModel_psrcper1.F12 |Path of the coefficient file for the person exact number of tours model
-|ShouldRunPersonExactNumberOfToursModel | $RUN_ALL |A toggle switch to run the person exact number of tours model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|IndividualPerson DayPatternModelCoefficients | coefficients/ IndividualPersonDayPatternModel.f12 |Path of the coefficient file for the individual person day pattern model
+|ShouldRunIndividual PersonDayPatternModel | $RUN_ALL |A toggle switch to run the individual person day pattern model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|PersonExactNumberOf ToursModelCoefficients | coefficients/ PersonExactNumberOfToursModel_psrcper1.F12 |Path of the coefficient file for the person exact number of tours model
+|ShouldRunPerson ExactNumberOfToursModel | $RUN_ALL |A toggle switch to run the person exact number of tours model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkTourDestinationModelSampleSize | 20 |Maximum number of destinations to be sampled forthe  work tour destination model
 |WorkTourDestinationModelCoefficients | coefficients/ WorkTourDestinationModel_psrcper1.F12 |Path of the coefficient file for the work tour destination model
-|ShouldRunWorkTourDestinationModel | $RUN_ALL |
-|OtherTourDestinationModelSampleSize | 20 |Maximum number of destinations to be sampled for the other tour destination model
-|OtherTourDestinationModelCoefficients | coefficients/ OtherTourDestinationModel.F12 |Path of the coefficient file for the tour destination model
-|ShouldRunOtherTourDestinationModel | $RUN_ALL |A toggle switch to run the tour destination model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|ShouldRunWorkTour DestinationModel | $RUN_ALL |
+|OtherTourDestination ModelSampleSize | 20 |Maximum number of destinations to be sampled for the other tour destination model
+|OtherTourDestination ModelCoefficients | coefficients/ OtherTourDestinationModel.F12 |Path of the coefficient file for the tour destination model
+|ShouldRunOtherTour DestinationModel | $RUN_ALL |A toggle switch to run the tour destination model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkBasedSubtourGenerationModelCoefficients | coefficients/ WorkbasedSubtourGenerationCoefficients_SACOG-v1.5.F12 |Path of the coefficient file for the work-based sub-tour generation model
-|ShouldRunWorkBasedSubtourGenerationModel | $RUN_ALL |A toggle switch to run the work-based sub-tour generation model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|ShouldRunWorkBased SubtourGenerationModel | $RUN_ALL |A toggle switch to run the work-based sub-tour generation model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |WorkTourModeModelCoefficients | coefficients/ WorkTourModeModel.F12 |Path of the coefficient file for the work tour mode model
 |ShouldRunWorkTourModeModel | $RUN_ALL |A toggle switch to run the work tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |SchoolTourModeModelCoefficients | coefficients/ SchoolTourModeModel.F12 |Path of the coefficient file for the school tour mode model
 |ShouldRunSchoolTourModeModel | $RUN_ALL |A toggle switch to run the school tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|WorkBasedSubtourModeModelCoefficients | coefficients/ WorkBasedSubtourModeModel.F12 |Path of the coefficient file for the work-based sub-tour mode model
-|ShouldRunWorkBasedSubtourModeModel | $RUN_ALL |A toggle switch to run the work-based sub-tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|EscortTourModeModelCoefficients | coefficients/EscortTourModeModel.F12 |Path of the coefficient file for the escort tour model model
+|WorkBasedSubtour ModeModelCoefficients | coefficients/ WorkBasedSubtourModeModel.F12 |Path of the coefficient file for the work-based sub-tour mode model
+|ShouldRunWorkBased SubtourModeModel | $RUN_ALL |A toggle switch to run the work-based sub-tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|EscortTourMode ModelCoefficients | coefficients/EscortTourModeModel.F12 |Path of the coefficient file for the escort tour model model
 |ShouldRunEscortTourModeModel | $RUN_ALL |A toggle switch to run the escort tour model model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |OtherHomeBasedTourModeModelCoefficients | coefficients/OtherHomeBasedTourModeModel.F12 |Path of the coefficient file for the other home based tour mode model
 |ShouldRunOtherHomeBasedTourModeModel | $RUN_ALL |A toggle switch to run the other home based tour mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|WorkTourTimeModelCoefficients | coefficients/ WorkTourTimeModel.F12 |Path of the coefficient file for the work tour time model
+|WorkTourTime ModelCoefficients | coefficients/ WorkTourTimeModel.F12 |Path of the coefficient file for the work tour time model
 |ShouldRunWorkTourTimeModel | $RUN_ALL| A toggle switch to run the work tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|SchoolTourTimeModelCoefficients | coefficients/ SchoolTourTimeModel.F12 |Path of the coefficient file for the school tour time model
+|SchoolTourTime ModelCoefficients | coefficients/ SchoolTourTimeModel.F12 |Path of the coefficient file for the school tour time model
 |ShouldRunSchoolTourTimeModel | $RUN_ALL |A toggle switch to run the school tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |OtherHomeBasedTourTimeModelCoefficients | coefficients/ OtherHomeBasedTourTimeModel.F12 |Path of the coefficient file for the other home-based tour time model
-|ShouldRunOtherHomeBasedTourTimeModel | $RUN_ALL |A toggle switch to run the home-based tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|WorkBasedSubtourTimeModelCoefficients | coefficients/ WorkbasedSubtourTimeModel.F12 |Path of the coefficient file for the work-based sub-tour time model
-|ShouldRunWorkBasedSubtourTimeModel | $RUN_ALL |A toggle switch to run the work-based sub-tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
-|IntermediateStopGenerationModelCoefficients | coefficients/ IntermediateStopGenerationModel_psrcper1.F12 |Path of the coefficient file for the intermediate stop generation model
-|ShouldRunIntermediateStopGenerationModel | $RUN_ALL |A toggle switch to run the intermediate stop generation model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|ShouldRunOther HomeBasedTourTimeModel | $RUN_ALL |A toggle switch to run the home-based tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|WorkBasedSubtour TimeModelCoefficients | coefficients/ WorkbasedSubtourTimeModel.F12 |Path of the coefficient file for the work-based sub-tour time model
+|ShouldRunWorkBased SubtourTimeModel | $RUN_ALL |A toggle switch to run the work-based sub-tour time model (can be used for partial runs, TRUE can be overridden by more general switches above)
+|IntermediateStop GenerationModelCoefficients | coefficients/ IntermediateStopGenerationModel_psrcper1.F12 |Path of the coefficient file for the intermediate stop generation model
+|ShouldRunIntermediate StopGenerationModel | $RUN_ALL |A toggle switch to run the intermediate stop generation model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |IntermediateStopLocationModelSampleSize | 20 |The maximum number of destinations to be sampled for the intermediate stop location model
-|IntermediateStopLocationModelCoefficients | coefficients/ IntermediateStopLocationModel_psrcper1.F12 |Path of the coefficient file for the intermediate stop location model
+|IntermediateStopLocation ModelCoefficients | coefficients/ IntermediateStopLocationModel_psrcper1.F12 |Path of the coefficient file for the intermediate stop location model
 |ShouldRunIntermediateStopLocationModel | $RUN_ALL |A toggle switch to run the intermediate stop location model (can be used for partial runs, TRUE can be overridden by more general switches above)
 |TripModeModelCoefficients | coefficients/TripModeModel.f12 |Path of the coefficient file for the trip mode model
 |ShouldRunTripModeModel | $RUN_ALL |A toggle switch to run the trip mode model (can be used for partial runs, TRUE can be overridden by more general switches above)
@@ -250,13 +250,13 @@ A complete list of settings and their description is below. Note that a setting 
 |PathImpedance_ TransitFareDiscountFractionAge65Up | 0.5 |Transit fare discount fraction for adults age 65+
 |PathImpedance_ TransitPassCostPercentChangeVersusBase | 0 |Policy input variable to change the cost of transit passes with respect to base year|
 |**<a name="pathtypeimpedancecoefficients">Path-type Impedance Coefficients</a>**|
-|Coefficients_BaseCostCoefficientPerDollar | -0.15 |Base cost coefficient (per monetary unit), when income = BaseCostCoefficientIncomeLevel
-|Coefficients_BaseCostCoefficientIncomeLevel | 30000 |Household income level (monetary units per year) where the cost coefficient is the BaseCostCoefficient
-|Coefficients_CostCoefficientIncomePower_Work | 0.6 |Power function exponent to use for adjusting the cost coefficient for income, for work tours
-|Coefficients_CostCoefficientIncomePower_Other | 0.3 |Power function exponent to use for adjusting the cost coefficient for income, for non-work tours
+|Coefficients_ BaseCostCoefficientPerDollar | -0.15 |Base cost coefficient (per monetary unit), when income = BaseCostCoefficientIncomeLevel
+|Coefficients_ BaseCostCoefficientIncomeLevel | 30000 |Household income level (monetary units per year) where the cost coefficient is the BaseCostCoefficient
+|Coefficients_ CostCoefficientIncomePower_Work | 0.6 |Power function exponent to use for adjusting the cost coefficient for income, for work tours
+|Coefficients_ CostCoefficientIncomePower_Other | 0.3 |Power function exponent to use for adjusting the cost coefficient for income, for non-work tours
 |Coefficients_MeanTimeCoefficient_Work | -0.03 |Mean time coefficient (/minute) for work tours
 |Coefficients_MeanTimeCoefficient_Other | -0.015 |Mean time coefficient (/minute) for non-work tours
-|Coefficients_StdDeviationTimeCoefficient_Work | 0.8 |Standard deviation of the time coefficient (/minute) for work tours, when using random VOT distribution
+|Coefficients_ StdDeviationTimeCoefficient_Work | 0.8 |Standard deviation of the time coefficient (/minute) for work tours, when using random VOT distribution
 |Coefficients_StdDeviationTimeCoefficient_Other | 1.0 |Standard deviation of the time coefficient (/minute) for non-work tours, when using random VOT distribution
 |Coefficients_HOV2CostDivisor_Work | 1.741 |Divisor for the cost coefficient for the HOV2 mode for work tours (to reflect cost-sharing)
 |Coefficients_HOV2CostDivisor_Other | 1.741 |Divisor for the cost coefficient for the HOV2 mode for non-work tours (to reflect cost-sharing)
@@ -264,16 +264,16 @@ A complete list of settings and their description is below. Note that a setting 
 |Coefficients_HOV3CostDivisor_Other | 2.158 |Divisor for the cost coefficient for the HOV3+ mode for non-work tours (to reflect cost-sharing)
 |UseRandomVotDistribution | true|TRUE to randomly simulate a time coefficient for each tour, using a log-normal distribution 
 |**<a name="policytestingsettings">Policy Testing Settings</a>**|
-|Policy_TestMilageBasedPricing|false|
-|Policy_CentsPerMileInAMPeak|30|
-|Policy_CentsPerMileInPMPeak|30|
-|Policy_CentsPerMileBetweenPeaks|15|
-|Policy_CentsPerMileOutsidePeaks|0|
-|Policy_AMPricingPeriodStart|360|
-|Policy_AMPricingPeriodEnd|539|
-|Policy_PMPricingPeriodStart|900|
-|Policy_PMPricingPeriodEnd|1079|
-|Policy_FractionIncreaseInWorkAtHomeShare|0.0|
-|Policy_UniversalTransitPassOwnership|false|
-|Policy_UniversalTransitFareDiscountFraction|0.0|
+|Policy_ TestMilageBasedPricing|false|
+|Policy_ CentsPerMileInAMPeak|30|
+|Policy_ CentsPerMileInPMPeak|30|
+|Policy_ CentsPerMileBetweenPeaks|15|
+|Policy_ CentsPerMileOutsidePeaks|0|
+|Policy_ AMPricingPeriodStart|360|
+|Policy_ AMPricingPeriodEnd|539|
+|Policy_ PMPricingPeriodStart|900|
+|Policy_ PMPricingPeriodEnd|1079|
+|Policy_ FractionIncreaseInWorkAtHomeShare|0.0|
+|Policy_ UniversalTransitPassOwnership|false|
+|Policy_ UniversalTransitFareDiscountFraction|0.0|
 |UrbanThreshold| 500 |
