@@ -219,8 +219,6 @@ The user needs to update the following settings before running the script:
 |tod | '9to1530'|Time of day
 |num_bkr_zones | 1530|Number of BKRCast zones
 
-The converted data file is output in the working directory (`wd`).
-
 ## batchRepackH5.py
 This script repacks HDF5 files into smaller sizes.
 
@@ -254,5 +252,3 @@ The user needs to update the following settings before running the script:
                'transit_share', 'at_share', 'avg_trip_dist', 'avg_trip_time', 'am_share', 'pm_share', 'op_share']|Columns in the summary file|
 |periods | {'am': [5*60, 9*60], 'pm': [15*60, 18*60]}|AM and PM period duration
 |random_seeds | [1,2,3,4,5,6,7,8,9,10]|10 random seeds
-
-The converted data file is output in the working directory (`wd`).
