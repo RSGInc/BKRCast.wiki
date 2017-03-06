@@ -1,5 +1,12 @@
 The folder `psrc_to_bkrcast_scripts` provides python scripts that are used to convert SoundCast data to BKRCast format. These scripts are not run part of a model run, rather used, if required, to convert a data in SoundCast format to BKRCast zone system. 
 
+A script is run by opening command window in the scripts folder (psrc_to_bkrcast_scripts) and running the following:
+
+> [python_executable] [script_name]
+
+where;
+python_executable = Anaconda python executable path. Ex. `C:\Progra~1\Anaconda2\python.exe`; script_name = one of the scripts in the list below
+
 Here is a list of scripts available in the folder:
 
 |Name|Description|
