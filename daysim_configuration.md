@@ -1,7 +1,7 @@
 # Overview
 This file contains settings for running DaySim. The settings are available in [daysim_configuration_template.properties](https://github.com/RSGInc/BKRCast/blob/master/daysim_configuration_template.properties). Here is a summary of settings available in the file:
 
-* [sampling](#sampling) - household sampling
+* [sampling](#sampling) - household sampling. 
 * [general path settings](#generalpathsettings) - general path settings such as working directory, output directory etc.
 * [threading settings](#threadingsettings) - number of processes and batches
 * [region specific and hdf5](#regionspecificandhdf5) - region specific dlls and turning on/off inputs in hdf5 format
@@ -33,10 +33,10 @@ A complete list of settings and their description is below. Note that a setting 
 |HouseholdSampling StartWithY|1|The household number to simulate first (e.g. 2, in combination with 100 above would simulate HH 2, 102, 202, etc.)
 |SamplingWeights SettingsType|SamplingWeights SettingsSimple|
 |**<a name="generalpathsettings">General Path Settings</a>**| | |
-|BasePath|inputs|
-|OutputSubpath|..\outputs|
-|WorkingDirectory|..\working|Working directory path
-|WorkingSubpath| ..\working|Working directory path
+|BasePath|inputs|Base directory. All DaySim inputs shall be stored.
+|OutputSubpath|..\outputs|Output folder path. DaySim outputs will be generated in this directory.
+|WorkingDirectory|..\working|Directory for other DaySim outputs. DaySim generates other outputs in this directory.
+|WorkingSubpath| ..\working|Directory path for other DaySim outputs
 |EstimationSubpath|..\estimation|If estimation mode, estimation directory path
 |**<a name="threadingsettings">Threading Settings</a>**|
 |NProcessors|48|Number of processors to be used
@@ -45,13 +45,13 @@ A complete list of settings and their description is below. Note that a setting 
 |ShouldRunInputTester|true|Flag to run DaySim input checks
 |CustomizationDll|PSRC.dll|Region specific DLL
 |HDF5SkimScaledAnd Condensed|true|
-|HDF5Filename|hh_and_persons.h5|Synthetic population file name in HDF5 format
-|HDF5Path|daysim_outputs.h5|Daysim output in HDF5 format
-|ReadHDF5|true|Flag for reading HDF5 file
+|HDF5Filename|hh_and_persons.h5|Synthetic population file name in HDF5 format. 
+|HDF5Path|daysim_outputs.h5|Daysim outputs in HDF5 format
+|ReadHDF5|true|Flag for reading HDF5 file. Should be set to `true` if any of the DaySim inputs is in HDF5 format.
 |WriteTripsToHDF5|true|Flag for writing trips to a HDF5 file
-|ImportParcels|true| Flag to import parcel file
-|RawParcelPath|buffered_parcels.dat |Buffered parcel file name
-|RawParcelDelimiter|32 |Buffered parcel file delimiter
+|ImportParcels|true|Flag to import parcel file
+|RawParcelPath|buffered_parcels.dat|Buffered parcel file name
+|RawParcelDelimiter|32|Buffered parcel file delimiter (9=TAB, 32=space, 44=comma)
 |**<a name="rosterimpedance">Roster Impedance</a>**|
 |RosterPath|bkr_roster_more_no _toll.csv|Name of roster CSV file, including full directory path
 |RosterCombinations Path|bkr-roster .combinations.csv|Name of valid roster combinations CSV file, including full directory path
@@ -60,11 +60,11 @@ A complete list of settings and their description is below. Note that a setting 
 |UseShortDistance CircuityMeasures|false|TRUE to use circuity distance in accessibility measures calculations
 |NodeDistanceReader Type|HDF5|Reader type for reading node-to-node distances
 |NodeIndexPath|node_index_2014.txt|file name for the file providing, for every node id, starting and end record indices in node short distance file (NodeDistancePath)
-|NodeIndexDelimiter|32|The delimiter for the input file (9=TAB, 32=space, 44=comma)
+|NodeIndexDelimiter|32|Delimiter of the node index file (9=TAB, 32=space, 44=comma)
 |NodeDistances Path|node_to_node_distance _2014.h5|File name for the file providing short distances for node pairs
 |MaximumBlending Distance|3|The maximum (network) distance for which short-distance blending should be used, in miles
-|RawParcelNode Path | parcel_nodes_2014.txt|File name providing the nearest node id for a parcel
-|RawParcelNode Delimiter | 32 |The delimiter for the input file (9=TAB, 32=space, 44=comma)
+|RawParcelNode Path |parcel_nodes_2014.txt|File name providing the nearest node id for a parcel
+|RawParcelNode Delimiter | 32 |Delimiter of the input parcel node file (9=TAB, 32=space, 44=comma)
 |**<a name="valueoftime">Value of Time</a>**|
 |VotVeryLowLow | 12 |Boundary between VeryLow and Low VOT groups, in Monetary units per hour
 |VotLowMedium | 24 |Boundary between Low and Medium VOT groups, in Monetary units per hour
@@ -75,11 +75,11 @@ A complete list of settings and their description is below. Note that a setting 
 |ChoiceModelRunner | Default| Type of choice model runner
 |Settings | DefaultSettings|
 | **<a name="debugsettings">Debug Settings</a>**|
-|TraceSimulatedChoice Outcomes | false|
-|TraceModelResult Validity | false|
+|TraceSimulatedChoice Outcomes | false| TRUE to trace simulated choice outcomes
+|TraceModelResult Validity | false| TRUE to trace model result
 |InvalidAttempts BeforeTrace | 100 | 
 |InvalidAttempts BeforeContinue | 4 | 
-|ReportInvalidPerson Days | false |
+|ReportInvalidPerson Days | false |TRUE to report invalid person days during a run
 |ShouldUse ShadowPricing | $SHADOW_PRICE|TRUE to apply shadow pricing for the Work Location and School Location models
 |UsualWorkParcel Threshold | 5|Parcel-specific threshold used in the shadow price calculations of usual work location
 |UsualSchoolParcel Threshold | 5|Parcel-specific threshold used in the shadow price calculations of usual school location
@@ -92,9 +92,9 @@ A complete list of settings and their description is below. Note that a setting 
 |UsualUniversity PercentTolerance | 5 |Percentage tolerance to trigger university parcel shadow price adjustment
 |UsualUniversity AbsoluteTolerance |25 |Absolute tolerance to trigger university parcel shadow price adjustment
 | **<a name="shadowpricesettings">Shadow Price Settings</a>**|
-|ShadowPriceDelimiter | 9 |The delimiter for the shadow price files (9=TAB, 32=space, 44=comma)
-|ShouldUse ParkAndRide ShadowPricing| true |If, True park and ride shadow pricing would be used in the model
-|ParkAndRide ShadowPrice Delimiter| 9 |The delimiter for the park and ride shadow pricing file (9=TAB, 32=space, 44=comma)
+|ShadowPriceDelimiter | 9 |Delimiter of the shadow price files (9=TAB, 32=space, 44=comma)
+|ShouldUse ParkAndRide ShadowPricing| true |TRUE to use park and ride shadow pricing in the model
+|ParkAndRide ShadowPrice Delimiter| 9 |Delimiter of the park and ride shadow pricing file (9=TAB, 32=space, 44=comma)
 |ParkAndRide ShadowPrice MaximumPenalty| -3.0 |
 |ParkAndRide ShadowPriceTime Spread| 20 |
 |ParkAndRide ShadowPriceStep Size| 0.15 |
