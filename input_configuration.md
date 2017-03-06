@@ -19,47 +19,47 @@ A complete list of settings and their description is below:
 |Setting|Value|Description|
 |-------|-----|-----------|
 |**<a name="primarysettings">Primary Settings</a>**|||
-|project_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new'|BKRCast directory
-|parcels_file_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new/ inputs/ 2014/landuse'| primary parcel file location
-|base_year|'2014'|Base year|
-|scenario_name|'2014'|Scenario name|
-|daysim_code|'[working_folder]/ daysim_2016'|Path of the folder with DaySim executable|
-|main_inputs_folder|'[working_folder]/ inputs'|Path of the inputs folder|
-|base_inputs|main_inputs_folder + scenario_name|
-|master_project|'LoadTripTables'|Master project name|
+|project_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new'|BKRCast directory. This needs to be updated for a new setup.
+|parcels_file_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new/ inputs/ 2014/landuse'| Primary parcel file location. This needs to be updated for a new setup
+|base_year|'2014'|Base year
+|scenario_name|'2014'|Scenario name. This is the name of the folder with scenario inputs under the inputs folder. 
+|daysim_code|'[working_folder]/ daysim_2016'|Path of the folder with DaySim executable. 
+|main_inputs_folder|'[working_folder]/ inputs'|Path of the inputs folder. 
+|base_inputs|main_inputs_folder + scenario_name|Path of the scenario inputs
+|master_project|'LoadTripTables'|Master project name
 |**<a name="subprocessflags">Sub-process Flags</a>**|
 |run_update_parking|False|Flag to update parking. Set to `True` if new parking data or a future-year scenario|
 |run_convert_hhinc_2000_2010|False|Flag to convert household income from 2000 dollars to 2010 dollars. Set to `True` if running year 2010 scenario and using year 2000 household data|
 |run_accessibility_calcs|True| Flag to run accessibility (parcel buffering) calculations. Set to `True` if an updated primary parcel file with new land use data|
-|run_copy_daysim_code|True|Flag to copy DaySim code to the DaySim directory used in the model|
-|run_setup_emme_project_folders|True|Flag to set up Emme project folders|
-|run_setup_emme_bank_folders|True|Flag to set up Emme bank folder|
-|run_copy_large_inputs|False|Flag to copy large inputs to appropriate directories. Set to `True` if scenario inputs are stored in `based_inputs` folder|
-|run_copy_seed_supplemental_trips|True|Flag to copy seed supplemental trips. Generally set to True unless you already have trips under `outputs/supplemental`|
-|run_import_networks|True|Flag to import network|
-|run_copy_seed_skims|True|Flag to copy seed skims|
+|run_copy_daysim_code|True|Flag to copy DaySim code to the DaySim directory used in the model. Set to `True` if a new DaySim code is updated in the DaySim folder
+|run_setup_emme_project_folders|True|Flag to set up Emme project folders. Set to `True` for a new setup
+|run_setup_emme_bank_folders|True|Flag to set up Emme bank folder. Set to `True` for a new setup
+|run_copy_large_inputs|False|Flag to copy large inputs to appropriate directories. Keep it to `False` as inputs are already in appropriate places. This switch would be eliminated soon.
+|run_copy_seed_supplemental_trips|True|Flag to copy seed supplemental trips. Generally set to `True` unless you already have trips under `outputs/supplemental`|
+|run_import_networks|True|Flag to import network. This switch can be set to `False` while debugging and a previous run has already imported the network to Emme database. It is advisable to set this to `True` while doing a full model run. 
+|run_copy_seed_skims|True|Flag to copy seed skims that DaySim will use on the first iteration. If this switch is set to `True`, make sure that you have skims under `base_inputs +'/seed_skims'`. Set to `False` if you rather want model to build starting skims using DaySim seed trips or already have starting skims under the `inputs` folder.  
 |create_no_toll_network|True|Flag to create no toll network|
-|run_skims_and_paths_seed_trips|True|Flag to run skimming and assignment using seed DaySim trips|
-|should_build_shadow_price|True|Flag to build shadow prices|
-|run_skims_and_paths|True|Flag to run skimming and assignment|
-|run_truck_model|True|Flag to run truck model|
-|run_supplemental_trips|True|Flag to run supplemental trips model|
-|run_daysim|True|Flag to run DaySim|
-|run_accessibility_summary|True|Flag to run accessibility summaries|
-|run_network_summary|True|Flag to run network summaries|
-|run_bkrcast_summary|True|Flag to run BKRCast demand (DaySim) summaries|
-|run_create_daily_bank|False|Flag to create daily bank|
-|run_ben_cost|True|Flag to run benefit cost analysis|
-|run_truck_summary|True|Flag to run truck summaries|
-|run_daysim_report|True|Flag to run general DaySim report|
-|run_day_pattern_report|True|Flag to run day pattern report|
-|run_mode_choice_report|True|Flag to run mode choice report|
-|run_dest_choice_report|True|Flag to run destination choice report|
-|run_long_term_report|True|Flag to run long term choice report|
-|run_time_choice_report|True|Flag to run time choice report|
-|run_district_summary_report|True|Flag to run district summaries|
-|run_landuse_summary|True|Flag to run landuse summaries|
-|run_tableau_db|False|Flag to run tableau software to display results on web
+|run_skims_and_paths_seed_trips|True|Flag to build starting skims (skimming and assignment) using DaySim seed trips. This flag is an alternative to `run_copy_seed_skims`. If both flags are set to `False`, make sure that starting skims are available under the `inputs` folder.
+|should_build_shadow_price|True|Flag to build shadow prices. If set to `True`, work and school shadow prices are updated using converged skims after the feedback iterations and then DaySim and assignment are run. Set to `False` if you are not too concerned with work and school location shadow prices. 
+|run_skims_and_paths|True|Flag to run skimming and assignment. It is advisable to keep it as `True`. This switch is useful while debugging. You can skip this step by setting it to `False`.
+|run_truck_model|True|Flag to run truck model. It is advisable to keep it as `True`. This switch is useful while debugging. You can skip this step by setting it to `False`. 
+|run_supplemental_trips|True|Flag to run supplemental trips model. It is advisable to keep it as `True`. This switch is useful while debugging. You can skip this step by setting it to `False`.
+|run_daysim|True|Flag to run DaySim. It is advisable to keep it as `True`. This switch is useful while debugging. You can skip this step by setting it to `False`.
+|run_accessibility_summary|True|Flag to run accessibility summaries. Set to `False` if you do not need statistics of the buffered parcel file.
+|run_network_summary|False|Flag to run network summaries. Set to `True` if you want to generate validation reports.
+|run_bkrcast_summary|True|Flag to run BKRCast demand summaries. Set to `False` if you do not need demand summaries. 
+|run_create_daily_bank|False|Flag to create daily network with volumes. This will add counts and summary Emme project. This flag is useful for assignment validation.
+|run_ben_cost|True|Flag to run benefit cost analysis. Set to `False` if benefit cost analysis is not required.
+|run_truck_summary|True|Flag to run truck summaries after truck model is run. Set to `False` if you do not need truck summaries.
+|run_daysim_report|True|Flag to run general DaySim report. This flag is activated only if `run_bkrcast_summary` is set to `True`.
+|run_day_pattern_report|True|Flag to run day pattern report. This flag is activated only if `run_bkrcast_summary` is set to `True`.
+|run_mode_choice_report|True|Flag to run mode choice report. This flag is activated only if `run_bkrcast_summary` is set to `True`.
+|run_dest_choice_report|True|Flag to run destination choice report. This flag is activated only if `run_bkrcast_summary` is set to `True`.
+|run_long_term_report|True|Flag to run long term choice report. This flag is activated only if `run_bkrcast_summary` is set to `True`.
+|run_time_choice_report|True|Flag to run time choice report. This flag is activated only if `run_bkrcast_summary` is set to `True`.
+|run_district_summary_report|True|Flag to run district summary. This flag is activated only if `run_bkrcast_summary` is set to `True`.
+|run_landuse_summary|True|Flag to run landuse inputs summary. This summarizes parcels and synthetic population.
+|run_tableau_db|False|Flag to run tableau software to display results on web. Set to `True` if you have the tableau software license and want to display results on the web.
 |**<a name="feedbackloopsettings">Feedback Loop Settings</a>**|||
 |pop_sample|[10, 2, 1]|DaySim population sampling rate by feedback loop, used in pop sampler|
 |max_iterations_list|[10, 100, 100]|Assignment iterations by feedback loop|
