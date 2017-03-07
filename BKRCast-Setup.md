@@ -41,14 +41,12 @@ Follow the steps below to setup BKRCast on your machine:
   * Clone the [BKRCast repository] (https://github.com/rsginc/bkrcast). This is a public repository and primarily contains scripts/programs and configuration files. `git clone https://github.com/RSGInc/BKRCast`
   * Clone the [BKRCast inputs repository] (https://github.com/RSGInc/BKRCastInputs). Due to large file sizes this repository will take some time to download all the files to your machine. This is a private repository and as name suggests contains input files. `git clone https://github.com/RSGInc/BKRCastInputs`
 
-1. Update [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py) and [input_configuration_simple.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration_simple.py):
+1. Update [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py):
 
   * Set `project_folder` to the BKRCast folder on your machine
   * Set `parcels_file_folder` to the directory of the primary parcel file
 
   ![Update input_configuration.py](images/update_input_config.png)
-
-  ![Update input_configuration_simple.py](images/update_input_config_simple.png)
 
 The below is a tree diagram of the BKRCast directory ready for a model run.
 
