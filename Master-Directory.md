@@ -12,3 +12,7 @@ The master model directory contains following directories/files:
 |input_configuration_simple.py|File|Model configuration settings file - simple version|
 |[daysim_configuration_template.properties](https://github.com/RSGInc/BKRCast/wiki/daysim_configuration)|File|daysim configuration settings template file|
 |[psrc_to_bkrcast_scripts](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast)|Directory| Python scripts used to convert psrc inputs to bkrcast|
+
+The below is a tree diagram of the BKRCast directory ready for a model run.
+
+![BKRCast Model Directory](bkrcast_directory_tree.png)
