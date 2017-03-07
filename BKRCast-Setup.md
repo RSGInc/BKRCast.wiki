@@ -62,4 +62,4 @@ The completed model setup (master model directory) shall contain following direc
 |[input_configuration.py](https://github.com/RSGInc/BKRCast/wiki/Input%20Configuration%20Settings)|File|Model configuration settings file|
 |input_configuration_simple.py|File|Model configuration settings file - simple version|
 |[daysim_configuration_template.properties](https://github.com/RSGInc/BKRCast/wiki/daysim_configuration)|File|daysim configuration settings template file|
-|[psrc_to_bkrcast_scripts](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast)|Directory| Python scripts used to convert psrc inputs to bkrcast|
+|[psrc_to_bkrcast_scripts](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast)|Directory| Python scripts used to convert psrc inputs to bkrcast. These scripts are not part of the model, rather used as pre-processing tools whenever required.|
