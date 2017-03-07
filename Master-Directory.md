@@ -15,4 +15,4 @@ The master model directory contains following directories/files:
 
 The below is a tree diagram of the BKRCast directory ready for a model run.
 
-![BKRCast Model Directory](bkrcast_directory_tree.png)
+![BKRCast Model Directory](images/bkrcast_directory_tree.png)
