@@ -212,11 +212,13 @@ Here is a list of scripts available in the folder:
 
 |Setting|Value|Description|
 |----------|---------|------|
-|wd | r'E:\Projects\Clients\ bkr\model\bkrcast\ inputs\Fares'|Working directory that contains input files
-|zoneTransitFileName | "transit_fare_zones.grt"| File containing transit fare by zones
-|zonePumaFileName | "puma00.ens"|File containing puma zone groups
+|transit_dir | r'E:\Projects\Clients\bkr\model\soundcast\inputs\Fares'|Directory containing the transit fare zones (transitFileName)
+|puma_dir |r'E:\Projects\Clients\bkr\model\soundcast\inputs\supplemental\generation\ensembles'|Directory containing the puma zone groups file (pumaFileName)
+|transitFileName | "transit_fare_zones.grt"| File containing transit fare by zones
+|pumaFileName | "puma00.ens"|File containing puma zone groups
 |tazSharesFileName | "psrc_to_bkr.txt"|SoundCast (PSRC) to BKR zones correspondence in the same folder as the script. Format: psrc_zone_id,bkr_zone_id,percent. Percent represents percent of SoundCast zone area within the corresponding BKRCast zone area.
-**Outputs:** The converted data file is output in the working directory (`wd`) with "_bkr" appended to file name.
+
+**Outputs:** The converted data file is output in the working directory (`wd`) with "_bkr" appended to file names.
 
 ## daysiminputcheck.py
 **Objective:** This script checks consistency between daysim parcel file and network skims
