@@ -139,10 +139,10 @@ Here is a list of scripts available in the folder:
 |files_list | ["origin_tt.in", "destination_tt.in"]|Intrazonal time files
 |file_termtime | r'E:\Projects\Clients\bkr\ data\frombkr\Network\ network updates\ bkrcast_autoterminaltime.csv'|File path containing terminal time for every zone in BKRCast
 
-**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file names. Note that `destination_tt_bkr.in` file outputs quotes around values in the first column. To correct this, open the file in a text editor and replace `" all"` with ` all` (space should be present before the text).
+**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file names. Note that `destination_tt_bkr.in` file may write quotes around values in the first column. To correct this, open the file in a text editor and replace `" all"` with ` all` (space should be present before the text).
 
 ## psrc2bkr_skims.py
-**Objective:** This script crops psrc zones in seed skims to the length of bkrcast zone: `inputs/[tod].h5`. This script is used on 12 time periods.
+**Objective:** This script crops psrc zones in seed skims to the length of bkrcast zone: `inputs/[tod].h5`. This script is used for processing skims for 12 time periods. As now BKRCast is four time periods, this script is no longer needed.
 
 **Settings:** The user needs to update the following settings before running the script:
 
@@ -152,7 +152,7 @@ Here is a list of scripts available in the folder:
 |tods | ['5to6', '6to7', '7to8', '8to9', '9to10', '10to14', '14to15', '15to16', '16to17', '17to18', '18to20', '20to5' ]|Time of day categories
 |num_bkr_zones | 1530|Number of BKRCast zones
 
-**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file name.
+**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file names.
 
 ## psrc2bkr_tazdistricts.py
 **Objective:** This script updates district correspondence in the TAZ index file: `inputs/TAZIndex.txt`
@@ -168,7 +168,7 @@ Here is a list of scripts available in the folder:
 **Outputs:** The converted data file is produced in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## psrc2bkr_trips.py
-**Objective:** This script updates zones in supplemental trips: `inputs/supplemental/trips/[tod].h5`
+**Objective:** This script updates zones in supplemental trips: `inputs/supplemental/trips/[tod].h5`. This script is used for processing skims for 12 time periods. As now BKRCast is four time periods, this script may not be required.
 
 **Settings:** The user needs to update the following settings before running the script:
 
@@ -181,7 +181,7 @@ Here is a list of scripts available in the folder:
 **Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## psrc2bkr_skims_tod.py
-**Objective:** This script updates group name in skim files: inputs/[tod].h5
+**Objective:** This script updates group names in skim files: inputs/[tod].h5
 
 **Settings:** The user needs to update the following settings before running the script:
 
@@ -190,7 +190,7 @@ Here is a list of scripts available in the folder:
 |wd|r"E:\Projects\Clients\bkr\ model\bkrcast_tod_new\inputs"|Working directory that contains skim files
 |tods | ['6to9', '9to1530', '1530to1830', '1830to6']|Time of day categories
 
-**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file name.
+**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file names.
 
 ## psrc2bkr_zonedata.py
 **Objective:** This script updates zones in supplemental model zone data: `inputs/supplemental/generation/landuse/tazdata.in`
