@@ -49,7 +49,7 @@ Here is a list of scripts available in the folder:
 |files_emp| ["hhemp", "const.in"]|Employment related truck files
 |tazSharesFileName| "psrc_to_bkr.txt"|SoundCast (PSRC) to BKR zones correspondence in the same folder as the script. Format: psrc_zone_id,bkr_zone_id,percent. Percent represents percent of SoundCast zone area within the corresponding BKRCast zone area. 
 
-**Outputs:** The converted data files are produced in the working directory (`wd`).
+**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to input file names.
 
 ##psrc2bkr_parcel.py
 **Objective:** This script updates zones in primary parcel file: `inputs/accessibility/parcels_urbansim.txt`
@@ -58,29 +58,34 @@ Here is a list of scripts available in the folder:
 
 |Setting|Value|Description|
 |----------|---------|------|
-|wd|r"E:\Projects\Clients\bkr\ model\bkrcast_tod\inputs\ accessibility"|Working directory containing the primary parcel files. This should be directory with SoundCast data file.
+|wd|r"E:\Projects\Clients\bkr\ model\bkrcast_tod\inputs\ accessibility"|Working directory containing the primary parcel file. This should be directory with SoundCast data file.
 |parcel_file| 'parcels_urbansim_psrc.txt'|Primary parcel file name
-|parcel_bkr_taz_file| "parcel_updated_bkrtaz.csv"|Parcels to BKRCast zone system correspondence
+|parcel_bkr_taz_file| "parcel_updated_bkrtaz.csv"|Parcels to BKRCast zone system correspondence. This file should be in the same directory as the script.
 
-**Outputs:** The converted data file is produced in the working directory (`wd`).
+**Outputs:** The converted data file is produced in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## psrc2bkr_calibration.py
-**Objective:** This script updates zones in inputs files used in calibration summary. The files are located under `scripts/summarize/inputs/calibration`: `survey.h5`, `TAZ_TAD_County.csv`, and `FAZ_TAZ.xlsx`
+**Objective:** This script updates zones in inputs files used in calibration summary. The input files are located under `scripts/summarize/inputs/calibration`: `survey.h5`, `TAZ_TAD_County.csv`, and `FAZ_TAZ.xlsx`
 
 **Settings:** The user needs to update the following settings before running the script:
 
 |Setting|Value|Description|
 |----------|---------|------|
-|calibration_dir| r'E:\Projects\Clients\bkr\ model\bkrcast_tod\scripts\ summarize\inputs\calibration'|Calibration directory which contains files to be converted
+|calibration_dir| r'E:\Projects\Clients\bkr\ model\soundcast\scripts\ summarize\inputs\calibration'|Calibration directory which contains files to be converted
 |zonefiles|["TAZ_TAD_County.csv", "FAZ_TAZ.xlsx"]| Zone correspondence input files
 |survey_file| "survey_psrc.h5"|Survey file
-|inputs_dir| r'E:\Projects\Clients\bkr\ model\bkrcast_tod\inputs'|Input directory that contains buffered parcel file
-|parcel_file| "buffered_parcels.dat"|Buffered parcel file name
+|inputs_dir| r'E:\Projects\Clients\bkr\ model\bkrcast_tod\inputs'|Input directory that contains BKRCast buffered parcel file
+|parcel_file| "buffered_parcels.dat"|BKRCast buffered parcel file name
 |survey_file_new| "survey.h5"|The converted survey file name when `runDaySimFormat` is run independently
+|tazSharesFileName|"psrc_to_bkr.txt"|SoundCast (PSRC) to BKR zones correspondence in the same folder as the script. Format: psrc_zone_id,bkr_zone_id,percent. Percent represents percent of SoundCast zone area within the corresponding BKRCast zone area.
+|zone_file | "TAZ_TAD_County.csv"|Zone to district and county correspondence file
+|faz_file | "FAZ_TAZ.xlsx"| Zone to FAZ correspondence file
+|district_lookup_file | "district_lookup.csv"|zone to district lookup file
+|zoneLatLongFileName | 'bkr_zone_lat_long.csv'|zone lattitude and longitude file in the same directory as the script.
 |runSurveyFile|True|`True` if survey file needs to be converted
 |runDaySimFormat|True|`True` if the converted file needs to be converted to DaySim text format (*.dat)
 
-**Outputs:** The converted data files are produced in the inputs directory (`calibration_dir`).
+**Outputs:** The converted data files are produced in the inputs directory (`calibration_dir`) with "_bkr" appended to file names.
 
 ## psrc2bkr_hhs.py
 **Objective:** This script updates household zone in synthetic population: `inputs/hh_and_person.h5`
@@ -89,11 +94,12 @@ Here is a list of scripts available in the folder:
 
 |Setting|Value|Description|
 |----------|---------|------|
-|wd| "E:/Projects/Clients/bkr/ model/bkrcast_tod/inputs/"|Working directory that contains input files
+|wd| "E:/Projects/Clients/bkr/ model/soundcast/inputs/"|Working directory that contains popsyn input files
 |popsynFileName| "hh_and_persons.h5"|Synthetic population file name
-|parcelFileName| "buffered_parcels.dat"|Buffered parcel file name
+|parcel_dir| "E:/Projects/Clients/bkr/ model/soundcast/inputs/"|Directory containing the BKRCast buffered parcel file
+|parcelFileName| "buffered_parcels.dat"|BKRCast buffered parcel file name
 
-**Outputs:** The converted data file is produced in the working directory (`wd`).
+**Outputs:** The converted data file is produced in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## psrc2bkr_auto.py
 **Objective:** This script updates origin and destination zones in truck model input: `inputs/4k/auto.h5`
@@ -102,12 +108,12 @@ Here is a list of scripts available in the folder:
 
 |Setting|Value|Description|
 |----------|---------|------|
-|wd| "E:/Projects/Clients/bkr/ model/soundcast/inputs/4k/"|Working directory that contains input files
-|tazSharesFileName|"psrc_to_bkr.txt"|SoundCast (PSRC) to BKR zones correspondence in the same folder as the script. Format: psrc_zone_id,bkr_zone_id,percent. Percent represents percent of SoundCast zone area within the corresponding BKRCast zone area. 
+|wd| "E:/Projects/Clients/bkr/ model/soundcast/inputs/4k/"|Working directory that contains input file
 |auto_file|"auto.h5"|Auto file name
+|tazSharesFileName|"psrc_to_bkr.txt"|SoundCast (PSRC) to BKR zones correspondence in the same folder as the script. Format: psrc_zone_id,bkr_zone_id,percent. Percent represents percent of SoundCast zone area within the corresponding BKRCast zone area. 
 |num_bkr_zones|1530|Total BKRCast zones
 
-**Outputs:** The converted data file is produced in the working directory (`wd`).
+**Outputs:** The converted data file is produced in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## psrc2bkr_daysimtrips.py
 **Objective:** This script updates origin and destination zones in seed DaySim trips: `inputs/daysim_outputs_seed_trips.h5`
@@ -117,10 +123,10 @@ Here is a list of scripts available in the folder:
 |Setting|Value|Description|
 |----------|---------|------|
 |wd | "E:/Projects/Clients/bkr/ model/bkrcast_tod/inputs/"|Working directory that contains seed DaySim trips file
-|daysimFileName | "daysim_outputs_seed_trips.h5"|Seed DaySim output file
+|seedTripsFileName | "daysim_outputs_seed_trips.h5"|Seed DaySim trips file
 |tazSharesFileName | "psrc_to_bkr.txt"|SoundCast (PSRC) to BKR zones correspondence in the same folder as the script. Format: psrc_zone_id,bkr_zone_id,percent. Percent represents percent of SoundCast zone area within the corresponding BKRCast zone area. 
 
-**Outputs:** The converted data file is produced in the working directory (`wd`).
+**Outputs:** The converted data file is produced in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## psrc2bkr_intrazonal.py
 **Objective:** This script updates from/to zones for intra-zonal inputs located under `inputs/IntraZonals`: `origin_tt.in`, `destination_tt.in`
@@ -133,10 +139,10 @@ Here is a list of scripts available in the folder:
 |files_list | ["origin_tt.in", "destination_tt.in"]|Intrazonal time files
 |file_termtime | r'E:\Projects\Clients\bkr\ data\frombkr\Network\ network updates\ bkrcast_autoterminaltime.csv'|File path containing terminal time for every zone in BKRCast
 
-**Outputs:** The converted data files are produced in the working directory (`wd`).
+**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file names. Note that `destination_tt_bkr.in` file outputs quotes around values in the first column. To correct this, open the file in a text editor and replace `" all"` with ` all` (space should be present before the text).
 
 ## psrc2bkr_skims.py
-**Objective:** This script updates zones in seed skims: `inputs/[tod].h5`
+**Objective:** This script crops psrc zones in seed skims to the length of bkrcast zone: `inputs/[tod].h5`. This script is used on 12 time periods.
 
 **Settings:** The user needs to update the following settings before running the script:
 
@@ -146,7 +152,7 @@ Here is a list of scripts available in the folder:
 |tods | ['5to6', '6to7', '7to8', '8to9', '9to10', '10to14', '14to15', '15to16', '16to17', '17to18', '18to20', '20to5' ]|Time of day categories
 |num_bkr_zones | 1530|Number of BKRCast zones
 
-**Outputs:** The converted data files are produced in the working directory (`wd`).
+**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## psrc2bkr_tazdistricts.py
 **Objective:** This script updates district correspondence in the TAZ index file: `inputs/TAZIndex.txt`
@@ -159,7 +165,7 @@ Here is a list of scripts available in the folder:
 |zoneFileName | "TAZIndex.txt"| Zone index file name
 |tazSharesFileName | "psrc_to_bkr.txt"|SoundCast (PSRC) to BKR zones correspondence in the same folder as the script. Format: psrc_zone_id,bkr_zone_id,percent. Percent represents percent of SoundCast zone area within the corresponding BKRCast zone area. 
 
-**Outputs:** The converted data file is produced in the working directory (`wd`).
+**Outputs:** The converted data file is produced in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## psrc2bkr_trips.py
 **Objective:** This script updates zones in supplemental trips: `inputs/supplemental/trips/[tod].h5`
@@ -172,7 +178,7 @@ Here is a list of scripts available in the folder:
 |tods | ['5to6', '6to7', '7to8', '8to9', '9to10', '10to14', '14to15', '15to16', '16to17', '17to18', '18to20', '20to5' ]|Time of day categories
 |tazSharesFileName | "psrc_to_bkr.txt"|SoundCast (PSRC) to BKR zones correspondence in the same folder as the script. Format: psrc_zone_id,bkr_zone_id,percent. Percent represents percent of SoundCast zone area within the corresponding BKRCast zone area. 
 
-**Outputs:** The converted data files are produced in the working directory (`wd`).
+**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## psrc2bkr_skims_tod.py
 **Objective:** This script updates group name in skim files: inputs/[tod].h5
@@ -184,7 +190,7 @@ Here is a list of scripts available in the folder:
 |wd|r"E:\Projects\Clients\bkr\ model\bkrcast_tod_new\inputs"|Working directory that contains skim files
 |tods | ['6to9', '9to1530', '1530to1830', '1830to6']|Time of day categories
 
-**Outputs:** The converted data files are produced in the working directory (`wd`).
+**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## psrc2bkr_zonedata.py
 **Objective:** This script updates zones in supplemental model zone data: `inputs/supplemental/generation/landuse/tazdata.in`
@@ -197,7 +203,7 @@ Here is a list of scripts available in the folder:
 |files_zone | ["tazdata.in"]|Zone data file
 |tazSharesFileName | "psrc_to_bkr.txt"|SoundCast (PSRC) to BKR zones correspondence in the same folder as the script. Format: psrc_zone_id,bkr_zone_id,percent. Percent represents percent of SoundCast zone area within the corresponding BKRCast zone area.
 
-**Outputs:** The converted data file is output in the working directory (`wd`).
+**Outputs:** The converted data file is output in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## psrc2bkr_zonegroups.py
 **Objective:** This script updates puma zone groups and transit zones: `inputs/fares/transit_fare_zones.grt`, `inputs/supplemental/generation/ensembles/puma00.ens`
@@ -210,7 +216,7 @@ Here is a list of scripts available in the folder:
 |zoneTransitFileName | "transit_fare_zones.grt"| File containing transit fare by zones
 |zonePumaFileName | "puma00.ens"|File containing puma zone groups
 
-**Outputs:** The converted data file is output in the working directory (`wd`).
+**Outputs:** The converted data file is output in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## daysiminputcheck.py
 **Objective:** This script checks consistency between daysim parcel file and network skims
@@ -238,7 +244,7 @@ Here is a list of scripts available in the folder:
 |ext | "*.H5"| Extension of the files that needs to be repacked
 |h5repack | '"C:\\Program Files\\ HDF_Group\\HDF5\\ 1.8.17\\bin\\ h5repack.exe"'|Repack executable file full path
 
-**Outputs:** The repacked data files are produced in the same folder as the input files.
+**Outputs:** The repacked data files are produced in the same folder as the input files with "_bkr" appended to file names.
 
 ## run_bkr_sampling_tests.py
 **Objective:** This script runs sampling test runs.
