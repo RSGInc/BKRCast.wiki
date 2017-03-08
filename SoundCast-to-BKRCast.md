@@ -190,7 +190,7 @@ Here is a list of scripts available in the folder:
 |wd|r"E:\Projects\Clients\bkr\ model\bkrcast_tod_new\inputs"|Working directory that contains skim files
 |tods | ['6to9', '9to1530', '1530to1830', '1830to6']|Time of day categories
 
-**Outputs:** The converted data files are produced in the working directory (`wd`) with "_bkr" appended to file names.
+**Outputs:** The converted data files are produced in the working directory (`wd`) with the same file names.
 
 ## psrc2bkr_zonedata.py
 **Objective:** This script updates zones in supplemental model zone data: `inputs/supplemental/generation/landuse/tazdata.in`
@@ -215,7 +215,7 @@ Here is a list of scripts available in the folder:
 |wd | r'E:\Projects\Clients\ bkr\model\bkrcast\ inputs\Fares'|Working directory that contains input files
 |zoneTransitFileName | "transit_fare_zones.grt"| File containing transit fare by zones
 |zonePumaFileName | "puma00.ens"|File containing puma zone groups
-
+|tazSharesFileName | "psrc_to_bkr.txt"|SoundCast (PSRC) to BKR zones correspondence in the same folder as the script. Format: psrc_zone_id,bkr_zone_id,percent. Percent represents percent of SoundCast zone area within the corresponding BKRCast zone area.
 **Outputs:** The converted data file is output in the working directory (`wd`) with "_bkr" appended to file name.
 
 ## daysiminputcheck.py
