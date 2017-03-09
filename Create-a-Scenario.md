@@ -48,3 +48,5 @@ After updating the primary parcel file and before starting a model run, make sur
 The model system may need to be calibrated and validated with the availability of new data sets or to further improve representation of current travel patterns in the region. A calibration of the resident travel pattern will result in updated DaySim coefficient files. The updated coefficients file should be replaced in the [coefficients folder] (https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/coefficients) under the inputs directory.
 
 A description of the coefficient files is provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients).
+
+## Adding/Splitting a Zone
