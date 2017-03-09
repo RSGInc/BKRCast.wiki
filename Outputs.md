@@ -252,3 +252,10 @@ empoth_p	|Real >=0	|The number of other sector employees working on a parcel. Ty
 |dist_fry	|Real >=0	|The distance to the nearest ferry terminal in miles (999 If no stops within 3 miles)
 |dist_lrt	|Real >=0	|The distance to the nearest light rail stop in miles (999 If no stops within 3 miles)
 |dist_park	|Real >=0	|The distance to the edge of the nearest public open space area (999 If no areas within 3 miles, or if no open space file supplied)
+
+Relevant DaySim configuration parameters:
+* RawParcelPath  (string file name and path)
+* RawParcelDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+* UseShortDistanceNodeToNodeMeasures (set True if node distance files are available)
+* UseShortDistanceCircuityMeasures (set True if circuity measures are available on the parcel file. The NodeToNodeMeasures setting takes precedence over this one)
+* MaximumBlendingDistance (the maximum distance, in miles, to which the short distance measures are used to adjust zone-to-zone skim-based travel times) 
