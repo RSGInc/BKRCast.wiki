@@ -16,7 +16,6 @@
   - Updated documentation as requested; @Hu review
   - @Nagendra – still need to add/split zone scenario
 
-Stochastic runs
--	50 runs complete
--	5 spatial sampling size scenarios each with 10 random seeds
--	@Nagendra - will review/summarize for next call
+## Stochastic runs
+  - 50 runs completE; 5 spatial sampling size scenarios each with 10 random seeds
+  - @Nagendra - will review/summarize for next call
