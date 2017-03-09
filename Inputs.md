@@ -12,7 +12,7 @@ The table below lists the directories and files in `inputs` folder under the mas
 |[2014](https://github.com/RSGInc/BKRCast/wiki/Inputs#2014)|Directory|Land use and skim inputs for 2014 scenario|
 |[lu_type.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#lu_typecsv)|File|Land use type definitions|
 |**DaySim**|
-|[parcels_urbansim.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#buffered-parcel-file-buffered_parcelsdat)|File|Primary parcel file. This is an input to ccessibility calculations that produces a buffered parcel file for DaySim to use.|
+|[parcels_urbansim.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|File|Primary parcel file. This is an input to ccessibility calculations that produces a buffered parcel file for DaySim to use.|
 |[node_index_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-index-file-node_index_2014txt)|File|Node index file|
 |[node_to_node_distance_2014.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node to node shortest distances|
 |[parcel_nodes_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|
@@ -152,7 +152,7 @@ The file contains land-use type definitions.
 
 ## DaySim
 
-### Buffered Parcel File (buffered_parcels.dat)
+### Primary Parcel File (parcels_urbansim.txt)
 
 This file is ASCII delimited with a header record. `Real>=0` below indicates a non-negative number which does not need to be an integer value.
 
