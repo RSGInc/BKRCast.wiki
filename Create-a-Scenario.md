@@ -3,8 +3,8 @@ This section provides guidance on steps necessary to perform in order to reflect
 * [Network Changes](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#network-changes)
 * [Employment Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#employment-change)
 * [Population Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#population-change)
-* [Adding/Splitting a Zone]()
 * [Update Model Coefficients](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#update-model-coefficients)
+* [Adding/Splitting a Zone](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#addingsplitting-a-zone)
 
 ## Network Changes
 In the instances where there are new highway or transit network developments, the changes can be reflected by editing the networks in Emme environment and exporting the networks in formats required in the model system. 
