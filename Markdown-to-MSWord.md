@@ -8,5 +8,5 @@ This section provides instructions on how to convert a wiki markdown (\*.md) fil
 
 ## Convert to DOCX
 * Open a command prompt and navigate to your working directory
-* Type: `pandoc README.cmd -o README.docx`
+* Type: `pandoc README.md -o README.docx`
 * This will create a 'README.docx' file in your working directory
