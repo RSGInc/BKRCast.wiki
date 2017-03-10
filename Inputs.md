@@ -467,8 +467,8 @@ This directory contains data and settings for the truck model.
 
 |Name|Description|
 |----|-----------|
-|tazdata.in|land use variables - households by income, employment, group quarter population, college (full-time) enrollment
-|hhemp|Household and employment data
+|tazdata.in|Zone land use variables - households by income, employment, group quarter population, college (full-time) enrollment
+|hhemp|Household and employment data by zone
 |trucks.in|Zones with industrial use allowed
 |district19_ga.ens|zone partions: ga01 (Bellevue), ga02(Kirkland), ga03(Redmond), ga04(Bellevue Fringe), ga05(Kirkland Fringe), ga06(Redmond Fringe), ga07(External), ga08(External Stations), ga09(Park and Ride)
 |agshar.in|Agricultural/forestry/fishing employment share in taz
