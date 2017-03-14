@@ -50,3 +50,17 @@ The model system may need to be calibrated and validated with the availability o
 A description of the coefficient files is provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients).
 
 ## Adding/Splitting a Zone
+A future scenario may require adding a new zone to the model system. A new zone can be added by splitting an existing zone into two and assigning new zone label. To reflect this change in the model system, the following inputs need to be updated:
+
+* **Primary parcel file** (`urbansim_parcels.txt`) - Update zone correspondence (`taz_p`) of the parcels residing in the split zones. Here it is assumed that the zone is split along the parcel edges which means that no parcel would correspond to more than one zones.
+
+* Zone index file (`TAZIndex.txt`)
+* Synthetic population (`hh_and_persons.h5`)
+* Zone to district correspondence (`TAZ_District_CrossWalk.csv`)
+* IntraZonal (`origin.tt` & `destination.tt`)
+* Zone partitions (`district19_ga.ens`)
+* Truck files
+  * Zonal data (`tazdata.in`)
+  * Household empoyment data (`hhemp.in`) 
+  * Truck shares (agshar.in, equipshar.in, minshar.in, prodshar.in, tcushar.in, whlshar.in)
+  * External trips (medium_trucks_ee.in, medium_trucks_ie.in, medium_trucks_ei.in, heavy_trucks_ee.in, heavy_trucks_ie.in, heavy_trucks_ei.in)
