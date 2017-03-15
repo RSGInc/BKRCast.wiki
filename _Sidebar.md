@@ -1,4 +1,4 @@
-#[[BKRCast|home]]
+# [[BKRCast|home]]
 
 # Project Management
 
@@ -8,7 +8,7 @@
 # User's Guide
 - [[Overview]]
 - [[System Requirements]]
-- [Setup](BKRCast Setup)
+- [Setup](BKRCast-Setup)
 - [[Run Model]]
 - [[Model Run Settings]]
 - Model System
