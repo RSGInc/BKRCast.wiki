@@ -40,4 +40,4 @@ R is primarily used to process and summarize DaySim outputs. Various summaries a
 ### GitHub
 * Download and install [Git for Windows](https://git-scm.com/download/win) and [Git Large File Storage (LFS)](https://git-lfs.github.com/)
 
-As the model setup and inputs are versioned in a [GitHub repository] (https://github.com/rsginc/bkrcast), it is recommended to have Git for Windows and Git Large File Storage (LFS) installed for downloading the latest model setup.
+As the model setup and inputs are versioned in a [GitHub repository](https://github.com/rsginc/bkrcast), it is recommended to have Git for Windows and Git Large File Storage (LFS) installed for downloading the latest model setup.
