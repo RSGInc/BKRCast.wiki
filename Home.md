@@ -16,7 +16,7 @@ BKRCast is based on PSRC's (Puget Sound Regional Council) [SoundCast](https://gi
 
 - [[Overview]]
 - [[System Requirements]]
-- [Setup](BKRCast Setup)
+- [Setup](BKRCast-Setup)
 - [[Run Model]]
 - [[Model Run Settings]]
 - Model System
