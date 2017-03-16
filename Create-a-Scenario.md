@@ -52,18 +52,22 @@ A description of the coefficient files is provided [here](https://github.com/RSG
 ## Adding/Splitting a Zone
 A future scenario may require adding a new zone to the model system. A new zone can be added by splitting an existing zone into two and assigning new zone label. To reflect this change in the model system, the following inputs need to be updated:
 
-* **Primary parcel file** (`urbansim_parcels.txt`) - Update zone correspondence (`taz_p`) of the parcels residing in the split zones. Here it is assumed that the zone is split along the parcel edges which means that no parcel would correspond to more than one zones. Details of the parcel file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt).
+* **Primary parcel file** (`urbansim_parcels.txt`) - Update zone correspondence (`taz_p`) of the parcels residing in the updated/new zones. Here it is assumed that a zone is split along the parcel edges which means that no parcel would correspond to more than one zone. Details of the parcel file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt).
 
-* Zone index file (`TAZIndex.txt`) - Details of the zone index file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt).
+* **Zone index file** (`TAZIndex.txt`) - Update zone ids and corresponding fields in the zone index file. This file is an inpput to DaySim and indicates which zone numbers are valid. Details of the zone index file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt).
 
-* Synthetic population (`hh_and_persons.h5`) - Update household zone (`hhtaz`) in HOUSEHOLD and usual work location (`pwtaz`) and usual school location (`pstaz`) in PERSON. Synthetic population is an input to DaySim and provide population (households and persons) characteristics in the model region. Household characteristics Details of the synthetic population file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5).
+* **Synthetic population** (`hh_and_persons.h5`) - For the households and persons in the updated/new zones, update household zone (`hhtaz`) in HOUSEHOLD and usual work location (`pwtaz`) and usual school location (`pstaz`) in PERSON. The synthetic population file is an input to DaySim and provides population (households and persons) characteristics of the model region. Details of the synthetic population file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5).
 
-* Zone to district correspondence (`TAZ_District_CrossWalk.csv`) - Update the zone ids and corresponding districts in the correspondence file. This file is used in popsampler process to identify zones corresponding to a district. Details of the zone index file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv).
+* **Zone to district correspondence** (`TAZ_District_CrossWalk.csv`) - For the updated/new zones, update/add the zone ids and corresponding districts in the correspondence file. This file is used in popsampler process to identify zones corresponding to a district. Details of the zone index file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv).
 
-* IntraZonal (`origin.tt` & `destination.tt`) - Details of the zone index file are [here]()
-* Zone partitions (`district19_ga.ens`) - Details of the zone index file are [here]()
-* Truck files
-  * Zonal data (`tazdata.in`)
-  * Household empoyment data (`hhemp.in`) 
-  * Truck shares (agshar.in, equipshar.in, minshar.in, prodshar.in, tcushar.in, whlshar.in)
-  * External trips (medium_trucks_ee.in, medium_trucks_ie.in, medium_trucks_ei.in, heavy_trucks_ee.in, heavy_trucks_ie.in, heavy_trucks_ei.in)
+* **Intra-zonal files** (`taz_acres.in` `origin.tt` & `destination.tt`) - For the updated/new zones, update terminal times at origin and destionation. Also update/add zone acres. Details of the three intra-zonal files are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#intrazonals).
+
+* **Truck files** - Several truck files needs to be updated to reflect the updated/new zones. 
+  * Zone partitions (`district19_ga.ens`) - Update/add zone partition for the updated/new zones
+  * Zonal data (`tazdata.in`) - Update land use variables (households by income, employment, group quarter population, college (full-time) enrollment) for the updated/new zones.
+  * Household empoyment data (`hhemp.in`) - Update/add household and employment data for the updated/new zones
+  * Truck shares (`agshar.in`, `equipshar.in`, `minshar.in`, `prodshar.in`, `tcushar.in`, `whlshar.in`) - Update/add employment shares by industry type for the updated/new zones.
+  * External trips (`medium_trucks_ee.in`, `medium_trucks_ie.in`, `medium_trucks_ei.in`, `heavy_trucks_ee.in`, `heavy_trucks_ie.in`, `heavy_trucks_ei.in`) - if applicable, update/add internal-external trips by truck type (medium or heavy) for the updated/new zones.
+
+   Details of the above truck files are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#trucks).
+ 
