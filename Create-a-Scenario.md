@@ -52,13 +52,16 @@ A description of the coefficient files is provided [here](https://github.com/RSG
 ## Adding/Splitting a Zone
 A future scenario may require adding a new zone to the model system. A new zone can be added by splitting an existing zone into two and assigning new zone label. To reflect this change in the model system, the following inputs need to be updated:
 
-* **Primary parcel file** (`urbansim_parcels.txt`) - Update zone correspondence (`taz_p`) of the parcels residing in the split zones. Here it is assumed that the zone is split along the parcel edges which means that no parcel would correspond to more than one zones.
+* **Primary parcel file** (`urbansim_parcels.txt`) - Update zone correspondence (`taz_p`) of the parcels residing in the split zones. Here it is assumed that the zone is split along the parcel edges which means that no parcel would correspond to more than one zones. Details of the parcel file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt).
 
-* Zone index file (`TAZIndex.txt`)
-* Synthetic population (`hh_and_persons.h5`)
-* Zone to district correspondence (`TAZ_District_CrossWalk.csv`)
-* IntraZonal (`origin.tt` & `destination.tt`)
-* Zone partitions (`district19_ga.ens`)
+* Zone index file (`TAZIndex.txt`) - Details of the zone index file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt).
+
+* Synthetic population (`hh_and_persons.h5`) - Update household zone (`hhtaz`) in HOUSEHOLD and usual work location (`pwtaz`) and usual school location (`pstaz`) in PERSON. Synthetic population is an input to DaySim and provide population (households and persons) characteristics in the model region. Household characteristics Details of the synthetic population file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5).
+
+* Zone to district correspondence (`TAZ_District_CrossWalk.csv`) - Update the zone ids and corresponding districts in the correspondence file. This file is used in popsampler process to identify zones corresponding to a district. Details of the zone index file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv).
+
+* IntraZonal (`origin.tt` & `destination.tt`) - Details of the zone index file are [here]()
+* Zone partitions (`district19_ga.ens`) - Details of the zone index file are [here]()
 * Truck files
   * Zonal data (`tazdata.in`)
   * Household empoyment data (`hhemp.in`) 
