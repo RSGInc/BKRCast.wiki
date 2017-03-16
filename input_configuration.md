@@ -1,19 +1,30 @@
 # Overview
-This file contains overall model run settings such as data directory, what components to runs, number iterations etc.  The best place to start is the [primary settings](#primarysettings). Here is a summary of settings available in the file:
+This file contains model run settings such as data directory, what components to run, and number of iterations, among others.  It is recommended to start with the [primary settings](#primarysettings). The following is a summary of settings available in the file:
 
-* [primary settings](#primarysettings) - settings required to be updated for a new setup
-* [sub-process flags](#subprocessflags) - switches to turn on/off a particular model sub-component 
-* [feedback loops settings](#feedbackloopsettings) - settings related to feedback iterations 
-* [accessibility calculations](#accessibilitycalculations) - settings for accessibility calculations sub-process
-* [input checks](#inputchecks) - settings for input-checks
-* [daysim](#daysim) - settings related to a daysim run
-* [bike model settings](#bikemodelsettings) - settings for bike model
-* [truck model settings](#truckmodelsettings) - settings for truck model
-* [calibration/validation settings](#calibrationvalidationsettings) - settings for generating calibration and validation summaries
-* [benefit cost tool settings](#benefitcosttoolsettings) - settings for benefit cost tool
-* [map configuration settings](#mapconfigurationsettings) - settings for map comparisons
+* [primary settings](#primarysettings)
+  * Settings that must be updated for a new setup
+* [sub-process flags](#subprocessflags)
+  * Switches to turn model subcomponents on or off
+* [feedback loops settings](#feedbackloopsettings)
+  * Settings related to feedback iterations 
+* [accessibility calculations](#accessibilitycalculations)
+  * Settings for the accessibility calculations subprocess
+* [input checks](#inputchecks)
+  * Settings for input checks
+* [daysim](#daysim)
+  * Settings related to a DaySim run
+* [bike model settings](#bikemodelsettings)
+  * Settings for the bike model
+* [truck model settings](#truckmodelsettings)
+  * Settings for the truck model
+* [calibration/validation settings](#calibrationvalidationsettings)
+  * Settings for generating calibration and validation summaries
+* [benefit cost tool settings](#benefitcosttoolsettings)
+  * Settings for the benefit-cost tool
+* [map configuration settings](#mapconfigurationsettings)
+  * Settings for map comparisons
 
-A complete list of settings and their description is below:
+The following is a complete list of settings and their descriptions:
 
 # File Content
 |Setting|Value|Description|
