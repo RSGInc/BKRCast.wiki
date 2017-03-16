@@ -1,4 +1,4 @@
-There are two sets of system requirements to run BKRCast model:
+There are two sets of system requirements to run the BKRCast model:
 * [Hardware](https://github.com/RSGInc/BKRCast/wiki/System-Requirements#hardware)
 * [Software](https://github.com/RSGInc/BKRCast/wiki/System-Requirements#software)
 
