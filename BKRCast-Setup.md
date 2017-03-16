@@ -1,53 +1,57 @@
-This section contains two sub-sections:
+This section contains two subsections that describe the BKRCast model setup process:
 - [System Setup](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#system-setup)
 - [Model Setup](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#model-setup)
 
 ## System Setup
 
-To prepare a machine for a BKRCast run, follow the following steps:
+The following steps are recommended to prepare a machine for a BKRCast model run:
 
 ### Anaconda Installation
-* Anaconda can be downloaded from https://www.continuum.io/downloads. Choose 64bit version with Python 2.7.
-* Open Anaconda prompt window, install Pandana by `pip install pandana`.
-* Open Windows Environment variables setting, find system variable Path. Click Edit button. Move all Anaconda related paths (most like at the very end) to the very beginning. Save your change.
+* Download Anaconda [here](https://www.continuum.io/downloads)
+* Select the 64-bit version with Python 2.7
+* Open an Anaconda prompt window and install Pandana by `pip install pandana`
+* Open the Windows environment variables menu, locate the PATH system variable, and select the "edit" button 
+* Move all Anaconda-related paths (often found at the end) to the beginning
+* Save any changes
 
 ### Anaconda Python
-* Find your python install folder in windows file explorer and delete the folder ‘ply’ under `Ananconda2\Lib\site-packages`.
+* Locate the target Python install folder using Windows File Explorer and delete the folder "ply" under `Ananconda2\Lib\site-packages`
 * Copy the file `[Emme Path]\Python27\Lib\site-packages\Inro.pth` to Anaconda python install : `Anaconda2\Lib\site-packages`
 
-Emme's Python libraries can conflict with the Anaconda install used to run Python. As of Emme release 4.2.3, there is a known conflict with the Anaconda libraries. The "ply" library from Anaconda clashes with Emme. INRO's solution is to remove this library from the Anaconda install and rely on the Emme version instead. This can be done from the command prompt with `conda uninstall ply`. When this library is removed from Anaconda, Emme will look to its local install of these packages, which should have no conflicts.
+Emme's Python libraries can conflict with the Anaconda install used to run Python. As of Emme release 4.2.3, there is a known conflict with the Anaconda libraries. The "ply" library from Anaconda clashes with Emme. INRO's solution is to remove this library from the Anaconda install and rely on the Emme version instead. This can be done from the command prompt with `conda uninstall ply`. Emme looks to its local install of these packages when the "ply" library is removed from Anaconda, which should eliminate the known conflict.
 
-### EMME
-* Open EMME Desktop
-* Go to Tools --> Application Options --> Modeller.
+### Emme
+* Open Emme Desktop
+* Go to Tools → Application Options → Modeller
 
 ![Setup EMME](images/setup_emme.png)
 
-* Change ‘Python path’ to point to your Anaconda install folder and click “OK”.
-* Close EMME
+* Change "Python path" to point to the target Anaconda install folder and click “OK”
+* Close Emme
 
 ### GitHub Installation
-* Download and install Github desktop from https://desktop.github.com/. 
-* Download and install git-lfs from https://git-lfs.github.com/. 
-* Start Git LFS by entering `git lfs install` on a command line window.
+* Download and install GitHub Desktop from [here](https://desktop.github.com/) 
+* Download and install Git LFS from [here](https://git-lfs.github.com/) 
+* Start Git LFS by entering `git lfs install` in a command line window
 
 ![Start Git LFS](images/start_git_lfs.png)
 
 ## Model Setup
-Follow the steps below to setup BKRCast on your machine:
 
-1. Download setup
+The following steps are recommended to set up the BKRCast model on a machine:
 
-  * Clone the [BKRCast repository] (https://github.com/rsginc/bkrcast). This is a public repository and primarily contains scripts/programs and configuration files. `git clone https://github.com/RSGInc/BKRCast`
-  * Clone the [BKRCast inputs repository] (https://github.com/RSGInc/BKRCastInputs). Due to large file sizes this repository will take some time to download all the files to your machine. This is a private repository and as name suggests contains input files. `git clone https://github.com/RSGInc/BKRCastInputs`
+1. Download setup:
 
-1. Update [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py):
+  * Clone the [BKRCast repository](https://github.com/rsginc/bkrcast). This is a public repository and primarily contains scripts/programs and configuration files. `git clone https://github.com/RSGInc/BKRCast`
+  * Clone the [BKRCast inputs repository](https://github.com/RSGInc/BKRCastInputs). Due to its large file size this repository may take longer to download. This is a private repository that contains model input files. `git clone https://github.com/RSGInc/BKRCastInputs`
 
-  * Set `project_folder` to the BKRCast folder on your machine
+2. Update [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py):
+
+  * Set `project_folder` to the BKRCast folder on the target machine
   * Set `parcels_file_folder` to the directory of the primary parcel file
 
   ![Update input_configuration.py](images/update_input_config.png)
 
-The below is a tree diagram of the BKRCast directory ready for a model run.
+The following tree diagram represents a BKRCast model directory that is ready for a model run based on the aforementioned setup guidance.
 
 ![BKRCast Model Directory](images/bkrcast_directory_tree.png)
