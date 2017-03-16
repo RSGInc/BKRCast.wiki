@@ -47,7 +47,7 @@ After updating the primary parcel file and before starting a model run, make sur
 ## Update Model Coefficients
 The model system may need to be calibrated and validated with the availability of new data sets to further improve representation of current travel patterns in the region. A calibration of the resident travel pattern will result in updated DaySim coefficient files. The updated coefficients file should be replaced in the [coefficients folder](https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/coefficients) under the inputs directory.
 
-A description of the coefficient files is provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients).
+Descriptions of the coefficient files are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients).
 
 ## Adding/Splitting a Zone
 A future scenario may require modifying existing zones in the model system. The modifications may include splitting an existing zone into multiple or merging multiple zones into one. These changes would result in new zone labels and zonal attributes for the affected zones. The affected zones should be updated or added in the model system. To do so, the following model inputs needs to be revisited and updated:   
