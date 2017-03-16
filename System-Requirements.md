@@ -12,7 +12,7 @@ The following are recommended minimum hardware requirements for running the BKRC
 The following are recommended minimum software requirements for running the BKRCast model:
 
 ### Operating System
-* Window 7 or higher, 64-bit only
+* Windows 7 or higher, 64-bit only
 
 ### Emme
 * Emme 4.2.3 or higher, with license capable of processing at least 2,000 zone matrices
