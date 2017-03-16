@@ -3,7 +3,7 @@ This file contains model run settings such as data directory, what components to
 
 * [Primary Settings](#primarysettings)
   * Settings that must be updated for a new setup
-* [Sub-Process flags](#subprocessflags)
+* [Subprocess flags](#subprocessflags)
   * Switches to turn model subcomponents on or off
 * [Feedback Loops Settings](#feedbackloopsettings)
   * Settings related to feedback iterations 
@@ -38,7 +38,7 @@ The following is a complete list of settings and their descriptions:
 |main_inputs_folder|'[working_folder]/ inputs'|Path of the inputs folder 
 |base_inputs|main_inputs_folder + scenario_name|Path of the scenario inputs
 |master_project|'LoadTripTables'|Master project name
-|**<a name="subprocessflags">Sub-process Flags</a>**|
+|**<a name="subprocessflags">Subprocess Flags</a>**|
 |run_update_parking|False|Flag to update parking; set to `True` if new parking data or a future-year scenario|
 |run_convert_hhinc_2000_2010|False|Flag to convert household income from 2000 dollars to 2010 dollars; set to `True` if running year 2010 scenario and using year 2000 household data|
 |run_accessibility_calcs|True| Flag to run accessibility (parcel buffering) calculations; set to `True` if an updated primary parcel file with new land-use data|
