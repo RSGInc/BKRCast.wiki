@@ -26,6 +26,7 @@ This file contains settings for running DaySim. The settings are available in [d
 A complete list of settings and their description is below. Note that a setting with a value starting with `$` is set before starting a daysim run.
 
 #File Content
+
 |Setting|Value|Description|
 |-----|----|------|
 |**<a name="sampling">Sampling</a>**| | |
