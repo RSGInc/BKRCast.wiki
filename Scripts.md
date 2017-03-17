@@ -1,6 +1,6 @@
-BKRCast uses various python scripts to access Emme software modules and perform data calculations. Most of the scripts reside in the `scripts` folder under the master model directory with some main scripts present in the master model directory itself. 
+The BKRCast model uses Python scripts to access Emme software modules and perform data calculations. Most of the scripts reside in the `scripts` folder under the master model directory. Some main scripts reside in the master model directory. 
 
-Here is a list of scripts used in the model system:
+The following is a list of scripts used in the model system:
 
 |File|Description|
 |:----|:--------|
@@ -8,11 +8,11 @@ Here is a list of scripts used in the model system:
 |run_bkrcast.py|Primary BKRCast run file|
 |[emme_configuration.py](emme_configuration)|Emme configuration settings file|
 |[input_configuration.py](input_configuration)|Model configuration settings file|
-|input_configuration_simple.py|Model configuration settings file - simple version|
+|input_configuration_simple.py|Model configuration settings file (simple version)|
 |**Activity-Based Model (DaySim)**|
 |[daysim_configuration_template.properties](daysim_configuration)|DaySim configuration settings template file|
 |`scripts/` popsampler.py|DaySim population sampler
-|`scripts/network/` daysim_zone_input.py|Creates DaySim inputs: TAZ index file (`TAZIndex.txt`) and park and ride file (`p_r_nodes.csv`)
+|`scripts/network/` daysim_zone_input.py|Creates DaySim inputs: TAZ index file (`TAZIndex.txt`) and park-and-ride file (`p_r_nodes.csv`)
 |`scripts/accessibility/` accessibility.py|Runs accessibility calculations
 |`scripts/utils/` create_node_to_node_index.py|Creates node index file (`node_index_2014.txt`)
 |`scripts/utils/` shadow_pricing_check.py|Checks shadow pricing convergence
@@ -31,7 +31,7 @@ Here is a list of scripts used in the model system:
 |`scripts/` summary_functions.py|Computation functions
 |`scripts/summarize/calibration/` daysim_summary.py|needed?
 |`scripts/summarize/calibration/` get_skims.py|Functions to extract required skim data to data frames
-|`scripts/summarize/calibration/` SCsummary.py|Runs calibration summaries that compare DaySim outputs to survey data. The script writes out several summary reports in the outputs folder. 
+|`scripts/summarize/calibration/` SCsummary.py|Runs calibration summaries that compare DaySim outputs to survey data; the script writes out several summary reports in the outputs folder
 |`scripts/summarize/calibration/` summary_functions.py|Computation functions
 |**Other Summaries**|
 |`scripts/summarize/exploratory/` bike_summary.py|Generates bike model output summary
@@ -48,11 +48,11 @@ Here is a list of scripts used in the model system:
 |**Other**|
 |`scripts/` data_wrangling.py|Functions to convert data from one form to another
 |`scripts/` EmmeProject.py|Functions to access Emme modules
-|`scripts/` logcontroller.py|Create custom logger
+|`scripts/` logcontroller.py|Creates custom logger
 |`scripts/archive/` archive.py|needed?
 |`scripts/archive/` revive.py|needed?
 |`scripts/utils/` 4kTripTables_to_h5.py|needed?
-|`scripts/utils/` convert_hhinc_2000_2010.py|Converts household income from 2000$ to 2010$
+|`scripts/utils/` convert_hhinc_2000_2010.py|Converts household income from 2000 dollars to 2010 dollars
 |`scripts/utils/` h5toDF.py|Converts data in a HDF5 format file to a data frame
 |`scripts/summarize/benefit_cost/` benefit_cost.py| Runs benefit-cost tool
 
