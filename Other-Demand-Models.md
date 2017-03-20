@@ -1,17 +1,20 @@
-The supplemental models in the BKRCast are:
+The BKRCast model includes the following supplemental models:
 * [Truck Model](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#truck-model)
 * [External Demand](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#external-demand)
 * [Special Generators](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#special-generators)
 * [Group Quarters](https://github.com/RSGInc/BKRCast/wiki/Other-Demand-Models#group-quarters)
 
 ## Truck Model
-The truck model defines a truck based on relative weight classes and separates light, medium, and heavy trucks for analysis purposes. The following general categories of trucks are used:
+The truck model defines a truck based on relative weight classes and separates light, medium, and heavy trucks for analysis purposes. The following general categories of trucks are used in the BKRCast model:
 
-* **Light commercial trucks** - four or more tires, two axles, and less than 16,000 lbs. gross vehicle weight (this also includes non-personal use of cars and vans);
-* **Medium trucks** - single unit, six or more tires, two to four axles and 16,000 to 52,000 lbs. gross vehicle weight; and
-* **Heavy truck**s - double or triple unit, combinations, five or more axles, and greater than 52,000 lbs. gross vehicle weight.
+* **Light commercial trucks**
+  * Four or more tires, two axles, and less than 16,000 lbs. gross vehicle weight (this also includes nonpersonal use of cars and vans)
+* **Medium trucks**
+  * Single unit, six or more tires, two to four axles and 16,000 to 52,000 lbs. gross vehicle weight
+* **Heavy trucks**
+  * Double or triple unit, combinations, five or more axles, and greater than 52,000 lbs. gross vehicle weight
 
-The socioeconomic data used in the truck model are consistent with those data used in the passenger model, except that the employment data are stratified into more employment categories. The employment categories used in the truck model are:
+The socioeconomic data used in the truck model are largely consistent with the data used in the passenger model; however, the employment data in the truck model are stratified into more employment categories. The following employment categories are used in the truck model:
 
 * Agriculture/Forestry/Fishing
 * Mining
@@ -24,7 +27,7 @@ The socioeconomic data used in the truck model are consistent with those data us
 * Education and Government
 
 ### Trip Generation
-Truck trip production and attraction rates are developed by truck type and industry, as below:
+Truck trip production and attraction rates are developed by truck type and industry.
 
 **Truck Trip Production Rates**
 
@@ -33,8 +36,8 @@ Truck trip production and attraction rates are developed by truck type and indus
 |Agriculture/Forestry/Fishing| 0.2366| 0.0889| 0.4102
 |Mining| 0.3405| 0.0889| 0.4102
 |Construction| 0.0856| 0.0998| 0.4102
-|Manufacturing – Products| 0.2661| 0.0858| 0.3466
-|Manufacturing – Equipment| 0.0953| 0.0858| 0.3466
+|Manufacturing (Products)| 0.2661| 0.0858| 0.3466
+|Manufacturing (Equipment)| 0.0953| 0.0858| 0.3466
 |TCU| 0.1075| 0.2079| 0.3466
 |Wholesale| 0.1337| 0.2552| 0.3466
 |Retail Trade| 0.0463| 0.1637| 0.3281
@@ -49,7 +52,7 @@ Truck trip production and attraction rates are developed by truck type and indus
 |Agriculture/Forestry/Fishing| 0.0988| 0.2831| 1.3161
 |Mining| 5.0897| 14.8073| 47.9052
 |Construction| 0.0290| 0.0876| 0.2585
-|Manufacturing – Products and Equipment| 0.0208| 0.0538| 0.2581
+|Manufacturing (Products and Equipment)| 0.0208| 0.0538| 0.2581
 |TCU| 0.0378| 0.0998| 0.5082
 |Wholesale| 0.0087| 0.0352| 0.1464
 |Retail Trade| 0.0032| 0.0123| 0.0501
@@ -57,7 +60,7 @@ Truck trip production and attraction rates are developed by truck type and indus
 |Education and Government| 0.0073| 0.0160| 0.0966
 |Households| 0.0071| 0.0385| 0.1732
 
-Separate truck trips are added for three special generators as below:
+Separate truck trips are added for three special generators.
 
 **Daily Truck Trips for Special Generators**
 
@@ -67,7 +70,7 @@ Separate truck trips are added for three special generators as below:
 |Port of Seattle|-| - |5,890| 
 |Port of Tacoma| -| - | 1,960
 
-As the trip rates for trucks are based on a variety of data sources including both local and national data. Due to the variability of data availability locally and the strong differences between truck travel by region, a set of regional adjustment factors were calculated for truck production and attraction rates. These factors are as below:
+Trip rates for trucks are based on several data sources, including both local and national data. Due to the variability of data availability locally, and the strong differences between truck travel by region, a set of regional adjustment factors were calculated for truck production and attraction rates.
 
 **Truck Trip Adjustment Factors**
 
@@ -77,7 +80,7 @@ As the trip rates for trucks are based on a variety of data sources including bo
 |Attractions| 0.749| 0.500| 1.375
 
 ### Trip Distribution
-The distribution of truck trips relies upon an exponential friction factor for trip distribution. The skims utilized in truck trip distribution are the bi-directional generalized cost and distance skims for trucks. The bidirectional skims are calculated using the AM and transposed PM peak period skims from the assignment and skimming process. The table below shows the parameters used in truck trip distribution.
+The distribution of truck trips relies upon an exponential friction factor for trip distribution. The skims utilized in truck trip distribution are the bidirectional generalized cost and distance skims for trucks. The bidirectional skims are calculated using the AM and transposed PM peak-period skims from the assignment and skimming process. The following table lists the parameters used in truck trip distribution.
 
 |Truck Type| Alpha| Beta| Impedance
 |:-----|----:|----:|----:|
@@ -92,26 +95,26 @@ External demand can be categorized into three types:
 1. External-internal (EI)
 1. External-external (EE)
 
-Of the three categories, DaySim estimates only II and EI demand. EE trips for the 18 external stations around the BKR region (coded as TAZs 1511 to 1528) are provided as input to the model system. The EE trips are developed based on the latest set of 2010 average weekday traffic counts from the Washington State Department of Transportation. The input EE trips by external stations can be found [here](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/supplemental/generation/externals.csv).
+Of the three categories, DaySim estimates only II and EI demand. EE trips for the 18 external stations around the BKRCast model region (coded as TAZs 1511 to 1528) are provided as input to the model system. The EE trips are developed based on the latest set of 2010 average weekday traffic counts from the Washington State Department of Transportation. The input EE trips by external stations can be found [here](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/supplemental/generation/externals.csv).
 
 ## Special Generators
-Special Generators are used in the model to account for locations that are not captured by standard trip generation inputs and rates. There are currently four special generators in the model system:
+Special generators are used in the model to account for locations that are not captured by standard trip generation inputs and rates. There are currently four special generators in the model system:
 
 1. SeaTac Airport (TAZ 1356)
 1. Tacoma Dome (TAZ 1357)
 1. Seattle Center (TAZ 1358)
 1. Exhibition Center (TAZ 1359)
 
-SeaTac Airport special generator trips are split as 75% home-based other and 25% non-home based work to other trips. The other three special generators are all added to the home-based other trip purpose. These special generators are all added to the overall attractions for the respective trip purpose and are included before trip balancing occurs. Since non-home based and home based other trips are balanced to productions, the impact of the special generators is not an increase in overall trips but instead a redistribution in the number of attractions to these four zones.
+SeaTac Airport special generator trips are split as 75% home-based other and 25% non-home-based-work to other trips. The other three special generators are added to the home-based other trip purpose. These special generators are added to the overall attractions for the respective trip purpose and are included before trip balancing occurs. The effect of the special generators is not an increase in overall trips but instead a redistribution in the number of attractions to these four zones. This is attributable to the fact that non-home-based and home-based-other trips are balanced to productions. 
 
 ## Group Quarters
-Trip generation rates are developed for three non-institutional group quarters:
+Trip generation rates are developed for three noninstitutional group quarters:
 
 1. College Dormitories
 1. Military Quarters
 1. Retirement Homes
 
-The table below shows group quarters trip generation rates per person by trip purpose and group quarter type:
+The following table shows group quarters trip generation rates per person by trip purpose and group quarter type:
 
 **Group Quarters Trip Rates (per Person)**
 
@@ -125,4 +128,4 @@ The table below shows group quarters trip generation rates per person by trip pu
 |Non-Home-Based| 1.00| 0.76| 1.04
 |Total| 3.82| 2.97| 3.37
 
-To read more details about how these trip rates are developed, refer Page 33 of [PSRC 4K Model Documentation]().
+Refer to page 33 of [PSRC 4K Model Documentation]() for more information about how these trip rates are developed.
