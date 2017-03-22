@@ -3,24 +3,24 @@ This section describes two common network models used in a travel model:
 * [Network Skimming](https://github.com/RSGInc/BKRCast/wiki/Network-Models#network-skimming)
 
 # Network Assignment
-A network assignment model estimates volume on each link in the transportation system for both highway and transit modes. In addition, the model generates specific performance measures, such as congested speed or travel time on a highway link or the boardings and alightings on a transit route. 
+A network assignment model estimates volume on each link in the transportation system for both highway and transit modes. In addition, the model generates performance measures such as congested speed or travel time on a highway link or the boardings and alightings on a transit route. 
 
-Network assignment is performed separately for each mode (auto and transit) and time period. The model system has four assignment periods, as below:
+Network assignment is performed separately for each mode (auto and transit) and time period. The model system has four assignment periods, which are listed below:
 
 **Assignment Time Periods**
 
-|Period|Description|Start Time| End Time|Label in Emme|Highway Duration (hr)| Transit Duration (hr)
+|Period|Description|Start Time| End Time|Label in Emme|Highway Duration (hour)| Transit Duration (hour)
 |:-----|:----|:------|:------|:------|:-----------:|:-----------:|
-|AM| AM Peak |6:00 AM| 9:00 AM| 6to9|3|3
-|MD|Mid Day |9:00 AM| 3:30 PM| 9to1530|6.5|6.5
-|PM|PM Peak |3:30 PM| 6:30 PM| 1530to1830|3|3
-|NI|Night |6:30 PM| 6:00 AM| 1830to6|11.5|3.5
-*The night period has only 3.5 hours of transit service, till 10:00 PM.
+|AM| AM Peak |6:00 a.m.| 9:00 a.m.| 6to9|3|3
+|MD|Mid Day |9:00 a.m.| 3:30 p.m.| 9to1530|6.5|6.5
+|PM|PM Peak |3:30 p.m.| 6:30 p.m.| 1530to1830|3|3
+|NI|Night |6:30 p.m.| 6:00 a.m.| 1830to6|11.5|3.5
+*The night period has only 3.5 hours of transit service (until 10:00 p.m.)
 
 ## Highway Assignment
-The highway assignment uses an equilibrium procedure to assign vehicle trips to the roadway network for different time periods. This is a user optimal procedure that is based on the assumption that each traveler chooses a route that is the shortest time path. The highway assignment is performed in the Emme software and utilizes the gradient based path analysis.
+The highway assignment uses an equilibrium procedure to assign vehicle trips to the roadway network for different time periods. This is a user-optimal procedure that is based on the assumption that each traveler chooses a route that is the shortest time path. The highway assignment is performed in the Emme software and utilizes the gradient-based path analysis.
 
-The multi-class assignment is performed for 21 vehicle classes, developed based on mode and income group:
+The multiclass assignment is performed for 21 vehicle classes, which are developed based on mode and income group:
 
 **Highway Vehicle Classes**
 
@@ -48,12 +48,12 @@ The multi-class assignment is performed for 21 vehicle classes, developed based 
 | metrk	 |Medium Trucks	|4500
 | hvtrk	 |Heavy Trucks	|5000
 
-The highway assignment procedure is applied in an iterative fashion, where travel times are updated after each iteration to reflect congestion occurring on the network. These updates to travel time are based on a [volume-delay function](https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/vdfs) for each link. The majority of roads use a derivative of the volume-delay function originally developed by the Bureau of Public Roads (BPR). The free-flow time is based initially on the network data provided for each link and then updated in each iteration to represent the travel time from the last iteration. This process continues until “equilibrium“ is reached, based on achieving one of the following criteria:
+The highway assignment procedure is applied iteratively; travel times are updated after each iteration to reflect congestion occurring on the network. These updates to travel time are based on a [volume-delay function](https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/vdfs) for each link. The majority of roads use a derivative of the volume-delay function originally developed by the Bureau of Public Roads (BPR). The free-flow time is based initially on the network data provided for each link and then updated in each iteration to represent the travel time from the last iteration. This process continues until “equilibrium" is reached, which is based on achieving one of the following criteria:
 
 * The best relative gap is less than 0.01% (0.001). This is the difference between the current assignment and a perfect equilibrium assignment.
 * The normalized gap or trip time difference is less than 0.001. This is the difference between the mean trip time of the current assignment and the mean minimal trip time.
 
-All volume-delay functions use a time period factor (TPF) to convert daily volume to capacity ratios to time period specific ratios. The time period factors used for all modes are as follows:
+All volume-delay functions use a time period factor (TPF) to convert daily volume-to-capacity ratios to time-period-specific ratios. The time period factors used for all modes are as follows:
 
 **Time Period Factors for Highway Assignment**
 
@@ -61,8 +61,7 @@ All volume-delay functions use a time period factor (TPF) to convert daily volum
 |-------|----|-----|------|
 |0.350| 0.184| 0.350| 0.354| 0.255
 
-Turn penalties are included in the trip assignment model to either prohibit certain turn movements or to penalize certain turn movements. Examples of different types of turn penalty functions are listed in Table 69. These are included in the model by identifying specific turn movements by their node numbers, and then coding the penalty function that will apply to
-these turn movements. The current model includes turn penalty functions to prohibit turns that cannot be made under “real world” conditions and to prohibit direct access from interchanges to HOV lanes where direct access ramps do not exist. 
+Turn penalties are included in the trip assignment model to either prohibit certain turn movements or to penalize certain turn movements. These are included in the model by identifying specific turn movements by their node numbers, and then coding the penalty function that will apply to these turn movements. The current model includes turn penalty functions to prohibit turns that cannot be made under “real world” conditions and to prohibit direct access from interchanges to HOV lanes where direct access ramps do not exist. Examples of different types of turn penalty functions are listed in the following table:
 
 **Turn Penalty Functions**
 
@@ -73,29 +72,29 @@ these turn movements. The current model includes turn penalty functions to prohi
 
 ## Transit Assignment
 The model system uses Emme to perform a frequency-based transit assignment using optimal strategies and variants. The assignment results are saved in Emme database. The following network results are available:
-* Transit times on segments (`timtr`), in minutes. The transit time is the sum of the travel time (given by the transit time function) plus the dwell time at the J-node.
-* Transit boardings (`board`) and alightings (`alight`) at I-node of segments.
-* Transit volumes on segments (`voltr`).
-* Initial boardings (`inboaj`) and final alightings (`fialij`) at nodes.
-* Auxiliary transit volumes on links (`volax`).
+* Transit times on segments (`timtr`), in minutes; the transit time is the sum of the travel time (given by the transit time function) plus the dwell time at the J-node
+* Transit boardings (`board`) and alightings (`alight`) at I-node of segments
+* Transit volumes on segments (`voltr`)
+* Initial boardings (`inboaj`) and final alightings (`fialij`) at nodes
+* Auxiliary transit volumes on links (`volax`)
 
-The transit mode contains five transit sub-modes:
+The transit mode contains five transit submodes:
 
-**Transit Sub-modes**
+**Transit Submodes**
 
 |Sub-mode|Description|
 |----|-----------|
-|b| Local bus
-|p| Express bus
-|r| Light rail
-|c| Commuter rail
-|f| Passenger ferry
+|b| Local Bus
+|p| Express Bus
+|r| Light Rail
+|c| Commuter Rail
+|f| Passenger Ferry
 
 # Network Skimming
-Network skims are produced by time period in HDF5 format and are stored here: `inputs/[tod].h5`. The files contain both highway and transit skims.
+Network skims are produced by time period in HDF5 format and are stored [here](`inputs/[tod].h5`). The files contain both highway and transit skims.
 
 ## Highway
-For every highway vehicle class, four travel attributes are skimmed: travel time (t), distance (d), cost (c), and generalized cost (g). The table below presents highway skims produced by the model. In the table, a `x` represents availability of the attribute for the vehicle class. For example, for svtl1, three skims are available: travel time (svtl1t), travel distance (svtl1d), and travel cost (svtl1c).
+Four travel attributes are skimmed for every highway vehicle class: travel time (t), distance (d), cost (c), and generalized cost (g). The following table presents highway skims produced by the model. In the table, an `x` represents availability of the attribute for the vehicle class. For example, three skims are available for svtl1: travel time (svtl1t), travel distance (svtl1d), and travel cost (svtl1c).
 
 |Mode|Description|Time(t)|Distance(d)|Cost(c)|Generalized Cost(g)|
 |------|--------|----|----|-----|------|
@@ -123,29 +122,28 @@ For every highway vehicle class, four travel attributes are skimmed: travel time
 
 Note:
 * Travel time (t) and cost (c) skims are produced for all four time periods
-* Distance (d) and generalized cost (g) skims are produced only for AM and PM period
+* Distance (d) and generalized cost (g) skims are produced only for the AM and PM time periods
 
 ## Transit
-Transit skims are produced for all four time periods. The table below presents a list of transit skims produced by the model:
+Transit skims are produced for all four time periods. The following table presents a list of transit skims produced by the model:
 
 |Skim|Description|
 |------|--------|
-|ivtwa[sub-mode]*	|in-vehicle time by mode	
-|xfrwa	|transfer wait time
-|ndbwa	|avg boardings all mode
-|iwtwa	|first wait time all modes
-|twtwa	|total wait time all modes
-|ivtwa	|actual ivts all modes
-|mfafarbx |transit fare
-
-*transit sub-modes: local bus(b), express bus (p), commuter rail (c), light rail (r), passenger ferry (f)
+|ivtwa[sub-mode]*	|In-vehicle time by mode	
+|xfrwa	|Transfer wait time
+|ndbwa	|Avg. boardings all mode
+|iwtwa	|First wait time all modes
+|twtwa	|Total wait time all modes
+|ivtwa	|Actual IVTs all modes
+|mfafarbx |Transit fare
+*Transit sub-modes: local bus (b), express bus (p), commuter rail (c), light rail (r), and passenger ferry (f)
 
 ## Other
-The model also produces travel time skims for bike and walk modes. The skims are produced only for the AM period and are as shown in the table below.
+The model also produces travel time skims for bike and walk modes. The skims are produced only for the AM period and are shown in the following table.
 
 |Skim|Description|
 |------|--------|
-|biket| bike travel time
-|walkt| walk travel time
-|mfbkat	|actual aux transit times
+|biket| Bike travel time
+|walkt| Walk travel time
+|mfbkat	|Actual auxiliary transit times
 |mfbkpt	|	
