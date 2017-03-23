@@ -1,5 +1,5 @@
 ## Employment
-  - ESD still talking about request
+  - ESD still considering request
 
 ## Sampling plan
   - Nagendra shared our in-progress analysis of different zone-based sampling plans
