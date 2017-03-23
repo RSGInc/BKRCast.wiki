@@ -16,7 +16,7 @@
 
 ## SoundCast improvements
   - Since BKRCast was created, PSRC has improved the external model, airport model, JBLM estimates, and changed the way they seed skims and do shadow pricing
-  - We won't roll in any of these changes now since we want to do calibration first and they won't impact BKR much
+  - We won't integrate any of these changes right now since we want to do calibration first and these improvements won't impact BKR all that much anyway
   - BKR may do later with PSRC help
 
 ## Calibration
