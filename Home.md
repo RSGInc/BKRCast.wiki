@@ -35,5 +35,6 @@ The BKRCast model is based on PSRC's [SoundCast](https://github.com/psrc/soundca
 This section provides additional procedures and tools that may be useful while working with BKRCast:
 
 - [[SoundCast to BKRCast]]
+- [[Calibration Summaries | calibration-summaries]]
 - [Convert Markdown to MSWord](https://github.com/RSGInc/BKRCast/wiki/Markdown-to-MSWord )
 - [[Troubleshooting]]
