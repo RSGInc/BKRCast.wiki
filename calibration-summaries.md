@@ -1,7 +1,18 @@
-Follow the instructions below to run DaySim calibration summaries using the setup [here]():	
+Follow the instructions below to run DaySim calibration summaries using the setup [here](https://github.com/RSGInc/BKRCast/tree/master/daysim_summaries):	
+1. Install required R libraries by using the following commands in R console:
+
+    `install.packages("XLConnect")`
+
+    `install.packages("descr")`
+
+    `install.packages("Hmisc")`
+
+    `install.packages("data.table")`
+
+    `install.packages("plyr ")`
 
 1. Update “Daysim_output_config.R” by updating file path for DaySim outputs and survey data
 1. Update “main.R” at Line 18 for the working directory
-1.  Open “main.R” in R Studio, select all code and click “Run”
+1. Open “main.R” in R Studio, select all code and click “Run”
 
 Summaries are produced in “output” folder.
