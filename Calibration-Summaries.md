@@ -9,7 +9,7 @@ Follow the instructions below to run DaySim calibration summaries using the setu
 
     `install.packages("data.table")`
 
-    `install.packages("plyr ")`
+    `install.packages("plyr")`
 
 1. Update “Daysim_output_config.R” by updating file path for DaySim outputs and survey data
 1. Update “main.R” at Line 18 for the working directory
