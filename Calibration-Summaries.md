@@ -1,4 +1,5 @@
-Follow the instructions below to run DaySim calibration summaries using the setup [here](https://github.com/RSGInc/BKRCast/tree/master/daysim_summaries):	
+Follow the instructions below to run DaySim calibration summaries using the setup [here](https://github.com/RSGInc/BKRCast/tree/master/daysim_summaries):
+1. Install R (https://cran.revolutionanalytics.com/) and R Studio (https://www.rstudio.com/products/rstudio/download/).
 1. Install required R libraries by using the following commands in R console:
 
     `install.packages("XLConnect")`
