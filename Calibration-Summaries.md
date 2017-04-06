@@ -16,9 +16,9 @@ Follow the instructions below to run DaySim calibration summaries using the setu
      Note: Package `XLConnect` also installs dependency `XLConnectJars` which requires Java on the machine.
  
 1. Update “Daysim_output_config.R” by updating file path for DaySim outputs and survey data
-![](images\Daysim_summary_setting_1.png)
+![](images/Daysim_summary_setting_1.png)
 1. Update “main.R” at Line 18 for the working directory
-![](images\Daysim_summary_setting_2.png)
+![](images/Daysim_summary_setting_2.png)
 
 1. Open “main.R” in R Studio, select all code and click “Run”
 
