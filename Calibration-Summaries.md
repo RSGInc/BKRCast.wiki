@@ -20,6 +20,6 @@ Follow the instructions below to run DaySim calibration summaries using the setu
 1. Update “main.R” at Line 18 for the working directory
 ![](images/Daysim_summary_setting_2.png)
 
-1. Open “main.R” in R Studio, select all code and click “Run”
+1. Open “main.R” in R Studio, SELECT all code and click “Run”, otherwise it only runs the current line.
 
 Summaries are produced in “output” folder.
