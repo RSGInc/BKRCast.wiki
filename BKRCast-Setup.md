@@ -47,7 +47,7 @@ The following steps are recommended to set up the BKRCast model on a machine:
   * Move files under BKRCastInputs to BKRCast/inputs.
 
 2. Update [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py):
-
+  * Under BKRCast root folder, open input_configuration.py in a text editor.
   * Set `project_folder` to the BKRCast folder on the target machine
   * Set `parcels_file_folder` to the directory of the primary parcel file
 
