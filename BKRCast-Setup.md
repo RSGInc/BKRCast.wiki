@@ -41,7 +41,7 @@ Emme's Python libraries can conflict with the Anaconda install used to run Pytho
 The following steps are recommended to set up the BKRCast model on a machine:
 
 1. Download setup:
-
+  * Open Anaconda prompt window.
   * Clone the [BKRCast repository](https://github.com/rsginc/bkrcast). This is a public repository and primarily contains scripts/programs and configuration files. `git clone https://github.com/RSGInc/BKRCast`
   * Clone the [BKRCast inputs repository](https://github.com/RSGInc/BKRCastInputs). Due to its large file size this repository may take longer to download. This is a private repository that contains model input files. `git clone https://github.com/RSGInc/BKRCastInputs`
 
