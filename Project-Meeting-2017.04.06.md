@@ -6,7 +6,8 @@
   - @Ben to fix bug
 
 ## Documentation
-  - Joe, from our proposal/documentation team, reviewed the wiki and had some comments.  @Nagendra to revise
+  - Joe, from our proposal/documentation team, reviewed the wiki and had some comments.
+  - @Nagendra to revise
   
 ## Calibration runs
   - Hu can now run the DaySim calibration summaries
