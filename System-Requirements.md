@@ -23,7 +23,7 @@ Emme is used to provide highway and transit network assignment and skimming proc
 * Download and install Anaconda Python 2.7 or higher from [here](http://www.continuum.io/downloads)
 * Install `pandana` using `pip install pandana` on a command prompt
 
-Anaconda Python libraries are used to run Emme tools and to perform various data manipulations.
+Anaconda Python libraries are used to run Emme tools and to perform various data manipulations during a BKRCast model run.
 
 ### DaySim
 * Get the latest DaySim code from [here](https://github.com/RSGInc/DaySim)
