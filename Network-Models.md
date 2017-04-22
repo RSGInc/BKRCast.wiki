@@ -15,6 +15,7 @@ Network assignment is performed separately for each mode (auto and transit) and 
 |MD|Mid Day |9:00 a.m.| 3:30 p.m.| 9to1530|6.5|6.5
 |PM|PM Peak |3:30 p.m.| 6:30 p.m.| 1530to1830|3|3
 |NI|Night |6:30 p.m.| 6:00 a.m.| 1830to6|11.5|3.5
+
 *The night period has only 3.5 hours of transit service (until 10:00 p.m.)
 
 ## Highway Assignment
@@ -136,6 +137,7 @@ Transit skims are produced for all four time periods. The following table presen
 |twtwa	|Total wait time all modes
 |ivtwa	|Actual IVTs all modes
 |mfafarbx |Transit fare
+
 *Transit sub-modes: local bus (b), express bus (p), commuter rail (c), light rail (r), and passenger ferry (f)
 
 ## Other
