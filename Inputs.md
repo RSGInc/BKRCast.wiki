@@ -176,7 +176,7 @@ This file is ASCII delimited with a header record. `Real>=0` indicates a non-neg
 |EMPOFC_P	|Real >=0	|The number of (other) office employees working on a parcel 
 |EMPRET_P	|Real >=0	|The number of retail employees working on a parcel 
 |EMPSVC_P	|Real >=0	|The number of (other) service employees working on a parcel 
-|EMPRSC_P       |Real >=0       |The number of *** employees working on a parcel; DaySim does not use this category
+|EMPRSC_P       |Real >=0       |The number of retail and service employees working on a parcel; DaySim does not use this category
 |EMPOTH_P	|Real >=0	|The number of other sector employees working on a parcel; typically contains construction, agriculture, and mining 
 |EMPTOT_P	|Real >=0	|The total number of employees working on a parcel; should equal the sum of the nine previous fields
 |PARKDY_P	|Real >=0	|The number of paid public off-street parking spaces on a parcel with per-day pricing  (May overlap with parkhr_p if have both types of pricing)
@@ -575,6 +575,4 @@ This HDF5 format file contains seed trips to use in first iteration of DaySim. T
 |[PersonDay](https://github.com/RSGInc/BKRCast/wiki/Outputs#person-day-file-_person_daytsv)|Person-day pattern
 |[Household](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|Households
 |[HouseholdDay](https://github.com/RSGInc/BKRCast/wiki/Outputs#household-day-file-_household_daytsv)|Household-day pattern
-
-## Validation
 
