@@ -79,7 +79,7 @@ A complete list of settings and their descriptions is provided below. A setting 
 |RosterCombinations Path|bkr-roster .combinations.csv|Name of valid roster combinations CSV file, including full directory path
 |**<a name="allstreetdistance">All-Street Distance</a>**|
 |UseShortDistance NodeToNode Measures|true |TRUE to use node-to-node distance in accessibility measures calculations
-|UseShortDistance CircuityMeasures|false|TRUE to use circuity distance in accessibility measures calculations
+|UseShortDistance CircuityMeasures|false|`true` to use circuity distance in accessibility measures calculations
 |NodeDistanceReader Type|HDF5|Reader type for reading node-to-node distances
 |NodeIndexPath|node_index_2014.txt|File name for the file providing, for every node ID, starting and end record indices in node short-distance file (NodeDistancePath)
 |NodeIndexDelimiter|32|Delimiter of the node index file (9=TAB, 32=space, 44=comma)
@@ -97,12 +97,12 @@ A complete list of settings and their descriptions is provided below. A setting 
 |ChoiceModelRunner | Default| Type of choice model runner
 |Settings | DefaultSettings|
 | **<a name="debugsettings">Debug Settings</a>**|
-|TraceSimulatedChoice Outcomes | false| TRUE to trace simulated choice outcomes
-|TraceModelResult Validity | false| TRUE to trace model result
+|TraceSimulatedChoice Outcomes | false| `true` to trace simulated choice outcomes
+|TraceModelResult Validity | false| `true` to trace model result
 |InvalidAttempts BeforeTrace | 100 | 
 |InvalidAttempts BeforeContinue | 4 | 
-|ReportInvalidPerson Days | false |TRUE to report invalid person days during a run
-|ShouldUse ShadowPricing | $SHADOW_PRICE|TRUE to apply shadow pricing for the Work Location and School Location models
+|ReportInvalidPerson Days | false |`true` to report invalid person days during a run
+|ShouldUse ShadowPricing | $SHADOW_PRICE|`true` to apply shadow pricing for the Work Location and School Location models
 |UsualWorkParcel Threshold | 5|Parcel-specific threshold used in the shadow price calculations of usual work location
 |UsualSchoolParcel Threshold | 5|Parcel-specific threshold used in the shadow price calculations of usual school location
 |UsualUniversity ParcelThreshold | 5 |Parcel-specific threshold used in the shadow price calculations of usual university location
@@ -115,30 +115,30 @@ A complete list of settings and their descriptions is provided below. A setting 
 |UsualUniversity AbsoluteTolerance |25 |Absolute tolerance to trigger university parcel shadow price adjustment
 | **<a name="shadowpricesettings">Shadow Price Settings</a>**|
 |ShadowPriceDelimiter | 9 |Delimiter of the shadow price files (9=TAB, 32=space, 44=comma)
-|ShouldUse ParkAndRide ShadowPricing| true |TRUE to use park-and-ride shadow pricing in the model
+|ShouldUse ParkAndRide ShadowPricing| true |`true` to use park-and-ride shadow pricing in the model
 |ParkAndRide ShadowPrice Delimiter| 9 |Delimiter of the park-and-ride shadow pricing file (9=TAB, 32=space, 44=comma)
 |ParkAndRide ShadowPrice MaximumPenalty| -3.0 |
 |ParkAndRide ShadowPriceTime Spread| 20 |
 |ParkAndRide ShadowPriceStep Size| 0.15 |
 |**<a name="modelrunflags">Model Run Flags</a>**|
-|ShouldRunChoice Models | true |A toggle switch to run all choice models (TRUE can be overridden by switches below and by individual model switches)
+|ShouldRunChoice Models | true |A toggle switch to run all choice models (`true` can be overridden by switches below and by individual model switches)
 |ShouldRun HouseholdModels | $RUN_ALL|A toggle switch to run household-level models (used to perform partial runs, TRUE can be overridden by individual model switches)
-|ShouldRun PersonModels | true |A toggle switch to run person-level models (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRun PersonModels | true |A toggle switch to run person-level models (used to perform partial runs, `true` can be overridden by individual model switches)
 |ShouldRun PersonDayModels |  $RUN_ALL |A toggle switch to run person-day-level models (used to perform partial runs, TRUE can be overridden by individual model switches)
-|ShouldRunTour Models |  $RUN_ALL |A toggle switch to run tour-level models (used to perform partial runs, TRUE can be overridden by individual model switches)
-|ShouldRunTour TripModels | $RUN_ALL|A toggle switch to run trip-level models (used to perform partial runs, TRUE can be overridden by individual model switches)
-|ShouldRunSubtour Models | $RUN_ALL|A toggle switch to run subtour level models (used to perform partial runs, TRUE can be overridden by individual model switches)
-|ShouldRunSubtour TripModels | $RUN_ALL |A toggle switch to run trip level models for subtours (used to perform partial runs, TRUE can be overridden by individual model switches)
+|ShouldRunTour Models |  $RUN_ALL |A toggle switch to run tour-level models (used to perform partial runs, `true` can be overridden by individual model switches)
+|ShouldRunTour TripModels | $RUN_ALL|A toggle switch to run trip-level models (used to perform partial runs, `true` can be overridden by individual model switches)
+|ShouldRunSubtour Models | $RUN_ALL|A toggle switch to run subtour level models (used to perform partial runs, `true` can be overridden by individual model switches)
+|ShouldRunSubtour TripModels | $RUN_ALL |A toggle switch to run trip level models for subtours (used to perform partial runs, `true` can be overridden by individual model switches)
 |DestinationScale | 0 |
-|ShowRunChoice Models Status | true |TRUE to show percentage of households simulated on the screen during simulation
-|ShouldRunRaw Conversion | true |If true, DaySim will convert and input all of the raw data files
+|ShowRunChoice Models Status | true |`true` to show percentage of households simulated on the screen during simulation
+|ShouldRunRaw Conversion | true |If `true`, DaySim will convert and input all of the raw data files
 | **<a name="randomseedsettings">Random Seed Settings</a>**|
 |RandomSeed| 9 |Initial seed value for the random number generator
-|ShouldSynchronize RandomSeed| true |If true, DaySim will use a seed for each person/tour/trip/model combination that depends only on the initial seed
+|ShouldSynchronize RandomSeed| true |If `true`, DaySim will use a seed for each person/tour/trip/model combination that depends only on the initial seed
 | **<a name="internalexternalworkerssettings">Inernal-External Workers Settings</a>**|
 |IxxiPath | bkr_worker _ixxifractions.dat |Input worker IXXI fractions file name|
 |IxxiDelimiter | 9 |Delimiter for the input file (9=TAB, 32=space, 44=comma)
-|IxxiFirstLineIsHeader | false |If true, DaySim expects a header record for this file (all other raw data files have headers)
+|IxxiFirstLineIsHeader | false |If `true`, DaySim expects a header record for this file (all other raw data files have headers)
 |**<a name="zones">Zones</a>**|
 |ImportZones | true |If `true`, the zone file should be imported (always `true` if `ShouldRunRawConversion=true`)
 |RawZonePath | TAZIndex.txt |Input zone index file name
@@ -170,68 +170,68 @@ A complete list of settings and their descriptions is provided below. A setting 
 |OutputPartialHalf TourDelimiter | 9 |Delimiter for the partial half-tour output file (9=TAB, 32=space, 44=comma)
 |ShouldOutputTDM TripList | false|
 |**<a name="logsums">Logsums</a>**|
-|ShouldLoadAggregate LogsumsFromFile | false |TRUE to read the aggregate logsums from a file generated by a previous run (otherwise recalculated)
-|ShouldOutput AggregateLogsums | true |TRUE to write the aggregate logsums to a file for a subsequent run 
+|ShouldLoadAggregate LogsumsFromFile | false |`true` to read the aggregate logsums from a file generated by a previous run (otherwise recalculated)
+|ShouldOutput AggregateLogsums | true |`true` to write the aggregate logsums to a file for a subsequent run 
 |OutputAggregate LogsumsPath | aggregate_logsums.dat |File name to write out aggregate logsums 
-|ShouldLoadSampling WeightsFromFile | false |TRUE to read the precalculated sampling weights from a file generated by a previous run (otherwise recalculated)
-|ShouldOutputSampling Weights |false |TRUE to write the precalculated sampling weights to a file for a subsequent run 
+|ShouldLoadSampling WeightsFromFile | false |`true` to read the precalculated sampling weights from a file generated by a previous run (otherwise recalculated)
+|ShouldOutputSampling Weights |false |`true` to write the precalculated sampling weights to a file for a subsequent run 
 |OutputSampling WeightsPath | sampling_weights.dat |File name write out sampling weights
 |WorkLocationModel SampleSize | 30 |The maximum number of destinations to be sampled for this model
 |**<a name="modelcoefficients">Model Coefficients</a>**|
 |WorkLocationModel Coefficients| coefficients/ WorkLocation Model.F12 |Path of the coefficient file for the work location model
 |ShouldRunWork LocationModel| true |A toggle switch to run the work location model; can be used for partial runs, TRUE can be overridden by more general switches above
-|IncludeWorkLocation Model| true|FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
+|IncludeWorkLocation Model| true|`false` to always exclude this model from the set of models to be run 
 |SchoolLocationModel SampleSize | 30 |The maximum number of destinations to be sampled for this model
 |SchoolLocationModel Coefficients | coefficients/ SchoolLocation Model.F12 | Path of the coefficient file for the school location model
 |ShouldRunSchool LocationModel | true |A toggle switch to run the school location model; can be used for partial runs, TRUE can be overridden by more general switches above
-|IncludeSchool LocationModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
+|IncludeSchool LocationModel | true |`false` to always exclude this model from the set of models to be run 
 |PayToParkAtWorkplace ModelCoefficients | coefficients/ PayToParkAt WorkplaceModel _psrcper1.F12 |Path of the coefficient file for the pay to park and workplace model
-|ShouldRunPayTo ParkAtWorkplace Model | $RUN_ALL |A toggle switch to run the pay-to-park and workplace model; can be used for partial runs, TRUE can be overridden by more general switches above
-|IncludePayTo ParkAtWorkplace Model | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
+|ShouldRunPayTo ParkAtWorkplace Model | $RUN_ALL |A toggle switch to run the pay-to-park and workplace model; can be used for partial runs, `true` can be overridden by more general switches above
+|IncludePayTo ParkAtWorkplace Model | true |`false` to always exclude this model from the set of models to be run 
 |TransitPassOwnership ModelCoefficients | coefficients/TransitPass OwnershipModel.f12 |Path of the coefficient file for the transit pass ownership model
-|ShouldRunTransit PassOwnershipModel | $RUN_ALL |A toggle switch to run the transit pass ownership model; can be used for partial runs, TRUE can be overridden by more general switches above
-|IncludeTransit PassOwnershipModel | true |FALSE to always exclude this model from the set of models to be run (not sure how this is different from ShouldRun?)
+|ShouldRunTransit PassOwnershipModel | $RUN_ALL |A toggle switch to run the transit pass ownership model; can be used for partial runs, `true` can be overridden by more general switches above
+|IncludeTransit PassOwnershipModel | true |`false` to always exclude this model from the set of models to be run
 |AutoOwnership ModelCoefficients | coefficients/ AutoOwnershipModel _psrcper1.f12 |Path of the coefficient file for the auto ownership model
-|ShouldRun AutoOwnershipModel | $RUN_ALL |A toggle switch to run the auto ownership model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRun AutoOwnershipModel | $RUN_ALL |A toggle switch to run the auto ownership model; can be used for partial runs, `true` can be overridden by more general switches above
 |IndividualPerson DayPatternModel Coefficients | coefficients/ IndividualPerson DayPatternModel.f12 |Path of the coefficient file for the individual person-day pattern model
-|ShouldRunIndividual PersonDayPattern Model | $RUN_ALL |A toggle switch to run the individual person day pattern model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunIndividual PersonDayPattern Model | $RUN_ALL |A toggle switch to run the individual person day pattern model; can be used for partial runs, `true` can be overridden by more general switches above
 |PersonExactNumberOf ToursModel Coefficients | coefficients/ PersonExactNumber OfToursModel _psrcper1.F12 |Path of the coefficient file for the person exact number of tours model
-|ShouldRunPerson ExactNumberOf Tours Model | $RUN_ALL |A toggle switch to run the person exact number of tours model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunPerson ExactNumberOf Tours Model | $RUN_ALL |A toggle switch to run the person exact number of tours model; can be used for partial runs, `true` can be overridden by more general switches above
 |WorkTourDestination ModelSampleSize | 20 |Maximum number of destinations to be sampled for the work tour destination model
 |WorkTourDestination ModelCoefficients | coefficients/ WorkTour DestinationModel _psrcper1.F12 |Path of the coefficient file for the work tour destination model
 |ShouldRunWorkTour DestinationModel | $RUN_ALL |
 |OtherTourDestination ModelSampleSize | 20 |Maximum number of destinations to be sampled for the other tour destination model
 |OtherTourDestination ModelCoefficients | coefficients/ OtherTour DestinationModel.F12 |Path of the coefficient file for the tour destination model
-|ShouldRunOtherTour DestinationModel | $RUN_ALL |A toggle switch to run the tour destination model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunOtherTour DestinationModel | $RUN_ALL |A toggle switch to run the tour destination model; can be used for partial runs, `true` can be overridden by more general switches above
 |WorkBasedSubtour GenerationModel Coefficients | coefficients/ Workbased SubtourGeneration Coefficients_SACOG -v1.5.F12 |Path of the coefficient file for the work-based subtour generation model
-|ShouldRunWorkBased SubtourGeneration Model | $RUN_ALL |A toggle switch to run the work-based subtour generation model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunWorkBased SubtourGeneration Model | $RUN_ALL |A toggle switch to run the work-based subtour generation model; can be used for partial runs, `true` can be overridden by more general switches above
 |WorkTourMode ModelCoefficients | coefficients/ WorkTourMode Model.F12 |Path of the coefficient file for the work tour mode model
-|ShouldRunWorkTour ModeModel | $RUN_ALL |A toggle switch to run the work tour mode model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunWorkTour ModeModel | $RUN_ALL |A toggle switch to run the work tour mode model; can be used for partial runs, `true` can be overridden by more general switches above
 |SchoolTourMode ModelCoefficients | coefficients/ SchoolTour ModeModel.F12 |Path of the coefficient file for the school tour mode model
-|ShouldRunSchool TourModeModel | $RUN_ALL |A toggle switch to run the school tour mode model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunSchool TourModeModel | $RUN_ALL |A toggle switch to run the school tour mode model; can be used for partial runs, `true` can be overridden by more general switches above
 |WorkBasedSubtour ModeModelCoefficients | coefficients/ WorkBasedSubtour ModeModel.F12 |Path of the coefficient file for the work-based subtour mode model
-|ShouldRunWorkBased SubtourModeModel | $RUN_ALL |A toggle switch to run the work-based subtour mode model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunWorkBased SubtourModeModel | $RUN_ALL |A toggle switch to run the work-based subtour mode model; can be used for partial runs, `true` can be overridden by more general switches above
 |EscortTourMode ModelCoefficients | coefficients/ EscortTourMode Model.F12 |Path of the coefficient file for the escort tour model model
-|ShouldRunEscort TourModeModel | $RUN_ALL |A toggle switch to run the escort tour model model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunEscort TourModeModel | $RUN_ALL |A toggle switch to run the escort tour model model; can be used for partial runs, `true` can be overridden by more general switches above
 |OtherHomeBased TourModeModel Coefficients | coefficients/ OtherHomeBasedTour ModeModel.F12 |Path of the coefficient file for the other home-based tour mode model
-|ShouldRunOther HomeBasedTour ModeModel | $RUN_ALL |A toggle switch to run the other home-based tour mode model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunOther HomeBasedTour ModeModel | $RUN_ALL |A toggle switch to run the other home-based tour mode model; can be used for partial runs, `true` can be overridden by more general switches above
 |WorkTourTime ModelCoefficients | coefficients/ WorkTourTime Model.F12 |Path of the coefficient file for the work tour time model
-|ShouldRunWorkTour TimeModel | $RUN_ALL| A toggle switch to run the work tour time model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunWorkTour TimeModel | $RUN_ALL| A toggle switch to run the work tour time model; can be used for partial runs, `true` can be overridden by more general switches above
 |SchoolTourTime ModelCoefficients | coefficients/ SchoolTourTime Model.F12 |Path of the coefficient file for the school tour time model
-|ShouldRunSchool TourTimeModel | $RUN_ALL |A toggle switch to run the school tour time model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunSchool TourTimeModel | $RUN_ALL |A toggle switch to run the school tour time model; can be used for partial runs, `true` can be overridden by more general switches above
 |OtherHomeBasedTour TimeModelCoefficients | coefficients/ OtherHomeBased TourTimeModel.F12 |Path of the coefficient file for the other home-based tour time model
-|ShouldRunOther HomeBasedTour TimeModel | $RUN_ALL |A toggle switch to run the home-based tour time model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunOther HomeBasedTour TimeModel | $RUN_ALL |A toggle switch to run the home-based tour time model; can be used for partial runs, `true` can be overridden by more general switches above
 |WorkBasedSubtour TimeModelCoefficients | coefficients/ WorkbasedSubtour TimeModel.F12 |Path of the coefficient file for the work-based subtour time model
-|ShouldRunWorkBased SubtourTimeModel | $RUN_ALL |A toggle switch to run the work-based subtour time model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunWorkBased SubtourTimeModel | $RUN_ALL |A toggle switch to run the work-based subtour time model; can be used for partial runs, `true` can be overridden by more general switches above
 |IntermediateStop GenerationModel Coefficients | coefficients/ IntermediateStop GenerationModel _psrcper1.F12 |Path of the coefficient file for the intermediate stop generation model
-|ShouldRunIntermediate StopGenerationModel | $RUN_ALL |A toggle switch to run the intermediate stop generation model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunIntermediate StopGenerationModel | $RUN_ALL |A toggle switch to run the intermediate stop generation model; can be used for partial runs, `true` can be overridden by more general switches above
 |IntermediateStopLocation ModelSampleSize | 20 |The maximum number of destinations to be sampled for the intermediate stop location model
 |IntermediateStopLocation ModelCoefficients | coefficients/ IntermediateStop LocationModel _psrcper1.F12 |Path of the coefficient file for the intermediate stop location model
-|ShouldRunIntermediate StopLocationModel | $RUN_ALL |A toggle switch to run the intermediate stop location model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunIntermediate StopLocationModel | $RUN_ALL |A toggle switch to run the intermediate stop location model; can be used for partial runs, `true` can be overridden by more general switches above
 |TripModeModel Coefficients | coefficients/TripMode Model.f12 |Path of the coefficient file for the trip mode model
-|ShouldRunTripMode Model | $RUN_ALL |A toggle switch to run the trip mode model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunTripMode Model | $RUN_ALL |A toggle switch to run the trip mode model; can be used for partial runs, `true` can be overridden by more general switches above
 |TripTimeModel Coefficients | coefficients/TripTime Model.f12 |Path of the coefficient file for the trip time model
-|ShouldRunTripTime Model | $RUN_ALL| A toggle switch to run the trip time model; can be used for partial runs, TRUE can be overridden by more general switches above
+|ShouldRunTripTime Model | $RUN_ALL| A toggle switch to run the trip time model; can be used for partial runs, `true` can be overridden by more general switches above
 |**<a name="pathimpedanceparameters">Path Impedance Parameters</a>**|
 |PathImpedance_ PathChoiceScaleFactor | 1.5 |A scale factor for the coefficients of the path-type models; the inverse of a logsum coefficient in upper-level models
 |PathImpedance_ AutoOperating CostPerMile | 0.10 |Auto operating cost, in monetary units per distance unit
