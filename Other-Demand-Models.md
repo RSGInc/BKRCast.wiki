@@ -23,7 +23,7 @@ The socioeconomic data used in the truck model are largely consistent with the d
 * Transportation/Communication/Utilities
 * Wholesale
 * Retail
-* FIRES
+* FIRES (Finance Insurance Real Estate and Service)
 * Education and Government
 
 ### Trip Generation
