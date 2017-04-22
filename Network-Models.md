@@ -1,4 +1,4 @@
-This section describes two common network models used in the BKRCast model system:
+This section describes two network models used in the BKRCast model system:
 * [Network Assignment](https://github.com/RSGInc/BKRCast/wiki/Network-Models#network-assignment)
 * [Network Skimming](https://github.com/RSGInc/BKRCast/wiki/Network-Models#network-skimming)
 
