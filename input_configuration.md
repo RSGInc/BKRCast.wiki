@@ -59,7 +59,7 @@ The following is a complete list of settings and their descriptions:
 |run_accessibility_summary|True|Flag to run accessibility summaries; set to `False` if buffered file statistics are not needed
 |run_network_summary|False|Flag to run network summaries; set to `True` to generate validation reports
 |run_bkrcast_summary|True|Flag to run BKRCast demand summaries; set to `False` if demand summaries are not needed
-|run_create_daily_bank|False|Flag to create daily network with volumes; this will add counts and summary Emme project; this flag is useful for assignment validation
+|run_create_daily_bank|False|Flag to create daily network with volumes; this will add counts and daily assignment summary to a new Emme project. It outputs a csv file daily link-level results; this flag is useful for assignment validation
 |run_ben_cost|True|Flag to run benefit-cost analysis; set to `False` if benefit-cost analysis is not required
 |run_truck_summary|True|Flag to run truck summaries after truck model is run; set to `False` truck summaries are not needed
 |run_daysim_report|True|Flag to run DaySim report; this flag is activated only if `run_bkrcast_summary` is set to `True`
@@ -109,7 +109,7 @@ The following is a complete list of settings and their descriptions:
 |taz_sample_rate_file|taz_sample_rate.txt|Intermediate output|
 |**<a name="bikemodelsettings">Bike Model Settings</a>**|||
 |bike_assignment_tod|['6to9']|Time period for bike assignment|
-|aadt_dict|{'volume_wt': {1: 0.368, 2: 1.40, 3: 7.157}}|Distance perception penalties for link AADT from Broach et al., 2012; 1 is AADT 10k-20k, 2 is 20k-30k, 3 is 30k+; no penalty applied for AADT < 10k|
+|aadt_dict|{'volume_wt': {1: 0.368, 2: 1.40, 3: 7.157}}|Distance perception penalties for link AADT; 1 is 10k-20k, 2 is 20k-30k, 3 is 30k+; no penalty applied for AADT < 10k|
 |aadt_bins|[0, 10000, 20000, 30000, 9999999]|AADT segmentation breaks to apply volume penalties
 |aadt_labels|[0,1,2,3]|Corresponding "bucket" labels for AADT segmentation for aadt_dict|
 |bike_facility_crosswalk|{'@bkfac': {  0:'none', 1:'premium', 2:'standard',3:'standard', 4:'standard'}}| bike facility classification|
