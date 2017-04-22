@@ -128,4 +128,4 @@ The following table shows group quarters trip generation rates per person by tri
 |Non-Home-Based| 1.00| 0.76| 1.04
 |Total| 3.82| 2.97| 3.37
 
-Refer to page 33 of [PSRC 4K Model Documentation]() for more information about how these trip rates are developed.
+Refer to page 33 of [PSRC 4K Model Documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf) for more information about how these trip rates are developed.
