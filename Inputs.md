@@ -218,7 +218,7 @@ This file is in HDF5 format.
 
 Relevant DaySim configuration parameters:
 * NodeDistancesPath  (string file name and path)
-* NodeDistancesDelimiter  (ASCII code, 9=tab, 32=space, 44=comma, 0=binary, HD5 is also possible-need to look at latest settings to see how that is indicated in configuration file)
+* NodeDistancesDelimiter  (ASCII code, 9=tab, 32=space, 44=comma, 0=binary)
 
 ### Parcel-to-Nodes File (parcel_nodes_2014.txt)
 This file is ASCII delimited with a header record.
