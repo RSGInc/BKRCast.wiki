@@ -1,4 +1,4 @@
-This section provides instructions on how to convert a wiki markdown (\*.md) file to a microsoft word document (\*.docx). 
+This section provides instructions on how to convert a wiki markdown file (\*.md) to a microsoft word document (\*.docx). 
 
 ## Install pandoc
 
