@@ -104,7 +104,7 @@ The following is a complete list of settings and their descriptions:
 |**<a name="daysim">DaySim</a>**|||
 |households_persons_file|r'inputs\ hh_and_persons.h5'|Synthetic population file
 |sampling_option|2|District sampling option to be picked from five options available in pop_sample_district
-|pop_sample_district|{'BKR':[1,4,2], 'Seattle':[1,0.50,0.50], 'Rest of King':[1,0.20,0.20], 'Pierce':[1,0.10,0.10], 'Snohomish':[1,0.10,0.10], 'Kitsap':[1,0.10,0.10]}|Three population sampling options; each column represents an option. Sampling plans were derived from Daysim ABM stochastic variation analysis, April 2017|
+|pop_sample_district|{'BKR':[1,4,2],<br>'Seattle':[1,0.50,0.50],<br>'Rest of King':[1,0.20,0.20],<br>'Pierce':[1,0.10,0.10],<br>'Snohomish':[1,0.10,0.10],<br>'Kitsap':[1,0.10,0.10]}|Three population sampling options; each column represents an option. Sampling plans were derived from Daysim ABM stochastic variation analysis, April 2017|
 |zone_district_file|TAZ_District_CrossWalk.csv|Zone-to-district correspondence|
 |taz_sample_rate_file|taz_sample_rate.txt|Intermediate output|
 |**<a name="bikemodelsettings">Bike Model Settings</a>**|||
