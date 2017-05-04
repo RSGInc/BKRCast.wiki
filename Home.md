@@ -10,7 +10,7 @@ The BKRCast model is based on PSRC's [SoundCast](https://github.com/psrc/soundca
   - BKRCast uses a BKR-specific zone system and networks; this zone system has more zones in the BKR region and fewer zones in the PSRC region
   - BKRCast has four time periods (AM, MD, PM, NT) for networks to reduce run times and data needs
   - BKRCast has a population sampling procedure that oversamples households in the BKR region and undersamples households outside the region to increase model stability and decrease run time
-  - (Still To Do) BKRCast is locally calibrated/validated
+  - BKRCast is being locally calibrated/validated
 
 ## Sections
 
