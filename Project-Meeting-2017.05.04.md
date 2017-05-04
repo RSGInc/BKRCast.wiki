@@ -7,20 +7,20 @@
 ## General Results
   - Synthetic population matches well, except for too many univ students
   - Maybe # of univ students is ok within BKR?
-  - Tours by purpose look ok; work-based is high (and for SoundCast as well)
-  - Tours by person type look ok
+  - Tours by purpose looks ok; work-based is high (and for SoundCast as well)
+  - Tours by person type looks ok
   - Trips by purpose needs some work
   - There is a trip length issues (see below)
-  - Auto ownership and sufficiency looks good
-  - Mode shares look good; transit is low but that's b/c the survey is high (according to PSRC and Sound Transit)
+  - Auto ownership and sufficiency look good
+  - Mode shares look good
+  - Transit is low but that's probably acceptable due to the survey being high, according to PSRC and Sound Transit
   - Time-of-day patterns look good
 
 ## Trip lengths
-  - There is a trip length problem
   - There is not enough 3-6 mile trips and too many 6-12 mile trips for work, school, and other
   - This may be due to large zones outside BKR
   - We need summaries for within and outside BKR 
-  - Initial review suggests this is only outside BKR, but we need to confirm
+  - Initial review suggests this is only outside BKR, but we need to better understand
 
 ## Next Steps
   - Summarize highway assignment screenlines and transit boardings by line
