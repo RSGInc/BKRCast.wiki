@@ -10,7 +10,7 @@
   - Otherwise results generally look ok except for a few noted issues:
      - Trip lengths are generally a bit too long
      - There are not enough trips to Bellevue downtown from places other than Bellevue and Kirkland
-  - Results outside BKR don't look as good, probably because of larger zone sizes
+  - Results outside BKR reflect the larger zone sizes
      - For example, trip lengths are even longer and transit boardings are low
 
 # Next Steps
