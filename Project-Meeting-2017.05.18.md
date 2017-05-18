@@ -1,6 +1,6 @@
 # Documentation
   - Shuming prepared a list of questions related to inputs/settings
-  - @Nagendra to update User's Guide in response to questions
+  - @RSG to update User's Guide in response to questions
 
 # Calibration Update
   - Hu sensitivity tested terminal times and the current settings appear to be reasonable
