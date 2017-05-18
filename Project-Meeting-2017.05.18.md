@@ -12,6 +12,4 @@
      - There are not enough trips to Bellevue downtown from places other than Bellevue and Kirkland
   - Results outside BKR reflect the larger zone sizes
      - For example, trip lengths are even longer and transit boardings are low
-
-# Next Steps
   - @RSG to investigate highway volumes issue.  It seems likely due to an issue with building demand matrices by time-of-day or EMME network settings
