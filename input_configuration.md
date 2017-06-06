@@ -42,7 +42,7 @@ The following is a complete list of settings and their descriptions:
 |run_update_parking|False|Flag to update parking; set to `True` if new parking data or a future-year scenario|
 |run_convert_hhinc_2000_2010|False|Flag to convert household income from 2000 dollars to 2010 dollars; set to `True` if running year 2010 scenario and using year 2000 household data|
 |run_accessibility_calcs|True| Flag to run accessibility (parcel buffering) calculations; set to `True` if an updated primary parcel file with new land-use data|
-|run_copy_daysim_code|True|Flag to copy DaySim code to the DaySim directory used in the model; set to `True` if a new DaySim code is updated in the DaySim folder
+|run_copy_daysim_code|True|Flag to copy DaySim code to the DaySim directory used in the model; set to `True` if a new setup  is created or DaySim code is updated in the DaySim folder
 |run_setup_emme_project_folders|True|Flag to set up Emme project folders; set to `True` for a new setup
 |run_setup_emme_bank_folders|True|Flag to set up Emme bank folder; set to `True` for a new setup
 |run_copy_large_inputs|False|Flag to copy large inputs to appropriate directories; keep it to `False` as inputs are already in appropriate places (this switch will be eliminated soon)
@@ -67,7 +67,7 @@ The following is a complete list of settings and their descriptions:
 |run_mode_choice_report|True|Flag to run mode choice report; this flag is activated only if `run_bkrcast_summary` is set to `True`
 |run_dest_choice_report|True|Flag to run destination choice report; this flag is activated only if `run_bkrcast_summary` is set to `True`
 |run_long_term_report|True|Flag to run long-term choice report; this flag is activated only if `run_bkrcast_summary` is set to `True`
-|run_time_choice_report|True|Flag to run time choice report; this flag is activated only if `run_bkrcast_summary` is set to `True`
+|run_time_choice_report|True|Flag to run time of day choice report; this flag is activated only if `run_bkrcast_summary` is set to `True`
 |run_district_summary_report|True|Flag to run district summary; this flag is activated only if `run_bkrcast_summary` is set to `True`
 |run_landuse_summary|True|Flag to run land-use inputs summary; this summarizes parcels and the synthetic population
 |run_tableau_db|False|Flag to run Tableau software to display results on web; set to `True` if Tableau software license is available to display results on the web
@@ -93,9 +93,9 @@ The following is a complete list of settings and their descriptions:
 |hourly_parking_cost|'inputs\\accessibility\\ hourly_parking_costs.csv'|Hourly parking cost
 |input_ensemble|'inputs\\parking_gz.csv'|
 |max_dist|24140.2|Maximum buffered distance in meters (15 miles?)|
-|distances|{1: 2640,2: 5280}|Buffer distances, key=buffer type (1 or 2), value=distance in feet|
+|distances|{1: 2640,2: 5280}|Buffer distances, key=buffer type (1 or 2), value=distance in feet. The two buffer distances are used in calculating accessibilities to different land-use. The two buffer distances are sort of for walk and bike, but buffer variables are used in a lot of models, including destination choice, and we tested whether a somewhat smaller or large buffer worked better in destination and used that. For transit accessibility, there are fields in the buffered parcel file providing distance to transit stops.|
 |parcel_attributes|{"sum": ["HH_P", "STUGRD_P", "STUHGH_P", "STUUNI_P", "EMPMED_P", "EMPOFC_P", "EMPEDU_P", "EMPFOO_P", "EMPGOV_P", "EMPIND_P","EMPSVC_P", "EMPOTH_P", "EMPTOT_P", "EMPRET_P","PARKDY_P", "PARKHR_P", "NPARKS", "aparks", "daily_weighted_spaces", "hourly_weighted_spaces"], "ave": [ "PPRICDYP", "PPRICHRP"],}|Attributes of the input parcel file; key = functions applied when aggregating over buffers, value = fields|
-|col_order|[u'parcelid', u'xcoord_p', u'ycoord_p', u'sqft_p', u'taz_p', u'lutype_p', u'hh_p',u'stugrd_p', u'stuhgh_p', u'stuuni_p', u'empedu_p', u'empfoo_p',u'empgov_p', u'empind_p', u'empmed_p', u'empofc_p', u'empret_p',u'empsvc_p', u'empoth_p', u'emptot_p', u'parkdy_p', u'parkhr_p',u'ppricdyp', u'pprichrp', u'hh_1', u'stugrd_1', u'stuhgh_1',u'stuuni_1', u'empedu_1', u'empfoo_1', u'empgov_1', u'empind_1',u'empmed_1', u'empofc_1', u'empret_1', u'empsvc_1', u'empoth_1',u'emptot_1', u'parkdy_1', u'parkhr_1', u'ppricdy1', u'pprichr1',u'nodes1_1', u'nodes3_1', u'nodes4_1', u'tstops_1', u'nparks_1',u'aparks_1', u'hh_2', u'stugrd_2', u'stuhgh_2', u'stuuni_2',u'empedu_2', u'empfoo_2', u'empgov_2', u'empind_2', u'empmed_2',u'empofc_2', u'empret_2', u'empsvc_2', u'empoth_2', u'emptot_2',u'parkdy_2', u'parkhr_2', u'ppricdy2', u'pprichr2', u'nodes1_2',u'nodes3_2', u'nodes4_2', u'tstops_2', u'nparks_2', u'aparks_2',u'dist_lbus', u'dist_ebus', u'dist_crt', u'dist_fry', u'dist_lrt', u'dist_park']|Column names in the output buffered parcel file|
+|col_order|[u'parcelid', u'xcoord_p', u'ycoord_p', u'sqft_p', u'taz_p', u'lutype_p', u'hh_p',u'stugrd_p', u'stuhgh_p', u'stuuni_p', u'empedu_p', u'empfoo_p',u'empgov_p', u'empind_p', u'empmed_p', u'empofc_p', u'empret_p',u'empsvc_p', u'empoth_p', u'emptot_p', u'parkdy_p', u'parkhr_p',u'ppricdyp', u'pprichrp', u'hh_1', u'stugrd_1', u'stuhgh_1',u'stuuni_1', u'empedu_1', u'empfoo_1', u'empgov_1', u'empind_1',u'empmed_1', u'empofc_1', u'empret_1', u'empsvc_1', u'empoth_1',u'emptot_1', u'parkdy_1', u'parkhr_1', u'ppricdy1', u'pprichr1',u'nodes1_1', u'nodes3_1', u'nodes4_1', u'tstops_1', u'nparks_1',u'aparks_1', u'hh_2', u'stugrd_2', u'stuhgh_2', u'stuuni_2',u'empedu_2', u'empfoo_2', u'empgov_2', u'empind_2', u'empmed_2',u'empofc_2', u'empret_2', u'empsvc_2', u'empoth_2', u'emptot_2',u'parkdy_2', u'parkhr_2', u'ppricdy2', u'pprichr2', u'nodes1_2',u'nodes3_2', u'nodes4_2', u'tstops_2', u'nparks_2', u'aparks_2',u'dist_lbus', u'dist_ebus', u'dist_crt', u'dist_fry', u'dist_lrt', u'dist_park']|Column names in the output buffered parcel file. The order of the fields matters in all DaySim files.|
 |transit_attributes|["tstops"]|Attribute in the transit file|
 |intersections|["nodes1", "nodes3", "nodes4"]|Attributes in the intersection file|
 |transit_modes|{"lbus": "bus", "ebus": "express","fry": "ferry", "crt": "commuter_rail", "lrt": "light_rail"}|Transit modes; would compute nearest distance to these; key=resulting parcel columns (minus suffix), value=names in the add-on dataset|
@@ -103,8 +103,8 @@ The following is a complete list of settings and their descriptions:
 |commonly_missing_files|['buffered_parcels.dat', 'tazdata.in']|Files that are usually missing|
 |**<a name="daysim">DaySim</a>**|||
 |households_persons_file|r'inputs\ hh_and_persons.h5'|Synthetic population file
-|sampling_option|2|District sampling option to be picked from five options available in pop_sample_district
-|pop_sample_district|{'BKR':[1,4,2],<br>'Seattle':[1,0.50,0.50],<br>'Rest of King':[1,0.20,0.20],<br>'Pierce':[1,0.10,0.10],<br>'Snohomish':[1,0.10,0.10],<br>'Kitsap':[1,0.10,0.10]}|Three population sampling options; each column represents an option. Sampling plans were derived from Daysim ABM stochastic variation analysis, April 2017|
+|sampling_option|2|District sampling option to be picked from five options available in pop_sample_district. This setting is used in population sampler to create a synthetic population. This setting is not used by DaySim. DaySIm settings are in the properties file.
+|pop_sample_district|{'BKR':[1,4,2],<br>'Seattle':[1,0.50,0.50],<br>'Rest of King':[1,0.20,0.20],<br>'Pierce':[1,0.10,0.10],<br>'Snohomish':[1,0.10,0.10],<br>'Kitsap':[1,0.10,0.10]}|Three population sampling options; each column represents an option. Sampling plans were derived from Daysim ABM stochastic variation analysis, April 2017. To change  sampling rate for a region in a sampling option, change the corresponding column for the region. For example, for outside, change the same column for every region other thn BKR|
 |zone_district_file|TAZ_District_CrossWalk.csv|Zone-to-district correspondence|
 |taz_sample_rate_file|taz_sample_rate.txt|Intermediate output|
 |**<a name="bikemodelsettings">Bike Model Settings</a>**|||
@@ -139,7 +139,7 @@ The following is a complete list of settings and their descriptions:
 |guidefile|'scripts/summarize/ inputs/ calibration/ CatVarDict.xlsx'|
 |districtfile|'scripts/summarize/ inputs/ calibration/ TAZ_TAD_County.csv'|Zone-to-district and county correspondence
 |FAZ_TAZ|'scripts/summarize/inputs/ calibration/ FAZ_TAZ.xlsx'|FAZ-to-TAZ correspondence
-|LEHD_work_flows|'scripts/summarize/ inputs/ calibration/ HFAZ_WFAZ_LEHD2014.xlsx'|LEHD worker flows
+|LEHD_work_flows|'scripts/summarize/ inputs/ calibration/ HFAZ_WFAZ_LEHD2014.xlsx'|Longitudinal Employer Household Dynamics (LEHD) worker flows
 |acs_data|'scripts/summarize/ inputs/ calibration/ ACS_2014.xlsx'|ACS 2014 data file
 |report_output_location|'outputs'|Location to output reports|
 |network_summary_files|['5to9_transit', '9to15_transit', 'counts_output', 'network_summary']|Network summary files
