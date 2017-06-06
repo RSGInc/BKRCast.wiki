@@ -61,8 +61,7 @@ A complete list of settings and their descriptions is provided below. A setting 
 |WorkingSubpath| ..\working|Directory path for other DaySim outputs
 |EstimationSubpath|..\estimation|If estimation mode, estimation directory path
 |**<a name="threadingsettings">Threading Settings</a>**|
-|NProcessors|48|Number of processors to be used
-|NBatches|50|
+|NProcessors|48|Number of processors (threads) to be used
 |**<a name="regionspecificandhdf5">Region Specific and HDF5</a>**|
 |ShouldRunInputTester|true|Flag to run DaySim input checks
 |CustomizationDll|PSRC.dll|Region-specific DLL
@@ -84,7 +83,7 @@ A complete list of settings and their descriptions is provided below. A setting 
 |NodeIndexPath|node_index_2014.txt|File name for the file providing, for every node ID, starting and end record indices in node short-distance file (NodeDistancePath)
 |NodeIndexDelimiter|32|Delimiter of the node index file (9=TAB, 32=space, 44=comma)
 |NodeDistances Path|node_to_node_distance _2014.h5|File name for the file providing short distances for node pairs
-|MaximumBlending Distance|3|The maximum (network) Distance for which short-distance blending should be used, in miles
+|MaximumBlending Distance|3|The maximum (network) Distance for which short-distance blending should be used, in miles. For short trips, DaySim uses a linear combination of parcel-to-parcel distances from an all streets network and zone-zone distances from the skim matrices. When the zone-zone skim distance exceeeds this MaximumBlendingDistance, DaySim stop using the parcel-parcel distance and just use the zone-zone from the skims.
 |RawParcelNode Path |parcel_nodes_2014.txt|File name providing the nearest node ID for a parcel
 |RawParcelNode Delimiter | 32 |Delimiter of the input parcel node file (9=TAB, 32=space, 44=comma)
 |**<a name="valueoftime">Value of Time</a>**|
@@ -129,7 +128,7 @@ A complete list of settings and their descriptions is provided below. A setting 
 |ShouldRunTour TripModels | $RUN_ALL|A toggle switch to run trip-level models (used to perform partial runs, `true` can be overridden by individual model switches)
 |ShouldRunSubtour Models | $RUN_ALL|A toggle switch to run subtour level models (used to perform partial runs, `true` can be overridden by individual model switches)
 |ShouldRunSubtour TripModels | $RUN_ALL |A toggle switch to run trip level models for subtours (used to perform partial runs, `true` can be overridden by individual model switches)
-|DestinationScale | 0 |
+|DestinationScale | 0 |For a model that uses parcels, this should be set at 0.  If the model uses blocks (microzones) instead, then set this at 1, and it allows intra-microzone trips. But, with it set at 0, it does not allow intra-parcel trips.
 |ShowRunChoice Models Status | true |`true` to show percentage of households simulated on the screen during simulation
 |ShouldRunRaw Conversion | true |If `true`, DaySim will convert and input all of the raw data files
 | **<a name="randomseedsettings">Random Seed Settings</a>**|
@@ -180,17 +179,17 @@ A complete list of settings and their descriptions is provided below. A setting 
 |**<a name="modelcoefficients">Model Coefficients</a>**|
 |WorkLocationModel Coefficients| coefficients/ WorkLocation Model.F12 |Path of the coefficient file for the work location model
 |ShouldRunWork LocationModel| true |A toggle switch to run the work location model; can be used for partial runs, TRUE can be overridden by more general switches above
-|IncludeWorkLocation Model| true|`false` to always exclude this model from the set of models to be run 
+|IncludeWorkLocation Model| true|`false` to always exclude this model from the set of models to be run. Set both - this and ShouldRUnWorkLocatinModel - to the same (true or false). 
 |SchoolLocationModel SampleSize | 30 |The maximum number of destinations to be sampled for this model
 |SchoolLocationModel Coefficients | coefficients/ SchoolLocation Model.F12 | Path of the coefficient file for the school location model
 |ShouldRunSchool LocationModel | true |A toggle switch to run the school location model; can be used for partial runs, TRUE can be overridden by more general switches above
-|IncludeSchool LocationModel | true |`false` to always exclude this model from the set of models to be run 
+|IncludeSchool LocationModel | true |`false` to always exclude this model from the set of models to be run. Set both - this and ShouldRunSchoolLocationModel - to the same (true or false).
 |PayToParkAtWorkplace ModelCoefficients | coefficients/ PayToParkAt WorkplaceModel _psrcper1.F12 |Path of the coefficient file for the pay to park and workplace model
 |ShouldRunPayTo ParkAtWorkplace Model | $RUN_ALL |A toggle switch to run the pay-to-park and workplace model; can be used for partial runs, `true` can be overridden by more general switches above
-|IncludePayTo ParkAtWorkplace Model | true |`false` to always exclude this model from the set of models to be run 
+|IncludePayTo ParkAtWorkplace Model | true |`false` to always exclude this model from the set of models to be run. Set both - this and ShouldRunPayToParkAtWorkplaceModel - to the same (true or false).
 |TransitPassOwnership ModelCoefficients | coefficients/TransitPass OwnershipModel.f12 |Path of the coefficient file for the transit pass ownership model
 |ShouldRunTransit PassOwnershipModel | $RUN_ALL |A toggle switch to run the transit pass ownership model; can be used for partial runs, `true` can be overridden by more general switches above
-|IncludeTransit PassOwnershipModel | true |`false` to always exclude this model from the set of models to be run
+|IncludeTransit PassOwnershipModel | true |`false` to always exclude this model from the set of models to be run. Set both - this and ShouldRunTransitPassOwnershipModel - to the same (true or false).
 |AutoOwnership ModelCoefficients | coefficients/ AutoOwnershipModel _psrcper1.f12 |Path of the coefficient file for the auto ownership model
 |ShouldRun AutoOwnershipModel | $RUN_ALL |A toggle switch to run the auto ownership model; can be used for partial runs, `true` can be overridden by more general switches above
 |IndividualPerson DayPatternModel Coefficients | coefficients/ IndividualPerson DayPatternModel.f12 |Path of the coefficient file for the individual person-day pattern model
@@ -233,9 +232,9 @@ A complete list of settings and their descriptions is provided below. A setting 
 |TripTimeModel Coefficients | coefficients/TripTime Model.f12 |Path of the coefficient file for the trip time model
 |ShouldRunTripTime Model | $RUN_ALL| A toggle switch to run the trip time model; can be used for partial runs, `true` can be overridden by more general switches above
 |**<a name="pathimpedanceparameters">Path Impedance Parameters</a>**|
-|PathImpedance_ PathChoiceScaleFactor | 1.5 |A scale factor for the coefficients of the path-type models; the inverse of a logsum coefficient in upper-level models
+|PathImpedance_ PathChoiceScaleFactor | 1.5 |A scale factor for the coefficients of the path-type models; the inverse of a logsum coefficient in upper-level models. Not really used in BKRCast as BKRCast has only local bus under transit so don't have any path type competing under any modes.
 |PathImpedance_ AutoOperating CostPerMile | 0.10 |Auto operating cost, in monetary units per distance unit
-|PathImpedance_ TransitInVehicle TimeWeight | 1.0 |Relative weight on transit in-vehicle time in the transit and park-and-ride path type models
+|PathImpedance_ TransitInVehicle TimeWeight | 1.0 |Relative weight on transit in-vehicle time in the transit and park-and-ride path type models. These are all multiples of the auto in-vehicle time coeffcient, which is set in the VOT parameters.
 |PathImpedance_ TransitFirst WaitTimeWeight | 2.0 |Relative weight on transit first wait time in the transit and park-and-ride path-type models
 |PathImpedance_ TransitTransfer WaitTimeWeight | 2.0 |Relative weight on transit transfer wait time in the transit and park-and-ride path-type models
 |PathImpedance_ TransitNumber BoardingsWeight | 8.0 |Relative weight on transit number of boardings in the transit and park-and-ride path-type models
@@ -246,9 +245,9 @@ A complete list of settings and their descriptions is provided below. A setting 
 |PathImpedance_ WalkMinutesPerMile | 20.0 |Factor to convert parcel-based transit walk access/egress distance into time (in minutes per distance unit)
 |PathImpedance_ TransitWalkAccess DistanceLimit | 1.0 |Maximum parcel-based transit walk access or egress distance allowed for available transit paths
 |PathImpedance_ TransitWalkAccess DirectLimit | 1.0 |Maximum parcel-based transit walk access or egress distance allowed for direct transit paths to be chosen over mixed paths
-|PathImpedance_ TransitSingleBoarding Limit | 1.1 |Maximum number of parcels for a transit path to be considered a "direct path" (no transfers)
+|PathImpedance_ TransitSingleBoarding Limit | 1.1 |Maximum number of boardings for a transit path to be considered a "direct path" (no transfers). When DaySim figures out the walk time from a parcel to the nearest transit stop for path types other than local bus, DaySim wants to figure out whether those paths could include local bus feeder or if they are a direct path with no transfers (the boardings skim value is >=TransitSingleBoardingLimit).  The fraction is because some transit skims are an average across multiple paths, some direct and some not.
 |PathImpedance_ AutoTolledPath Constant | 0.0 |Path-type constant for an auto path that includes a nonzero toll cost (reflects extra resistance to paying tolls)
-|PathImpedance_ AvailablePath UpperTimeLimit | 200.0 |Maximum total (unweighted) path travel time for a path to be considered an available option
+|PathImpedance_ AvailablePath UpperTimeLimit | 200.0 |Maximum total (unweighted) path travel time (in minutes) for a path to be considered an available option
 |PathImpedance_ TransitLocalBus PathConstant | 0.00 |Path-type constant for transit local bus only paths
 |PathImpedance_ TransitPremiumBus PathConstant | 0.0 |Path-type constant for transit premium bus (possibly plus feeder) paths
 |PathImpedance_ TransitLightRail PathConstant | 0.0 |Path-type constant for transit light rail (possibly plus feeder) paths
