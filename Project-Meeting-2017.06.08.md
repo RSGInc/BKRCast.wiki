@@ -20,5 +20,5 @@
   - @Ben to send Shuming the workbook
 
 ## Project management
-  - Contract will be extended by a month or so since it ends 6/30
+  - Contract will be extended by a month or so since we spent additional time and budget on the employment data issues
   - Next meeting Monday the 19th @ 2pm instead of Thursday
