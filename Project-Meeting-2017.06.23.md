@@ -23,7 +23,7 @@
   - By next call, complete another round of calibration addressing all of the issues above + analysis Hu's ESD-based run
 
 # Project management
-  - We've got a little more than $10k left in the budget as of COB Friday 6/24
+  - We've got about $12k left in the budget as of today
   - This should be enough for one more calibration round, a bit of support, and an abbreviated training since Bellevue is already running the model locally
 
   
