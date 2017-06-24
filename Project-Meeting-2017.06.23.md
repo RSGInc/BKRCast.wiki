@@ -20,7 +20,7 @@
 # Next update
   - Include a couple slides on what f12 coefficient files and coefficients are being adjusted
   - Post updated model setup and inputs on GitHub for Hu to download and run an ESD-based model run
-  - By next call, complete another round of calibration addressing all of the issues above + analysis Hu's ESD-based run
+  - By next call, complete another round of calibration addressing all of the issues above + analyze Hu's run
 
 # Project management
   - We've got about $12k left in the budget as of today
