@@ -18,7 +18,7 @@
   - PSRC working on some revisions to walk trip lengths that we may incorporate soon
 
 # Next update
-  - Include a couple slides on what f12 files and coefficients are being adjusted
+  - Include a couple slides on what f12 coefficient files and coefficients are being adjusted
   - Post updated model setup and inputs on GitHub for Hu to download and run an ESD-based model run
   - By next call, complete another round of calibration addressing all of the issues above + analysis Hu's ESD-based run
 
