@@ -24,6 +24,6 @@
 
 # Project management
   - We've got about $12k left in the budget as of today
-  - This should be enough for one more calibration round, a bit of support, and an abbreviated training since Bellevue already has the model up and running
+  - This should be enough for another round of calibration, an abbreviated training, and a bit of support / additional calibration
 
   
