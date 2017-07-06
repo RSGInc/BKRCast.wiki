@@ -19,7 +19,7 @@
      - the F12 files, the coefficient index descriptions, the calibration workbooks
      - how and what is adjusted, etc.
      - maybe @PSRC has some documentation on their calibration work to date?
-  - We'll pause the project after we address the CBD issue and the calibration wiki page and then collect questions from Bellevue ahead of a mini-training
+  - We'll pause the project after we address the CBD issue and the calibration wiki page and then collect questions from Bellevue ahead of a final workshop
 
 # Project management
   - ~$5k or 6k of budget left, so we need to be careful with remaining work
