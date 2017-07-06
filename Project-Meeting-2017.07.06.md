@@ -7,7 +7,7 @@
   - Remaining issue is not enough travel in CBDs (see below)
 
 # CBD trips
-  - Bellevue and Seattle trips are low
+  - Bellevue and Seattle CBD travel remains a bit low
   - Especially work-related
   - @Will split out home-based from non-home-based and by time-of-day to better understand differences
   - Work-based subtour generation model may need to adjusted to produce more trips in dense / CBD-type areas
