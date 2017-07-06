@@ -23,7 +23,7 @@
 
 # Project management
   - ~$5k or 6k of budget left, so we need to be careful with remaining work
-  - A [DaySim maintenance and support contract](https://github.com/RSGInc/DaySim/wiki/Maintenance) is a good idea after the project ends; PSRC is working on setting one up
+  - RSG suggests setting up a [DaySim maintenance and support contract](https://github.com/RSGInc/DaySim/wiki/Maintenance) after the project ends; PSRC is working on setting one up
   - @Stefan - any updates on improving walk trip lengths?  And you may want to investigate CBD trip rates as well
   - @Send out meeting invite for July 20th
 
