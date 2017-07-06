@@ -4,7 +4,7 @@
   - Bellevue (and Seattle) downtown peak assignment volumes still low 
   - Tour lengths for soc/rec, escort, and work-based all adjusted a bit and look better
   - School tour durations adjusted and look better
-  - Remaining issue is not enough trips in CBDs (see below)
+  - Remaining issue is not enough travel in CBDs (see below)
 
 # CBD trips
   - Bellevue and Seattle trips are low
