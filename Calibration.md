@@ -38,7 +38,9 @@ If trips by purpose are off then stop constants by purpose needs to be adjusted.
 
 
 ## Work-based Sub Tour Generation
+Adjust the following coefficients to increase/decrease total number work-based sub-tours.
 
+![Work-based Sub Tours by Purpose](images/calibration_workbased_purpose.png)
 
 ## Tour Destination
 
