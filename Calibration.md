@@ -23,14 +23,17 @@ The individual day pattern model generates tours and stops for a person. The mod
 
 ### Tours by Purpose
 If number tours by purpose do not compare well then adjust the tour constants by purpose.
+
 ![Tour Constants by Purpose](images/calibration_tours_purpose.png)
 
 ### Tours by Purpose and Person Type
-If tours by person type need to adjusted then coefficients by tour purpose and person type needs to updated.
+If tours by person type need to adjusted then coefficients by tour purpose and person type needs to be updated.
+
 ![Tour Constants by Purpose and Person Type](images/calibration_tours_purpose_persontype.png)
 
 ### Stops by Purpose
 If trips by purpose are off then stop constants by purpose needs to be adjusted. 
+
 ![Stop Constants by Purpose](images/calibration_stops_purpose.png)
 
 
