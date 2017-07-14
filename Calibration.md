@@ -8,12 +8,12 @@ First DaySim is run with an initial set of inputs and estimated model coefficien
 After every few rounds of DaySim calibration, it is useful to do a full model run and validate highway and transit volumes to make sure that estimated volume look alright and are moving in the right direction during the calibration process.
 
 During the current project, following DaySim models are calibrated:
-1. [Work Location Choice](https://github.com/RSGInc/BKRCast/wiki/Calibration/#work-location-choice)
-1. [Individual Day Pattern](https://github.com/RSGInc/BKRCast/wiki/Calibration/#individual-day-pattern)
-1. [Work-based Sub Tour Generation](https://github.com/RSGInc/BKRCast/wiki/Calibration/#work-based-sub-tour-generation)
-1. [Tour Destination](https://github.com/RSGInc/BKRCast/wiki/Calibration/#tour-destination)
-1. [Tour Mode](https://github.com/RSGInc/BKRCast/wiki/Calibration/#tour-mode)
-1. [School Tour Time of Day](https://github.com/RSGInc/BKRCast/wiki/Calibration/#school-tour-time-of-day)
+1. [Work Location Choice](https://github.com/RSGInc/BKRCast/wiki/Calibration#work-location-choice)
+1. [Individual Day Pattern](https://github.com/RSGInc/BKRCast/wiki/Calibration#individual-day-pattern)
+1. [Work-based Sub Tour Generation](https://github.com/RSGInc/BKRCast/wiki/Calibration#work-based-sub-tour-generation)
+1. [Tour Destination](https://github.com/RSGInc/BKRCast/wiki/Calibration#tour-destination)
+1. [Tour Mode](https://github.com/RSGInc/BKRCast/wiki/Calibration#tour-mode)
+1. [School Tour Time of Day](https://github.com/RSGInc/BKRCast/wiki/Calibration#school-tour-time-of-day)
 
 ## Work Location Choice
 
