@@ -20,7 +20,7 @@ A batch file that automates the calibration process (see above) for a DaySim mod
 ## Coefficients
 DaySim coefficient files are updated at the beginning of a calibration round. The below is the format of a DaySim model coefficient file. The first column is coefficient index and the fourth column is coefficient value. During calibration, a new coefficient value is replaced in the fourth column corresponding to the coefficient index (row).
 
-![Coefficient Format](images/coefficient_format.png)
+![Coefficient Format](images/coefficient_file_format.png)
 
 For example, in the above file, to adjust the coefficient value for coefficient index=105 (W-UNI), replace the corresponding coefficient value (3.09665812059) in the fourth column with a new coefficient value. 
 
