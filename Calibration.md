@@ -8,6 +8,26 @@ First DaySim is run with an initial set of inputs and estimated model coefficien
 After every few rounds of DaySim calibration, it is useful to do a full model run and validate highway and transit volumes to make sure that estimated volume look alright and are moving in the right direction during the calibration process.
 
 # Calibration Files
+The following files are used during calibration:
+
+* Batch files
+* Coefficients
+* DaySim summaries
+
+## Batch files
+A batch file that automates the calibration process (see above) for a DaySim model component is required to do a round of calibration. The batch files are [here]().
+
+## Coefficients
+DaySim coefficient files are updated at the beginning of a calibration round. The below is the format of a DaySim model coefficient file. The first column is coefficient index and the fourth column is coefficient value. During calibration, a new coefficient value is replaced in the fourth column corresponding to the coefficient index (row).
+
+![Coefficient Format](images/coefficient_format.png)
+
+For example, in the above file, to adjust the coefficient value for coefficient index=105 (W-UNI), replace the corresponding coefficient value (3.09665812059) in the fourth column with a new coefficient value. 
+
+## DaySim summaries
+A set of R scripts generates various summaries for the DaySim outputs. The summaries are in spreadsheet format and provide various comparisons of model outputs to the survey data. The comparisons are made for each DaySim model component such as auto ownership, work location choice model, school location choice model, daily activity pattern and so on. The spreadsheets automatically generate new coefficients for the next round of DaySim. The new coefficients are typically calculated using the ratio of the model to the survey shares.
+
+The spreadsheets are [here]().
 
 # Calibrated Coefficients
 During the current project, following DaySim models are calibrated:
