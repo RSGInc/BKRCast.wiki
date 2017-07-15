@@ -45,7 +45,9 @@ During the current project, following DaySim models are calibrated:
 1. [School Tour Time of Day](https://github.com/RSGInc/BKRCast/wiki/Calibration#school-tour-time-of-day)
 
 ## Work Location Choice
+The work location model determines a usual work place location for a worker in the population. The model reads coefficients from the file "WorkLocationModel.F12".
 
+![Work Location Choice](images/calibration_work_location.png)
 
 ## Individual Day Pattern
 The individual day pattern model generates tours and stops for a person. The model reads coefficients from [IndividualPersonDayPatternModel.F12](). The spreadsheet "DayPattern.xlsm" contains various summaries with some high-level summaries of tours and trips by purpose and person type. These summaries, when compared with the survey data, are informative while deciding what coefficients to adjust for the next iteration of DaySim. Three types of coefficients are adjusted:
@@ -65,19 +67,44 @@ If trips by purpose are off then stop constants by purpose needs to be adjusted.
 
 ![Stop Constants by Purpose](images/calibration_stops_purpose.png)
 
-
 ## Work-based Sub Tour Generation
 Adjust the following coefficients to increase/decrease total number work-based sub-tours.
 
 ![Work-based Sub Tours by Purpose](images/calibration_workbased_purpose.png)
 
 ## Tour Destination
+The tour destination model determines primary tour destination for tours  in a person's day pattern. The model reads coefficients from the coefficient file "OtherTourDestinationModel.F12". The file includes coefficients for distance from origin by purpose. 
 
+Social and recreational purpose
+![Tour Destination Coefficients](images/calibration_tour_destination_socrec.png)
+
+Escort tour purpose
+![Tour Destination Coefficients](images/calibration_tour_destination_escort.png)
 
 ## Tour Mode
+The tour mode model generates primary tour mode for tours in a person's day pattern. The model reads coefficients by purpose from the following coefficient files:
 
+* Work (WorkTourModeModel.F12)
+* School (SchoolTourModeModel.F12)
+* Escort (EscortTourModeModel.F12)
+* OtherHB (OtherHomeBasedTourModeModel.F12)
+* WorkBased (WorkBasedSubtourModeModel.F12)
+
+The below is a list of coefficient index in the above files (here a column is a coefficient file as above):
+
+![Tour Mode Coefficients](images/calibration_tour_mode.png)
+
+The Work, school and other home-based purpose coefficient files also has transit tour mode coefficient constants for origin and destination district. 
+
+![Tour Mode Origin Coefficients](images/calibration_tour_mode_odist.png)
+
+![Tour Mode Destination District Coefficients](images/calibration_tour_mode_ddist.png)
 
 ## School Tour Time of Day
+The school tour time of day model determines departure and arrival times for tours in a person's day pattern. The model reads coefficients from the file "SchoolTourTimeModel.F12". The file includes 10 coefficients for school tour departure times:
+
+School Departure Time
+![School Tour TOD Coefficients](images/calibration_tour_tod_school.png)
 
 # Calibration Results
 The final calibration results are [here](documents/BKRCast_Calibration_07062017.pptx).
