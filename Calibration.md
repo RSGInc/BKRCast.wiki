@@ -75,11 +75,11 @@ Adjust the following coefficients to increase/decrease total number work-based s
 ## Tour Destination
 The tour destination model determines primary tour destination for tours  in a person's day pattern. The model reads coefficients from the coefficient file "OtherTourDestinationModel.F12". The file includes coefficients for distance from origin by purpose. 
 
-**Social and recreational purpose**
+**Social and Recreational Tour**
 
 ![Tour Destination Coefficients](images/calibration_tour_destination_socrec.png)
 
-**Escort tour purpose**
+**Escort Tour**
 
 ![Tour Destination Coefficients](images/calibration_tour_destination_escort.png)
 
@@ -113,6 +113,6 @@ The school tour time of day model determines departure and arrival times for tou
 
 ![School Tour TOD Coefficients](images/calibration_tour_tod_school.png)
 
-**# Calibration Results**
+# Calibration Results
 
 The final calibration results are [here](documents/BKRCast_Calibration_07062017.pptx).
