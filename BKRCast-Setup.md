@@ -45,6 +45,7 @@ The following steps are recommended to set up the BKRCast model on a machine:
 1. Download setup:
   * Open Anaconda prompt window (console mode). Change current directory to the working directory.
   * Run command `git clone https://github.com/RSGInc/BKRCast`. This command is to clone the [BKRCast repository](https://github.com/rsginc/bkrcast). This is a public repository and primarily contains scripts/programs and configuration files. 
+    [Daysim](https://github.com/RSGInc/DaySim/wiki) is installed in daysim_2016 subfolder. The current Daysim version BKRCast is using is 2.2.0-beta.427.
   * Run command `git clone https://github.com/RSGInc/BKRCastInputs`. This command is to clone the [BKRCast inputs repository](https://github.com/RSGInc/BKRCastInputs). Due to its large file size this repository may take longer to download. This is a private repository that contains model input files. 
   * Move files under BKRCastInputs to BKRCast/inputs.
 
