@@ -30,9 +30,8 @@
 
 ## Project management
   - This is our last scheduled meeting
-  - @Nagendra to update complete setup on GitHub and share with Hu
+  - @Nagendra to update setup (including adding moreworkers.py to the scripts folder) and share with Hu
   - @Hu run latest setup with ESD data, including output summaries
-  - @Nagendra to include moreworkers.py as well
   - @Nagendra to share all calibration worksheets and scripts with Hu
   - Last remaining deliverable is a webinar training/support discussion at the end of August
   - Bellevue looking into additional support options as well
