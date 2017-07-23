@@ -37,5 +37,4 @@
   - Bellevue looking into additional support options as well
   - Items to look into in the next iteration of model development:
     - an improved synthetic population
-    - PSRC's improvements for walk trip lengths 
-    - more consistent network coding of transit access/egress in the big zones outside BKR versus the small zones inside BKR
+    - PSRC's improvements for walk trip lengths
