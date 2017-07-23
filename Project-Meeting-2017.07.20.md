@@ -18,7 +18,7 @@
   - This results in 2m workers, and about 35k more persons in the region
   - The result is the same synpop file but with modified hh expansion factors
   - We then ran this synpop through the model and the results look better:
-     - workers to Bellevue CBD (and Seattle CBD) match better - 32k before and now 40k (LODES has 40k; ESD 45k)
+     - workers to Bellevue CBD match better - 32k before and now 40k (LODES employment is 40k; ESD 45k)
      - work trips match the survey better
      - assignment results for AM and PM versus the counts match better as well
   - @Bellevue and PSRC to discuss updating the synpop
