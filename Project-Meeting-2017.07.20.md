@@ -25,8 +25,8 @@
      - Employment has been growing year over year, especially in places like BKR and the ACS 5-year average is low
   - FOLLOW-UP
      - Mark B and Mark S looked at ACS and CPS/LAUS employment data and 2015 employment is 8.2% higher than the 2010-2014 average
-     - PSRC agrees that an updated synpop needs to be built, but doesn't have the time to do it right now
-     - Bellevue and PSRC to discuss some more
+     - PSRC agrees that an updated synpop should be built, and will help, but doesn't have the time to do it right now
+     - @Bellevue and PSRC to discuss some more
 
 ## Project management
   - This is our last scheduled meeting
