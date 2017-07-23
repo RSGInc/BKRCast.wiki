@@ -33,8 +33,7 @@
   - @Nagendra update setup (including adding the more workers script) and share with Hu
   - @Hu run latest setup with ESD data, including output summaries
   - @Nagendra to share updated calibration worksheets and scripts
-  - Last remaining deliverable is a webinar training/support discussion at the end of August
-  - Bellevue looking into additional support options as well
-  - Items to look into in the next iteration of model development:
-    - an improved synthetic population
-    - PSRC's improvements for walk trip lengths
+  - We agreed to declare calibration/validation done at this point
+  - The last remaining deliverable is a webinar training/support discussion at the end of August, which gives Bellevue some time to get more familiar with the model
+  - Bellevue is also looking into options for additional support if desired
+  - Items on the list for the next round of development include the updated synpop and PSRC's adjustments for walk trip length
