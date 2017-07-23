@@ -1,6 +1,6 @@
 ## Low CBD volumes
   - We created some additional summaries to understand the issue:
-    - Assignment volume bars colored by over/under count for AM and PM
+    - Assignment volume bars colored by over/under the count for AM and PM
     - Trips by purpose to/from districts by time-of-day
     - Person type and trip purpose by district 
     - Work location versus employment by district
