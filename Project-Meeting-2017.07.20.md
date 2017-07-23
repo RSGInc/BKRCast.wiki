@@ -5,7 +5,7 @@
     - Person type and trip purpose by district 
     - Work location versus employment by district
   - Based on the assignment maps, Hu fixed unassigned freeway ramps in Bellevue and then we re-ran the model, which helped a bit, but not enough
-  - The trips by purpose summary show not enough work travel (and workers)
+  - The trips by purpose summary showed not enough work travel (and workers)
   - We tried increasing the attractiveness of office employment and high accessibility in work location choice and initial runs before shadow pricing looked better, but after shadow pricing results were basically the same
   - Work location shadow pricing is correcting the in-balance as best it can so even though we're making Bellevue CBD more attractive, the lack of workers for jobs in other districts means Bellevue CBD is low on work trips as well
   - Summaries of workers to the CBDs show the number of workers in the synthetic population (synpop) is too low (see below)
