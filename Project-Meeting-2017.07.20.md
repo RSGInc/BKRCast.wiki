@@ -24,7 +24,7 @@
   - We've seen this shortfall in workers in San Diego and Fresno as well
      - Employment has been growing year over year, especially in places like BKR and the ACS 5-year average is low
   - FOLLOW-UP
-     - Mark B and Mark S looked at ACS and CPS/LAUS employment data and 2015 employment versus the average for 2010-2014 is 8.2% higher
+     - Mark B and Mark S looked at ACS and CPS/LAUS employment data and 2015 employment is 8.2% higher than the 2010-2014 average
      - PSRC agrees that an updated synpop needs to be built, but doesn't have the time to do it right now
      - Bellevue and PSRC to discuss some more
 
