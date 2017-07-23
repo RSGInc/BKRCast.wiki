@@ -35,7 +35,7 @@
   - @Nagendra to share all calibration worksheets and scripts as well
   - Last remaining deliverable is a webinar training/support discussion at the end of August
   - Bellevue looking into additional support options as well
-  - Outstanding issues to look into:
-    - improved synthetic population
+  - Items to look into in the next iteration of model development:
+    - an improved synthetic population
     - PSRC's improvements for walk trip lengths 
-    - more consistent network coding of transit access/egress in the big zones outside versus the small zones inside BKR
+    - more consistent network coding of transit access/egress in the big zones outside BKR versus the small zones inside BKR
