@@ -30,7 +30,7 @@
 
 ## Project management
   - This is our last scheduled meeting
-  - @Nagendra update setup (including adding moreworkers.py to the scripts folder) and share with Hu
+  - @Nagendra update setup (including adding the more workers script) and share with Hu
   - @Hu run latest setup with ESD data, including output summaries
   - @Nagendra to share all calibration worksheets and scripts as well
   - Last remaining deliverable is a webinar training/support discussion at the end of August
