@@ -10,7 +10,7 @@
   - Summaries of workers to the CBDs show the number of workers in the synthetic population (synpop) is too low (see below)
   - Work location shadow pricing is correcting the in-balance as best it can so even though we're making Bellevue CBD more attractive, the lack of workers for jobs in other districts means Bellevue CBD is low on workers as well
 
-## Workers to Employment Test
+## Workers to employment testing
   - 1.8m workers in the synpop and 2+m in the employment
   - As a quick test, we scaled up hhs with workers and scaled down hhs without workers
   - The moreworkers.py script operates on the PSRC synpop file and takes as input a scaling factor by TAZ
