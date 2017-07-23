@@ -21,7 +21,6 @@
      - workers to Bellevue CBD match better - 32k before and now 40k, which matches LODES employment
      - work trips better match the survey (and also for other purposes for worker person types)
      - assignment results for AM and PM versus the counts match better as well
-  - @Bellevue and PSRC to discuss updating the synpop
   - We've seen this shortfall in workers in San Diego and Fresno as well
      - Employment growing year over year, especially in places like BKR
   - FOLLOW-UP
