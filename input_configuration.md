@@ -40,12 +40,10 @@ The following is a complete list of settings and their descriptions:
 |master_project|'LoadTripTables'|Master project name
 |**<a name="subprocessflags">Subprocess Flags</a>**|
 |run_update_parking|False|Flag to update parking; set to `True` if new parking data or a future-year scenario|
-|run_convert_hhinc_2000_2010|False|Flag to convert household income from 2000 dollars to 2010 dollars; set to `True` if running year 2010 scenario and using year 2000 household data|
 |run_accessibility_calcs|True| Flag to run accessibility (parcel buffering) calculations; set to `True` if an updated primary parcel file with new land-use data|
 |run_copy_daysim_code|True|Flag to copy DaySim code to the DaySim directory used in the model; set to `True` if a new setup  is created or DaySim code is updated in the DaySim folder
 |run_setup_emme_project_folders|True|Flag to set up Emme project folders; set to `True` for a new setup
 |run_setup_emme_bank_folders|True|Flag to set up Emme bank folder; set to `True` for a new setup
-|run_copy_large_inputs|False|Flag to copy large inputs to appropriate directories; keep it to `False` as inputs are already in appropriate places (this switch will be eliminated soon)
 |run_copy_seed_supplemental_trips|True|Flag to copy seed supplemental trips; set to `True` unless trips under `outputs/supplemental` are already available|
 |run_import_networks|True|Flag to import network; this switch can be set to `False` while debugging and once a previous run has already imported the network to the Emme database; it is recommended to set this to `True` while doing a full model run
 |run_copy_seed_skims|True|Flag to copy seed skims that DaySim will use on the first iteration; if this switch is set to `True`, confirm availability of skims under `base_inputs +'/seed_skims'`; set to `False` to have model start building skims using DaySim seed trips or if skims have already been started under the `inputs` folder
@@ -55,12 +53,11 @@ The following is a complete list of settings and their descriptions:
 |run_skims_and_paths|True|Flag to run skimming and assignment; it is recommended to keep this switch as `True` as it is useful while debugging; setting the switch to `False` skips it
 |run_truck_model|True|Flag to run truck model; it is recommended to keep this switch as `True` as it is useful while debugging; setting the switch to `False` skips it
 |run_supplemental_trips|True|Flag to run supplemental trips model; it is recommended to keep this switch as `True` as it is useful while debugging; setting the switch to `False` skips it
-|run_daysim|True|Flag to run DaySim; it is recommended to keep this switch as `True` as it is useful while debugging; setting the switch to `False` skips it
+|run_daysim|True|Flag to run DaySim; it is recommended to keep this switch as `True` so that DaySim is run; setting the switch to `False` skips running DaySim
+|run_daysim_popsampler|True|Flag to run DaySim population sampler; it is recommended to keep this switch as `True` so that before DaySim, the population sampler is run to generate a new synthetic population file; setting the switch to `False` skips running the population sampler and the original synthetic population is used in DaySim.
 |run_accessibility_summary|True|Flag to run accessibility summaries; set to `False` if buffered file statistics are not needed
-|run_network_summary|False|Flag to run network summaries; set to `True` to generate validation reports
 |run_bkrcast_summary|True|Flag to run BKRCast demand summaries; set to `False` if demand summaries are not needed
 |run_create_daily_bank|False|Flag to create daily network with volumes; this will add counts and daily assignment summary to a new Emme project. It outputs a csv file daily link-level results; this flag is useful for assignment validation
-|run_ben_cost|True|Flag to run benefit-cost analysis; set to `False` if benefit-cost analysis is not required
 |run_truck_summary|True|Flag to run truck summaries after truck model is run; set to `False` truck summaries are not needed
 |run_daysim_report|True|Flag to run DaySim report; this flag is activated only if `run_bkrcast_summary` is set to `True`
 |run_day_pattern_report|True|Flag to run day pattern report; this flag is activated only if `run_bkrcast_summary` is set to `True`
@@ -72,10 +69,10 @@ The following is a complete list of settings and their descriptions:
 |run_landuse_summary|True|Flag to run land-use inputs summary; this summarizes parcels and the synthetic population
 |run_tableau_db|False|Flag to run Tableau software to display results on web; set to `True` if Tableau software license is available to display results on the web
 |**<a name="feedbackloopsettings">Feedback Loop Settings</a>**|||
-|pop_sample|[10, 2, 1]|DaySim population sampling rate by feedback loop, used in pop sampler|
-|max_iterations_list|[10, 100, 100]|Assignment iterations by feedback loop|
+|pop_sample|[1, 1, 1]|DaySim population sampling rate by feedback loop, used in pop sampler|
+|max_iterations_list|[50, 100, 100]|Assignment iterations by feedback loop|
 |min_pop_sample_convergence_test|10|
-|shadow_work|[2, 1, 1]|
+|shadow_work|[1, 1, 1]|
 |shadow_con|30|%RMSE for shadow pricing to consider being averaged
 |**Log File Settings**|||
 |main_log_file|'bkrcast_log.txt'|primary log file
@@ -121,6 +118,8 @@ The following is a complete list of settings and their descriptions:
 |bike_link_vol|'outputs/ bike_volumes.csv'|Output file for bike volumes|
 |bike_count_data|'inputs/bikes/ bike_counts.csv'|Output file for bike counts|
 |bike_skim_mult|100|Multiplier for storing skim results|
+|extra_attributes_dict|{'@tveh' : 'total vehicles', '@mveh' : 'medium trucks', '@hveh' : 'heavy trucks', '@vmt' : 'vmt', '@vht' : 'vht', '@trnv' : 'buses in auto equivalents', '@ovol' : 'observed volume', '@bveh' : 'number of buses'}|
+|transit_extra_attributes_dict|{'@board' : 'total boardings', '@timtr' : 'transit line time'}|
 |**<a name="truckmodelsettings">Truck Model Settings</a>**|||
 |truck_model_project|'Projects/TruckModel/ TruckModel.emp'|Emme project name for truck model|
 |districts_file|'districts19_ga.ens'|District file name|
@@ -142,57 +141,3 @@ The following is a complete list of settings and their descriptions:
 |LEHD_work_flows|'scripts/summarize/ inputs/ calibration/ HFAZ_WFAZ_LEHD2014.xlsx'|Longitudinal Employer Household Dynamics (LEHD) worker flows
 |acs_data|'scripts/summarize/ inputs/ calibration/ ACS_2014.xlsx'|ACS 2014 data file
 |report_output_location|'outputs'|Location to output reports|
-|network_summary_files|['5to9_transit', '9to15_transit', 'counts_output', 'network_summary']|Network summary files
-|fac_type_dict|{'highway' : 'ul3 = 1 or ul3 = 2', 'arterial' : 'ul3 = 3 or ul3 = 4 or ul3 = 6', 'connectors' : 'ul3 = 5'}|
-|extra_attributes_dict|{'@tveh' : 'total vehicles', '@mveh' : 'medium trucks', '@hveh' : 'heavy trucks', '@vmt' : 'vmt', '@vht' : 'vht', '@trnv' : 'buses in auto equivalents', '@ovol' : 'observed volume', '@bveh' : 'number of buses'}|
-|transit_extra_attributes_dict|{'@board' : 'total boardings', '@timtr' : 'transit line time'}|
-|counts_file|'TrafficCounts_Mid.txt'|Highway counts
-|truck_counts_file|r'scripts/summarize/ inputs/ network_summary/ truck_counts_2014.csv'|Truck counts
-|observed_boardings_file|'scripts/summarize/ inputs/ network_summary/ transit_boardings_2014.csv'|Observed transit boardings
-|aadt_counts_file|'soundcast_aadt.csv'|AADT counts
-|tptt_counts_file|'soundcast_tptt.csv'|TPTT counts
-|out_lu_summary|r'outputs/ landuse_summary.xlsx'|
-|net_summary_file|'network_summary.csv'|
-|counts_output_file|'counts_output.csv'|
-|screenlines_file|'screenline_volumes.csv'|
-|daily_network_fname|'outputs/ daily_network_results.csv'|
-|uc_list|['@svtl1', '@svtl2', '@svtl3', '@h2tl1', '@h2tl2', '@h2tl3','@h3tl1', '@h3tl2', '@h3tl3', '@lttrk', '@mveh', '@hveh', '@bveh']|User classes
-|output_list|['prod_att.csv', 'gq_prod_att.csv', 'network_summary.csv', 'counts_output.csv', 'daysim_outputs.h5', 'screenline_volumes']|
-|**<a name="benefitcosttoolsettings">Benefit Cost Tool Settings</a>**|||
-|bc_outputs_file|'outputs/ BenefitCost.xlsx'|Output of the benefit-cost analysis|
-|output_name|'TransFu2010'|Output
-|pollutant_file|'scripts/summarize/ inputs/ benefit_cost/ pollutant_rates.csv'|
-|injury_file|'scripts/summarize/ inputs/ benefit_cost/ injury_rates.csv'|
-|HOUSEHOLD_VOT|25|Household value of time (cents per min?)
-|TRUCK_VOT|50|Truck value of time (cents per min?)
-|MINS_HR|60|Number of minutes in an hour
-|CENTS_DOLLAR|100|Cents per dollar
-|LOW_INC_MAX|25000|Maximum limit of low-income category
-|MAX_INC|10000000000|Maximum income allowed
-|HRS_PARKED_AVG|2|Average number of hours parked
-|PAID_UNPAID_PARK_RATIO|0.5|Paid to unpaid parking ratio 
-|FOUR_PLUS_CAR_AVG|4.3|Average number of cars for households with at least four cars 
-|ANNUALIZATION|300|Number of days in a year ($)
-|ANNUAL_OWNERSHIP_COST|6290|Annual car ownership cost ($)
-|HV_TRUCK_FACTOR|2|Heavy-truck factor (passenger car equivalent)
-|MED_TRUCK_FACTOR|1.5|Medium-truck factor (passenger car equivalent)
-|EMISSIONS_FACTOR|1000000|Emission factor
-|SAFETY_FACTOR|1000000|Safety factor
-|CO2_COST|55.34|CO2 cost ($) per ton of emissions
-|CO_COST|380|CO cost ($) per ton of emissions
-|NO_COST|9800|NO cost ($) per ton of emissions
-|VOC_COST|7800|
-|PM_COST|6500|PM cost ($) per ton of emissions
-|PROPERTYD_COST|2600|Property damage cost ($)
-|INJURY_COST|75500|Injury cost ($)
-|FATALITY_COST|2500000|Fatality cost ($)
-|CAR_NOISE_COST|0.0012|Car noise cost ($) per VMT
-|TRUCK_NOISE_COST|0.015|Truck noise cost ($) per VMT
-|REPORT_ROW_GAP|20|Write the tables every report_row_gap number of rows apart
-|**<a name="mapconfigurationsettings">Map Configuration Settings</a>**||
-|map_daysim_alt|r'R:\SoundCast\ releases\ TransportationFutures2010\ outputs\ daysim_outputs.h5'|Alternative run output for map comparisons
-|hightaz|1530|Max TAZ for mapping
-|max_trav_time|30|Threshold travel time for accessibility calculation
-
-
-
