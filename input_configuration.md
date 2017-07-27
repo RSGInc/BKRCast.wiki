@@ -19,10 +19,6 @@ This file contains model run settings such as data directory, what components to
   * Settings for the truck model
 * [Calibration/Validation Settings](#calibrationvalidationsettings)
   * Settings for generating calibration and validation summaries
-* [Benefit-Cost Tool Settings](#benefitcosttoolsettings)
-  * Settings for the benefit-cost tool
-* [Map Configuration Settings](#mapconfigurationsettings)
-  * Settings for map comparisons
 
 The following is a complete list of settings and their descriptions:
 
