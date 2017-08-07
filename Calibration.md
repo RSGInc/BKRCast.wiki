@@ -121,3 +121,6 @@ The final calibration results are [here](documents/BKRCast_Calibration_07062017.
 
 # Validation Templates
 Highway and transit validation templates are [here](documents/hwy_validation_07202017_distbkr.xlsx) (highway) and [here](documents/trn_validation_07062017_distbkr.xlsx) (transit).
+
+## Highway
+in the highway validation template ("hwy_validation_07202017_distbkr.xlsx"), update "hwyload_6to9" and "hwyload_1530to1830" for every new model run. Once updated, the validation summaries will be re-generated in  "compare". The table starting at column "AJ" provides a comparison of BKRCast flows and observed counts by screenline. The page also includes a bar chart of comparison by screenlineand a scatter plot showing goodness of fit.
