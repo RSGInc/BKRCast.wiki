@@ -118,3 +118,5 @@ The school tour time of day model determines departure and arrival times for tou
 # Calibration Results
 
 The final calibration results are [here](documents/BKRCast_Calibration_07062017.pptx).
+
+Highway and transit validation spreadsheets are [here](documents/hwy_validation_07202017_distbkr.xlsx) (highway) and [here](documents/trn_validation_07062017_distbkr.xlsx) (transit).
