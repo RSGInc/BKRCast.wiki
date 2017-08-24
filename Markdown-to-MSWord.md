@@ -15,7 +15,7 @@ This section provides instructions on how to convert a wiki markdown file (\*.md
     - This will create a 'README.md' file in your working directory
 
 ## other
-  - online [markdown table generator](http://www.tablesgenerator.com/markdown_tables)
-  - R: `library(knitr) ; kable(read.csv("module_status.csv"), "markdown")`
+  - Online [markdown table generator](http://www.tablesgenerator.com/markdown_tables)
+  - R: `library(knitr) ; kable(R_DATA_FRAME, "markdown")`
 
 
