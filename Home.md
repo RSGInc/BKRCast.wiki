@@ -34,8 +34,3 @@ This section provides additional procedures and tools that may be useful while w
 - [[Calibration Summaries | calibration-summaries]]
 - [Convert Markdown to MSWord](https://github.com/RSGInc/BKRCast/wiki/Markdown-to-MSWord )
 - [[Troubleshooting]]
-
-# Project Management
-
-- [[Scope of Work]]
-- [[Meeting Notes]]
