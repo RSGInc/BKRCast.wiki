@@ -9,5 +9,3 @@ Confirming the following should eliminate the import error:
 * Delete 'ply' folder under Anaconda Python install 
 * Include `inro.pth` file under Anaconda Python install `Anaconda2\Lib\site-packages`
 * Confirm that Anaconda paths (`c:\Anaconda2;c:\Ananconda2\Scripts;c:\Anaconda2\Library\bin`) are at the beginning of PATH system variable string in Windows environment
-
-If the issue persists, then contact Nagendra S. Dhakar (nagendra.dhakar@rsginc.com) for help.
