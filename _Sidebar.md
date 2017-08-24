@@ -21,7 +21,8 @@
   - [[Scripts]]
   - [[Inputs]]
   - [[Outputs]]
-- [[Calibration / Validation | Calibration]]
+- Calibration
+  - [[Calibration / Validation | Calibration]]
   - [DaySim Calibration Summaries](calibration-summaries)
 - [[Create a Scenario]]
 
