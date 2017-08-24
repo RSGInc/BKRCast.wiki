@@ -1,10 +1,5 @@
 # [[BKRCast|home]]
 
-# Project Management
-
-- [[Scope of Work]]
-- [[Meeting Notes]]
-
 # User's Guide
 - Model System
   - [[Overview]]
@@ -31,3 +26,7 @@
 - [[SoundCast to BKRCast]]
 - [Convert Markdown to MSWord](https://github.com/RSGInc/BKRCast/wiki/Markdown-to-MSWord )
 - [[Troubleshooting]]
+
+# Project Management
+- [[Scope of Work]]
+- [[Meeting Notes]]
