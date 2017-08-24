@@ -16,6 +16,7 @@ This section provides instructions on how to convert a wiki markdown file (\*.md
 
 ## other
   - Online [markdown table generator](http://www.tablesgenerator.com/markdown_tables)
-  - R: `library(knitr) ; kable(R_DATA_FRAME, "markdown")`
+  - R script
+    - `library(knitr) ; kable(R_DATA_FRAME, "markdown")`
 
 
