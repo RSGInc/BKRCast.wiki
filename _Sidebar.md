@@ -6,17 +6,17 @@
 - [[Meeting Notes]]
 
 # User's Guide
-- [[Overview]]
+- Model System
+  - [[Overview]]
+  - [[Model Design]]
+  - [[Activity-Based Model]]
+  - [[Other Demand Models]]
+  - [[Network Models]]
 - Model Setup
   - [[System Requirements]]
   - [Setup](BKRCast-Setup)
   - [[Run Model]]
   - [[Model Run Settings]]
-- Model System
-  - [[Model Design]]
-  - [[Activity-Based Model]]
-  - [[Other Demand Models]]
-  - [[Network Models]]
 - Model Directory
   - [[Master Directory]]
   - [[Scripts]]
