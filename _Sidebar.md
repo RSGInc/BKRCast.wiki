@@ -7,10 +7,11 @@
 
 # User's Guide
 - [[Overview]]
-- [[System Requirements]]
-- [Setup](BKRCast-Setup)
-- [[Run Model]]
-- [[Model Run Settings]]
+- Model Setup
+  - [[System Requirements]]
+  - [Setup](BKRCast-Setup)
+  - [[Run Model]]
+  - [[Model Run Settings]]
 - Model System
   - [[Model Design]]
   - [[Activity-Based Model]]
