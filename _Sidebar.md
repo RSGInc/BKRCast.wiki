@@ -21,11 +21,11 @@
   - [[Scripts]]
   - [[Inputs]]
   - [[Outputs]]
-- [[Calibration]]
+- [[Calibration / Validation | Calibration]]
+  - [DaySim Calibration Summaries](calibration-summaries)
 - [[Create a Scenario]]
 
 # Utilities
 - [[SoundCast to BKRCast]]
-- [DaySim Calibration Summaries](calibration-summaries)
 - [Convert Markdown to MSWord](https://github.com/RSGInc/BKRCast/wiki/Markdown-to-MSWord )
 - [[Troubleshooting]]
