@@ -34,12 +34,8 @@ The following is a list of scripts used in the model system:
 |`scripts/summarize/calibration/` summary_functions.py|Computation functions
 |**Other Summaries**|
 |`scripts/summarize/exploratory/` bike_summary.py|Generates bike model output summary
-|`scripts/summarize/mapping/` dframe_explorer.py|
-|`scripts/summarize/mapping/` map_configuration.py|
-|`scripts/summarize/mapping/` run_map.py|
 |`scripts/summarize/standard/` daily_bank.py|
 |`scripts/summarize/standard/` parcel_summary.py|Generates buffered parcel summaries in `outputs/parcel_summary.xlsx`
-|`scripts/summarize/standard/` RegionalCenterSummaries.py|
 |`scripts/summarize/standard/` summarize_land_use_inputs.py|Summarizes parcels and synthetic population and outputs `outputs/landuse_summary.xlsx`
 |`scripts/summarize/standard/` truck_vols.py|Runs truck summary and outputs `outputs/trucks_vol_summary.xlsx`
 |**Other**|
