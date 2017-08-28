@@ -11,18 +11,18 @@ Changes to the highway or transit network can be reflected in the BKRCast model 
 
 For example, the highway network could experience an increase or decrease in the number of roads. Additionally, the attributes of these roads could change, including the number of lanes, speed, and availability of HOV lanes. The transit network could also receive additional transit service or transit stops, in addition to route modifications, fare updates, and  headway updates, among other changes. One or more of the following network-related files should be updated depending on the nature of network change:
 
-|Name|Type|
-|:----|:-----|
-|`inputs/networks/`[tod]_roadway.in|Roadway network file by time of day (tod): am, md, pm, ni
-|`inputs/networks/`[tod]_linkshape.in|Roadway network shape by time of day (tod): am, md, pm, ni
-|`inputs/networks/`[tod]_transit.in|Transit network file by time of day (tod): am, md, pm, ni
-|`inputs/networks/`[tod]_turns.in|Turns network file by time of day (tod): am, md, pm, ni
-|`inputs/networks/`vehicles.txt|List of transit vehicles and characteristics
-|`inputs/networks/`modes.txt|List of modes and their characteristics
-|`inputs/networks/`sc_headways.csv|Transit headways by route and time period
-|`inputs/networks/rdly/`[tod]_rdly.txt|Road delays by time of day (tod): am, md, pm, ni
-|`inputs/networks/fixes/`[tod]_roadway.in|Roadway network changes for ferries by time of day (tod): am, md, pm, ni; these files provide additional network changes
-|`inputs/accessibility/`transit_stops_2014.csv|A list of transit stops with submode flags; the file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
+|Name|Highway|Transit|Description|
+|:----|:-----:|:-----:|:-----|
+|`inputs/networks/`[tod]_roadway.in|x| |Roadway network file by time of day (tod): am, md, pm, ni
+|`inputs/networks/`[tod]_linkshape.in|x| |Roadway network shape by time of day (tod): am, md, pm, ni
+|`inputs/networks/`[tod]_transit.in| |x|Transit network file by time of day (tod): am, md, pm, ni
+|`inputs/networks/`[tod]_turns.in|x| |Turns network file by time of day (tod): am, md, pm, ni
+|`inputs/networks/`vehicles.txt| |x|List of transit vehicles and characteristics
+|`inputs/networks/`modes.txt|x|x|List of modes and their characteristics
+|`inputs/networks/`sc_headways.csv| |x|Transit headways by route and time period
+|`inputs/networks/rdly/`[tod]_rdly.txt|x| |Road delays by time of day (tod): am, md, pm, ni
+|`inputs/networks/fixes/`[tod]_roadway.in|x| |Roadway network changes for ferries by time of day (tod): am, md, pm, ni; these files provide additional network changes
+|`inputs/accessibility/`transit_stops_2014.csv| |x|A list of transit stops with submode flags; the file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
 
 The DaySim input file `inputs/p_r_nodes.csv` should be updated if network changes resulted in changes to park-and-ride locations. The details of the fields in the file are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv) 
 
