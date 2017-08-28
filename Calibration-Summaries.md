@@ -1,5 +1,5 @@
 Follow the instructions below to run DaySim calibration summaries using the setup [here](https://github.com/RSGInc/BKRCast/tree/master/daysim_summaries):
-1. Install R (https://cran.revolutionanalytics.com/) and R Studio (https://www.rstudio.com/products/rstudio/download/).
+1. Install [R](https://cran.revolutionanalytics.com/) and [R Studio](https://www.rstudio.com/products/rstudio/download/).
 1. Install Java. If you are using 64-bit R, be sure to install 64-bit Java. If you are not sure which R you are using, install both 32-bit and 64-bit Java on your computer.
 1. Install required R libraries by using the following commands in R console:
     
