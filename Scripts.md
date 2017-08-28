@@ -29,7 +29,6 @@ The following is a list of scripts used in the model system:
 |**Calibration and Validation**|
 |`scripts/utils/` survey_to_hdf5.R|R script to convert survey data to HDF5 format
 |`scripts/` summary_functions.py|Computation functions
-|`scripts/summarize/calibration/` daysim_summary.py|needed?
 |`scripts/summarize/calibration/` get_skims.py|Functions to extract required skim data and store them into python data frames
 |`scripts/summarize/calibration/` SCsummary.py|Runs calibration summaries that compare DaySim outputs to survey data; the script writes out several summary reports in the outputs folder
 |`scripts/summarize/calibration/` summary_functions.py|Computation functions
@@ -39,8 +38,6 @@ The following is a list of scripts used in the model system:
 |`scripts/summarize/mapping/` map_configuration.py|
 |`scripts/summarize/mapping/` run_map.py|
 |`scripts/summarize/standard/` daily_bank.py|
-|`scripts/summarize/standard/` network_summary.py|Generates network validation summaries in `outputs/network_summary_detailed.xlsx`
-|`scripts/summarize/standard/` net_summary_simplify.py|Simplifies network validation summaries created by `outputs/network_summary.py` and outputs `network_summary.xlsx`
 |`scripts/summarize/standard/` parcel_summary.py|Generates buffered parcel summaries in `outputs/parcel_summary.xlsx`
 |`scripts/summarize/standard/` RegionalCenterSummaries.py|
 |`scripts/summarize/standard/` summarize_land_use_inputs.py|Summarizes parcels and synthetic population and outputs `outputs/landuse_summary.xlsx`
@@ -49,12 +46,7 @@ The following is a list of scripts used in the model system:
 |`scripts/` data_wrangling.py|Functions to convert data from one form to another
 |`scripts/` EmmeProject.py|Functions to access Emme modules
 |`scripts/` logcontroller.py|Creates custom logger
-|`scripts/archive/` archive.py|needed?
-|`scripts/archive/` revive.py|needed?
-|`scripts/utils/` 4kTripTables_to_h5.py|needed?
-|`scripts/utils/` convert_hhinc_2000_2010.py|Converts household income from 2000 dollars to 2010 dollars
 |`scripts/utils/` h5toDF.py|Converts data in a HDF5 format file to a data frame
-|`scripts/summarize/benefit_cost/` benefit_cost.py| Runs benefit-cost tool
 
 
 
