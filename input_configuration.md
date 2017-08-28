@@ -63,7 +63,6 @@ The following is a complete list of settings and their descriptions:
 |run_time_choice_report|True|Flag to run time of day choice report; this flag is activated only if `run_bkrcast_summary` is set to `True`
 |run_district_summary_report|True|Flag to run district summary; this flag is activated only if `run_bkrcast_summary` is set to `True`
 |run_landuse_summary|True|Flag to run land-use inputs summary; this summarizes parcels and the synthetic population
-|run_tableau_db|False|Flag to run Tableau software to display results on web; set to `True` if Tableau software license is available to display results on the web
 |**<a name="feedbackloopsettings">Feedback Loop Settings</a>**|||
 |pop_sample|[1, 1, 1]|DaySim population sampling rate by feedback loop, used in pop sampler|
 |max_iterations_list|[50, 100, 100]|Assignment iterations by feedback loop|
