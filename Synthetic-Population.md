@@ -1,9 +1,9 @@
 BKRCast is based on PSRC's SoundCast and most of the inputs to BKRCast are borrowed from PSRC. The synthetic population is also generated and provided by PSRC. 
 
-* [Process](https://github.com/RSGInc/BKRCast/wiki/Synthetic-Population#proces)
+* [Process](https://github.com/RSGInc/BKRCast/wiki/Synthetic-Population#process)
 * [Update Population](https://github.com/RSGInc/BKRCast/wiki/Synthetic-Population#update-population)
 
-# Proces
+# Process
 The generation of the synthetic population consists of the following sequential steps:
 
 **Step 1. Create Synthetic Population**
