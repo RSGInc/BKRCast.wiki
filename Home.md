@@ -17,6 +17,7 @@ The BKRCast model is based on PSRC's [SoundCast](https://github.com/psrc/soundca
   - [[Activity-Based Model]]
   - [[Other Demand Models]]
   - [[Network Models]]
+  - [[Synthetic Population]]
 - Model System
   - [[System Requirements]]
   - [Setup](BKRCast-Setup)
