@@ -157,4 +157,4 @@ BKRCast has a separate bike assignment model that uses generalized cost based on
 1. Bike facility - premium (Trail/Separated bike lane), standard (bike lane striped, Bike shoulder, and Wider lane/shared shoulder), or none
 1. Elevation gain (up slope) on the roadway
 
-The weights (perception factor) for the above attributes are provided by a user in input_configuration.py. Based on the weights for the three attributes, a total weight for biking on a link is calculated. This total weight is then used to assign bike trips on the network. After the assignment , bike skims are also generated based on the total weight.
+The weights (perception factor) for the above attributes are provided by a user in [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py). Based on the weights for the three attributes, a total weight for biking on a link is calculated. This total weight is then used to assign bike trips on the network. After the assignment , bike skims are also generated based on the total weight.
