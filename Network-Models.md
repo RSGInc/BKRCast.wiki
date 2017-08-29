@@ -1,6 +1,7 @@
 This section describes two network models used in the BKRCast model system:
 * [Network Assignment](https://github.com/RSGInc/BKRCast/wiki/Network-Models#network-assignment)
 * [Network Skimming](https://github.com/RSGInc/BKRCast/wiki/Network-Models#network-skimming)
+* [Bike Model]()
 
 # Network Assignment
 A network assignment model estimates volume on each link in the transportation system for both highway and transit modes. In addition, the model generates performance measures such as congested speed or travel time on a highway link or the boardings and alightings on a transit route. 
@@ -149,3 +150,11 @@ The model also produces travel time skims for bike and walk modes. The skims are
 |walkt| Walk travel time
 |mfbkat	|Actual auxiliary transit times
 |mfbkpt	|	
+
+# Bike Model
+BKRCast has a separate bike assignment model that uses generalized cost based on multiple attributes that affect likelihood of biking on a roadway. Three important attributes are used in the calculation of bike cost (bike weight): 
+1. Total vehicles on the roadway
+1. Bike facility - premium (Trail/Separated bike lane), standard (bike lane striped, Bike shoulder, and Wider lane/shared shoulder), or none
+1. Elevation gain (up slope) on the roadway
+
+The weights (perception factor) for the above attributes are provided by a user in input_configuration.py. Based on the weights for the three attributes, a total weight for biking on a link is calculated. This total weight is then used to assign bike trips on the network. After the assignment , bike skims are also generated based on the total weight.
