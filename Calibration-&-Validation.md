@@ -14,6 +14,12 @@ First DaySim is run with an initial set of inputs and estimated model coefficien
 
 After every few rounds of DaySim calibration, it is useful to do a full model run and validate highway and transit volumes to make sure that estimated volume look alright and are moving in the right direction during the calibration process.
 
+The calibration setup used during this project is provided [here - daysim_calibration.7z](https://github.com/RSGInc/BKRCast/tree/master/release). Unzip the 7-zip file and update the project directory (`project_directory`) in every batch file. Also, copy the following inputs from the BKRCast model folder to the empty inputs folder in the setup:
+
+![Calibration Inputs](images/calibration_inputs.png)
+
+With this, you are ready to calibrate BKRCast.
+
 # Calibration Files
 The following files are used during calibration:
 
