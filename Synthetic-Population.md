@@ -1,11 +1,14 @@
-As mentioned before, BKRCast is based on PSRC's SoundCast and most of the inputs to BKRCast are borrowed from PSRC. The synthetic population is also generated and provided by PSRC. 
+BKRCast is based on PSRC's SoundCast and most of the inputs to BKRCast are borrowed from PSRC. The synthetic population is also generated and provided by PSRC. 
 
-### Proces
+* [[Process]]
+* [[Update Population]]
+
+# Proces
 The generation of the synthetic population consists of the following sequential steps:
 
 **Step 1. Create Synthetic Population**
 
-PSRC's has a population synthesizer called PopGen that used various inputs to generate a list of households and persons. The population synthesizer needs following inputs:
+PSRC's has a population synthesizer called [SynthPop](https://github.com/UDST/synthpop) (a reimplementation of [PopGen](http://www.mobilityanalytics.org/popgen.html)) that used various inputs to generate a list of households and persons. The population synthesizer needs following inputs:
 
   * PUMS seed data
   * various controls at controlled geographies (block group, tract, and county)
@@ -29,7 +32,7 @@ This step uses UrbanSim to assign households (Step 1) to buildings (Step 2), thu
 
 The outputs from UrbanSim (Step 4) are reformatted and converted to DaySim HDF5 format. The HDF5 format file is an input to BKRCast.
 
-### Update Population
+# Update Population
 
 As the process of (re)generating the synthetic population is a long and complex process, here are a few alternatives for updating the synthetic population for BKRCast:
 
