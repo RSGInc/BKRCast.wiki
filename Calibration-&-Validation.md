@@ -19,6 +19,8 @@ The calibration setup used during this project is provided [here - daysim_calibr
 
 ![Calibration Inputs](images/calibration_inputs.png)
 
+Here, the coefficients folder contains all DaySim coefficient files available [here](https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/coefficients)
+
 The above setup uses the following files during calibration:
 
 * Batch files
