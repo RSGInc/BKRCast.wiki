@@ -5,7 +5,7 @@ The BKRCast model can be updated to reflect changes in existing conditions such 
 * [Population Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#population-change)
 * [Update Model Coefficients](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#update-model-coefficients)
 * [Adding/Splitting a Zone](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#addingsplitting-a-zone)
-* [Update Population]
+* [Update Synthetic Population](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#update-synthetic-population)
 
 ## Network Changes
 Changes to the highway or transit network can be reflected in the BKRCast model by editing the networks in an Emme environment and then exporting the networks in a format used in the model system. 
@@ -77,7 +77,7 @@ A future scenario may require modifying existing zones in the BKRCast model syst
    Details of the truck files are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#trucks).
  
 ## Update Synthetic Population
-BKRCast is based on PSRC's SoundCast, therefore, the synthetic population is generated and provided by PSRC. 
+As mentioned before, BKRCast is based on PSRC's SoundCast and most of the inputs to BKRCast are borrowed from PSRC. The synthetic population is also generated and provided by PSRC. 
 
 ### Proces
 The generation of the synthetic population consists of the following sequential steps:
@@ -106,7 +106,7 @@ This step uses UrbanSim to assign households (Step 1) to buildings (Step 2), thu
 
 **Step 5. Format Outputs**
 
-The outputs from UrbanSim (Step 4) are reformatted and converted to HDF5 format. The HDF5 format file is an input to BKRCast.
+The outputs from UrbanSim (Step 4) are reformatted and converted to DaySim HDF5 format. The HDF5 format file is an input to BKRCast.
 
 ### Update Population
 
@@ -133,5 +133,8 @@ This is an alternative to above two methods. In this a user can create a process
     * Assign 75% of the remaining households in block group 1 to Parcel A and 15% to Parcel B.
   * After the allocation is finished, format the results to DaySim HDF5 format. 
 
+After updating the population (using one of the three methods listed above), the user would need to make updates to the parcel file (parcel_urbansim.txt) as well to reflect the consistent number of households in each parcel.
 
-Note that after updating the population (one of the methods listed above) the user would need to make updates to the parcel file (parcel_urbansim.txt) as well to reflect the consistent number of households in each parcel.
+**Important Note:**
+
+If SoundCast's zone system is used in re-generating the population, then the final HDF5 file would need to be updated to reflect BKRCast zone system. The following script under [Soundcast to  BKRCast](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast) can be utilized for this purpose: [psrc2bkr_hhs.py](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast#psrc2bkr_hhspy)
