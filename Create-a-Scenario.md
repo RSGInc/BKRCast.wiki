@@ -5,6 +5,7 @@ The BKRCast model can be updated to reflect changes in existing conditions such 
 * [Population Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#population-change)
 * [Update Model Coefficients](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#update-model-coefficients)
 * [Adding/Splitting a Zone](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#addingsplitting-a-zone)
+* [Update Population]
 
 ## Network Changes
 Changes to the highway or transit network can be reflected in the BKRCast model by editing the networks in an Emme environment and then exporting the networks in a format used in the model system. 
@@ -75,3 +76,26 @@ A future scenario may require modifying existing zones in the BKRCast model syst
 
    Details of the truck files are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#trucks).
  
+## Update Synthetic Population
+As BKRCast is based on PSRC's SoundCast, the synthetic population is provided by PSRC. The generation of synthetic population consists of the following sequential steps:
+
+1. Create Synthetic population
+1. Create existing parcel usage
+1. Format synthesizer data
+1. Parcelize data
+1. Reformat data
+
+### Create Synthetic Population
+PSRC's population synthesizer uses PUMS seed data and various controls at block group, tract, and county to produce two outputs: households file and persons file.
+
+### Create Existing Parcel Usage
+Use Assessor's records to generate existing parcel usage. In this step, each building is assigned to a record in the parcels table. This step produces two outputs: parcels file and buildings file.
+
+### Format Synthesizer Data
+This step reformats the outputs of Step 1 (synthetic population) in a format that is accepted in UrbanSim (Step 4).
+
+### Parcelize Data
+This step uses UrbanSim to assign households (Step 1) to buildings (Step 2), thus placing all households and persons to a parcel. The parcel assignment is done for each target geography in the base year - each of the 2,770 Block Groups in the Central Puget Sound Region. In addition to the outputs from Step 1 and Step 2, other inputs (mainly household location choice model specification and coefficients) are needed as well.
+
+#Format Outputs
+The outputs from UrbanSim (Step 4) are reformatted and converted to HDF5 format. The HDF5 format file is an input to BKRCast.
