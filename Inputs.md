@@ -115,7 +115,7 @@ The `landuse` subdirectory contains files for accessibility calculations:
 |parcels_urbansum.txt|Input parcel file with land-use data
 |parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
 
-The `seed_skims` sub-directory contains seed skims for four time periods:
+The `seed_skims` sub-directory contains seed skims for four time periods. These are used to speed up run time. Alternatively, you can start the model with zero demand and build free-flow travel times, costs and distances. This can be done by setting `run_copy_seed_skims` to `False` in input_configuration.py
 
 |File|Description|
 |:----|:----|
