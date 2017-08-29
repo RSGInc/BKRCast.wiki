@@ -44,38 +44,6 @@ Population in the BKRCast model region is likely to increase in the future. Howe
 
 Before starting a new model run, confirm that `run_accessibility_calcs=True` is in the input configuration file ([input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py)).
 
-## Update Model Coefficients
-The BKRCast model system may need to be calibrated and validated with new datasets (when these become available) to further improve the representation of regional travel patterns. Calibration of the resident travel pattern will produce updated DaySim coefficient files. For more information about how to calibrate DaySim visit the [Calibration & Validation](https://github.com/RSGInc/BKRCast/wiki/Calibration-&-Validation) page.The updated coefficients files should be replaced in the [coefficients folder](https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/coefficients) under the inputs directory.
-
-Descriptions of the coefficient files are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients).
-
-## Adding/Splitting a Zone
-A future scenario may require modifying existing zones in the BKRCast model system. The modifications may include splitting an existing zone into multiple zones or merging several zones into one. These changes would result in new zone labels and zonal attributes for the affected zones. The affected zones should be updated or added to the model system, which requires updates to the following model inputs:   
-
-* **Primary parcel file** (`urbansim_parcels.txt`). Update zone correspondence (`taz_p`) of the parcels residing in the affected zones. It is assumed that a zone is split along the parcel edges, which means that no parcel would correspond to more than one zone. Details of the parcel file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt).
-
-* **Zone index file** (`TAZIndex.txt`). Update zone IDs and corresponding fields in the zone index file. This file is an input to DaySim and indicates which zone numbers are valid. Details of the zone index file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt).
-
-* **Synthetic population** (`hh_and_persons.h5`). Update household zone (`hhtaz`) in HOUSEHOLD and usual work location (`pwtaz`) and usual school location (`pstaz`) in PERSON for the households and persons in the affected zones. The synthetic population file is an input to DaySim and provides population (households and persons) characteristics of the model region. Details of the synthetic population file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5).
-
-* **Zone to district correspondence** (`TAZ_District_CrossWalk.csv`). Update/add the zone IDs and corresponding districts in the correspondence file for the affected zones. This file is used in the popsampler process to identify zones corresponding to a district. Details of the zone index file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv).
-
-* **Intrazonal files**. The following intrazonal-related files should be updated to reflect the affected zones.
-  * _Origin terminal times_ (`origin.tt`). Update/add terminal times at the affected origin zones.
-  * _Destination terminal times_ (`destination.tt`). Update/add terminal times at the affected destination zones.
-  * _Zone area_ (`taz_acres.in`). Update/add zones and corresponding areas for the affected zones.
-
-  Details of the intrazonal files are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#intrazonals).
-
-* **Truck files**. Several truck files should be updated to reflect the affected zones in the truck model. 
-  * _Zone partitions_ (`district19_ga.ens`). Update/add zone partition for the affected zones.
-  * _Zonal data_ (`tazdata.in`). Update land-use variables (households by income, employment, group quarter population, college [full-time] enrollment) for the affected zones.
-  * _Household empoyment data_ (`hhemp.in`). Update/add household and employment data for the affected zones.
-  * _Truck shares_ (`agshar.in`, `equipshar.in`, `minshar.in`, `prodshar.in`, `tcushar.in`, `whlshar.in`). Update/add employment shares by industry type for the affected zones.
-  * _External trips_ (`medium_trucks_ee.in`, `medium_trucks_ie.in`, `medium_trucks_ei.in`, `heavy_trucks_ee.in`, `heavy_trucks_ie.in`, `heavy_trucks_ei.in`). Update/add internal-external trips by truck type (medium or heavy) for the affected zones, if applicable.
-
-   Details of the truck files are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#trucks).
- 
 ## Update Synthetic Population
 As mentioned before, BKRCast is based on PSRC's SoundCast and most of the inputs to BKRCast are borrowed from PSRC. The synthetic population is also generated and provided by PSRC. 
 
@@ -138,3 +106,35 @@ After updating the population (using one of the three methods listed above), the
 **Important Note:**
 
 If SoundCast's zone system is used in re-generating the population, then the final HDF5 file would need to be updated to reflect BKRCast zone system. The following script under [Soundcast to  BKRCast](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast) can be utilized for this purpose: [psrc2bkr_hhs.py](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast#psrc2bkr_hhspy)
+
+## Update Model Coefficients
+The BKRCast model system may need to be calibrated and validated with new datasets (when these become available) to further improve the representation of regional travel patterns. Calibration of the resident travel pattern will produce updated DaySim coefficient files. For more information about how to calibrate DaySim visit the [Calibration & Validation](https://github.com/RSGInc/BKRCast/wiki/Calibration-&-Validation) page.The updated coefficients files should be replaced in the [coefficients folder](https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/coefficients) under the inputs directory.
+
+Descriptions of the coefficient files are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients).
+
+## Adding/Splitting a Zone
+A future scenario may require modifying existing zones in the BKRCast model system. The modifications may include splitting an existing zone into multiple zones or merging several zones into one. These changes would result in new zone labels and zonal attributes for the affected zones. The affected zones should be updated or added to the model system, which requires updates to the following model inputs:   
+
+* **Primary parcel file** (`urbansim_parcels.txt`). Update zone correspondence (`taz_p`) of the parcels residing in the affected zones. It is assumed that a zone is split along the parcel edges, which means that no parcel would correspond to more than one zone. Details of the parcel file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt).
+
+* **Zone index file** (`TAZIndex.txt`). Update zone IDs and corresponding fields in the zone index file. This file is an input to DaySim and indicates which zone numbers are valid. Details of the zone index file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt).
+
+* **Synthetic population** (`hh_and_persons.h5`). Update household zone (`hhtaz`) in HOUSEHOLD and usual work location (`pwtaz`) and usual school location (`pstaz`) in PERSON for the households and persons in the affected zones. The synthetic population file is an input to DaySim and provides population (households and persons) characteristics of the model region. Details of the synthetic population file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5).
+
+* **Zone to district correspondence** (`TAZ_District_CrossWalk.csv`). Update/add the zone IDs and corresponding districts in the correspondence file for the affected zones. This file is used in the popsampler process to identify zones corresponding to a district. Details of the zone index file are [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv).
+
+* **Intrazonal files**. The following intrazonal-related files should be updated to reflect the affected zones.
+  * _Origin terminal times_ (`origin.tt`). Update/add terminal times at the affected origin zones.
+  * _Destination terminal times_ (`destination.tt`). Update/add terminal times at the affected destination zones.
+  * _Zone area_ (`taz_acres.in`). Update/add zones and corresponding areas for the affected zones.
+
+  Details of the intrazonal files are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#intrazonals).
+
+* **Truck files**. Several truck files should be updated to reflect the affected zones in the truck model. 
+  * _Zone partitions_ (`district19_ga.ens`). Update/add zone partition for the affected zones.
+  * _Zonal data_ (`tazdata.in`). Update land-use variables (households by income, employment, group quarter population, college [full-time] enrollment) for the affected zones.
+  * _Household empoyment data_ (`hhemp.in`). Update/add household and employment data for the affected zones.
+  * _Truck shares_ (`agshar.in`, `equipshar.in`, `minshar.in`, `prodshar.in`, `tcushar.in`, `whlshar.in`). Update/add employment shares by industry type for the affected zones.
+  * _External trips_ (`medium_trucks_ee.in`, `medium_trucks_ie.in`, `medium_trucks_ei.in`, `heavy_trucks_ee.in`, `heavy_trucks_ie.in`, `heavy_trucks_ei.in`). Update/add internal-external trips by truck type (medium or heavy) for the affected zones, if applicable.
+
+   Details of the truck files are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#trucks).
