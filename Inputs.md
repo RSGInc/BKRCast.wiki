@@ -139,6 +139,8 @@ This directory contains input files for parcel accessibility calculations; the a
 |PugetSoundNetworkAddons.h5|Not needed?
 |transit_stops_2014.csv|A list of transit stops with submode flags; the file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
 
+The all street network (all_streets_links_2014.csv and all_streets_nodes_2014.csv) is used to calculate landuse variables within a distance (buffer) from a parcel. Two buffer distances are used in the accessibility calculations, specified in `distances` in `input_configuration.py`. Within each buffer distance, the accessibility process aggregates (sum or average) the land use variables in the parcel file and generates a new parcel file (buffered parcel file) that contains the existing land use variables plus buffered variables. As BKRCast is based on SoundCast, the same all-street network as provided by PSRC is being used. The all-street network is generally denser than the EMME highway network. The all-street network can be updated when there is a significant change in the network (higher or fewer links). The accessibility calculations use only link length (distance), so the other link or node attributes do not matter. 
+
 ### lu_type.csv
 The file contains land-use type definitions:
 
