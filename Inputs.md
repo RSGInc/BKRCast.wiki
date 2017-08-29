@@ -21,7 +21,7 @@ The following table lists the directories and files in `inputs` folder under the
 |[TAZIndex.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt)|File|Zone index file|
 |[hh_and_persons.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|Synthetic population|
 |[TAZ_District_CrossWalk.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|
-|[bkr_roster_more_no_toll.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-file-bkr_roster_more_no_tollcsv)|File|DaySim impedance roster file|
+|[bkr_roster.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-file-bkr_rostercsv)|File|DaySim impedance roster file|
 |[bkr-roster.combinations.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|
 |[coefficients](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients)|Directory|DaySim coefficient files|
 |[shadow_pricing](https://github.com/RSGInc/BKRCast/wiki/Inputs#shadow-pricing)|Directory|Starting shadow prices|
@@ -363,7 +363,7 @@ This is a comma-delimited file with a header record.
 |zone_id | 1-1355|Zone ID|
 |district|"BKR," "Kitsap," "Pierce," "Rest of King," "Seattle," or "Snohomish" |District name
 
-### DaySim Roster File (bkr_roster_more_no_toll.csv)
+### DaySim Roster File (bkr_roster.csv)
 The roster file is a convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables for all times of day. 
 
 The file is a CSV file with a header record.
