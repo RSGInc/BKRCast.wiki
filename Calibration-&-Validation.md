@@ -22,7 +22,7 @@ The following files are used during calibration:
 * DaySim summaries
 
 ## Batch files
-A batch file that automates the calibration process (see above) for a DaySim model component is required to do a round of calibration. The batch files are [here]().
+Several batch files to automate the calibration process (see above) for different DaySim model components are available [here](https://github.com/RSGInc/BKRCast/tree/master/daysim_summaries/calibration_batch_files). Begining of a batch file contains a description of the steps performed by the file.
 
 ## Coefficients
 DaySim coefficient files are updated at the beginning of a calibration round. The below is the format of a DaySim model coefficient file. The first column is coefficient index and the fourth column is coefficient value. During calibration, a new coefficient value is replaced in the fourth column corresponding to the coefficient index (row).
