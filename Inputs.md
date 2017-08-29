@@ -36,20 +36,6 @@ The following table lists the directories and files in `inputs` folder under the
 |[skim_params](https://github.com/RSGInc/BKRCast/wiki/Inputs#skim_params)|Directory|Parameter settings for skimming and assignment|
 |[daysim_outputs_seed_trips.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim_outputs_seed_tripsh5)|File|DaySim seed trips for initial assignment|
 |[skim_flags.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#skim_flagscsv)|File|
-|**Validation**|
-|observed|Directory|Observed highway counts|
-|observed_screenline_volumes.json|File|
-|observed_travel_times.json|File|
-|ObservedBoardings.xlsx|File|Observed transit boardings|
-|ObservedTravelTimes.xlsx|File|Observed transit travel times|
-|TAZ_TAD_County.csv|File|
-|parking_gz.csv|File|
-|screenline_dict.json|File|
-|transit_agency_dict.json|File|Transit agencies dictionary|
-|transit_counts.csv|File|Transit counts|
-|transit_stops.csv|File|Transit stops|
-|TransitRouteKey.xlsx|File|
-|worker_jobs.csv|File|
 
 ## Network
 
