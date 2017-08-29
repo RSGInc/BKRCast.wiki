@@ -10,7 +10,7 @@ The BKRCast model can be updated to reflect changes in existing conditions such 
 ## Network Changes
 Changes to the highway or transit network can be reflected in the BKRCast model by editing the networks in an Emme environment and then exporting the networks in a format used in the model system. 
 
-For example, the highway network could experience an increase or decrease in the number of roads. Additionally, the attributes of these roads could change, including the number of lanes, speed, and availability of HOV lanes. The transit network could also receive additional transit service or transit stops, in addition to route modifications, fare updates, and  headway updates, among other changes. One or more of the following network-related files should be updated depending on the nature of network change:
+For example, the highway network could experience an increase or decrease in the number of roads. Additionally, the attributes of these roads could change, including the number of lanes, speed, and availability of HOV lanes. The transit network could also receive additional transit service or transit stops, in addition to route modifications, fare updates, and headway updates, among other changes. One or more of the following network-related files should be updated depending on the nature of network change:
 
 |Name|Highway|Transit|Description|
 |:----|:-----:|:-----:|:-----|
@@ -39,14 +39,13 @@ Confirm that `run_accessibility_calcs=True` is in the input configuration file (
 ## Population Change
 Population in the BKRCast model region is likely to increase in the future. However, population in the model region may not increase in a geographically proportionate manner. A change in employment may also alter the existing geographic distribution of the population. The following two input files should be updated to accommodate a change in population in the model region:
 
-* Primary parcel file (`parcels_file_folder/`parcels_urbansim.txt)
-* [Synthetic population] (https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#update-synthetic-population) 
-   (`inputs/`hh_and_persons.h5)
+* Primary parcel file - `parcels_file_folder/`parcels_urbansim.txt
+* [Synthetic population](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#update-synthetic-population) - `inputs/`hh_and_persons.h5
 
 Before starting a new model run, confirm that `run_accessibility_calcs=True` is in the input configuration file ([input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py)).
 
 ## Update Model Coefficients
-The BKRCast model system may need to be calibrated and validated with new datasets (when these become available) to further improve the representation of regional travel patterns. Calibration of the resident travel pattern will produce updated DaySim coefficient files. For more information about how to calibrate DaySim visit the [calibration & Validation] (https://github.com/RSGInc/BKRCast/wiki/Calibration-&-Validation) page.The updated coefficients files should be replaced in the [coefficients folder](https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/coefficients) under the inputs directory.
+The BKRCast model system may need to be calibrated and validated with new datasets (when these become available) to further improve the representation of regional travel patterns. Calibration of the resident travel pattern will produce updated DaySim coefficient files. For more information about how to calibrate DaySim visit the [Calibration & Validation](https://github.com/RSGInc/BKRCast/wiki/Calibration-&-Validation) page.The updated coefficients files should be replaced in the [coefficients folder](https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/coefficients) under the inputs directory.
 
 Descriptions of the coefficient files are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients).
 
