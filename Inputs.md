@@ -447,7 +447,9 @@ Here is a list of coefficient files in the directory:
 |[WorkTourTimeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/WorkTourTimeModel.F12)|Work tour time model
 
 ### Shadow Pricing
-This directory contains "shadow_pricing.txt" file. The file is used to constrain employment and enrollment in a parcel by its actual capacity. This file is used as a starting point for shadow prices in order to obtain stable results. Also, having fixed starting shadow prices is helpful in replicating an activity-based run with the same inputs. The shadow prices are intermediate outputs of a DaySim run. 
+This directory contains "shadow_pricing.txt" file. This file is used as a starting point for shadow prices in order to obtain stable results. Also, having fixed starting shadow prices is helpful in replicating an activity-based run with the same inputs. The shadow prices are intermediate outputs of a DaySim run. Shadow prices are used to constrain employment and school enrollment in a parcel by its actual capacity.
+
+In every feedback loop, BKRCast runs three iterations of DaySim with only work and school location choice models to create stable shadow prices. At each iteration of running the work location model, the shadow price for a particular parcel (or the corresponding TAZ if the number of workers in the parcel is smaller than a user-specified threshold) is incremented by an amount equal to LN(Jobs in the land use data / Workers predicted to work there)*StepSize, where StepSize is also a user-specified input.  There are other user-specified threshold-values that tell DaySim what is “close enough”, so that it doesn’t try to match everything exactly. 
 
 ## Auxiliary Models
 
