@@ -40,7 +40,7 @@ Confirm that `run_accessibility_calcs=True` is in the input configuration file (
 Population in the BKRCast model region is likely to increase in the future. However, population in the model region may not increase in a geographically proportionate manner. A change in employment may also alter the existing geographic distribution of the population. The following two input files should be updated to accommodate a change in population in the model region:
 
 * Primary parcel file (`parcels_file_folder/`parcels_urbansim.txt)
-* Synthetic population (`inputs/`hh_and_persons.h5)
+* [Synthetic population] (https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#update-synthetic-population) (`inputs/`hh_and_persons.h5)
 
 Confirm that `run_accessibility_calcs=True` is in the input configuration file ([input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py)) after updating the primary parcel file and before starting a model run.
 
