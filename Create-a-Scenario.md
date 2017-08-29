@@ -3,9 +3,9 @@ The BKRCast model can be updated to reflect changes in existing conditions such 
 * [Network Changes](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#network-changes)
 * [Employment Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#employment-change)
 * [Population Change](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#population-change)
+* [Update Synthetic Population](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#update-synthetic-population)
 * [Update Model Coefficients](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#update-model-coefficients)
 * [Adding/Splitting a Zone](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#addingsplitting-a-zone)
-* [Update Synthetic Population](https://github.com/RSGInc/BKRCast/wiki/Create-a-Scenario#update-synthetic-population)
 
 ## Network Changes
 Changes to the highway or transit network can be reflected in the BKRCast model by editing the networks in an Emme environment and then exporting the networks in a format used in the model system. 
