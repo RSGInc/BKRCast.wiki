@@ -1,6 +1,6 @@
 This section contains the following subsections:
 * [Overall Process](https://github.com/RSGInc/BKRCast/wiki/Calibration#overall-process)
-* [Calibration Files](https://github.com/RSGInc/BKRCast/wiki/Calibration#calibration-files)
+* [Calibration Setup](https://github.com/RSGInc/BKRCast/wiki/Calibration#calibration-setup)
 * [Calibrated Coefficients](https://github.com/RSGInc/BKRCast/wiki/Calibration#calibrated-coefficients)
 * [Calibration Results](https://github.com/RSGInc/BKRCast/wiki/Calibration#calibration-results)
 * [Validation Templates](https://github.com/RSGInc/BKRCast/wiki/Calibration#validation-templates)
@@ -14,21 +14,19 @@ First DaySim is run with an initial set of inputs and estimated model coefficien
 
 After every few rounds of DaySim calibration, it is useful to do a full model run and validate highway and transit volumes to make sure that estimated volume look alright and are moving in the right direction during the calibration process.
 
+# Calibration Setup
 The calibration setup used during this project is provided [here - daysim_calibration.7z](https://github.com/RSGInc/BKRCast/tree/master/release). Unzip the 7-zip file and update the project directory (`project_directory`) in every batch file. Also, copy the following inputs from the BKRCast model folder to the empty inputs folder in the setup:
 
 ![Calibration Inputs](images/calibration_inputs.png)
 
-With this, you are ready to calibrate BKRCast.
-
-# Calibration Files
-The following files are used during calibration:
+The above setup uses the following files during calibration:
 
 * Batch files
 * Coefficients
 * DaySim summaries
 
 ## Batch files
-Several batch files to automate the calibration process (see above) for different DaySim model components are available [here](https://github.com/RSGInc/BKRCast/tree/master/daysim_summaries/calibration_batch_files). Begining of a batch file contains a description of the steps performed by the file.
+The setup uses several batch files to automate the calibration process (see above) for different DaySim model components , also available [here](https://github.com/RSGInc/BKRCast/tree/master/daysim_summaries/calibration_batch_files). Begining of a batch file contains a description of the steps performed by the file.
 
 ## Coefficients
 DaySim coefficient files are updated at the beginning of a calibration round. The below is the format of a DaySim model coefficient file. The first column is coefficient index and the fourth column is coefficient value. During calibration, a new coefficient value is replaced in the fourth column corresponding to the coefficient index (row).
