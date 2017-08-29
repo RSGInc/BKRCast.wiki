@@ -102,10 +102,13 @@ The outputs from UrbanSim (Step 4) are reformatted and converted to HDF5 format.
 
 As the process of generating a synthetic population is a long and complex process, here are a few alternatives for BKRCast to update the synthetic population:
 
-Edit the Final Output
-This is the easiest option. In this option, the user would edit the HDF5 file (hhs_and_persons.h5) that is an input to BKRCast. The user will manually select households (based on judgement) and change corresponding parcel ids to the desired parcel ids. The user would also need to make the same update to the total households in parcel file (parcel_urbansim.txt) which is input to BKRCast.
+1. Move Households by Editing the Final Output
+If a user already knows where to move households from and where to, then this could be done simply by editing the HDF5 file (hhs_and_persons.h5) that is an input to BKRCast. The user can manually select households (based on judgment) and change corresponding parcel ids to the desired parcel ids.
 
-Edit Parcelizing the population
-This option is a bit more involved and works with the output of the Synthesizer (Step 1). The user would add new households and persons to the output of the Step 1 and then  
+1. Add Households by Editing the Output of Parcelization
+If a user needs to add households, then first additional households need to be identified (based on judgment). The new households then should be added to the outputs of Parcelization with new household id and corresponding person records. Next new households should be assigned with new parcel ids. In the end, the files should be converted (Step 5) to a format that is compatible in BkRCast.
+ 
+1. Allocating Households to Parcels
+This 
 
-Re-run the PSRC's process
+After updating the population the user would need to make updates to the parcel file (parcel_urbansim.txt) to reflect the consistent number of households in each parcel.
