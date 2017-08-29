@@ -10,7 +10,7 @@ The generation of the synthetic population consists of the following sequential 
 
 PSRC's has a population synthesizer called [SynthPop](https://github.com/UDST/synthpop) (a reimplementation of [PopGen](http://www.mobilityanalytics.org/popgen.html)) that used various inputs to generate a list of households and persons. The population synthesizer needs following inputs:
 
-  * PUMS seed data
+  * PUMS seed data (sample household and person records)
   * various controls at controlled geographies (block group, tract, and county)
   * configuration settings
 
