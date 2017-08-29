@@ -11,10 +11,10 @@ The generation of the synthetic population consists of the following sequential 
 PSRC's has a population synthesizer called [SynthPop](https://github.com/UDST/synthpop) (a reimplementation of [PopGen](http://www.mobilityanalytics.org/popgen.html)) that used various inputs to generate a list of households and persons. The population synthesizer needs following inputs:
 
   * PUMS seed data (sample household and person records)
-  * various controls at controlled geographies (block group, tract, and county)
+  * various control data (i.e. HHs by income, size, etc.) at controlled geographies (block group, tract, and county)
   * configuration settings
 
-The synthesizer produces two outputs: households file and persons file.
+The synthesizer produces two outputs: households file and persons file.  The synthesizer samples and re-weights PUMS households in order to generate a synthetic population.  The synthesizer produces a synthetic population that minimizes the aggregate differences between the summed synthesized totals and the user provided control totals.  
 
 **Step 2. Create Existing Parcel Usage**
 
