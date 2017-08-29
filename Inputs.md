@@ -471,6 +471,8 @@ This directory contains inputs used in supplemental models (external, group quar
 |purp_tod_dict.json|File|
 |time_dict.json|File|
 
+The seed supplemental trips are used when `run_skims_and_paths_seed_trips` is set to `True` in input_configuration.py. In that case, BKRCast used DaySim seed trips and seed supplemental trips to assign an initial demand on the network and create an initial set of skims. The seed supplemental trips can be updated from a previous model run outputs.
+
 While transferring PSRC's SoundCast model to BKRCast, the seed supplemental trips were converted from PSRC's 4k zone system to BKR's zone system using [this script](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast#psrc2bkr_tripspy) under `psrc_to_bkrcast_scripts`. The conversion is no longer required as the supplemental trips from a previous BKRCast run (`outputs/supplemental/[tod].h5`) can be used as seed supplemental trips for any new BKRCast run.
 
 ### bikes
@@ -585,7 +587,7 @@ This directory contains settings for skimming and assignment.
 |user_classes.json|
 
 ### daysim_outputs_seed_trips.h5
-This HDF5 format file contains seed trips to use in first iteration of DaySim. The file contains following data:
+This HDF5 format file contains DaySim seed trips to use in first iteration of DaySim when `run_skims_and_paths_seed_trips` is set to `True` in `input_configuration.py`. This file can be updated using the daysim trip outputs (.h5) from a previous model run. The file contains following data:
 
 |Name|Description|
 |----|------|
