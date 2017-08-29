@@ -79,11 +79,11 @@ A future scenario may require modifying existing zones in the BKRCast model syst
 ## Update Synthetic Population
 As BKRCast is based on PSRC's SoundCast, the synthetic population is provided by PSRC. The generation of synthetic population consists of the following sequential steps:
 
-1. Create Synthetic population
-1. Create existing parcel usage
-1. Format synthesizer data
-1. Parcelize data
-1. Reformat data
+1. Create Synthetic Population
+1. Create Existing Parcel Usage
+1. Format Synthesizer Outputs
+1. Parcelize Population
+1. Reformat Outputs
 
 ### Create Synthetic Population
 PSRC's population synthesizer uses PUMS seed data and various controls at block group, tract, and county to produce two outputs: households file and persons file.
@@ -94,8 +94,18 @@ Use Assessor's records to generate existing parcel usage. In this step, each bui
 ### Format Synthesizer Data
 This step reformats the outputs of Step 1 (synthetic population) in a format that is accepted in UrbanSim (Step 4).
 
-### Parcelize Data
+### Parcelize Population
 This step uses UrbanSim to assign households (Step 1) to buildings (Step 2), thus placing all households and persons to a parcel. The parcel assignment is done for each target geography in the base year - each of the 2,770 Block Groups in the Central Puget Sound Region. In addition to the outputs from Step 1 and Step 2, other inputs (mainly household location choice model specification and coefficients) are needed as well.
 
-#Format Outputs
+### Format Outputs
 The outputs from UrbanSim (Step 4) are reformatted and converted to HDF5 format. The HDF5 format file is an input to BKRCast.
+
+As the process of generating a synthetic population is a long and complex process, here are a few alternatives for BKRCast to update the synthetic population:
+
+Edit the Final Output
+This is the easiest option. In this option, the user would edit the HDF5 file (hhs_and_persons.h5) that is an input to BKRCast. The user will manually select households (based on judgement) and change corresponding parcel ids to the desired parcel ids. The user would also need to make the same update to the total households in parcel file (parcel_urbansim.txt) which is input to BKRCast.
+
+Edit Parcelizing the population
+This option is a bit more involved and works with the output of the Synthesizer (Step 1). The user would add new households and persons to the output of the Step 1 and then  
+
+Re-run the PSRC's process
