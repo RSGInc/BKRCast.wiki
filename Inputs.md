@@ -139,7 +139,20 @@ This directory contains input files for parcel accessibility calculations; the a
 |PugetSoundNetworkAddons.h5|Not needed?
 |transit_stops_2014.csv|A list of transit stops with submode flags; the file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
 
-The all street network (all_streets_links_2014.csv and all_streets_nodes_2014.csv) is used to calculate landuse variables within a distance (buffer) from a parcel. Two buffer distances are used in the accessibility calculations, specified in `distances` in `input_configuration.py`. Within each buffer distance, the accessibility process aggregates (sum or average) the land use variables in the parcel file and generates a new parcel file (buffered parcel file) that contains the existing land use variables plus buffered variables. As BKRCast is based on SoundCast, the same all-street network as provided by PSRC is being used. The all-street network is generally denser than the EMME highway network. The all-street network can be updated when there is a significant change in the network (higher or fewer links). The accessibility calculations use only link length (distance), so the other link or node attributes do not matter. 
+In DaySim, it is important to have measures not only of within a particular parcel but also what lies in the area immediately surrounding each parcel. These measures are created by defining a “buffer” area around each parcel and counting what lies inside the buffer. These variables can then be used in DaySim in a way similar to how zonal land use and density variables are used in TAZ-based models, with the advantage that the buffer is defined in exactly the same way for each parcel. The process of calculating buffered variables is called accessibility calculations. 
+
+The buffer variables that DaySim uses include:
+
+* The number of households in the buffer;
+* Employment (number of jobs) in the buffer in various employment sectors;
+* Enrollment in schools in the buffer, segmented by grade schools and colleges;
+* The number of spaces and average price of paid off-street parking in the buffer;
+* The number of transit stops within the buffer (segmented by sub-mode, if relevant);
+* The number of street intersections in the buffer, segmented by 1-node (dead-end or cul-de-sac), 3-node (T-junction), and 4+node intersections
+
+In addition, DaySim also uses the distance from the parcel centroid to the nearest transit stop (by transit sub-mode, if relevant), as well as the distance to the nearest open space area while simulating models.
+
+The accessibility process requires all street network (all_streets_links_2014.csv and all_streets_nodes_2014.csv) inputs to determine parcel to parcel, parcel to intersection and parcel to transit stop distance. The process calculates buffer variables for a parcel by summing landuse variables of all parcels within a certain buffer distance of the particular parcel. As BKRCast is based on SoundCast, the all-street network is provided by PSRC. The all-street network is generally denser than the EMME highway network. The all-street network can be updated when there are significant changes in the network (more or fewer links). As the accessibility calculations use only link length (distance), the other link or node attributes do not matter. 
 
 ### lu_type.csv
 The file contains land-use type definitions:
@@ -209,6 +222,9 @@ Relevant DaySim configuration parameters:
 * NodeIndexDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
 ### Node-to-Node Distance File (node_to_node_distance_2014.h5)
+DaySim is designed to take advantage of more accurate distances for short distance on-street trips than are available from the TAZ-to-TAZ road network skims. These more accurate shortest-path node-to-node distances are calculated from an “All Streets Network” which is a network (as the name indicates) that consists of all the streets in the model region. A typical model network would only consist of freeways, expressways, and major and minor arterials.  This coarser network cannot accurately represent the accessibility between small geographies such as parcels. These short distance microzone-level impedances are most important for non-motorized trips such as bike and walk trips. Thus, facilities such a freeways and expressways, freeway ramps, and other facilities that are not available to non-motorized modes are excluded from the all-streets based network path building.  In addition, short driveways (if present) are also typically dropped from the all-streets network in order to reduce the computation burden.  The modified all streets network is then used to generate node-to-node shortest path distance.
+
+These short distance impedances are directly used by the Daysim choice models, in conjunction with more typical TAZ-based impedances.  
 
 This file is in HDF5 format.
 
