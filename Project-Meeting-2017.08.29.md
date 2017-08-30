@@ -36,7 +36,7 @@
   - Need to add a link to the [paid ride mode additions](https://github.com/RSGInc/DaySim/issues/74)
 
 ### Model Setup
-  - How are parking capacities used in the model?
+  - Parking capacities are used in work location models.  See variable 19 in WorkLocationCoefficients_Chattanooga.F12, which is `workAwayFromHomeFlag * parcelParkingDensity`.  The parcel parking density is a measure of parking spaces to total employment.
   - Need to remove "create no toll network" setting since its not used
   - When new hhs need to be added/moved for a land use alternative, a simple script that samples hhs (and their persons) from a user-identified similar parcel/taz, should be a sufficient replacement for re-running the entire synpop process.    
   - Need to provide Jacksonville DaySim script that does something similar
