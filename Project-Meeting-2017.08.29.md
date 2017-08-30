@@ -2,7 +2,7 @@
 
 ### Introduction
   - Bellevue, Kirkland, Redmond, PSRC, and RSG present
-  - The City is anxious and excited to start using the new model
+  - The City is excited to start using the new model
   - Access to the employment data remains an issue that the Cities are working on; only onsite access is currently allowed
 
 ### Documentation
