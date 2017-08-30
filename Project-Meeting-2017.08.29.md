@@ -1,4 +1,22 @@
-## Training Workshop
+### Training Agenda
+  - 8:30 – 9:00 Review of Model System / Design
+  - 9:00 – 9:30 Calibration/Validation Review 
+  - 9:30 – 9:45 Model Setup and Running the Model
+  - Break: 9:45 – 10:00
+  - 10:00 – 12:00 Walk through the model file directory/subdirectory and cover
+    - Content and functions
+    - What could be changed and for what reasons
+    - Particularly the Coefficients folder:
+      - Default settings and origin
+      - Reasonable ranges
+      - How to adjust them to make the model more or less sensitive
+  - Lunch: 12:00 – 12:45
+  - 12:45– 2:00 Creating New Scenarios
+    - Land use scenarios
+    - Network scenarios
+    - TDM/policy scenarios
+  - Break: 2:00 – 2:10
+  - 2:10: – 3:30 Q and A 
 
 ### Introduction
   - Bellevue, Kirkland, Redmond, PSRC, and RSG present
