@@ -9,7 +9,11 @@ The following steps are recommended to prepare a machine for a BKRCast model run
 ### Anaconda Installation
 * Download Anaconda [here](https://www.continuum.io/downloads)
 * Select the 64-bit version with Python 2.7
-* Open an Anaconda prompt window and install Pandana by `pip install pandana`
+* Open an Anaconda prompt window and install Pandana by `pip install pandana`. You may need to run prompt window as administrator.  
+  If pip does not work, try this:  
+  `conda config --add channels udst`  
+  `conda config --add channels conda-forge`  
+  `conda install pandana`  
 * Update PATH in your system variables:
    * Open the Windows environment variables menu
    * Locate the PATH system variable, and select the "edit" button 
