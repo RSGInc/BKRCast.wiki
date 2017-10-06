@@ -64,7 +64,7 @@ The following is a complete list of settings and their descriptions:
 |run_district_summary_report|True|Flag to run district summary; this flag is activated only if `run_bkrcast_summary` is set to `True`
 |run_landuse_summary|True|Flag to run land-use inputs summary; this summarizes parcels and the synthetic population
 |**<a name="feedbackloopsettings">Feedback Loop Settings</a>**|||
-|pop_sample|[1, 1, 1]|DaySim population sampling rate by feedback loop, used in pop sampler|
+|pop_sample|[1, 1, 1]|DaySim population sampling rate by feedback loop, used in pop sampler. Its length decides how many feedback loops.|
 |max_iterations_list|[50, 100, 100]|Assignment iterations by feedback loop|
 |min_pop_sample_convergence_test|10|
 |shadow_work|[1, 1, 1]|
