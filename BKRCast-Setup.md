@@ -12,7 +12,7 @@ The following steps are recommended to prepare a machine for a BKRCast model run
 * Open an Anaconda prompt window and install Pandana.   
   `conda config --add channels udst`(udst could be already added as a anaconda channel)  
   `conda install pandana`  (if pandana was not found, try `conda config --add channels conda-forge` first and then do conda install again)  
-  in prompt window, type 'python' to start a python session. Type `import pandana as pdna`. If you see any import error, these errors need to be addressed before move on.
+  In prompt window, type 'python' to start a python session. Type `import pandana as pdna`. If you see any import error, these errors need to be addressed before move on.
 
 * Update PATH in your system variables:
    * Open the Windows environment variables menu
