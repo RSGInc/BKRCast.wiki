@@ -8,7 +8,7 @@ The following steps are recommended to prepare a machine for a BKRCast model run
 
 ### Anaconda Installation
 * Download Anaconda [here](https://repo.continuum.io/archive/)
-* Select the 64-bit version with Python 2.7 `Anaconda2-4.4.0-Windows-x86_64.exe`
+* Select the 64-bit version with Python 2.7 `Anaconda2-5.0.1-Windows-x86_64.exe`
 * Open an Anaconda prompt window and install Pandana.   
   `conda config --add channels udst`(udst could be already added as a anaconda channel)  
   `conda install pandana`  (if pandana was not found, try `conda config --add channels conda-forge` first and then do conda install again)  
@@ -49,12 +49,12 @@ The following steps are recommended to set up the BKRCast model on a machine:
 
 1. Download setup:
   * Open Anaconda prompt window (console mode). Change current directory to the working directory.
-  * Run command `git clone https://github.com/RSGInc/BKRCast`. This command is to clone the [BKRCast repository](https://github.com/rsginc/bkrcast). This is a public repository and primarily contains scripts/programs and configuration files.   
+  * Run command `git clone https://github.com/bellevuewa/BKRCast`. This command is to clone the [BKRCast repository](https://github.com/bellevuewa/BKRCast). This is a public repository and primarily contains scripts/programs and configuration files.   
     [Daysim](https://github.com/RSGInc/DaySim/wiki) is installed in daysim_2016 subfolder. The current Daysim version BKRCast is using is 2.2.0-beta.427.
   * Run command `git clone https://github.com/RSGInc/BKRCastInputs`. This command is to clone the [BKRCast inputs repository](https://github.com/RSGInc/BKRCastInputs). Due to its large file size this repository may take longer to download. This is a private repository that contains model input files. 
   * Move files under BKRCastInputs to BKRCast/inputs.
 
-2. Update [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py):
+2. Update [input_configuration.py](https://github.com/bellevuewa/BKRCast/blob/master/input_configuration.py):
   * Under BKRCast root folder, open input_configuration.py in a text editor.
   * Set `project_folder` to the BKRCast folder on the target machine
   * Set `parcels_file_folder` to the directory of the primary parcel file
