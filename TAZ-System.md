@@ -2,18 +2,18 @@ The BKRCast model geography is based on Soundcast regional travel demand model g
 
 # TAZ System
 The table below shows how the TAZ numbers are assigned to different purposes including dummy zones for future use.  
-![TAZ_Numbers](TAZNumbers.PNG)
+![TAZ_Numbers](images/TAZNumbers.PNG)
 
 ## External Stations
 External stations are defined the same as in Soundcast. Below is the external locations. The same table can be found in page 35 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf)  
-![External_Stations](External_stations.PNG)
+![External_Stations](images/External_stations.PNG)
 
 ## Special Generators
 No special generators are used inside BKR area. Four special generators are defined in externals. The same table can be found in page 34 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf)  
-![special generators](Special_generator.PNG) 
+![special generators](images/Special_generator.PNG) 
 
 ## Park and Ride
-Park and ride are coded in centroid. Its capacity is saved in ui2. 
+Park and ride are coded in centroid. Its capacity is saved in ui2.  
 TAZ ID	|	X	|	Y	|	ui1	|	ui2 (capacity)	|	ui3	|	Label
 -------	|	-------	|	-------	|	-------	|	-------	|	-------	|	-------
 1361	|	1206035	|	120390	|	0	|	306	|	0	|	NGIG
