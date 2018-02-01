@@ -5,7 +5,7 @@ The table below shows how the TAZ numbers are assigned to different purposes inc
 ![TAZ_Numbers](images/TAZNumbers.PNG)
 
 ## External Stations
-External stations are defined the same as in Soundcast. Below is the external locations. The same table can be found in page 35 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf)  
+External stations are defined the same as in Soundcast. Below is the external locations. The handwritten numbers are BKR TAZ numbers used for external stations. The same table can be found in page 35 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf)  
 ![External_Stations](images/External_stations.PNG)
 
 ## Special Generators
@@ -13,7 +13,7 @@ No special generators are used inside BKR area. Four special generators are defi
 ![special generators](images/Special_generator.PNG) 
 
 ## Park and Ride
-Park and ride are coded in centroid. Its capacity is saved in ui2. 
+Park and ride are coded in centroids. Its capacity is saved in ui2. 
  
 TAZ ID	|	X	|	Y	|	ui1	|	ui2 (capacity)	|	ui3	|	Label
 -------	|	-------	|	-------	|	-------	|	-------	|	-------	|	-------
