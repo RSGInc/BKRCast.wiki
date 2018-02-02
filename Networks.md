@@ -8,6 +8,10 @@ After merge, minor adjustments were made around the BKR boundary. The following 
 ![BKR boundary nodes](images/BKR_boundary_nodes.PNG)
 
 # Link
+Capacity per lane is stored in ul1. Speed is saved in ul2. ul3 is not in use in BKRCast.  
+
+## Type
+
 
 # Modes
 All SoundCast modes are transferred to BKRCast.
@@ -29,7 +33,9 @@ Below are VDF definitions.
 `fd31 =ul2`  
 `fd40 =ul2`  
 
-![vdf assignment](images/vdf_assignment.PNG)
+VDFs are assigned by facility type.  
+![vdf assignment](images/vdf_assignment.PNG)  
+
 ## TDF
 All SoundCast TDF functions are transferred to BKRCast.  
 `ft4  =(length * 60 / ul2)`  
