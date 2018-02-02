@@ -11,7 +11,7 @@ After merge, minor adjustments were made around the BKR boundary. The following 
 Capacity per lane is stored in ul1. Speed is saved in ul2. ul3 is not in use in BKRCast.  
 
 ## Type
-
+![link type](images/link_type.PNG)
 
 # Modes
 All SoundCast modes are transferred to BKRCast.
