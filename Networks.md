@@ -149,3 +149,4 @@ Turn penalty functions TPF were added to the BKRCast.  They are used to control 
 
 
 # Transit Lines
+Transit lines running outside of BKR area are transferred from Soundcast. Transit lines running inside BKR area are updated based on the best information available. Headway for AM, MD and PM period are saved in ut1, ut2, and ut3, respectively. Headway for night period is saved in `@hdwy` attribute. 
