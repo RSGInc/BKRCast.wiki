@@ -3,7 +3,7 @@ The purpose of this project is to develop the next generation of the BKR travel 
 # User's Guide
 The BKRCast model is based on PSRC's [SoundCast](https://github.com/psrc/soundcast) AB regional transportation model.  Both BKRCast and SoundCast use EMME for network procedures, DaySim for resident demand, and supplemental demand models for externals and trucks, among others. The BKRCast model differs from the SoundCast model in three ways:
   - BKRCast uses a BKR-specific zone system and networks; this zone system has more zones in the BKR region and fewer zones in the PSRC region.
-  - BKRCast has four time periods (AM, MD, PM, NT) for networks to reduce run times and data needs.
+  - BKRCast has four time periods (AM (6AM ~ 9 AM), MD (9AM ~ 330PM), PM(330PM ~ 630PM) , NT(630PM ~ 6AM)) for networks to reduce run times and data needs.
   - BKRCast has a population sampling procedure that oversamples households in the BKR region and undersamples households outside the region to increase model stability and decrease run time.  This component was [presented](wiki/documents/BKRCast_Sampling_TRBPA_V2.PPTX) at the 2018 TRB Planning Applications Conference in Raleigh.
   - BKRCast is locally calibrated/validated.
 
