@@ -27,6 +27,16 @@ Type |	Type Definition	| Cap (veh/ln/hr)
 20 |	 Fwy-fwy ramps with weaving/conflict |	1000
 40 |	GP-HOV connection |	1000
 
+Capacity for local arterials is mainly defined by functional classification, and the adjusted by the presence of on-street parking (OSP) and center-left turn lane CLTL.  
+
+@class |Description      |Basic Capacity | with OSP |with CLTL|With OSP & CLTL
+-------|-----------------|---------------|----------|---------|---------------
+10 |	Major arterial   |	1200     |-200	    |100      |-100
+20 |	Minor arterial	 |1000	         |-200	    |100      |-100
+30 |	collector	 |800	         |-100	    |100      |	0
+40 |	Local	         |600	         |n/a	    |n/a      |	n/a
+50 |	centroid connector|	9999     |n/a	    |n/a      |	n/a
+
 
 ## Type
 ![link type](images/link_type.PNG)
