@@ -9,9 +9,42 @@ After merge, minor adjustments were made around the BKR boundary. The following 
 
 # Link
 Capacity per lane is stored in ul1. Speed is saved in ul2. ul3 is not in use in BKRCast.  
+**Many link attributes are only available for BKR area. Do not apply these attributes to the external area.**  
 
 ## Type
+![link type](images/link_type.PNG)
 
+## Functional Classification
+
+@class   |    Description
+-------- | --------------  
+1  |	 freeway/ramps
+10 |	Major arterial
+20 | 	Minor arterial
+30 |	collector
+40 |	Local
+50 |	Centroid connector
+60 |	Trail
+0  |	Others
+
+## @biketype
+@biketype flags different bike facilities. Not sure if this attribute is used in DaySim.  
+
+Value | Description
+------|------------	
+1 |	Trail/Separated bike lane
+2 |	bike lane striped
+3 |	Bike shoulder (Kirkland does not have this category)
+4 |	Wider lane/shared shoulder (Redmond does not have this category)
+
+## @bkrlink
+@bkrlink flags links inside and outside of BKR area.  
+
+Value | Description
+------|----------	
+0  |	Link not in BKR area
+1  |    Link in BKR area
+2  |	Link in BKR area and they are interfacing with PSRC's network 
 
 # Modes
 All SoundCast modes are transferred to BKRCast.
