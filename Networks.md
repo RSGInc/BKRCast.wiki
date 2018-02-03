@@ -111,7 +111,8 @@ All SoundCast TDF functions are transferred to BKRCast.
 `ft16 =1.0928 * timau .min. (length * 12)  
 
 ## TPF
-Turn penalty functions TPF were added to the BKRCast.  
+Turn penalty functions TPF were added to the BKRCast.  They are used to control turning movement flow at certain intersections.  
+
 `fp1  = up1 / 100`  
 `fp2  = 0`  
 `fp3  = .5 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)`  
