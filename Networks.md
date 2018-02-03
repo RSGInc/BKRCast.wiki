@@ -8,8 +8,25 @@ After merge, minor adjustments were made around the BKR boundary. The following 
 ![BKR boundary nodes](images/BKR_boundary_nodes.PNG)
 
 # Link
-Capacity per lane is stored in ul1. Speed is saved in ul2. ul3 is not in use in BKRCast.  
+Capacity per hour per lane is stored in ul1. Speed is saved in ul2. ul3 is not in use in BKRCast.  
 **Many link attributes are only available for BKR area. Do not apply these attributes to the external area.**  
+
+## Centroid Connector
+Centroid connectors are set to match driveways, subject to terrain, neighborhood access and other constraints. Speed on centroid connector is always 15 mph. Its capacity is always 9999.  
+
+## Capacity
+Basic capacity for freeway is 1800 vphpl. Freeway capacity is defined by facility type.  
+
+Type |	Type Definition	| Cap (veh/ln/hr)
+-----|------------------|---------------
+1  |	 Freeways  |	1800
+5  |	On Ramp not metered |	1200
+6  |	On Ramp metered  |	900
+10 |	Off ramps  |	900
+15 |	Fwy-fwy ramps without weaving |	1500
+20 |	 Fwy-fwy ramps with weaving/conflict |	1000
+40 |	GP-HOV connection |	1000
+
 
 ## Type
 ![link type](images/link_type.PNG)
