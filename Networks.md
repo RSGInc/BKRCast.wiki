@@ -47,7 +47,35 @@ Value | Description
 2  |	Link in BKR area and they are interfacing with PSRC's network 
 
 # Modes
-All SoundCast modes are transferred to BKRCast.
+All SoundCast modes are transferred to BKRCast.  
+
+Mode	|	Description	|	Type	|	Speed
+--	|	--	|	--	|	--
+a	|	Auto	|	auto	|	
+s	|	NoTollSOV	|	aux. auto	|	
+e	|	TollSOV	|	aux. auto	|	
+h	|	NoTollHOV2	|	aux. auto	|	
+d	|	TollHOV2	|	aux. auto	|	
+i	|	NoTollHOV3	|	aux. auto	|	
+m	|	TollHOV3	|	aux. auto	|	
+j	|	NoTollVans	|	aux. auto	|	
+g	|	TollVans	|	aux. auto	|	
+v	|	LgtTruck	|	aux. auto	|	
+u	|	MedTruck	|	aux. auto	|	
+t	|	HvyTruck	|	aux. auto	|	
+b	|	LocalBus	|	transit	|	
+p	|	ExpBus	|	transit	|	
+n	|	BRT	|	transit	|	
+r	|	LRT	|	transit	|	
+c	|	CRT	|	transit	|	
+o	|	StrCar	|	transit	|	
+f	|	Ferry	|	transit	|	
+w	|	Walk	|	aux. transit	|	3
+x	|	WalkAcc	|	aux. transit	|	3
+k	|	BikeTr	|	aux. transit	|	10
+l	|	BikeLn	|	aux. transit	|	10
+q	|	BikeShldr	|	aux. transit	|	10
+
 
 # Functions
 ## VDF
