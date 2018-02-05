@@ -18,7 +18,7 @@
   - [[Subarea]]
   - [[Networks]]
   - [[Extra Attributes]]
-  - [[Network Generator]]
+  - [[Network Management]]
 - Model Directory
   - [[Master Directory]]
   - [[Scripts]]
