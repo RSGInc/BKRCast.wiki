@@ -17,7 +17,7 @@
   - [[TAZ System]]
   - [[Subarea]]
   - [[Networks]]
-  - [[Other Attributes]]
+  - [[Network Generator]]
 - Model Directory
   - [[Master Directory]]
   - [[Scripts]]

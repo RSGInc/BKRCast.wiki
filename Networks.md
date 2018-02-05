@@ -8,8 +8,36 @@ After merge, minor adjustments were made around the BKR boundary. The following 
 ![BKR boundary nodes](images/BKR_boundary_nodes.PNG)
 
 # Link
-Capacity per lane is stored in ul1. Speed is saved in ul2. ul3 is not in use in BKRCast.  
+Capacity per hour per lane is stored in ul1. Speed is saved in ul2. ul3 is not in use in BKRCast.  
 **Many link attributes are only available for BKR area. Do not apply these attributes to the external area.**  
+
+## Centroid Connector
+Centroid connectors are set to match driveways, subject to terrain, neighborhood access and other constraints. Speed on centroid connector is always 15 mph. Its capacity is always 9999.  
+
+## Capacity
+Basic capacity for freeway is 1800 vphpl. Freeway capacity is defined by facility type.  
+
+Type |	Type Definition	| Cap (veh/ln/hr)
+-----|------------------|---------------
+1  |	 Freeways  |	1800
+5  |	On Ramp not metered |	1200
+6  |	On Ramp metered  |	900
+10 |	Off ramps  |	900
+15 |	Fwy-fwy ramps without weaving |	1500
+20 |	 Fwy-fwy ramps with weaving/conflict |	1000
+40 |	GP-HOV connection |	1000
+  
+
+Capacity for local arterials is mainly defined by functional classification, and the adjusted by the presence of on-street parking (OSP) and center-left turn lane CLTL.  
+
+@class |Description      |Basic Capacity | with OSP |with CLTL|With OSP & CLTL
+-------|-----------------|---------------|----------|---------|---------------
+10 |	Major arterial   |	1200     |-200	    |100      |-100
+20 |	Minor arterial	 |1000	         |-200	    |100      |-100
+30 |	collector	 |800	         |-100	    |100      |	0
+40 |	Local	         |600	         |n/a	    |n/a      |	n/a
+50 |	centroid connector|	9999     |n/a	    |n/a      |	n/a
+
 
 ## Type
 ![link type](images/link_type.PNG)
@@ -47,7 +75,35 @@ Value | Description
 2  |	Link in BKR area and they are interfacing with PSRC's network 
 
 # Modes
-All SoundCast modes are transferred to BKRCast.
+All SoundCast modes are transferred to BKRCast.  
+
+Mode	|	Description	|	Type	|	Speed
+--	|	--	|	--	|	--
+a	|	Auto	|	auto	|	
+s	|	NoTollSOV	|	aux. auto	|	
+e	|	TollSOV	|	aux. auto	|	
+h	|	NoTollHOV2	|	aux. auto	|	
+d	|	TollHOV2	|	aux. auto	|	
+i	|	NoTollHOV3	|	aux. auto	|	
+m	|	TollHOV3	|	aux. auto	|	
+j	|	NoTollVans	|	aux. auto	|	
+g	|	TollVans	|	aux. auto	|	
+v	|	LgtTruck	|	aux. auto	|	
+u	|	MedTruck	|	aux. auto	|	
+t	|	HvyTruck	|	aux. auto	|	
+b	|	LocalBus	|	transit	|	
+p	|	ExpBus	|	transit	|	
+n	|	BRT	|	transit	|	
+r	|	LRT	|	transit	|	
+c	|	CRT	|	transit	|	
+o	|	StrCar	|	transit	|	
+f	|	Ferry	|	transit	|	
+w	|	Walk	|	aux. transit	|	3
+x	|	WalkAcc	|	aux. transit	|	3
+k	|	BikeTr	|	aux. transit	|	10
+l	|	BikeLn	|	aux. transit	|	10
+q	|	BikeShldr	|	aux. transit	|	10
+
 
 # Functions
 ## VDF
@@ -69,22 +125,17 @@ Below are VDF definitions.
 VDFs are assigned by facility type.  
 ![vdf assignment](images/vdf_assignment.PNG)  
 
-## TDF
+## TTF
 All SoundCast TDF functions are transferred to BKRCast.  
 `ft4  =(length * 60 / ul2)`  
-`ft5  = ul2`  
-`ft6  = 0`  
-`ft7  = 11 * length`  
 `ft11 = 1.03703 * timau .min. (length * 12)`  
 `ft12 = 1.28557 * timau .min. (length * 12)`  
-`ft13 =1.26577 * timau .min. (length * 12)`  
 `ft14 =1.00584 * timau`  
-`ft15 =1.03703 * timau .min. (length * 12)  
-`ft16 =1.0928 * timau .min. (length * 12)  
+
 
 ## TPF
-Turn penalty functions TPF were added to the BKRCast.  
-`fp1  = up1 / 100`  
+Turn penalty functions TPF were added to the BKRCast.  They are used to control turning movement flow at certain intersections.  **Number of turn lanes** are saved in the attribute up1. 
+
 `fp2  = 0`  
 `fp3  = .5 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)`  
 `fp4  = .1 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)`  
@@ -92,3 +143,17 @@ Turn penalty functions TPF were added to the BKRCast.
 
 
 # Transit Lines
+Transit lines running outside of BKR area are transferred from Soundcast. Transit lines running inside BKR area are updated based on the best information available. Headway for AM, MD and PM period are saved in ut1, ut2, and ut3, respectively. Headway for night period is saved in `@hdwy` attribute.  
+
+Below is the method used to create transit network in the master database.
+1. Punching out PSRC transit network and loading into excel.
+1. Where existing PSRC network is used, the nodes were converted from PSRC node numbering to BKR version of PSRC (adding 10996 to each node number).
+1. Route file was read in using path=no option. About 75% (or XXX routes) were successfully input.  These reflect the routes which are entirely on PSRC nodes. 
+1. For the nodes from the BKR portion, we used GIS and manual efforts to set up a correspondence table between adjusted PSRC node numbers and new BKR node numbers.
+1. Node listings not having a matching BKR node were deleted.
+1. Route listing was read in using path=yes option.
+1. Routes were then reviewed and modified individually based on best information available.
+1. Routes labeled 'test' were not included.  
+1. Route labeling was converted to BKR format (eg M111-E) with PSRC numbering preserved in route descriptions.
+1. Frequently, multiple versions of the same route and time period are listed.  We chose the version with the longest route length (most complete) and used the combined headways from all versions of the route.
+
