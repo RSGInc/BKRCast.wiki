@@ -6,5 +6,5 @@ There are some slight auto network differences between each time period, due to 
 ![network files](images/populate_network_Outptufiles.PNG) 
 ![network files](images/populate_network_Outptufiles2.PNG)
 
-Attributes can be exported by another utility [Export Attributes](https://github.com/bellevuewa/BKRCast_Tools/blob/master/ExportAllAttributes.py). The attribute list is [here](https://github.com/bellevuewa/BKRCast/wiki/Extra-Attributes)  
+Attributes can be exported by another utility [Export Attributes](https://github.com/bellevuewa/BKRCast_Tools/blob/master/ExportAllAttributes.py). The attribute list is [here](https://github.com/bellevuewa/BKRCast/wiki/Extra-Attributes).  
 
