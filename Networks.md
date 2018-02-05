@@ -143,4 +143,17 @@ Turn penalty functions TPF were added to the BKRCast.  They are used to control 
 
 
 # Transit Lines
-Transit lines running outside of BKR area are transferred from Soundcast. Transit lines running inside BKR area are updated based on the best information available. Headway for AM, MD and PM period are saved in ut1, ut2, and ut3, respectively. Headway for night period is saved in `@hdwy` attribute. 
+Transit lines running outside of BKR area are transferred from Soundcast. Transit lines running inside BKR area are updated based on the best information available. Headway for AM, MD and PM period are saved in ut1, ut2, and ut3, respectively. Headway for night period is saved in `@hdwy` attribute.  
+
+Below is the method used to create transit network in the master database.
+1. Punching out PSRC transit network and loading into excel.
+1. Where existing PSRC network is used, the nodes were converted from PSRC node numbering to BKR version of PSRC (adding 10996 to each node number).
+1. Route file was read in using path=no option. About 75% (or XXX routes) were successfully input.  These reflect the routes which are entirely on PSRC nodes. 
+1. For the nodes from the BKR portion, we used GIS and manual efforts to set up a correspondence table between adjusted PSRC node numbers and new BKR node numbers.
+1. Node listings not having a matching BKR node were deleted.
+1. Route listing was read in using path=yes option.
+1. Routes were then reviewed and modified individually based on best information available.
+1. Routes labeled 'test' were not included.  
+1. Route labeling was converted to BKR format (eg M111-E) with PSRC numbering preserved in route descriptions.
+1. Frequently, multiple versions of the same route and time period are listed.  We chose the version with the longest route length (most complete) and used the combined headways from all versions of the route.
+
