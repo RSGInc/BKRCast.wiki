@@ -8,27 +8,3 @@ There are some slight auto network differences between each time period, due to 
 
 Attributes can be exported by another utility [Export Attributes](https://github.com/bellevuewa/BKRCast_Tools/blob/master/ExportAllAttributes.py).
 
-Type|Name|Description|Default Value
---|--|--|--
-NODE|@bkrnode|flag for BKR internal nodes|0.0
-NODE|@elevation|elevation (from ArcGIS| KC 5ft contour)|0.0
-LINK|@belcbd|flag for Bellevue CBD|0.0
-LINK|@biketype|bike lane type for BKR area|0.0
-LINK|@bkrlink|flag for BKR internal links|1.0
-LINK|@class|Functional classification|0.0
-LINK|@htoll|HOV Toll|0.0
-LINK|@local_cnts_am_2014|local counts am 2014|0.0
-LINK|@local_cnts_md_2014|local counts md 2014|0.0
-LINK|@local_cnts_pm_2014|local counts pm 2014|0.0
-LINK|@ltoll|LOV Toll|0.0
-LINK|@rdly|arterial delay|0.0
-LINK|@revlane|reversible lane tag|0.0
-LINK|@revlane_cap|full capacity for reversible lane|0.0
-LINK|@slcnt_am_2014|Screenline counts 2014 AM peak hour|0.0
-LINK|@slcnt_md_2014|Screenline counts 2014 MD peak hour|0.0
-LINK|@slcnt_pm_2014|Screenline counts 2014 PM peak hour|0.0
-LINK|@slid|Screen line ID|0.0
-LINK|@slope|splope (calculated in GIS from KC 5ft)|0.0
-LINK|@stoll|SOV Toll|0.0
-LINK|@subarea|BKR Subarea|-1.0
-TRANSIT_LINE|@nihdwy|headway at night|999.0
