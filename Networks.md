@@ -125,23 +125,17 @@ Below are VDF definitions.
 VDFs are assigned by facility type.  
 ![vdf assignment](images/vdf_assignment.PNG)  
 
-## TDF
+## TTF
 All SoundCast TDF functions are transferred to BKRCast.  
 `ft4  =(length * 60 / ul2)`  
-`ft5  = ul2`  
-`ft6  = 0`  
-`ft7  = 11 * length`  
 `ft11 = 1.03703 * timau .min. (length * 12)`  
 `ft12 = 1.28557 * timau .min. (length * 12)`  
-`ft13 =1.26577 * timau .min. (length * 12)`  
 `ft14 =1.00584 * timau`  
-`ft15 =1.03703 * timau .min. (length * 12)  
-`ft16 =1.0928 * timau .min. (length * 12)  
+
 
 ## TPF
-Turn penalty functions TPF were added to the BKRCast.  They are used to control turning movement flow at certain intersections.  
+Turn penalty functions TPF were added to the BKRCast.  They are used to control turning movement flow at certain intersections.  **Number of turn lanes** are saved in the attribute up1. 
 
-`fp1  = up1 / 100`  
 `fp2  = 0`  
 `fp3  = .5 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)`  
 `fp4  = .1 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)`  
