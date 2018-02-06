@@ -1,4 +1,4 @@
-BKRCast will create EMME databanks for different time period from scratch through Python code. It creates EMME databanks, EMME project folders, and the construct EMME models by importing networks into databanks. Basic extra attributes including traffic counts are also imported.  
+BKRCast creates EMME databanks for different time period from scratch through Python code. It creates EMME databanks, EMME project folders, and then construct EMME models by importing networks into databanks. Basic extra attributes including traffic counts are also imported.  
 
 Network files including but not limited to attributes, functions and traffic counts, need to be created as network input files. Together with other files, they form as a big package as BKRInputs to feed into BKRCast. All the input files are saved in inputs folder.
 
