@@ -18,7 +18,7 @@
   - [[Subarea]]
   - [[Networks]]
   - [[Extra Attributes]]
-  - [Network Management](https://github.com/RSGInc/BKRCast/wiki/Network-generator)
+  - [Network Management](https://github.com/bellevuewa/BKRCast/wiki/Network-Management)
 - Model Directory
   - [[Master Directory]]
   - [[Scripts]]
