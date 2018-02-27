@@ -10,7 +10,9 @@ Confirming the following should eliminate the import error:
  
 * Delete 'ply' folder under Anaconda Python install 
 * Include `inro.pth` file under Anaconda Python install `Anaconda2\Lib\site-packages`
-* Confirm that Anaconda paths (`c:\Anaconda2;c:\Ananconda2\Scripts;c:\Anaconda2\Library\bin`) are at the beginning of PATH system variable string in Windows environment
+* Confirm that Anaconda paths (`c:\Anaconda2;c:\Ananconda2\Scripts;c:\Anaconda2\Library\bin`) are at the beginning of PATH system variable string in Windows environment.  
+![path_edit.png](images/path_edit.PNG)
+
 
 ## Debugging problem using Visual Studio 2017
 When using Visual Studio 2017 as IDE to debug BKRCast code, you probably will get trapped in an unexpected exception, similar like this ![Debug_Error](images/TS_Debug_Error.png). If you run this code, you will never get any issue. But if you debug it, it will get trapped in the highlighted EMME API. 
