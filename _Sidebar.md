@@ -17,7 +17,8 @@
   - [[TAZ System]]
   - [[Subarea]]
   - [[Networks]]
-  - [[Network Generator]]
+  - [[Extra Attributes]]
+  - [Network Management](https://github.com/bellevuewa/BKRCast/wiki/Network-Management)
 - Model Directory
   - [[Master Directory]]
   - [[Scripts]]
