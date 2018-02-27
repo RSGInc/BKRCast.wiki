@@ -109,8 +109,6 @@ q	|	BikeShldr	|	aux. transit	|	10
 ## VDF
 All SoundCast VDF functions are transferred to BKRCast. A few more were added to the BKRCast.  
 Below are VDF definitions.  
-* el1: @rdly  
-* el2: transit vehicles (@trnv3)  
 
 `fd1  =put((length * 60 / ul2) * (1 + .72 * (1 * (volau + el2) / (ul1 * lanes))^7.2)) + length * (0 .max. (-0.5639 + put(get(1) / length) * (.6398 + get(2) * (-0.0712 + get(2) * (.0004 - .00009 * get(2))))))`  
 `fd3  =put((length * 60 / ul2) * (1 + .56 * (1 * (volau + el2) / (ul1 * lanes))^6)) + length * (0 .max. (-0.5639 + put(get(1) / length) * (.6398 + get(2) * (-0.0712 + get(2) * (.0004 - .00009 * get(2))))))`  
@@ -123,6 +121,9 @@ Below are VDF definitions.
 `fd24 =99999`  
 `fd31 =ul2`  
 `fd40 =ul2`  
+Where:  
+* el1: @rdly  
+* el2: transit vehicles (@trnv3)  
 
 VDFs are assigned by facility type.  
 ![vdf assignment](images/vdf_assignment.PNG)  
