@@ -109,6 +109,7 @@ q	|	BikeShldr	|	aux. transit	|	10
 ## VDF
 All SoundCast VDF functions are transferred to BKRCast. A few more were added to the BKRCast.  
 Below are VDF definitions.  
+
 `Name`|`Expression`
 ---- | -----
 `fd1` | `put((length * 60 / ul2) * (1 + .72 * (1 * (volau + el2) / (ul1 * lanes))^7.2)) + length * (0 .max. (-0.5639 + put(get(1) / length) * (.6398 + get(2) * (-0.0712 + get(2) * (.0004 - .00009 * get(2))))))`  
