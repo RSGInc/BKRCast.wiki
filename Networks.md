@@ -133,10 +133,13 @@ VDFs are assigned by facility type.
 
 ## TTF
 All SoundCast TDF functions are transferred to BKRCast.  
-`ft4  =(length * 60 / ul2)`  
-`ft11 = 1.03703 * timau .min. (length * 12)`  
-`ft12 = 1.28557 * timau .min. (length * 12)`  
-`ft14 =1.00584 * timau`  
+
+Name | Expression
+---- | ------
+`ft4` | `(length * 60 / ul2)`  
+`ft11` | `1.03703 * timau .min. (length * 12)`  
+`ft12` | `1.28557 * timau .min. (length * 12)`  
+`ft14` | `1.00584 * timau`  
 
 
 ## TPF
