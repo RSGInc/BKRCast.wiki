@@ -109,18 +109,20 @@ q	|	BikeShldr	|	aux. transit	|	10
 ## VDF
 All SoundCast VDF functions are transferred to BKRCast. A few more were added to the BKRCast.  
 Below are VDF definitions.  
-
-`fd1  =put((length * 60 / ul2) * (1 + .72 * (1 * (volau + el2) / (ul1 * lanes))^7.2)) + length * (0 .max. (-0.5639 + put(get(1) / length) * (.6398 + get(2) * (-0.0712 + get(2) * (.0004 - .00009 * get(2))))))`  
-`fd3  =put((length * 60 / ul2) * (1 + .56 * (1 * (volau + el2) / (ul1 * lanes))^6)) + length * (0 .max. (-0.5639 + put(get(1) / length) * (.6398 + get(2) * (-0.0712 + get(2) * (.0004 - .00009 * get(2))))))`  
-`fd5  =(length * 60 / ul2) * (1 + .6 * put(1 * (volau + el2) / (ul1 * lanes))^5.8) + el1 / ((1 - get(1)) .max. .25)`    
-`fd7  =(length * 60 / ul2) * (1 + .6 * put(1 * (volau + el2) / (ul1 * lanes))^5.6) + el1 / ((1 - get(1)) .max. .25)`  
-`fd9  =(length * 60 / ul2)`  
-`fd10 =.01`  
-`fd11 =(60 * length / ul2 * (.75 - 3 * put(1 - (volau + volad) / (ul1 * lanes)) + sqrt(9 * get(1) * get(1) + 1.5625))) +((put((volau + volad) / (900 * lanes)) <= .9) * (60 / (900 * lanes - (volau + volad))) + (get(2) > 1.2) * ((((volau + volad) - (900 * lanes)) / 2) * 60 / 900) + (get(2) > .9 .and. get(2) <= 1.2) * ((9 + (get(2) - .9) / (1.2 - .9) * (.1 * 900 * lanes - 9)) * 60 / 900))`  
-`fd20 =60 * length / el1`  
-`fd24 =99999`  
-`fd31 =ul2`  
-`fd40 =ul2`  
+`Name`|`Expression`
+---- | -----
+`fd1` | `put((length * 60 / ul2) * (1 + .72 * (1 * (volau + el2) / (ul1 * lanes))^7.2)) + length * (0 .max. (-0.5639 + put(get(1) / length) * (.6398 + get(2) * (-0.0712 + get(2) * (.0004 - .00009 * get(2))))))`  
+`fd3` | `put((length * 60 / ul2) * (1 + .56 * (1 * (volau + el2) / (ul1 * lanes))^6)) + length * (0 .max. (-0.5639 + put(get(1) / length) * (.6398 + get(2) * (-0.0712 + get(2) * (.0004 - .00009 * get(2))))))`  
+`fd5` | `(length * 60 / ul2) * (1 + .6 * put(1 * (volau + el2) / (ul1 * lanes))^5.8) + el1 / ((1 - get(1)) .max. .25)`    
+`fd7` | `(length * 60 / ul2) * (1 + .6 * put(1 * (volau + el2) / (ul1 * lanes))^5.6) + el1 / ((1 - get(1)) .max. .25)`  
+`fd9` | `(length * 60 / ul2)`  
+`fd10` | `.01`  
+`fd11` | `(60 * length / ul2 * (.75 - 3 * put(1 - (volau + volad) / (ul1 * lanes)) + sqrt(9 * get(1) * get(1) + 1.5625))) +((put((volau + volad) / (900 * lanes)) <= .9) * (60 / (900 * lanes - (volau + volad))) + (get(2) > 1.2) * ((((volau + volad) - (900 * lanes)) / 2) * 60 / 900) + (get(2) > .9 .and. get(2) <= 1.2) * ((9 + (get(2) - .9) / (1.2 - .9) * (.1 * 900 * lanes - 9)) * 60 / 900))`  
+`fd20` | `60 * length / el1`  
+`fd24` | `99999`  
+`fd31` | `ul2`  
+`fd40` | `ul2`  
+  
 Where:  
 * el1: @rdly  
 * el2: transit vehicles (@trnv3)  
