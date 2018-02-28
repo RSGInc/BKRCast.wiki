@@ -142,10 +142,12 @@ All SoundCast TDF functions are transferred to BKRCast.
 ## TPF
 Turn penalty functions TPF were added to the BKRCast.  They are used to control turning movement flow at certain intersections.  **Number of turn lanes** are saved in the attribute up1. 
 
-`fp2  = 0`  
-`fp3  = .5 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)`  
-`fp4  = .1 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)`  
-`fp5  = .5 + .15 * (((pvolau + pvolad) * .35 / 1600) ^ 4)`  
+Name | Expression
+---- | ------
+`fp2` | `0`  
+`fp3` | `.5 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)`  
+`fp4` | `.1 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)`  
+`fp5` | `.5 + .15 * (((pvolau + pvolad) * .35 / 1600) ^ 4)`  
 
 
 # Transit Lines
