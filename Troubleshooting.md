@@ -1,7 +1,7 @@
 Here is list of some common problems faced by users:
 * [Import Error: No module named inro.emme.desktop.app](https://github.com/RSGInc/BKRCast/wiki/Troubleshooting#import-error-no-module-named-inroemmedesktopapp)
 * [Debugging problem using Visual Studio 2017](https://github.com/bellevuewa/BKRCast/wiki/Troubleshooting#debugging-problem-using-visual-studio-2017)
-* [Unexpected Error in Skims](https://github.com/bellevuewa/BKRCast/wiki/Troubleshooting#Unexpected-Error-in-Skims)
+* [Unexpected Error in Skims](https://github.com/bellevuewa/BKRCast/wiki/Troubleshooting#unexpected-error-in-skims)
 
 ## Import Error: No module named inro.emme.desktop.app
 An incomplete Python setup is often the cause of this error. See python setup instructions [here](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#anaconda-python). 
@@ -24,3 +24,13 @@ The solution is to disable `Enable Just My Code` in VS Debug setting.
 If you receive unexpected error when running skimsandpaths.py, very likely some of your input files are either corrupted or incompatible with the input requirement.  
 SkimsAndPaths.py will reset a number of model elements before starting EMME auto and transit assignment. It will delete all existing matrices, create new matrices, load trip tables, populate introzonals, create transit fare matrices, initiate extra attributes (for assignment), and initiate functions.  
 Be aware that the EMME modeler tool for exporting functions does not produce a compatible output of functions for BKRCast. Inro has acknowledged the incompatibility and will work on a fix in the following updates. Meanwhile, use console mode to export functions instead, even though the [PopulateNetwork.py](https://github.com/bellevuewa/BKRCast_Tools/blob/master/PopulateNetwork.py) does produce a set function files.  
+
+## Unexpected Modeller Tool Missing Error
+Occasionally, we may encounter an issue saying a certain EMME modeler tool or procedure is missing when importing network into data bank. Similar error message is below. ![Modeller_tool_missing](images/Modeller_tool_missing.PNG)
+
+This issue is caused by a version of `gdal` provided with Anaconda. The fix is to remove `gdal` from Anaconda.  
+`conda remove gdal`  
+
+After the removal, if you encounter another issue with `geos`, `geos` needs to be removed from Anaconda as well.  
+`conda remove geos`  
+
