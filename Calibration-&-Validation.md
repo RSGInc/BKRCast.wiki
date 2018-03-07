@@ -56,12 +56,12 @@ During the current project, following DaySim models are calibrated:
 1. [School Tour Time of Day](https://github.com/bellevuewa/BKRCast/wiki/Calibration-&-Validation#school-tour-time-of-day)
 
 ## Work Location Choice
-The work location model determines a usual work place location for a worker in the population. The model reads coefficients from the file "WorkLocationModel.F12".
+The work location model determines a usual work place location for a worker in the population. The model reads coefficients from the file `WorkLocationModel.F12`.
 
 ![Work Location Choice](images/calibration_work_location.png)
 
 ## Individual Day Pattern
-The individual day pattern model generates tours and stops for a person. The model reads coefficients from [IndividualPersonDayPatternModel.F12](). The spreadsheet "DayPattern.xlsm" contains various summaries with some high-level summaries of tours and trips by purpose and person type. These summaries, when compared with the survey data, are informative while deciding what coefficients to adjust for the next iteration of DaySim. Three types of coefficients are adjusted:
+The individual day pattern model generates tours and stops for a person. The model reads coefficients from [`IndividualPersonDayPatternModel.F12`](). The spreadsheet "DayPattern.xlsm" contains various summaries with some high-level summaries of tours and trips by purpose and person type. These summaries, when compared with the survey data, are informative while deciding what coefficients to adjust for the next iteration of DaySim. Three types of coefficients are adjusted:
 
 ### Tours by Purpose
 If number tours by purpose do not compare well then adjust the tour constants by purpose.
@@ -79,12 +79,12 @@ If trips by purpose are off then stop constants by purpose needs to be adjusted.
 ![Stop Constants by Purpose](images/calibration_stops_purpose.png)
 
 ## Work-based Sub Tour Generation
-Adjust the following coefficients to increase/decrease total number work-based sub-tours.
+Adjust the following coefficients to increase/decrease total number work-based sub-tours. The coefficients for work-based sub tour generation are in `WorkbasedSubtourGenerationModel.F12`.
 
 ![Work-based Sub Tours by Purpose](images/calibration_workbased_purpose.png)
 
 ## Tour Destination
-The tour destination model determines primary tour destination for tours  in a person's day pattern. The model reads coefficients from the coefficient file "OtherTourDestinationModel.F12". The file includes coefficients for distance from origin by purpose. 
+The tour destination model determines primary tour destination for tours  in a person's day pattern. The model reads coefficients from the coefficient file `OtherTourDestinationModel.F12`. The file includes coefficients for distance from origin by purpose. 
 
 **Social and Recreational Tour**
 
