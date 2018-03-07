@@ -31,7 +31,7 @@ template | output file templates
 output | output files
 
 # Run Scripts
-1. Update `trips_filter.R` (under the root folder) by changing file path pointing to the right locations of daysim output files and supporting files.  ![trip_filter](images/trip_filter.PNG)
+1. Update `trips_filter.R` (under the root folder) by changing file path pointing to the right locations of daysim output files and supporting files. This script separates BKR internal of households, persons, person-days, tours and trips from externals.  ![trip_filter](images/trip_filter.PNG)
 1. Within each bkrcast_all, bkrcast_inbkr, and bkrcast_outbkr:
     * Update “Daysim_output_config.R” by updating file path for DaySim outputs and survey data
 ![](images/Daysim_summary_setting_1.png)
