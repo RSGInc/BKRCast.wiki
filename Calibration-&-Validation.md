@@ -97,17 +97,17 @@ The tour destination model determines primary tour destination for tours  in a p
 ## Tour Mode
 The tour mode model generates primary tour mode for tours in a person's day pattern. The model reads coefficients by purpose from the following coefficient files:
 
-* Work (WorkTourModeModel.F12)
-* School (SchoolTourModeModel.F12)
-* Escort (EscortTourModeModel.F12)
-* OtherHB (OtherHomeBasedTourModeModel.F12)
-* WorkBased (WorkBasedSubtourModeModel.F12)
+* Work (`WorkTourModeModel.F12`)
+* School (`SchoolTourModeModel.F12`)
+* Escort (`EscortTourModeModel.F12`)
+* OtherHB (`OtherHomeBasedTourModeModel.F12`)
+* WorkBased (`WorkBasedSubtourModeModel.F12`)
 
 The below is a list of coefficient index in the above files (here a column is a coefficient file as above):
 
 ![Tour Mode Coefficients](images/calibration_tour_mode.png)
 
-The Work, school and other home-based purpose coefficient files also has transit tour mode coefficient constants for origin and destination district. The districts are specified in the field "External" in TAZIndex.txt file. The below are districts in the model region:
+The Work, school and other home-based purpose coefficient files also has transit tour mode coefficient constants for origin and destination district. The districts are specified in the field "External" in `TAZIndex.txt` file. The below are districts in the model region:
 
 ![Transit Districts](images/calibration_districts.png)
 
@@ -118,7 +118,7 @@ The origin and destination transit tour mode coefficients are:
 ![Tour Mode Destination District Coefficients](images/calibration_tour_mode_ddist.png)
 
 ## School Tour Time of Day
-The school tour time of day model determines departure and arrival times for tours in a person's day pattern. The model reads coefficients from the file "SchoolTourTimeModel.F12". The file includes 10 coefficients for school tour departure times:
+The school tour time of day model determines departure and arrival times for tours in a person's day pattern. The model reads coefficients from the file `SchoolTourTimeModel.F12`. The file includes 10 coefficients for school tour departure times:
 
 **School Departure Time**
 
