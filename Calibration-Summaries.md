@@ -31,13 +31,13 @@ template | output file templates
 output | output files
 
 # Run Scripts
-1. Update `trips_filter.R` (under the root folder) by changing file path pointing to the right locations of daysim output files and supporting files.  
+1. Update `trips_filter.R` (under the root folder) by changing file path pointing to the right locations of daysim output files and supporting files.  ![trip_filter](images/trip_filter.PNG)
 1. Within each bkrcast_all, bkrcast_inbkr, and bkrcast_outbkr:
     * Update “Daysim_output_config.R” by updating file path for DaySim outputs and survey data
 ![](images/Daysim_summary_setting_1.png)
     * Update “main.R” at Line 18 for the working directory
 ![](images/Daysim_summary_setting_2.png)
-1. Update `update_data.py` (under the root folder) by changing data folder path point to the right location of daysim_summaries folder.
+1. Update `update_data.py` (under the root folder) by changing data folder path point to the right location of daysim_summaries folder. ![update_data](images/update_data.PNG)
 1. Run `runBKRCastSummaries.bat`.   
 
 As an option, these scripts can be run individually in R Studio. Open “main.R” in R Studio, SELECT all code and click “Run”, otherwise it only runs the current line.
