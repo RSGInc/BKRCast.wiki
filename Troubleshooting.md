@@ -2,7 +2,7 @@ Here is list of some common problems faced by users:
 * [Import Error: No module named inro.emme.desktop.app](https://github.com/RSGInc/BKRCast/wiki/Troubleshooting#import-error-no-module-named-inroemmedesktopapp)
 * [Debugging problem using Visual Studio 2017](https://github.com/bellevuewa/BKRCast/wiki/Troubleshooting#debugging-problem-using-visual-studio-2017)
 * [Unexpected Error in Skims](https://github.com/bellevuewa/BKRCast/wiki/Troubleshooting#unexpected-error-in-skims)
-
+* [Unexpected Modeller Tool Missing Error](https://github.com/bellevuewa/BKRCast/wiki/Troubleshooting#unexpected-modeller-tool-missing-error)  
 ## Import Error: No module named inro.emme.desktop.app
 An incomplete Python setup is often the cause of this error. See python setup instructions [here](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#anaconda-python). 
 
