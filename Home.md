@@ -1,16 +1,15 @@
-The purpose of this project is to develop the next generation of the BKR travel demand model (BKRCast) in cooperation with the cities of Bellevue, Kirkland, and Redmond. The BKRCast model is a localized implementation of the Puget Sound Regional Council (PSRC) SoundCast activity-based (AB) model, which uses DaySim for demand modeling and EMME for supply modeling.
+The purpose of this project is to develop the next generation of the BKR travel demand model (BKRCast) in cooperation with the cities of Bellevue, Kirkland, and Redmond. The BKRCast model is a localized implementation of the Puget Sound Regional Council (PSRC) SoundCast activity-based (AB) model, which uses DaySim for demand modeling and EMME for supply modeling. [Here](https://www.psrc.org/sites/default/files/soundcasttwg04272016-intro.pdf) is a quick introduction to the SoundCast design.  
 
 # User's Guide
-The BKRCast model is based on PSRC's [SoundCast](https://github.com/psrc/soundcast) AB regional transportation model.  Both BKRCast and SoundCast use EMME for network procedures, DaySim for resident demand, and supplemental demand models for externals and trucks, among others. The BKRCast model differs from the SoundCast model in three ways:
+The BKRCast model is based on PSRC's [SoundCast](https://github.com/psrc/soundcast/wiki) AB regional transportation model.  Both BKRCast and SoundCast use EMME for network procedures, DaySim for resident demand, and supplemental demand models for externals and trucks, among others. The BKRCast model differs from the SoundCast model in three ways:
   - BKRCast uses a BKR-specific zone system and networks; this zone system has more zones in the BKR region and fewer zones in the PSRC region.
   - BKRCast has four time periods (AM (6AM ~ 9 AM), MD (9AM ~ 330PM), PM(330PM ~ 630PM) , NT(630PM ~ 6AM)) for networks to reduce run times and data needs.
-  - BKRCast has a population sampling procedure that oversamples households in the BKR region and undersamples households outside the region to increase model stability and decrease run time.  This component was [presented](wiki/documents/BKRCast_Sampling_TRBPA_V2.PPTX) at the 2018 TRB Planning Applications Conference in Raleigh.
-  - BKRCast is locally calibrated/validated.
+  - BKRCast has more detailed auto and transit networks in BKR area.
+  - BRKCast uses ESD employment data for the outside of BKR area. It uses converted jobs from King County Assessor's data with job conversion factors by job category and density. Home based employment can not be captured by King County Assessor's data so ESD employment data is used to cover this category in BKR area.
+  - BKRCast is locally calibrated/validated.  
+
 
 ## Sections
-
-
-
 - Model System
   - [[Overview]]
   - [[Model Design]]
