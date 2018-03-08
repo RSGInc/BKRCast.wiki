@@ -25,7 +25,8 @@
   - [[Inputs]]
   - [[Outputs]]
 - Calibration
-  - [Calibration / Validation](https://github.com/RSGInc/BKRCast/wiki/Calibration-&-Validation)
+  - [Calibration](https://github.com/RSGInc/BKRCast/wiki/Calibration-&-Validation)
+  - [[Validation]]
   - [DaySim Calibration Summaries](calibration-summaries)
 - [[Create a Scenario]]
 
