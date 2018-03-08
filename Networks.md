@@ -131,6 +131,8 @@ Where:
 
 VDFs are assigned by facility type.  
 ![vdf assignment](images/vdf_assignment.PNG)  
+Notes:  
+`fd6` only applies to 148th Ave between SR520 and I90, and Bel-Red Road between 124th Ave NE and NE 20th St. `fd6` is designed to add more travel cost to local arterials.
 
 ## TTF
 All SoundCast TDF functions are transferred to BKRCast.  
