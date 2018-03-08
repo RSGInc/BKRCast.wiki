@@ -3,7 +3,7 @@ The master model directory should contain the following directories/files after 
 |Name|Type|Source|Description |
 |----|----|------------|----|
 |[inputs](https://github.com/RSGInc/BKRCast/wiki/Inputs)|Directory|Initial Setup|Model inputs|
-|daysim_2016|Directory|Initial Setup|DaySim executable and supporting files|
+|daysim_2016|Directory|Initial Setup|DaySim executable and supporting files. This directory contains the master copy of Daysim files. During the model setup, the executables in this directory are copied to daysim folder where the daysim executable is running.|
 |[scripts](https://github.com/RSGInc/BKRCast/wiki/Scripts)|Directory|Initial Setup|Python scripts|
 |daysim|Directory|Model Run|DaySim executable and supporting files|
 |projects|Directory|Model Run|Emme projects
