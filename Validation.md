@@ -1,5 +1,5 @@
 # Screenlines in BKR Area
-A number of screenlines are drawn north-south or east-west throughout the BKR region (regional) and local jurisdictions (local) to capture traffic volumes through the roadway facilities.  
+A number of screenlines are drawn north-south or east-west throughout the BKR region (regional) and local jurisdictions (local) to capture traffic volumes through the roadway facilities. The plot and table below depicts the screenline locations.  
 ![screenline_locations](images/screenline_locations.PNG)
 
 
