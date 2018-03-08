@@ -33,6 +33,7 @@ The following is a complete list of settings and their descriptions:
 |daysim_code|'[working_folder]/ daysim_2016'|Path of the folder with DaySim executable 
 |main_inputs_folder|'[working_folder]/ inputs'|Path of the inputs folder 
 |base_inputs|main_inputs_folder + scenario_name|Path of the scenario inputs
+|modeller_initial|anything less than 4 characters|initial of the model operator
 |master_project|'LoadTripTables'|Master project name
 |**<a name="subprocessflags">Subprocess Flags</a>**|
 |run_update_parking|False|Flag to update parking; set to `True` if new parking data or a future-year scenario|
