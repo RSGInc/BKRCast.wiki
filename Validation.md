@@ -1,3 +1,6 @@
+# Screenlines in BKR Area
+A number of screenlines are drawn north-south or east-west throughout the BKR region (regional) and local jurisdictions (local) to capture traffic volumes through the roadway facilities. 
+
 # Validation Templates
 Highway and transit validation templates are [here](documents/hwy_validation_07202017_distbkr.xlsx) (highway) and [here](documents/trn_validation_07062017_distbkr.xlsx) (transit). The below sections describe how to update the templates and re-generate summaries for a new model run.
 
