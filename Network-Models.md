@@ -61,7 +61,7 @@ All volume-delay functions use a time period factor (TPF) to convert daily volum
 
 |AM | MD | PM | NI|
 |-------|----|-----|------|
-|0.350| 0.184| 0.350| 0.354| 0.255
+|0.380| 0.184| 0.350| 0.354| 0.255
 
 Turn penalties are included in the trip assignment model to either prohibit certain turn movements or to penalize certain turn movements. These are included in the model by identifying specific turn movements by their node numbers, and then coding the penalty function that will apply to these turn movements. The current model includes turn penalty functions to prohibit turns that cannot be made under “real world” conditions and to prohibit direct access from interchanges to HOV lanes where direct access ramps do not exist. Examples of different types of turn penalty functions are listed in the following table:
 
