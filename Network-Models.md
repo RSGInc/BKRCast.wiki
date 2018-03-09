@@ -69,8 +69,12 @@ Turn penalties are included in the trip assignment model to either prohibit cert
 
 |Penalty Function |Definition |Function |Range of Delay
 |-----|------------|----------|------------|
-|tp 1| Fixed Delay |Turn Delay = Delay/100 |0.1-1.5
-|tp 2| Prohibited Turns| Turn Delay = 0 |0
+|tp2| no turn penalty| Turn Delay = 0 |0
+|tp3| higher delay | `.5 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)` |
+|tp4| lower delay  | `.1 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)` |
+|tp5|only for through movement | `.5 + .15 * (((pvolau + pvolad) * .35 / 1600) ^ 4)`|
+
+*Assume turn lane capacity 300 vphpl. up1 is number of turn lanes. default value is 1.*
 
 ## Transit Assignment
 The model system uses Emme to perform a frequency-based transit assignment using optimal strategies and variants. The assignment results are saved in Emme database. The following network results are available:
