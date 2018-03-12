@@ -151,10 +151,13 @@ Turn penalty functions TPF were added to the BKRCast.  They are used to control 
 Name | Expression
 ---- | ------
 `fp2` | `0`  
-`fp3` | `.5 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)`  
-`fp4` | `.1 + .15 * (((pvolau + pvolad) * .35 / (300 * up1)) ^ 4)`  
+`fp3` | `.5 + .15 * (((pvolau + pvolad) * .35 / (300 * up1 / up2)) ^ 4)`  
+`fp4` | `.1 + .15 * (((pvolau + pvolad) * .35 / (300 * up1 / up2)) ^ 4)`  
 `fp5` | `.5 + .15 * (((pvolau + pvolad) * .35 / 1600) ^ 4)`  
 
+Where:  
+`up1`: **number of turn lanes**. Default value is 1.  
+`up2`: capacity adjustment factor to account for exclusive right lane. Default value is 1.
 
 # Transit Lines
 Transit lines running outside of BKR area are transferred from Soundcast. Transit lines running inside BKR area are updated based on the best information available. Headway for AM, MD and PM period are saved in ut1, ut2, and ut3, respectively. Headway for night period is saved in `@hdwy` attribute.  
