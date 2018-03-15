@@ -2,7 +2,7 @@ This section contains the following subsections:
 * [Overall Process](https://github.com/bellevuewa/BKRCast/wiki/Calibration#overall-process)
 * [Calibration Setup](https://github.com/bellevuewa/BKRCast/wiki/Calibration#calibration-setup)
 * [Calibration of Coefficients](https://github.com/bellevuewa/BKRCast/wiki/Calibration#calibrated-coefficients)
-* [Adjustment of Trip Rates](https://github.com/bellevuewa/BKRCast/wiki/Calibration#Adjustment-of-Tour-Rates) 
+* [Adjustment of Tour Rates](https://github.com/bellevuewa/BKRCast/wiki/Calibration#Adjustment-of-Tour-Rates) 
 * [Calibration Results](https://github.com/bellevuewa/BKRCast/wiki/Calibration#calibration-results)
 
 # Overall Process
