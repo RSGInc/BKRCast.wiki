@@ -11,8 +11,8 @@
 - Model Setup
   - [[System Requirements]]
   - [Setup](BKRCast-Setup)
-  - [[Run Model]]
   - [[Model Run Settings]]
+  - [[Run Model]]
 - TAZ System and Network
   - [[TAZ System]]
   - [[Subarea]]
