@@ -1,7 +1,8 @@
 This section contains the following subsections:
 * [Overall Process](https://github.com/bellevuewa/BKRCast/wiki/Calibration#overall-process)
 * [Calibration Setup](https://github.com/bellevuewa/BKRCast/wiki/Calibration#calibration-setup)
-* [Calibrated Coefficients](https://github.com/bellevuewa/BKRCast/wiki/Calibration#calibrated-coefficients)
+* [Calibration of Coefficients](https://github.com/bellevuewa/BKRCast/wiki/Calibration#calibrated-coefficients)
+* [Adjustment of Trip Rates](https://github.com/bellevuewa/BKRCast/wiki/Calibration#Adjustment-of-Tour-Rates) 
 * [Calibration Results](https://github.com/bellevuewa/BKRCast/wiki/Calibration#calibration-results)
 
 # Overall Process
@@ -44,6 +45,12 @@ A list of coefficients in each coefficient file and corresponding descriptions a
 A set of R scripts generates various summaries for the DaySim outputs. The summaries are in spreadsheet format and provide various comparisons of model outputs to the survey data. The comparisons are made for each DaySim model component such as auto ownership, work location choice model, school location choice model, daily activity pattern and so on. The spreadsheets automatically generate new coefficients for the next round of DaySim. The new coefficients are typically calculated using the ratio of the model to the survey shares.
 
 The spreadsheets are [here]().
+
+# Adjustment of Tour Rates
+> In the [Daysim User Mannual](https://github.com/RSGInc/DaySim/wiki/docs/Daysim2.1%20Users%20Guide.xlsx), on the IndividiualPersonDayPattern model sheet, you see that each purpose X has variables X01 and X02 (X=1 for Work, 2 for School, etc.) for overall constants to increase tour rates and intermediate stop rates.  You can also increase travel rates by person type, income group, household type, etc. using the additional variables for each purpose.
+
+> In each of the mode choice models (5 different ones at the tour level  and one at the trip level), there is coefficient 2 that multiplies the generalized logsum from the various paths available (it’s just the path utility if there is only one path type available for the model).  Increasing that will make mode choice more sensitive to travel time.
+
 
 # Calibrated Coefficients
 During the current project, following DaySim models are calibrated:
