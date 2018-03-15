@@ -20,8 +20,8 @@ The BKRCast model is based on PSRC's [SoundCast](https://github.com/psrc/soundca
 - Model Setup
   - [[System Requirements]]
   - [Setup](BKRCast-Setup)
-  - [[Run Model]]
   - [[Model Run Settings]]
+  - [[Run Model]]
 - TAZ System and Network
   - [[TAZ System]]
   - [[Subarea]]
