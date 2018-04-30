@@ -67,7 +67,7 @@ The work location model determines a usual work place location for a worker in t
 ![Work Location Choice](images/calibration_work_location.png)
 
 ## Individual Day Pattern
-The individual day pattern model generates tours and stops for a person. The model reads coefficients from [`IndividualPersonDayPatternModel.F12`](). The spreadsheet "DayPattern.xlsm" contains various summaries with some high-level summaries of tours and trips by purpose and person type. These summaries, when compared with the survey data, are informative while deciding what coefficients to adjust for the next iteration of DaySim. Three types of coefficients are adjusted:
+The individual day pattern model generates tours and stops for a person. The model reads coefficients from `IndividualPersonDayPatternModel.F12`. The spreadsheet "DayPattern.xlsm" contains various summaries with some high-level summaries of tours and trips by purpose and person type. These summaries, when compared with the survey data, are informative while deciding what coefficients to adjust for the next iteration of DaySim. Three types of coefficients are adjusted:
 
 ### Tours by Purpose
 If number tours by purpose do not compare well then adjust the tour constants by purpose.
