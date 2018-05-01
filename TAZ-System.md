@@ -16,10 +16,9 @@ The table below shows how the TAZ numbers are assigned to different purposes inc
 Subarea 1 to 14 represent subarea in Bellevue; 15 to 29 represent subarea in Kirkland; 30 to 40 represent subarea in Redmond, 41 to 50 represent fringe area.  
 Auto terminal time is determined by subarea.  
 BKRDistrict is only used in Daysim BKR plugin, if BKR plugin includes utility adjustment in BKR area. 
-DistrictFlowID is only used in Daysim output summary.
+DistrictFlowID is only used in Daysim output summary.  
 
-
-TAZNUM	|	Jurisdiction	|	Type	|	Subarea	|	SubareaName	|	BKRDistrict	|	DistrictFlowID	|	AutoTermTime
+TAZNUM|Jurisdiction|Type|Subarea|SubareaName|BKRDistrict|DistrictFlowID|AutoTermTime
 --	|	--	|	--	|	--	|	--	|	--	|	--	|	--
 1	|	BELLEVUE	|	Regular	|	3	|	Downtown	|	62	|	2	|	3
 2	|	BELLEVUE	|	Regular	|	3	|	Downtown	|	62	|	2	|	3
