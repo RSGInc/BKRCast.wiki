@@ -18,6 +18,9 @@ The table below shows how the TAZ numbers are assigned to different purposes inc
 **BKRDistrict** is only used in Daysim BKR plugin, if BKR plugin includes utility adjustment in BKR area. 
 **DistrictFlowID** is only used in Daysim output summary.  
 
+### Auto Terminal Time
+![auto terminal time](images/auto_terminal_tine.PNG)
+
 Click [here](https://github.com/bellevuewa/BKRCast/wiki/TAZ-List) for the complete list of TAZ.  
 
 ## External Stations
