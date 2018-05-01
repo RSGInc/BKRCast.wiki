@@ -13,10 +13,12 @@ The table below shows how the TAZ numbers are assigned to different purposes inc
 ![TAZ_Numbers](images/TAZNumbers.PNG)
 
 ## TAZ Jurisdiction, Subarea, and Other Districts  
-Subarea 1 to 14 represent subarea in Bellevue; 15 to 29 represent subarea in Kirkland; 30 to 40 represent subarea in Redmond, 41 to 50 represent fringe area.  
-Auto terminal time is determined by subarea.  
-BKRDistrict is only used in Daysim BKR plugin, if BKR plugin includes utility adjustment in BKR area. 
-DistrictFlowID is only used in Daysim output summary.  
+**Subarea **1 to 14 represent subarea in Bellevue; 15 to 29 represent subarea in Kirkland; 30 to 40 represent subarea in Redmond, 41 to 50 represent fringe area.  
+**Auto terminal** time is determined by subarea.  
+**BKRDistrict **is only used in Daysim BKR plugin, if BKR plugin includes utility adjustment in BKR area. 
+**DistrictFlowID **is only used in Daysim output summary.  
+
+Click [here](https://github.com/bellevuewa/BKRCast/wiki/TAZ-List) for the complete list of TAZ.  
 
 ## External Stations
 External stations are defined the same as in Soundcast. Below is the external locations. The handwritten numbers are BKR TAZ numbers used for external stations. The same table can be found in page 35 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
