@@ -8,10 +8,10 @@ The flow generally proceeds in a linear fashion from the long-term models to the
 
 More information is available in the following locations:
 
-* Details of DaySim's inputs are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim)
+* Details of DaySim's inputs are provided [here](https://github.com/Bellevuewa/BKRCast/wiki/Inputs#daysim)
 
-* Details of DaySim's outputs are provided [here](https://github.com/RSGInc/BKRCast/wiki/Outputs#daysim)
+* Details of DaySim's outputs are provided [here](https://github.com/Bellevuewa/BKRCast/wiki/Outputs#daysim)
 
-* Configuration settings available for a DaySim run are [here](https://github.com/RSGInc/BKRCast/wiki/daysim_configuration)
+* Configuration settings available for a DaySim run are [here](https://github.com/Bellevuewa/BKRCast/wiki/daysim_configuration)
 
 * Additional information about DaySim is available [here](https://github.com/RSGInc/DaySim/wiki)
