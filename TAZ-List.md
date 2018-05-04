@@ -1,5 +1,5 @@
-TAZNUM|Jurisdiction|Type|Subarea|SubareaName|BKRDistrict|DistrictFlowID|AutoTermTime
---|--|--|--|--|--|--|--
+|TAZNUM|Jurisdiction|Type|Subarea|SubareaName|BKRDistrict|DistrictFlowID|AutoTermTime|
+|--|--|--|--|--|--|--|--|
 1|BELLEVUE|Regular|3|Downtown|62|2|3
 2|BELLEVUE|Regular|3|Downtown|62|2|3
 3|BELLEVUE|Regular|3|Downtown|62|2|3
