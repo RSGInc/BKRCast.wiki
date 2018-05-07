@@ -3,7 +3,7 @@ Network in BKRCast is a combination of Soundcast network and BKR network. Inside
 * [Node](https://github.com/bellevuewa/BKRCast/wiki/Networks#Node)
 * [Link](https://github.com/bellevuewa/BKRCast/wiki/Networks#link)
 * [Mode](https://github.com/bellevuewa/BKRCast/wiki/Networks#Mode)
-* [Functions](https://github.com/bellevuewa/BKRCast/wiki/Networks#Functions)
+* [Functions](https://github.com/bellevuewa/BKRCast/wiki/Networks#functions)
 * [Transit Lines](https://github.com/bellevuewa/BKRCast/wiki/Networks#Transit_Lines)
 * [Peak Hour Factors](https://github.com/bellevuewa/BKRCast/wiki/Networks#Peak_Hour_Factors)
 
