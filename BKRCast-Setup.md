@@ -40,8 +40,11 @@ Emme's Python libraries can conflict with the Anaconda install used to run Pytho
 * Download and install GitHub Desktop from [here](https://desktop.github.com/) 
 * Download and install Git LFS from [here](https://git-lfs.github.com/) 
 * Start Git LFS by entering `git lfs install` in a command line window
-
 ![Start Git LFS](images/start_git_lfs.png)
+
+### Git Credential Manager
+It is recommended to download and install [git credential manager for Windows](https://github.com/Microsoft/Git-Credential-Manager-for-Windows/releases/tag/v1.16.1).
+
 
 ## Model Setup
 
