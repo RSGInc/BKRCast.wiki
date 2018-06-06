@@ -9,7 +9,7 @@ This section includes the following items:
 
 
 ## TAZ Numbering  
-The table below shows how the TAZ numbers are assigned to different purposes including dummy zones for future use.  
+The table below shows how the TAZ numbers are assigned including dummy zones for future use.  
 ![TAZ_Numbers](images/TAZNumbers.PNG)
 
 ## TAZ Jurisdiction, Subarea, and Other Districts  
