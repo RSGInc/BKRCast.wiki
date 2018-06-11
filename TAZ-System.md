@@ -18,6 +18,17 @@ The table below shows how the TAZ numbers are assigned including dummy zones for
 **BKRDistrict** is only used in Daysim BKR plugin, if BKR plugin includes utility adjustment in BKR area. 
 **DistrictFlowID** is only used in Daysim output summary.  
 
+DistrictionFlowID | Descritioin
+----|----
+1| Bellevue (excluding downtown)
+2| Bellevue Downtown
+3| Kirkland
+4| Redmond
+5| Seattle (excluding Seattle downtown)
+6| Seattle downtown
+7| elsewhere
+
+
 ### Auto Terminal Time
 ![auto terminal time](images/auto_terminal_time.PNG)
 
