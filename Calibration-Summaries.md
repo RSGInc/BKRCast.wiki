@@ -40,6 +40,10 @@ output | output files
 1. Update `update_data.py` (under the root folder) by changing data folder path point to the right location of daysim_summaries folder. ![update_data](images/update_data.PNG)
 1. Run `runBKRCastSummaries.bat`.   
 
+output files can be found from output subfolder of BKRCast_all, BKRCast_inbkr, or BKRCast_outbkr folder. Comparison files can be found in daysim_summaries/compare folder.  
+
 As an option, these scripts can be run individually in R Studio. Open “main.R” in R Studio, SELECT all code and click “Run”, otherwise it only runs the current line.
+
+
 
 
