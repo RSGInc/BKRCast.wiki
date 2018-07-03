@@ -1,4 +1,4 @@
-# supplemental
+# Supplemental
 This directory contains inputs used in supplemental models (external, group quarters and special generators).
 
 |Name|Type|Description|
