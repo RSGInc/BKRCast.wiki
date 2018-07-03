@@ -3,8 +3,6 @@ The BKRCast model geography is based on Soundcast regional travel demand model g
 This section includes the following items:  
 - [TAZ Numbering](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System#taz-numbering)
 - [TAZ Jurisdiction, Subarea and Other Districts](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System#taz-jurisdiction-subarea-and-other-districts) 
-- [Special Generators](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System#Special-Generators)
-- [External Stations](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System#external-stations)  
 - [Park and Ride](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System#external-stations)
 
 
