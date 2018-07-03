@@ -54,7 +54,7 @@ External stations are defined the same as in Soundcast. Below is the external lo
 
 # Special Generators
 No special generators are used inside BKR area. Four special generators are defined in externals. The same table can be found in page 34 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
-![special generators](images/Special_generator.PNG) 
+![special generators](images/Special_generator.PNG)   
 The special generators are hard coded in [`emme_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/master/emme_configuration.py).
 
 
