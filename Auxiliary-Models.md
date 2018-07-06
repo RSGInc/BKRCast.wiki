@@ -3,7 +3,6 @@ This directory contains inputs used in supplemental models (external, group quar
 
 |Name|Type|Description|
 |:----|:----|:-----------|
-|distribution|Directory|Inputs for supplemental trip distribution (empty)
 |generation|Directory|Inputs for supplemental trip generation
 |trips|Directory|Seed supplemental trips.  These h5 files are copied to outputs/supplemental folder but then all files under this folder are deleted right before supplemental trip generation starts. The supplemental trip tables are actually generated from scratch. So these h5 files are not in use by BKRCast.
 |gravity_model.json|File|Gravity model coefficients by purpose, used in calculations of friction factors
