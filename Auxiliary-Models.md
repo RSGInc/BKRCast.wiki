@@ -102,11 +102,16 @@ No special generators are defined inside BKR area. Three HBO special generators 
 ![special generators](images/Special_generator.PNG)   
 The special generators are hard coded in [`emme_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/master/emme_configuration.py).  
   
-Airport special generator annual growth rate is from the Port of Seattle. HBO special generator (Seattle Center, Exhibition Center, and Tacoma Dome) assumes the same growth rate as [auto externals](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models/_edit#external-stations). Truck special generators assume the same growth rate as employment growth which is the same as truck externals.  
+Airport special generator annual growth rate is from the Port of Seattle. HBO special generators (Seattle Center, Exhibition Center, and Tacoma Dome) assume the same growth rate as [auto externals](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models/_edit#external-stations). Truck special generators assume the same growth rate as employment growth which is the same as truck externals.  
+
 Airport special generator annual growth rate:  
 2014 - 2020: 3.65%  
 2020 - 2030: 2.69%  
 2030 - 2040: 2.18%  
+
+Truck special generator annual growth rate:
+2014 - 2025: 1.37%  
+2025 - 2040: 1.48%  
 
 # Bikes
 This directory contains inputs for bike model.
