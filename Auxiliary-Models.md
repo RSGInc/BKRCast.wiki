@@ -53,22 +53,11 @@ Column|Name|Description|
 External stations are defined the same as in Soundcast. Below is the external locations. The handwritten numbers are BKR TAZ numbers used for external stations. The same table can be found in page 35 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
 ![External_Stations](images/External_stations.PNG)
 
-# Special Generators
-No special generators are used inside BKR area. Four special generators are defined in externals. The same table can be found in page 34 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
-![special generators](images/Special_generator.PNG)   
-The special generators are hard coded in [`emme_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/master/emme_configuration.py).
+Auto external annual growth rates which is the same as population growth are given as follows:  
+2014 - 2025: 1.14%  
+2025 - 2040: 0.77%  
 
-
-# bikes
-This directory contains inputs for bike model.
-
-|Name|Description|
-|----|-----------|
-|bike_counts.csv|Bike counts in roadway network in format: inode, jnode, bike facility class, count
-|emme_attr.in|Bike attributes in roadway network in format: inode, jnode, bike facility class, slope
-|bkwt.in|Intermediate output with bike weights for roadway links in format: inode, jnode, bike weight
-
-# trucks
+# Trucks
 This directory contains data and settings for the truck model.
 
 |Name|Description|
@@ -106,6 +95,27 @@ This directory contains data and settings for the truck model.
 |truck_matrices_dict.txt|
 |truck_tod_factor_dict.txt|
 |input_skims.txt|
+
+
+# Special Generators
+No special generators are defined inside BKR area. Three HBO special generators and one airport special generator are defined in externals. The same table can be found in page 34 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
+![special generators](images/Special_generator.PNG)   
+The special generators are hard coded in [`emme_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/master/emme_configuration.py).  
+  
+Airport special generator annual growth rate is from the Port of Seattle. HBO special generator (Seattle Center, Exhibition Center, and Tacoma Dome) assumes the same growth rate as [auto externals](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models/_edit#external-stations). Truck special generators assume the same growth rate as employment growth which is the same as truck externals.  
+Airport special generator annual growth rate:  
+2014 - 2020: 3.65%  
+2020 - 2030: 2.69%  
+2030 - 2040: 2.18%  
+
+# Bikes
+This directory contains inputs for bike model.
+
+|Name|Description|
+|----|-----------|
+|bike_counts.csv|Bike counts in roadway network in format: inode, jnode, bike facility class, count
+|emme_attr.in|Bike attributes in roadway network in format: inode, jnode, bike facility class, slope
+|bkwt.in|Intermediate output with bike weights for roadway links in format: inode, jnode, bike weight
 
 # 4k
 This directory contains truck model inputs based on estimates from the trip-based 4k model.
