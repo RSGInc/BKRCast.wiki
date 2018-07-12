@@ -109,7 +109,7 @@ Airport special generator annual growth rate:
 2020 - 2030: 2.69%  
 2030 - 2040: 2.18%  
 
-Truck special generator annual growth rate:
+Truck special generator annual growth rate:  
 2014 - 2025: 1.37%  
 2025 - 2040: 1.48%  
 
