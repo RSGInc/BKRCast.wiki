@@ -34,7 +34,8 @@ The BKRCast model is based on PSRC's [SoundCast](https://github.com/psrc/soundca
   - [[Inputs]]
   - [[Outputs]]
 - Calibration
-  - [Calibration / Validation](https://github.com/bellevuewa/BKRCast/wiki/Calibration-&-Validation)
+  - [Calibration](https://github.com/bellevuewa/BKRCast/wiki/Calibration)
+  - [Validation](Validation)
   - [DaySim Calibration Summaries](calibration-summaries)
 - [[Create a Scenario]]
 
