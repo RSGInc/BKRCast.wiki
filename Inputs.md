@@ -444,8 +444,8 @@ This directory contains files for intrazonal travel time calculations.
 
 |File Name|Description|
 |----|------|
-|destination_tt.in|Terminal times (in minutes) destination/attraction trip end
-|origin_tt.in|Terminal times (in minutes) origin/production trip end
+|[destination_tt.in](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System#auto-terminal-time)|Terminal times (in minutes) destination/attraction trip end
+|[origin_tt.in](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System#auto-terminal-time)|Terminal times (in minutes) origin/production trip end
 |taz_acres.in|Zone area in acres
 
 ### skim_params
