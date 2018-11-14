@@ -56,7 +56,7 @@ The file is ASCII delimited with a header record.
 |otaz	|-1 - 9999999	|Trip origin zone ID; must be a valid zone ID present in the Zone file 
 |dpcl	|-1 - 9999999	|Trip destination parcel ID; must be a valid parcel ID present in the Parcel file 
 |dtaz	|-1 - 9999999	|Trip destination zone ID; must be a valid zone ID present in the Zone file 
-mode	|1 - 8	|Trip mode (1=walk, 2=bike, 3=sov, 4=HOV 2, 5=HOV 3+, 6=walk to transit, 7=park-and-ride, 8=school bus, 9=other–survey only) 
+mode	|1 - 8	|Trip mode (1=walk, 2=bike, 3=sov, 4=HOV 2, 5=HOV 3+, 6=walk to transit, 7=park-and-ride, 8=school bus, 9=other–survey only) Mode 7 is not a trip mode. For mode 7 tours, drive-transit is split into two trips - a SOV trip (mode 3) and a transit trip (mode 6) with a change mode activity (purpose 10). If the trip is on the tour half 1, the transit trip will have change mode as the origin purpose, and if it is on tour half 2, the transit trip will have change mode as the destination purpose. 
 |pathtype	|1 - 8	|Trip path type (1=full network, 2=no-toll network, 3=local bus, 4=light rail, 5=premium bus, 6=commuter rail, 7=ferry) 
 |dorp	|0 - 999	|For auto trips, 1=driver, 2=passenger; for transit trips, is set to the total walk access+egress time, in integer minutes 
 |deptm	|0 – 1439	|The trip departure time, in minutes after midnight
