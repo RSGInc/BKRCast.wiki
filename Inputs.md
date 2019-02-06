@@ -164,7 +164,7 @@ This file is ASCII delimited with a header record. `Real>=0` indicates a non-neg
 |YCOORD_P	|1-999999999	|The y coordinate of the parcel centroid, in integer length units (typically SPF)  
 |SQFT_P	|0-999999999	|The area of the parcel, in thousands of square-length units (typically sqft, does not need to be an integer)
 |TAZ_P	|1-9999999	|The zone that the parcel is in; must be a valid zone_id in the “zone” file 
-|[LUTYPE_P](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System#auto-terminal-time)	|0-9999999	|A land-use type value; this variable currently has no mandatory use in the DaySim code and is available for region-specific use 
+|[LUTYPE_P](https://github.com/bellevuewa/BKRCast/wiki/Inputs#generic-land-use-type)	|0-9999999	|A land-use type value; this variable currently has no mandatory use in the DaySim code and is available for region-specific use 
 |HH_P	|Real >=0	|The number of households residing on a parcel 
 |STUGRD_P 	|Real >=0	|The number of grade school (K-8) students enrolled in schools on a parcel 
 |STUHGH_P       |Real >=0	|The number of high school (9-12) students enrolled in schools on a parcel; if this is not available separately, then set to 0 and put the number of K-12 students in stugrd_p
