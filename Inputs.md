@@ -164,7 +164,7 @@ This file is ASCII delimited with a header record. `Real>=0` indicates a non-neg
 |YCOORD_P	|1-999999999	|The y coordinate of the parcel centroid, in integer length units (typically SPF)  
 |SQFT_P	|0-999999999	|The area of the parcel, in thousands of square-length units (typically sqft, does not need to be an integer)
 |TAZ_P	|1-9999999	|The zone that the parcel is in; must be a valid zone_id in the “zone” file 
-|LUTYPE_P	|0-9999999	|A land-use type value; this variable currently has no mandatory use in the DaySim code and is available for region-specific use 
+|[LUTYPE_P](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System#auto-terminal-time)	|0-9999999	|A land-use type value; this variable currently has no mandatory use in the DaySim code and is available for region-specific use 
 |HH_P	|Real >=0	|The number of households residing on a parcel 
 |STUGRD_P 	|Real >=0	|The number of grade school (K-8) students enrolled in schools on a parcel 
 |STUHGH_P       |Real >=0	|The number of high school (9-12) students enrolled in schools on a parcel; if this is not available separately, then set to 0 and put the number of K-12 students in stugrd_p
@@ -193,6 +193,22 @@ The accessibility calculations use this parcel file and produce a buffered parce
 * UseShortDistanceNodeToNodeMeasures (set True if node distance files are available)
 * UseShortDistanceCircuityMeasures (set True if circuity measures are available on the parcel file; the NodeToNodeMeasures setting takes precedence over this one)
 * MaximumBlendingDistance (the maximum distance, in miles, to which the short-distance measures are used to adjust zone-to-zone skim-based travel times) 
+
+### Generic Land Use Type  
+
+|generic_land_use_type_id	|land_use_name  
+|:----|:----
+|1	|mobile_home / Single family  
+|2	|Multi_family_residential  
+|3	|Office  
+|4	|Commercial  
+|5	|Industrial/TCU/Warehousing  
+|6	|Mixed_use  
+|7	|Civic/Gov/Hospital/Military  
+|8	|Agriculture/fisheries/forest/group_quarters/mining/Park/Parking/Rec/ROW/school  
+|9	|NA/No land use code/vacant/water  
+
+
 
 ### Node Index File (node_index_2014.txt)
 This file is ASCII delimited with a header record.
