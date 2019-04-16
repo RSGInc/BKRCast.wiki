@@ -1,5 +1,11 @@
   
-  
+
 Base Year|Version|Description|Network|Land Use|Parking Cost  
----|	---|	---|	--
-2014	|BKR0V1|2014 calibrated model|	0
+---------|-------|-----------|-------|--------|------------
+2014	|BKR0V1|2014 calibrated model|S57|"Z:\Modeling Group\BKRCast\Job Conversion Test\parcel_level\test11\parcels_urbansim.txt"|No parking cost in Bellevue CBD
+2014    |BKR0V1.1|2014 base year model for 2nd st analysis|S58|"Z:\Modeling Group\BKRCast\2014_ParkingCost\Half_parking_Cost_Bellevue\parcels_urbansim.txt"|Half parking cost in Bellevue CBD
+
+Notes:  
+* Z drive is our secured drive.
+* All jobs are based on ESD data, subject to confidentiality agreement signed with ESD.
+* Network refers to scenarios in the master network databank.
