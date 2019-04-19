@@ -9,3 +9,4 @@ Notes:
 * Z drive is our secured drive.
 * All jobs are based on ESD data, subject to confidentiality agreement signed with ESD.
 * Network refers to scenarios in the master network databank.
+* Number of jobs are derived from KCA data, density factors by subarea and subarea adjustment factors. 
