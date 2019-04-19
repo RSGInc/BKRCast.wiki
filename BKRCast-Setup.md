@@ -10,6 +10,12 @@ The following steps are recommended to prepare a machine for a BKRCast model run
 * Download Anaconda [here](https://repo.continuum.io/archive/)
 * Select the 64-bit version with Python 2.7 `Anaconda2-5.0.1-Windows-x86_64.exe`
 * Install Microsoft Visual C++ 9.0 from http://aka.ms/vcpython27.
+* It is highly recommended to install Anaconda virtual environment on your computer. Follow steps below to install the BKRCast virtual environment.
+* Download the configuration file [here](Documents/bkrcast.yml)
+* Under Anaconda prompt console, change directory to the folder where you just downloaded the configuration file. Run the following command to build a virtual environment called "BKRCast" for running BKRCast:  
+  `conda env create -f bkrcast.yml`    
+    
+If you need to install pandana, follow the steps below (Your do not need it if you installed BKRCast virtual environment).
 * Open an Anaconda prompt window and install Pandana.   
   `conda config --add channels udst`(udst could be already added as a anaconda channel)  
   `conda install pandana`  (if pandana was not found, try `conda config --add channels conda-forge` first and then do conda install again)  
@@ -24,7 +30,7 @@ The following steps are recommended to prepare a machine for a BKRCast model run
 
 ### Anaconda Python
 * Locate the target Python install folder using Windows File Explorer and delete the folder "ply" under `Ananconda2\Lib\site-packages`
-* Copy the file `[Emme Path]\Python27\Lib\site-packages\Inro.pth` to Anaconda python install : `Anaconda2\Lib\site-packages`
+* Copy the file `[Emme Path]\Python27\Lib\site-packages\Inro.pth` to Anaconda python install : `Anaconda2\env\BKRCast\Lib\site-packages`
 
 Emme's Python libraries can conflict with the Anaconda install used to run Python. As of Emme release 4.2.3, there is a known conflict with the Anaconda libraries. The "ply" library from Anaconda clashes with Emme. INRO's solution is to remove this library from the Anaconda install and rely on the Emme version instead. This can be done from the command prompt with `conda uninstall ply`. Emme looks to its local install of these packages when the "ply" library is removed from Anaconda, which should eliminate the known conflict.
 

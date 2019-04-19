@@ -39,7 +39,7 @@ DaySim coefficient files are updated at the beginning of a calibration round. Th
 
 For example, in the above file, to adjust the coefficient value for coefficient index=105 (W-UNI), replace the corresponding coefficient value (3.09665812059) in the fourth column with a new coefficient value.
 
-A list of coefficients in each coefficient file and corresponding descriptions are provided in a spreadsheet [here](https://github.com/RSGInc/DaySim/wiki/docs/Daysim_model_variable_descriptions.xlsx).
+A list of coefficients in each coefficient file and corresponding descriptions are provided in a spreadsheet [here](https://github.com/RSGInc/DaySim/wiki/docs/Daysim%20model%20variable%20descriptions.xlsx).
 
 ## DaySim summaries
 A set of R scripts generates various summaries for the DaySim outputs. The summaries are in spreadsheet format and provide various comparisons of model outputs to the survey data. The comparisons are made for each DaySim model component such as auto ownership, work location choice model, school location choice model, daily activity pattern and so on. The spreadsheets automatically generate new coefficients for the next round of DaySim. The new coefficients are typically calculated using the ratio of the model to the survey shares.

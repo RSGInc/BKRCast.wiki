@@ -30,6 +30,7 @@ DistrictionFlowID | Descritioin
 ### Auto Terminal Time
 ![auto terminal time](images/auto_terminal_time.PNG)
 
+Terminal time is saved in `destination_tt.in` and `origin_tt.in`, located in `input\IntraZonals`.  
 Click [here](https://github.com/bellevuewa/BKRCast/wiki/TAZ-List) for the complete list of TAZ.  
 
 ## Park and Ride
