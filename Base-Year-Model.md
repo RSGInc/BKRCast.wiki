@@ -1,9 +1,9 @@
   
 
-Base Year|Version|Description|Network|Land Use|Parking Cost  
----------|-------|-----------|-------|--------|------------
-2014	|BKR0V1|2014 calibrated model|S57|"Z:\Modeling Group\BKRCast\Job Conversion Test\parcel_level\test11\parcels_urbansim.txt"|No parking cost in Bellevue CBD
-2014    |BKR0V1.1|2014 base year model for 2nd st analysis|S58|"Z:\Modeling Group\BKRCast\2014_ParkingCost\Half_parking_Cost_Bellevue\parcels_urbansim.txt"|Half parking cost in Bellevue CBD
+Base Year|Version|Description|Network|Land Use|Parking Cost|Terminal time  
+---------|-------|-----------|-------|--------|------------|------------
+2014	|BKR0V1|2014 calibrated model|S57|"Z:\Modeling Group\BKRCast\Job Conversion Test\parcel_level\test11\parcels_urbansim.txt"|No parking cost in Bellevue CBD | ![auto terminal time](images/auto_terminal_time.PNG)
+2014    |BKR0V1.1|2014 base year model for 2nd st analysis|S58|"Z:\Modeling Group\BKRCast\2014_ParkingCost\Half_parking_Cost_Bellevue\parcels_urbansim.txt"|Half parking cost in Bellevue CBD|1:for all applicable areas:0:elsewhere
 
 Notes:  
 * Z drive is our secured drive.
