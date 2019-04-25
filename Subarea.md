@@ -1,6 +1,6 @@
 Each city in BKR area has its own subarea definition. Auto terminal time is determined by subarea characteristics.  
 
-Subarea_ID	|	Jurisdiction	|	Subarea	|	AutoTermTime
+Subarea_ID	|	Jurisdiction	|	Subarea	|	AutoTermTime (BKR0V1)
 --	|	--	|	--	|	--
 1	|	Bellevue	|	North Bellevue	|	0
 2	|	Bellevue	|	Bridle Trails	|	0
@@ -55,4 +55,4 @@ Subarea_ID	|	Jurisdiction	|	Subarea	|	AutoTermTime
 
 
 ![auto_terminal_time](images/auto_terminal_time.PNG)  
-
+Notes: BKR0V1
