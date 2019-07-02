@@ -3,8 +3,9 @@ Here is list of some common problems faced by users:
 * [Debugging problem using Visual Studio 2017](https://github.com/bellevuewa/BKRCast/wiki/Troubleshooting#debugging-problem-using-visual-studio-2017)
 * [Unexpected Error in Skims](https://github.com/bellevuewa/BKRCast/wiki/Troubleshooting#unexpected-error-in-skims)
 * [Unexpected Modeller Tool Missing Error](https://github.com/bellevuewa/BKRCast/wiki/Troubleshooting#unexpected-modeller-tool-missing-error)  
+* [Unexpected error in SkimsAndPaths.py](
 ## Import Error: No module named inro.emme.desktop.app
-An incomplete Python setup is often the cause of this error. See python setup instructions [here](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#anaconda-python). 
+An incomplete Python setup is often the cause of this error. See python setup instructions [here](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#anaconda-python).  
 
 Confirming the following should eliminate the import error:
  
@@ -34,3 +35,5 @@ This issue is caused by a version of `gdal` provided with Anaconda. The fix is t
 After the removal, if you encounter another issue with `geos`, `geos` needs to be removed from Anaconda as well.  
 `conda remove geos`  
 
+## Unexpected error in `SkimsAndPaths.py`
+If the crash occurs at shadow pricing calculation, likely it is caused by data type/value issues inside synthetic population `hh_and_person.h5` or `parcels_urbansim.txt`. Data values could be out of range. For example, `hhtaz` in hh_and_person.h5 could be negative number or missing value. Or data type could be questionable. For example, `PSRC_ID` in parcels_urbansim.txt` could be in float type (xxx.00000) instead of integer. For some unknown reason, it could cause unexpected crash.
