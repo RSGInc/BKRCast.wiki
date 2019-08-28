@@ -18,7 +18,7 @@ Column | Description
 Toll rates and ferry fare are imported into link attributes (`@toll1`, `@toll2`, `@toll3`, `@trkc1`, `@trkc2`, `@trkc3`) during network contruction (`network_importer.py`). These extra attributes are created right before the rates are imported. 
 
 # Freeway Tolling  
-At this time, toll lanes only exist in SR167 and I405. Toll lanes are flagged in an extra attribute `@tolllane`. Toll rate varies by time of day and are set in `hot_rate` variable located in `emme_configuration.py`. Current HOT rate is given below.    
+At this time, toll lanes only exist in SR167 and I405. Toll lanes are flagged in an extra attribute `@tolllane`. Toll rate varies by time of day and is set in `hot_rate` variable located in `emme_configuration.py`. Current HOT rate is given below.    
 
 TOD  |  Rate (cent/mile)
 -----|------
