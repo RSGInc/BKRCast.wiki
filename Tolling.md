@@ -20,7 +20,7 @@ Toll rates and ferry fare are imported into link attributes (`@toll1`, `@toll2`,
 # Freeway Tolling  
 At this time, toll lanes only exist in SR167 and I405. Toll lanes are flagged in an extra attribute `@tolllane`. Toll rate varies by time of day and is set in `hot_rate` variable located in `emme_configuration.py`. Current HOT rate is given below.    
 
-TOD  |  Rate (cent/mile)
+TOD  |  Rate (cents/mile)
 -----|------
 am   |  35
 md   |  10
@@ -35,7 +35,7 @@ It is possible to test VMT tax by turning on distance tolling. `add_distance_pri
 
 The VMT tax rates are given below. They include 3.5 cent carbon tax as well.  
 
-TOD  |  Rate (cent/mile)
+TOD  |  Rate (cents/mile)
 -----|------
 am   |  13.5
 md   |  8.5
