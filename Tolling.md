@@ -31,7 +31,7 @@ HOT lane tolling can be turned on/off using `add_hot_lane_tolls` variable, which
 
 
 # Distance Tolling (VMT Tolling)
-It is possible to test VMT tax by turning on distance tolling. `add_distance_pricing = True` (defined in `emme_configuration.py` to turn it on. The default is off.  
+It is possible to test VMT tax by turning on distance tolling. Set `add_distance_pricing = True` (defined in `emme_configuration.py` to turn it on. The default is off.  
 
 The VMT tax rates are given below. They include 3.5 cent carbon tax as well.  
 
