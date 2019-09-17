@@ -348,7 +348,7 @@ Relevant DaySim configuration parameters include the following:
 |hhcu5	|0 – 99	|The number of HH members with person type=child age 0-4; this could be made optional as input, as it is computed by DaySim
 |hhincome	|-1  – 9999999	|The household annual income, in integer dollars; a negative value is interpreted as missing data in DaySim estimation mode
 |hhownrent	|1 – 9	|Household own versus rent status; this could be made optional as input, as it is not currently used in the DaySim model code 
-|hhrestype	|1 – 9	|Household residence building type; this could be made optional as input, as it is not currently used in the DaySim model code
+|hrestype	|1 – 9	|Household residence building type; this could be made optional as input, as it is not currently used in the DaySim model code
 |hhparcel	|1 – 9999999	|The ID of the parcel on which the household lives; must be a parcel ID found in the raw parcel file
 |hhhtaz	|1 – 9999999	|The ID of the zone in which the household lives; this could be made optional as input, as the parcel file has the parcel-zone correspondence
 |hhexpfac	|Real >= 0	|The expansion factor for the household; a non-negative real number that is typically 1.0 in a synthetic population
