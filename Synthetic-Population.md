@@ -73,6 +73,10 @@ PopulationSim is used to create synthetic population for not only base year, but
 
 Below is the major steps to create synthetic population from PopulationSim. 
 1. Get local household forecast in parcel level.
+
+1. 
 1. Run python tool `synthetic_pop_aggregate_by_blockgroup.py` to generate control files that will be used as inputs to PopulationSim.
+
+Seed files (households and persons) can be downloaded from [PUMPS data](https://www.census.gov/programs-surveys/acs/data/pums.html).
 1. Run `PopulationSim`.
 1. Run python tool `parcelization.py` to allocate households to parcels.
