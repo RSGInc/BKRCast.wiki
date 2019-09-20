@@ -2,6 +2,8 @@ BKRCast is based on PSRC's SoundCast and most of the inputs to BKRCast are borro
 
 * [Existing Process](https://github.com/RSGInc/BKRCast/wiki/Synthetic-Population#existing-process)
 * [Update Population](https://github.com/RSGInc/BKRCast/wiki/Synthetic-Population#update-population)
+* [PopulationSim](https://github.com/RSGInc/BKRCast/wiki/Synthetic-Population#PopulationSim)
+
 
 # Existing Process
 The generation of the synthetic population consists of the following sequential steps:
@@ -62,3 +64,15 @@ After updating the population (using one of the three methods listed above), the
 **Important Note:**
 
 If SoundCast's zone system is used in re-generating the population, then the final HDF5 file would need to be updated to reflect BKRCast zone system. The following script under [Soundcast to  BKRCast](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast) can be utilized for this purpose: [psrc2bkr_hhs.py](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast#psrc2bkr_hhspy)
+
+
+# PopulationSim (incomplete)
+
+PopulationSim, developed by RSG, is the latest implementation to create synthesized population. PSRC has its own forked version and our version is forked directly from RSG. PopulationSim will replace SynthPop as PSRC's primary population synthesizer.  
+PopulationSim is used to create synthetic population for not only base year, but also future year. We assume future population characteristics is same as of today. Although it is not as sophisticated as PSRC's approach, it does not require Urbansim modeling which simplifies overall synthesizing procedure. Within the City of Bellevue limit, we rely on our planning department to forecast future number of households by parcel.  
+
+Below is the major steps to create synthetic population from PopulationSim. 
+1. Get local household forecast in parcel level.
+1. Run python tool `synthetic_pop_aggregate_by_blockgroup.py` to generate control files that will be used as inputs to PopulationSim.
+1. Run `PopulationSim`.
+1. Run python tool `parcelization.py` to allocate households to parcels.
