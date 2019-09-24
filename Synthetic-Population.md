@@ -66,16 +66,16 @@ After updating the population (using one of the three methods listed above), the
 If SoundCast's zone system is used in re-generating the population, then the final HDF5 file would need to be updated to reflect BKRCast zone system. The following script under [Soundcast to  BKRCast](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast) can be utilized for this purpose: [psrc2bkr_hhs.py](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast#psrc2bkr_hhspy)
 
 
-# PopulationSim (incomplete)
+# PopulationSim
 
-PopulationSim, developed by RSG, is the latest implementation to create synthesized population. PSRC has its own forked version and our version is forked directly from RSG. PopulationSim will replace SynthPop as PSRC's primary population synthesizer and will be our primary synthesizer too.  
+[PopulationSim](https://github.com/RSGInc/populationsim), developed by RSG, is the latest implementation to create synthesized population. PSRC has its own forked version and our version is forked directly from RSG. PopulationSim will replace SynthPop as PSRC's primary population synthesizer and will be our primary synthesizer too.  
   
 In BKRCast, PopulationSim is used to create synthetic population for not only base year, but also future year. We assume future population characteristics is same as of today. Although it is not as sophisticated as PSRC's approach, it does not require Urbansim modeling which simplifies overall synthesizing procedure.     
 
 Below is the major steps to create synthetic population from PopulationSim.  
-1. Seed files (households and persons) can be downloaded from [PUMPS data](https://www.census.gov/programs-surveys/acs/data/pums.html). 
+1. Seed files (households and persons) can be downloaded from [PUMPS data](https://www.census.gov/programs-surveys/acs/data/pums.html). They are disaggregate population samples that include demographic variables corresponding to each marginal control variable (household size, income, etc). 
 1. Get local household forecast in parcel level from partner cities. Data will be aggregated to blockgroups as control total to create synthetic population, and be used to allocate households to parcels as well. Number of households in either parcel level or blockgroup level is acceptable. Either of them will generate satisfactory synthetic population. Parcel level data is helpful in household allocation though. 
-1. Control file needs to be downloaded through American Community Survey (ACS) using a tool named ['census_getter'](https://github.com/psrc/census_getter), developed by PSRC. The control file provides rich information about the distribution of various important household characteristics within each census block group. 
+1. Control file, or base-year marginal distribution of person and households, needs to be downloaded through American Community Survey (ACS) using a tool named ['census_getter'](https://github.com/psrc/census_getter), developed by PSRC. The control file provides rich information about the distribution of various important household characteristics within each census block group. 
 1. Run python tool [`synthetic_pop_aggregate_by_blockgroup.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/synthetic_pop_aggregate_by_blockgroup.py) to generate control files that will be used as inputs to PopulationSim. 
 1. Run `PopulationSim`. PopulationSim is able to synthesize a population that matches multidimensional distribution presented in the control file at the block group level.
 1. Run python tool [`parcelization.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/parcelization.py
