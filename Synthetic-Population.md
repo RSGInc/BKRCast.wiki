@@ -75,6 +75,8 @@ In BKRCast, PopulationSim is used to create synthetic population for not only ba
 Below is the major steps to create synthetic population from PopulationSim.  
 1. Seed files (households and persons) can be downloaded from [PUMPS data](https://www.census.gov/programs-surveys/acs/data/pums.html). 
 1. Get local household forecast in parcel level from partner cities. Data will be aggregated to blockgroups as control total to create synthetic population, and be used to allocate households to parcels as well. Number of households in either parcel level or blockgroup level is acceptable. Either of them will generate satisfactory synthetic population. Parcel level data is helpful in household allocation though. 
+1. Control file needs to be downloaded through American Community Survey (ACS) using a tool named ['census_getter'](https://github.com/psrc/census_getter), developed by PSRC. The control file provides rich information about the distribution of various important household characteristics within each census block group. 
+
 1. Run python tool `synthetic_pop_aggregate_by_blockgroup.py` to generate control files that will be used as inputs to PopulationSim.
 
 1. Run `PopulationSim`.
