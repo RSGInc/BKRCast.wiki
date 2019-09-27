@@ -70,7 +70,9 @@ If SoundCast's zone system is used in re-generating the population, then the fin
 
 [PopulationSim](https://github.com/RSGInc/populationsim), developed by RSG, is the latest implementation to create synthesized population. PSRC has its own forked version and our version is forked directly from RSG. PopulationSim will replace SynthPop as PSRC's primary population synthesizer and will be our primary synthesizer too.  
   
-In BKRCast, PopulationSim is used to create synthetic population for not only base year, but also future year. We assume future population characteristics is same as of today. Although it is not as sophisticated as PSRC's approach, it does not require Urbansim modeling which simplifies overall synthesizing procedure.     
+In BKRCast, PopulationSim is used to create synthetic population for not only base year, but also future year. We assume future population characteristics is same as of today. Although it is not as sophisticated as PSRC's approach, it does not require Urbansim modeling which simplifies overall synthesizing procedure.  
+
+Methodology-wise, there are some slight difference in creation of base year and future year synthetic population. In base year, households and population estimate from Small Area Estimates Program (SAEP) of State OFM is used as control totals, unless estimate is provided by local jurisdiction. In future year, control totals come from PSRC's synthetic population, with replacement of latest estimates from local jurisdiction.     
 
 Below is the major steps to create synthetic population from PopulationSim.  
 1. Download seed files (households and persons) from [PUMPS data](https://www.census.gov/programs-surveys/acs/data/pums.html). They are disaggregate population samples that include demographic variables corresponding to each marginal control variable (household size, income, etc). 
