@@ -13,7 +13,29 @@ The table below shows how the TAZ numbers are assigned including dummy zones for
 ## TAZ Jurisdiction, Subarea, and Other Districts  
 **Subarea**1 to 14 represent subarea in Bellevue; 15 to 29 represent subarea in Kirkland; 30 to 40 represent subarea in Redmond, 41 to 50 represent fringe area.  
 **Auto terminal** time is determined by subarea.  
-**BKRDistrict** is only used in **Daysim BKR plugin**, if BKR plugin includes utility adjustment in BKR area. 
+**BKRDistrict** is only used in **Daysim BKR plugin**, if BKR plugin includes utility adjustment in BKR area.  
+
+BKRDistrict ID| Descritioin
+----|----
+
+1|Most Snohomish county (excluded 2)
+2|Everett, Mukilteo, Lynnwood, Edmonds
+3|North Seattle
+4|Seattle downtown
+5|South Seattle
+7|South King county
+8|Tacoma
+9|Kitsap county north
+10|Pierce county
+11|West Pierce county
+60|Other King county
+61|Bellevue (Downtown excluded)
+62|Bellevue Downtown
+63|Kirkland
+64|Redmond
+65|Other eastside area
+
+
 **DistrictFlowID** is only used in Daysim output summary.  
 
 DistrictionFlowID | Descritioin
