@@ -17,7 +17,6 @@ The table below shows how the TAZ numbers are assigned including dummy zones for
 
 BKRDistrict ID| Descritioin
 ----|----
-
 1|Most Snohomish county (excluded 2)
 2|Everett, Mukilteo, Lynnwood, Edmonds
 3|North Seattle
