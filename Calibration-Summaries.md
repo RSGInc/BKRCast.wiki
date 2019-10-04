@@ -9,7 +9,9 @@
     `install.packages("descr")`  
     `install.packages("Hmisc")`  
     `install.packages("data.table")`  
-    `install.packages("plyr")`  
+    `install.packages("plyr")` 
+    `install.packages("reshape")`
+ 
      Note: Package `XLConnect` also installs dependency `XLConnectJars` which requires Java on the machine.
 # File Structure
 Below is the list of folders under **daysim_summaries** folder.  
