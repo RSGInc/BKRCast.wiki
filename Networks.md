@@ -167,7 +167,7 @@ Where:
 `up2`: capacity adjustment factor to account for exclusive right lane. Default value is 1.
 
 # Transit Lines
-Transit lines running outside of BKR area are transferred from Soundcast. Transit lines running inside BKR area are updated based on the best information available. Headway for AM, MD and PM period are saved in ut1, ut2, and ut3, respectively. Headway for night period is saved in `@hdwy` attribute.  
+Transit lines running outside of BKR area are transferred from Soundcast. Transit lines running inside BKR area are updated based on the best information available. Headway for AM, MD and PM period are saved in ut1, ut2, and ut3, respectively. Headway for night period is saved in `@nihdwy` attribute.  
 
 Below is the method used to create transit network in the master database.
 1. Punching out PSRC transit network and loading into excel.
