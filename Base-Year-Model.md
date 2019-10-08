@@ -1,7 +1,7 @@
-Base Year|Version|Description|Network|Land Use|Parking Cost|Terminal time|Daysim Customization  
----------|-------|-----------|-------|--------|------------|-------------|-------------------
-2014	|BKR0V1|2014 calibrated model|S57|"Z:\Modeling Group\BKRCast\Job Conversion Test\parcel_level\test11\parcels_urbansim.txt"|No parking cost in Bellevue CBD | ![auto terminal time](images/auto_terminal_time.PNG)|PSRC.dll
-2014    |BKR0V1.01|2014 calibrated model|S93|"Z:\Modeling Group\BKRCast\Job Conversion Test\parcel_level\test11-2018adjfactors_nohomejobs"|Half parking cost in Bellevue CBD|![auto terminal time option2](images/auto_terminal_time_option2.PNG)|BKR.dll
+Base Year|Version|Description|Network|Land Use|Parking Cost|Terminal time|Daysim Customization|Daysim Version  
+---------|-------|-----------|-------|--------|------------|-------------|--------------------|-------------
+2014	|BKR0V1|2014 calibrated model|S57|"Z:\Modeling Group\BKRCast\Job Conversion Test\parcel_level\test11\parcels_urbansim.txt"|No parking cost in Bellevue CBD | ![auto terminal time](images/auto_terminal_time.PNG)|PSRC.dll|2014
+2014    |BKR0V1.01|2014 calibrated model|S93|"Z:\Modeling Group\BKRCast\Job Conversion Test\parcel_level\test11-2018adjfactors_nohomejobs"|Half parking cost in Bellevue CBD|![auto terminal time option2](images/auto_terminal_time_option2.PNG)|BKR.dll|v1
   
 
 Belows are outdated.  
