@@ -39,10 +39,10 @@ Capacity for local arterials is mainly defined by functional classification, and
 
 @class |Description      |Basic Capacity | with OSP |with CLTL|With OSP & CLTL
 -------|-----------------|---------------|----------|---------|---------------
-10 |	Major arterial   |	1200     |-200	    |100      |-100
-20 |	Minor arterial	 |1000	         |-200	    |100      |-100
-30 |	collector	 |800	         |-100	    |100      |	0
-40 |	Local	         |600	         |n/a	    |n/a      |	n/a
+10 |	Major arterial   |	1000     |-200	    |100      |-100
+20 |	Minor arterial	 |800	         |-200	    |100      |-100
+30 |	collector	 |700	         |-100	    |100      |	0
+40 |	Local	         |500	         |n/a	    |n/a      |	n/a
 50 |	centroid connector|	9999     |n/a	    |n/a      |	n/a
 
 
