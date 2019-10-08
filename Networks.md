@@ -114,8 +114,8 @@ q	|	BikeShldr	|	aux. transit	|	10
 
 # Functions
 ## VDF
-All SoundCast VDF functions are transferred to BKRCast. A few more were added to the BKRCast.  
-Below are VDF definitions.  
+All SoundCast VDF functions are transferred to BKRCast. A few extra were then added afterwards.  
+Below are VDF definitions in BKRCast.  
 
 `Name`|`Expression`
 ---- | -----
