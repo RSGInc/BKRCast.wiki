@@ -7,7 +7,6 @@
   - [[Activity-Based Model]]
   - [[Other Demand Models]]
   - [[Network Models]]
-  - [[Synthetic Population]]
 - Model Setup
   - [[System Requirements]]
   - [Setup](BKRCast-Setup)
@@ -21,6 +20,9 @@
   - [[Tolling]]
   - [Network Management](https://github.com/bellevuewa/BKRCast/wiki/Network-Management)
   - [[Auxiliary Models]]
+- Land Use
+  - [[Parcel Files]]
+  - [[Synthetic Population]]
 - Model Directory
   - [[Master Directory]]
   - [[Scripts]]
