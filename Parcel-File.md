@@ -15,6 +15,19 @@ Use an appropriate parcel file from PSRC as the base. Replace jobs in BKR area w
 
 Local estimate from Bellevue uses commercial sqft instead of number of jobs. The commercial sqft is separated by nine [employment categories](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt), Each category is further divided by five different densities: VeryLow, Low, Medimium, High, and VeryHigh. Number of jobs by employment category is converted through commercial sqft and conversion rates.  
 
+### Input Files
+All input files are text file, except synthetic population file, which is in `H5` format.  
+
+File | Data Source | Purpose  | File Type
+-----|-------------|----------|-----------
+[Parcel File](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|SoundCast or BKRCast|As base. Data to be carried forward if not replaced by other data| text, separated by ' '
+King County derived data|King County|use converted jobs in King County area (except BKR)|csv 
+Local commercial sqft estimate |Partner cities|local estimate for its jurisdication|csv
+Conversion factors|BKR|to convert sqft to jobs|csv
+Subarea adjustment factor|BKR|Conversion factors only consider average condition. Some job centers need to be treated differently. | csv
+TAZ adjustment factors|BKR|Certain TAZ may need special treatment due to its unique characteristics.|csv
+[Synthetic population](https://github.com/bellevuewa/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|BKR or PSRC|Provide number of households by parcel to parcel file|h5
+
 The file assembling is done through a number of Python utility tools. Subject to data availability and horizoon year, exact steps to create a parcel file could be slightly different. Below are major steps for a few scenarios.  
 
 ### Base Year Consistent with a PSRC Base Year
