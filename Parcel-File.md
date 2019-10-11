@@ -11,8 +11,18 @@ Subject to data availability and horizon year, some or all of the following data
 
 ## How to Assemble a Parcel File
 ### General Approach
-Use an appropriate parcel file from PSRC as the base. Replace jobs in BKR area with local estimates. 
-Subject to data availability and horizoon year, exact steps to create a parcel file could be slightly different. Below are major steps for a few scenarios.
+Use an appropriate parcel file from PSRC as the base. Replace jobs in BKR area with local estimates. If the derived King County assessor's data is available, use it to replace PSRC's data. In addition to number of jobs, number of parking stalls and parking rate (both short term and long term) are also needed. Usually PSRC's data is used unless better data is available.  
 
+Local estimate from Bellevue uses commercial sqft instead of number of jobs. The commercial sqft is separated by nine [employment categories](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt), Each category is further divided by five different densities: VeryLow, Low, Medimium, High, and VeryHigh. Number of jobs by employment category is converted through commercial sqft and conversion rates.  
+
+The file assembling is done through a number of Python utility tools. Subject to data availability and horizoon year, exact steps to create a parcel file could be slightly different. Below are major steps for a few scenarios.  
+
+### Base Year Consistent with a PSRC Base Year
+
+### Base Year Inconsistent with PSRC Base Years
+
+### Future Year Consistent with a PSRC Future Year
+
+### Future Year Inconsistent with PSRC Future Years
 
 
