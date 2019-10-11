@@ -21,7 +21,7 @@
   - [Network Management](https://github.com/bellevuewa/BKRCast/wiki/Network-Management)
   - [[Auxiliary Models]]
 - Land Use
-  - [[Parcel Files]]
+  - [[Parcel File]]
   - [[Synthetic Population]]
 - Model Directory
   - [[Master Directory]]
