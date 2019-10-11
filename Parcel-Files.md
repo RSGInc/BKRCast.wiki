@@ -1,1 +1,0 @@
-BKRCast land use data is saved in a file named `parcel_urbansim.txt` by default. The file location and default name are set in [`input_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/master/input_configuration.py). The file structure can be found [here](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt).
