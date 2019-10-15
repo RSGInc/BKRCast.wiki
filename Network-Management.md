@@ -28,3 +28,4 @@ HOT/HOV Flag|@hot|HOV if @hot=1, HOT if @hot=2
 Existing HOT|@exist_hot - 1 for HOV|
 Future HOT||@imp_hot - 2 for HOT
 
+The existing condition is for Year 2014. the future improvement includes project upto Year 2035. The macro, "BKRCast_roadnetwork_setup_wbike_wHOT.mac", was developed to populate the network for the desired year. 
