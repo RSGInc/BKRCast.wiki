@@ -14,3 +14,6 @@ Exceptions:
 1. As of EMME 4.3.5, outputs from function export tool cannot be imported back by import tool. INRO is aware of this problem and a fix is coming in the upcoming update. Before the fix, EMME console mode should be used to export functions.  
 1. As of EMME 4.3.5, extra attribute export tool does not have capability to set filters. Transit headway at night period `@nihdwy` is direct output from this export tool and it includes headway value for all transit lines including AM, MD and PM period. **This file cannot be imported to NI network** because it contains additional routes that do not exist in NI network. Before the fix is available, we need to use transit line table or console mode to export `@nihdwy`, and make sure each column is **separated by a space, not a tab**. 
 
+Currently the future projects including CIP and TFP projects have been incorporated into the master network database. several extra attributes were used to store the existing conditions and the future improvements. The following table lists those attributes.
+ 
+
