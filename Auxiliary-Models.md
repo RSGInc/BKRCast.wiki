@@ -60,6 +60,8 @@ Auto external annual growth rates which is the same as population growth are giv
 2014 - 2025: 1.14%  
 2025 - 2040: 0.77%  
 
+Future projection can be reached by using these annual growth factors.
+
 # Trucks
 This directory contains data and settings for the truck model.
 
