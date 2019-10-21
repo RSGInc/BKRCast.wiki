@@ -21,6 +21,9 @@ While transferring PSRC's SoundCast model to BKRCast, the seed supplemental trip
 
 **Supplemental trips are generated only once and it does not change through feedback loop.**
 
+# E-E/E-I/I-E Trips
+
+
 ## tazdata.in
 Column|Name|Description|
 ---|---|---|
