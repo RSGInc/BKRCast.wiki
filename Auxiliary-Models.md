@@ -1,5 +1,5 @@
 # Supplemental
-This directory contains inputs used in supplemental models (external, group quarters and special generators).
+This directory contains inputs used in supplemental models (E-I/I-E/E-E, external station, group quarters and special generators). These trips are modeled in traditional 4-step trip model. [`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py) is called to generate supplemental trips and [`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py) to distribute supplemental trips.
 
 |Name|Type|Description|
 |:----|:----|:-----------|
