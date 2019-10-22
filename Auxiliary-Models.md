@@ -97,6 +97,7 @@ Fiction coefficients| `gravity_model.json`
 [autoop (auto operating cost)](https://github.com/bellevuewa/BKRCast/blob/7bdbf7b5ecc4d33bf8c592d1b74ad6ad8e29b6b0/emme_configuration.py#L203) | 16.75
 [avotda (VOT)](https://github.com/bellevuewa/BKRCast/blob/7bdbf7b5ecc4d33bf8c592d1b74ad6ad8e29b6b0/emme_configuration.py#L204) | 0.0303
  
+After distribution, only external and special generator trips (daily trips) are retained and further split by mode and time of day. The final trip tables are exported to h5 files in `outputs\supplemental` folder.  
 
 # Trucks
 This directory contains data and settings for the truck model.
