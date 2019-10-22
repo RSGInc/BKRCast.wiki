@@ -1,5 +1,5 @@
 # Supplemental
-This directory contains inputs used in supplemental models (E-I/I-E/E-E, external station, group quarters and special generators). These trips are modeled in traditional 4-step trip model. [`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py) is called to generate supplemental trips and [`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py) to distribute supplemental trips.
+This directory contains inputs used in supplemental models (E-I/I-E/E-E, external station, group quarters and special generators). These trips are modeled in traditional 4-step trip model. [`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py) is called to generate supplemental trips and [`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py) to distribute trips and create OD matrics.
 
 |Name|Type|Description|
 |:----|:----|:-----------|
@@ -17,11 +17,11 @@ This directory contains inputs used in supplemental models (E-I/I-E/E-E, externa
 
 The seed supplemental trips are used when `run_skims_and_paths_seed_trips` is set to `True` in input_configuration.py. In that case, BKRCast used DaySim seed trips and seed supplemental trips to assign an initial demand on the network and create an initial set of skims. The seed supplemental trips can be updated from a previous model run outputs.
 
-While transferring PSRC's SoundCast model to BKRCast, the seed supplemental trips were converted from PSRC's 4k zone system to BKR's zone system using [this script](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast#psrc2bkr_tripspy) under `psrc_to_bkrcast_scripts`. The conversion is no longer required as the supplemental trips from a previous BKRCast run (`outputs/supplemental/[tod].h5`) can be used as seed supplemental trips for any new BKRCast run.  
+While transferring PSRC's SoundCast model to BKRCast, the seed supplemental trips were converted from PSRC's 4k zone system to BKR's zone system using [`psrc2bkr_trips.py`](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast#psrc2bkr_tripspy) under `psrc_to_bkrcast_scripts`. The conversion is no longer required as the supplemental trips from a previous BKRCast run (`outputs/supplemental/[tod].h5`) can be used as seed supplemental trips for any new BKRCast run.  
 
 **Supplemental trips are generated only once and it does not change through feedback loop.**
 
-# E-E/E-I/I-E Trips
+## E-E/E-I/I-E Trips
 
 
 ## tazdata.in
@@ -52,7 +52,7 @@ Column|Name|Description|
 123|GQMILH|Group Quarters - Military Housing|
 124|GQOTH|Group Quarters - Other|
 
-# External Stations
+## External Stations
 External stations are defined the same as in Soundcast. Below is the external locations. The handwritten numbers are BKR TAZ numbers used for external stations. The same table can be found in page 35 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
 ![External_Stations](images/External_stations.PNG)
 
@@ -61,6 +61,18 @@ Auto external annual growth rates which is the same as population growth are giv
 2025 - 2040: 0.77%  
 
 Future projection can be reached by using these annual growth factors.
+
+## Special Generators
+No special generators are defined inside BKR area. Three HBO special generators and one airport special generator are defined in externals. The same table can be found in page 34 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
+![special generators](images/Special_generator.PNG)   
+The special generators are hard coded in [`emme_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/master/emme_configuration.py).  
+  
+Airport special generator annual growth rate is from the Port of Seattle. HBO special generators (Seattle Center, Exhibition Center, and Tacoma Dome) assume the same growth rate as [auto externals](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models/_edit#external-stations). Truck special generators assume the same growth rate as employment growth which is the same as truck externals.  
+
+Airport special generator annual growth rate:  
+2014 - 2020: 3.65%  
+2020 - 2030: 2.69%  
+2030 - 2040: 2.18%  
 
 # Trucks
 This directory contains data and settings for the truck model.
@@ -99,19 +111,7 @@ This directory contains data and settings for the truck model.
 
 Truck annual growth rate:  
 2014 - 2025: 1.37%  
-2025 - 2040: 1.48%
-
-# Special Generators
-No special generators are defined inside BKR area. Three HBO special generators and one airport special generator are defined in externals. The same table can be found in page 34 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
-![special generators](images/Special_generator.PNG)   
-The special generators are hard coded in [`emme_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/master/emme_configuration.py).  
-  
-Airport special generator annual growth rate is from the Port of Seattle. HBO special generators (Seattle Center, Exhibition Center, and Tacoma Dome) assume the same growth rate as [auto externals](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models/_edit#external-stations). Truck special generators assume the same growth rate as employment growth which is the same as truck externals.  
-
-Airport special generator annual growth rate:  
-2014 - 2020: 3.65%  
-2020 - 2030: 2.69%  
-2030 - 2040: 2.18%  
+2025 - 2040: 1.48%  
 
 Truck special generator annual growth rate:  
 2014 - 2025: 1.37%  
