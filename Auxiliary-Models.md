@@ -100,7 +100,7 @@ Fiction coefficients| `gravity_model.json`
 After distribution, only external and special generator trips (daily trips) are retained and further split by mode and time of day. The final trip tables are exported to h5 files in `outputs\supplemental` folder.  
 
 # Trucks
-This directory contains data and settings for the truck model.
+Truck model is also implemented in traditional four step model format. This `inputs\trucks` folder contains data and settings for the truck model. It is borrowed from PSRC's 4K model and modified to fit BKRCast condition. For details about this truck model, read [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
 
 |Name|Description|
 |----|-----------|
@@ -133,6 +133,9 @@ This directory contains data and settings for the truck model.
 |truck_matrices_dict.txt|
 |truck_tod_factor_dict.txt|
 |input_skims.txt|
+
+
+AM network is also used as truck model network. [`truck_model.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/trucks/truck_model.py) is called to generate truck trips, distribute to appropriate TAZs, and create OD matrices in four time periods. Three truck classes are modeled: light truck, medium truck and heavy truck.  
 
 Truck annual growth rate:  
 2014 - 2025: 1.37%  
