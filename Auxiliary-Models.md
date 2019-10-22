@@ -84,9 +84,6 @@ This directory contains data and settings for the truck model.
 |heavy_trucks_ee.in|External-external heavy truck trips (2014)
 |heavy_trucks_ei.in|External-internal heavy truck trips (2014)
 |heavy_trucks_ie.in|Internal-external heavy truck trips (2014)
-|heavy_trucks_reeb_ee.in|needed?
-|heavy_trucks_reeb_ei.in|needed?
-|heavy_trucks_reeb_ie.in|needed?
 |special_gen_light_trucks.in|Light-truck trips to special generators
 |special_gen_medium_trucks.in|Medium-truck trips to special generators
 |special_gen_heavy_trucks.in|Heavy-truck trips to special generators
