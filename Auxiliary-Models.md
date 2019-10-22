@@ -98,6 +98,9 @@ This directory contains data and settings for the truck model.
 |truck_tod_factor_dict.txt|
 |input_skims.txt|
 
+Truck annual growth rate:  
+2014 - 2025: 1.37%  
+2025 - 2040: 1.48%
 
 # Special Generators
 No special generators are defined inside BKR area. Three HBO special generators and one airport special generator are defined in externals. The same table can be found in page 34 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
