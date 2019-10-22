@@ -1,5 +1,9 @@
 # Supplemental
-This directory contains inputs used in supplemental models (E-I/I-E/E-E, external station, group quarters and special generators). These trips are modeled in traditional 4-step trip model. [`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py) is called to generate supplemental trips and [`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py) to distribute trips and create OD matrics.
+Supplemental models include E-I/I-E/E-E, external station, group quarters and special generators. These trips are modeled in traditional 4-step trip model. [`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py) is called to generate supplemental trips and [`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py) to distribute trips and create OD matrics.  
+
+More details can be found from [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
+
+Below is a list of files residing in `inputs\supplemental` folder.   
 
 |Name|Type|Description|
 |:----|:----|:-----------|
@@ -21,10 +25,20 @@ While transferring PSRC's SoundCast model to BKRCast, the seed supplemental trip
 
 **Supplemental trips are generated only once and it does not change through feedback loop.**
 
-## E-E/E-I/I-E Trips
+## Generation ([`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py))
+Production and attraction trip ends by purpose (all region) are calculated by multiplying the household cross-classification table (tazdata.in) and trip rate tables (`hh_triprates.in` and `nonhh_triprates.in`). The following purposes are modeled:  
+ * Home-based work (hbw)
+ * Home-based college (col)
+ * Home-based school (sch)
+ * Home-based shop (hsp)
+ * Home-based other (hbo)
+ * Non-home-based work (wko)
+ * Non-home-based other (oto)
 
+Group quarters include college dormitories, military, and others(retired homes).  
+The outcome from the cross classification model is a production/attraction table, with 24 columns representing productions and attractions, and 1359 rows representing each individual TAZ. Special generators are then added to this PA table. The table is balanced to production (except col which is balanced to attraction). Some placeholders, like park_and_ride and dummy zones, are then added to make it complete TAZ system. The final products from `generation.py` are exported to `prod_att.csv` and `gp_prod_att.csv` in `outputs` folder.
 
-## tazdata.in
+### tazdata.in
 Column|Name|Description|
 ---|---|---|
 101|PCTMF|Pct MF - Not used|
@@ -52,7 +66,7 @@ Column|Name|Description|
 123|GQMILH|Group Quarters - Military Housing|
 124|GQOTH|Group Quarters - Other|
 
-## External Stations
+### External Stations
 External stations are defined the same as in Soundcast. Below is the external locations. The handwritten numbers are BKR TAZ numbers used for external stations. The same table can be found in page 35 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
 ![External_Stations](images/External_stations.PNG)
 
@@ -62,7 +76,7 @@ Auto external annual growth rates which is the same as population growth are giv
 
 Future projection can be reached by using these annual growth factors.
 
-## Special Generators
+### Special Generators
 No special generators are defined inside BKR area. Three HBO special generators and one airport special generator are defined in externals. The same table can be found in page 34 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
 ![special generators](images/Special_generator.PNG)   
 The special generators are hard coded in [`emme_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/master/emme_configuration.py).  
@@ -73,6 +87,16 @@ Airport special generator annual growth rate:
 2014 - 2020: 3.65%  
 2020 - 2030: 2.69%  
 2030 - 2040: 2.18%  
+
+## Distribution ([`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py)
+AM and PM skims are averaged to create cost and distance between an OD pair. Friction factors are calculated based on the skims, friction coefficients, auto operating cost and value of time. 
+
+|Name|Description|
+|----|-----------|
+Fiction coefficients| `gravity_model.json`
+[autoop (auto operating cost)](https://github.com/bellevuewa/BKRCast/blob/7bdbf7b5ecc4d33bf8c592d1b74ad6ad8e29b6b0/emme_configuration.py#L203) | 16.75
+[avotda (VOT)](https://github.com/bellevuewa/BKRCast/blob/7bdbf7b5ecc4d33bf8c592d1b74ad6ad8e29b6b0/emme_configuration.py#L204) | 0.0303
+ 
 
 # Trucks
 This directory contains data and settings for the truck model.
