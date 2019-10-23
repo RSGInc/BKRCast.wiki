@@ -28,7 +28,7 @@ The following table lists the directories and files in `inputs` folder under the
 |**Auxiliary Models**|
 |[supplemental](https://github.com/RSGInc/BKRCast/wiki/Inputs#supplemental)|Directory|Supplemental model inputs|
 |[bikes](https://github.com/RSGInc/BKRCast/wiki/Inputs#bikes)|Directory|Bike model inputs|
-|[trucks](https://github.com/RSGInc/BKRCast/wiki/Inputs#trucks)|Directory|Truck model inputs|
+|[trucks](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#trucks)|Directory|Truck model inputs|
 |[4k](https://github.com/RSGInc/BKRCast/wiki/Inputs#4k)|Directory|Truck model inputs based on estimates from trip-based 4k model
 |[etc](https://github.com/RSGInc/BKRCast/wiki/Inputs#etc)|Directory|Other inputs; see trips and household survey file
 |**Skim and Assignment**|
