@@ -172,17 +172,3 @@ This directory contains inputs for bike model.
 |emme_attr.in|Bike attributes in roadway network in format: inode, jnode, bike facility class, slope
 |bkwt.in|Intermediate output with bike weights for roadway links in format: inode, jnode, bike weight
 
-# 4k
-This directory contains truck model inputs based on estimates from the trip-based 4k model.
-
-|File Name|Description|
-|----|------|
-|auto.h5|Trips by four time periods|
-
-# etc
-This directory contains other inputs, such as seed trips for DaySim and survey files for DaySim outputs validation.
-
-|File Name|Description|
-|----|------|
-|daysim_output_seed_trips.h5|Seed trips to use in first iteration of DaySim|
-|survey.h5|Household travel survey for DaySim estimation validation summaries|
