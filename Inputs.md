@@ -29,7 +29,7 @@ The following table lists the directories and files in `inputs` folder under the
 |[supplemental](https://github.com/RSGInc/BKRCast/wiki/Inputs#supplemental)|Directory|Supplemental model inputs|
 |[bikes](https://github.com/RSGInc/BKRCast/wiki/Inputs#bikes)|Directory|Bike model inputs|
 |[trucks](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#trucks)|Directory|Truck model inputs|
-|[4k](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#4k)|Directory|Truck model inputs based on estimates from trip-based 4k model
+|[4k](https://github.com/RSGInc/BKRCast/wiki/Inputs#4k)|Directory|Truck model inputs based on estimates from trip-based 4k model
 |[etc](https://github.com/RSGInc/BKRCast/wiki/Inputs#etc)|Directory|Other inputs; see trips and household survey file
 |**Skim and Assignment**|
 |[IntraZonals](https://github.com/RSGInc/BKRCast/wiki/Inputs#intrazonals)|Directory|Input files for intrazonal travel time calculations|
@@ -533,4 +533,20 @@ This HDF5 format file contains DaySim seed trips to use in first iteration of Da
 |[PersonDay](https://github.com/RSGInc/BKRCast/wiki/Outputs#person-day-file-_person_daytsv)|Person-day pattern
 |[Household](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|Households
 |[HouseholdDay](https://github.com/RSGInc/BKRCast/wiki/Outputs#household-day-file-_household_daytsv)|Household-day pattern
+
+
+# 4k
+This directory contains truck model inputs based on estimates from the trip-based 4k model.
+
+|File Name|Description|
+|----|------|
+|auto.h5|Trips by four time periods|
+
+# etc
+This directory contains other inputs, such as seed trips for DaySim and survey files for DaySim outputs validation.
+
+|File Name|Description|
+|----|------|
+|daysim_output_seed_trips.h5|Seed trips to use in first iteration of DaySim|
+|survey.h5|Household travel survey for DaySim estimation validation summaries|
 
