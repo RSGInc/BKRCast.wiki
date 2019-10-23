@@ -26,7 +26,7 @@ While transferring PSRC's SoundCast model to BKRCast, the seed supplemental trip
 **Supplemental trips are generated only once and it does not change through feedback loop.**
 
 ## Generation ([`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py))
-Production and attraction trip ends by purpose (all region) are calculated by multiplying the household cross-classification table (tazdata.in) and trip rate tables (`hh_triprates.in` and `nonhh_triprates.in`). The following purposes are modeled:  
+Production and attraction trip ends by purpose (all region) are calculated by multiplying the cross-classification table (tazdata.in) and trip rate tables (`hh_triprates.in` and `nonhh_triprates.in`). The following purposes are modeled:  
  * Home-based work (hbw)
  * Home-based college (col)
  * Home-based school (sch)
@@ -36,7 +36,7 @@ Production and attraction trip ends by purpose (all region) are calculated by mu
  * Non-home-based other (oto)
 
 Group quarters include college dormitories, military, and others(retired homes).  
-The outcome from the cross classification model is a production/attraction table, with 24 columns representing productions and attractions, and 1359 rows representing each individual TAZ. Special generators are then added to this PA table. The table is balanced to production (except col which is balanced to attraction). Some placeholders, like park_and_ride and dummy zones, are then added to make it complete TAZ system. The final products from `generation.py` are exported to `prod_att.csv` and `gp_prod_att.csv` in `outputs` folder.
+The outcome from the cross classification model is a production/attraction (PA) table, with 24 columns representing productions and attractions, and 1359 rows representing each individual TAZ. Special generators are then added to this PA table. The table is balanced to production (except col which is balanced to attraction). Some placeholders, like park_and_ride and dummy zones, are then added to make it complete TAZ system. The final products from `generation.py` are exported to `prod_att.csv` and `gp_prod_att.csv` in `outputs` folder.
 
 ### tazdata.in
 Column|Name|Description|
@@ -89,7 +89,7 @@ Airport special generator annual growth rate:
 2030 - 2040: 2.18%  
 
 ## Distribution ([`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py)
-AM and PM skims are averaged to create cost and distance between an OD pair. Friction factors are calculated based on the skims, friction coefficients, auto operating cost and value of time. 
+Cost and distance between an OD pair are calculated by averaging AM and PM skims. Friction factors are then calculated based on the skims, friction coefficients, auto operating cost and value of time. 
 
 |Name|Description|
 |----|-----------|
@@ -100,7 +100,7 @@ Fiction coefficients| `gravity_model.json`
 After distribution, only external and special generator trips (daily trips) are retained and further split by mode and time of day. The final trip tables are exported to h5 files in `outputs\supplemental` folder.  
 
 # Trucks
-Truck model is also implemented in traditional four step model format. This `inputs\trucks` folder contains data and settings for the truck model. It is borrowed from PSRC's 4K model and modified to fit BKRCast condition. For details about this truck model, read [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
+Truck model is also implemented in traditional four step model format. This `inputs\trucks` folder contains input data and settings for the truck model. It is borrowed from PSRC's 4K model and modified to fit BKRCast condition. For details about this truck model, read [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
 
 |Name|Description|
 |----|-----------|
