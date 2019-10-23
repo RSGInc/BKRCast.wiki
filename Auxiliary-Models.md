@@ -137,6 +137,23 @@ Truck model is also implemented in traditional four step model format. This `inp
 
 AM auto network is also used as truck model network. [`truck_model.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/trucks/truck_model.py) is called to generate truck trips, distribute trips to appropriate TAZs, and create OD matrices in four time periods. Three truck classes are modeled: light truck, medium truck and heavy truck.  
 
+The socioeconomic data (`tazdata.in`, cross classification table) in the truck model is consistent with the auto model, except that the employment data are further stratified into more categories for more accurate estimate truck travel. The employment categories used in the truck model are as follows.  
+* Agriculture/Forestry/Fishing  
+* Mining
+* Construction
+* Manufacturing (products and equipment)
+* Transportation/Communication/utilities
+* Wholesale
+* Retail
+* FIRES
+* Education and government 
+
+These extra employment data are further split from factors stored in `whlsshar.in`, `prodshar.in`, `tcushar.in`, `minshar.in`, `agshar.in`, `const.in`, and `equipshar.in`.  
+
+Final truck matrices are exported to `auto.h5` in `inputs/4k` folder. 
+
+
+
 Truck annual growth rate:  
 2014 - 2025: 1.37%  
 2025 - 2040: 1.48%  
