@@ -156,10 +156,6 @@ These extra employment data are further split from factors stored in `whlsshar.i
 Final truck matrices are exported to `auto.h5` in `inputs/4k` folder. 
 
 
-
-
-
-
 # Non-motorized
 This directory contains inputs for bike model.
 
@@ -170,33 +166,30 @@ This directory contains inputs for bike model.
 |bkwt.in|Intermediate output with bike weights for roadway links in format: inode, jnode, bike weight
 
 # Update to a Future Year
-When creating a future year model, we should also update supplemental trips.   
+## Supplemental Trips
+When creating a future year model, we should also update supplemental trips. Follow the following steps.   
 1. Update `tazdata.in` file and `externals.csv` file.  Use the utility tool [`update_externals.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/supplemental/update_externals.py).  
 Use the following annual growth rate for external stations (`external.csv`).   
 2014 - 2025: 1.14%  
 2025 - 2040: 0.77%  
 1. Change [`HORIZON_YEAR`](https://github.com/bellevuewa/BKRCast/blob/7bdbf7b5ecc4d33bf8c592d1b74ad6ad8e29b6b0/emme_configuration.py#L3) variable to appropriate year.  
-
-All special generators in auto model will be automatically updated based on the following growth rates  
-Airport special generator annual growth rate:  
+All special generators in auto model will be automatically updated based on the following growth rates.  
+**Airport special generator** annual growth rate:  
 2014 - 2020: 3.65%  
 2020 - 2030: 2.69%  
 2030 - 2040: 2.18%  
-
-Truck special generator annual growth rate:  
+**Truck special generator** annual growth rate:  
 2014 - 2025: 1.37%  
 2025 - 2040: 1.48%  
-
 1. Group quarters are not updated at this time. We will update it when data becomes available.  
 
 ## Trucks
 Follow the following steps to update the truck model.  
 1. Overwrite `tazdata.in` in truck folder with updated one from supplemental trip module. 
-1. Update truck externals with the following annual growth rates. 
+2. Update truck externals with the following annual growth rates. 
 Truck annual growth rate:  
 2014 - 2025: 1.37%  
 2025 - 2040: 1.48%  
-
 These are external files:  
 
 File|
@@ -208,17 +201,17 @@ heavy_truck_ei.in
 heavy_truck_ie.in
 heavy_truck_ee.in
 
-1. Update truck special generators using the following annual growth rates. These rates are the same as truck externals.  
+3. Update truck special generators using the following annual growth rates. These rates are the same as truck externals.  
 Truck annual growth rate:  
 2014 - 2025: 1.37%  
 2025 - 2040: 1.48%  
+These are truck special generators:  
 
-These are truck special generators:
 File|
 ----|
 special_gen_light_trucks.in
 special_gen_medium_trucks.in
 special_gen_heavy_trucks.in
 
-1. Other input files may be updated, subject to data availability.  
+4. Other input files may be updated, subject to data availability.  
 These files are employment split factor files, truck time of day factors, gravity model coefficients, and truck operating cost
