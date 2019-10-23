@@ -104,7 +104,7 @@ Truck model is also implemented in traditional four step model format. This `inp
 
 |Name|Description|
 |----|-----------|
-|tazdata.in|Zone land-use variables; households by income, employment, group quarter population, college (full-time) enrollment
+|[`tazdata.in`](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#tazdatain)|Zone land-use variables; households by income, employment, group quarter population, college (full-time) enrollment
 |trucks.in|Zones with industrial use allowed
 |district19_ga.ens|Zone partions: ga01(Bellevue), ga02(Kirkland), ga03(Redmond), ga04(Bellevue Fringe), ga05(Kirkland Fringe), ga06(Redmond Fringe), ga07(External), ga08(External Stations), ga09(Park and Ride)
 |agshar.in|Agricultural/forestry/fishing employment share in TAZ
