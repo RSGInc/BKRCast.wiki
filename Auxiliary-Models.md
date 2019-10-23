@@ -135,11 +135,12 @@ Truck model is also implemented in traditional four step model format. This `inp
 |input_skims.txt|
 
 
-AM network is also used as truck model network. [`truck_model.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/trucks/truck_model.py) is called to generate truck trips, distribute to appropriate TAZs, and create OD matrices in four time periods. Three truck classes are modeled: light truck, medium truck and heavy truck.  
+AM auto network is also used as truck model network. [`truck_model.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/trucks/truck_model.py) is called to generate truck trips, distribute trips to appropriate TAZs, and create OD matrices in four time periods. Three truck classes are modeled: light truck, medium truck and heavy truck.  
 
 Truck annual growth rate:  
 2014 - 2025: 1.37%  
 2025 - 2040: 1.48%  
+
 
 Truck special generator annual growth rate:  
 2014 - 2025: 1.37%  
