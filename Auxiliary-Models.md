@@ -1,7 +1,7 @@
 Auxiliary models includes the following sections:  
     * [Supplemental](Auxiliary_Models#Supplemental)  
-    * [Trucks](Auxiliary_Models#Trucks)  
-    * [Non-motorized](Auxiliary_Models#Non-motorized)  
+    * [Trucks](Auxiliary_Models#trucks)  
+    * [Non-motorized](Auxiliary_Models#non-motorized)  
 
 # Supplemental
 Supplemental models include E-I/I-E/E-E, external station, group quarters and special generators. These trips are modeled in traditional 4-step trip model. [`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py) is called to generate supplemental trips and [`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py) to distribute trips and create OD matrics.  
