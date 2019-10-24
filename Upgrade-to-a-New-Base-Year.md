@@ -17,12 +17,16 @@ parcels_urbansim.txt | land use | Update
 hhs_and_persons.h5   | synthetic population | Update
 emme_configuration.py | configuration file | Update
 input_configuration.py | configuration file | Update
+Coefficient Files | configuration files | Review
 p_r_nodes.csv | park and ride capacity | Review
-networks | auto/transit/non-motorized network | Update
+networks (roadway, turns, transit, shape) | network | Update
 sc_headways.csv | transit headway file | Update
+am_rdly.txt | network | Update
+md_rdly.txt | network | Update
+pm_rdly.txt | network | Update
+ni_rdly.txt | network | Update
 origin_tt.in | terminal time | Review
 destination_tt.in | terminal time | Review
-Coefficient Files | configuration files | Review
 externals.csv | supplemental | Update
 tazdata.in | supplemental | Update
 am_roadway_tolls.in | toll | Review
