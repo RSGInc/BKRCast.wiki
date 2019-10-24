@@ -7,7 +7,7 @@ When time comes to upgrade to a new base year, the following steps are required.
 
 In addition, the following update are optional.
 1. Model coefficients.
-1. Vehicle operating cost.  
+1. Vehicle operating cost, transit fare, and parking cost.  
 
 Below is the file update list for your reference.
 
