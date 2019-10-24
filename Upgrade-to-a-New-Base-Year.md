@@ -1,11 +1,11 @@
-When time comes to upgrade to a new base year, the following steps are required.  
+When time comes to upgrade to a new base year, follow these steps.  
 1. Update `parcels_urbansim.txt` file, including jobs, students, parking stalls and cost for short term and long term.
 1. Update synthetic population file.
 1. Update networks, including auto, transit, and non-motorized network.
 1. Update [supplemental trips](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#update-to-a-future-year).
 1. Update screenline and local counts.  
 
-In addition, the following update are optional.
+In addition, the following updates are optional.
 1. Model coefficients.
 1. Vehicle operating cost, transit fare, and parking cost.  
 
