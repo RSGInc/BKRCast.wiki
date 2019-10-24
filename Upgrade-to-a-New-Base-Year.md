@@ -9,7 +9,7 @@ In addition, the following update are optional.
 1. Model coefficients.
 1. Vehicle operating cost.  
 
-Below is the update list.
+Below is the file update list for your reference.
 
 Files | Description | Action
 ------|-------------|-------
