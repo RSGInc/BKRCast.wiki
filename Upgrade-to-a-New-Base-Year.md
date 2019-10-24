@@ -13,40 +13,40 @@ Below is the update list.
 
 Files | Description | Action
 ------|-------------|-------
-parcels_urbansim.txt | land use | Update
-hhs_and_persons.h5   | synthetic population | Update
-emme_configuration.py | configuration file | Update
-input_configuration.py | configuration file | Update
-Coefficient Files | configuration files | Review
-p_r_nodes.csv | park and ride capacity | Review
-networks (roadway, turns, transit, shape) | network | Update
-sc_headways.csv | transit headway file | Update
-am_rdly.txt | network | Update
-md_rdly.txt | network | Update
-pm_rdly.txt | network | Update
-ni_rdly.txt | network | Update
-origin_tt.in | terminal time | Review
-destination_tt.in | terminal time | Review
-externals.csv | supplemental | Update
-tazdata.in | supplemental | Update
-am_roadway_tolls.in | toll | Review
-md_roadway_tolls.in | toll | Review
-pm_roadway_tolls.in | toll | Review
-ni_roadway_tolls.in | toll | Review
-bridge_ferry_flags.in | toll | Review
-ferry_vehicle_fares.in | toll | Review
-special_gen_heavy_trucks.in | Truck | Update
-special_gen_light_trucks.in | Truck | Update
-special_gen_medium_trucks.in | Truck | Update
-medium_trucks_ie.in | Truck | Update
-medium_trucks_ie.in | Truck | Update
-medium_trucks_ee.in | Truck | Update
-heavy_truck_ie.in | Truck | Update
-heavy_truck_ei.in | Truck | Update
-heavy_truck_ee.in | Truck | Update
-tazdata.in | Truck | Update
-am_fares_farebox.in | Transit Fare | Update
-am_fares_monthly_pass.in | Transit Fare | Update
-md_fares_farebox.in | Transit Fare | Update
-md_fares_monthly_pass.in | Transit Fare | Update
-transit_fare_zones.grt | Transit Fare | Review
+parcels_urbansim.txt | land use | update
+hhs_and_persons.h5   | synthetic population | update
+emme_configuration.py | configuration file | update
+input_configuration.py | configuration file | update
+coefficient Files | configuration files | review
+p_r_nodes.csv | park and ride capacity | review
+networks (roadway, turns, transit, shape) | network | update
+sc_headways.csv | transit headway file | update
+am_rdly.txt | network | update
+md_rdly.txt | network | update
+pm_rdly.txt | network | update
+ni_rdly.txt | network | update
+origin_tt.in | terminal time | review
+destination_tt.in | terminal time | review
+externals.csv | supplemental | update
+tazdata.in | supplemental | update
+am_roadway_tolls.in | toll | review
+md_roadway_tolls.in | toll | review
+pm_roadway_tolls.in | toll | review
+ni_roadway_tolls.in | toll | review
+bridge_ferry_flags.in | toll | review
+ferry_vehicle_fares.in | toll | review
+special_gen_heavy_trucks.in | truck | update
+special_gen_light_trucks.in | truck | update
+special_gen_medium_trucks.in | truck | update
+medium_trucks_ie.in | truck | update
+medium_trucks_ie.in | truck | update
+medium_trucks_ee.in | truck | update
+heavy_truck_ie.in | truck | update
+heavy_truck_ei.in | truck | update
+heavy_truck_ee.in | truck | update
+tazdata.in | truck | update
+am_fares_farebox.in | transit fare | update
+am_fares_monthly_pass.in | transit fare | update
+md_fares_farebox.in | transit fare | update
+md_fares_monthly_pass.in | transit fare | update
+transit_fare_zones.grt | transit fare | review
