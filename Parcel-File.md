@@ -30,26 +30,19 @@ TAZ adjustment factors|BKR|Certain TAZ may need special treatment due to its uni
 
 The file assembling is done through a number of Python utility tools. Subject to data availability and horizoon year, exact steps to create a parcel file could be slightly different. Below are major steps for a few scenarios.  
 
-### Base Year Consistent with a PSRC Base Year
+### BKRCast Base Year Consistent with a PSRC Base Year
 If a BKRCast base year is consistent with PSRC's base year, request parcel file ([`parcels_urbansim.txt`](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt) and synthetic population ([`hhs_and_persons.h5`](https://github.com/bellevuewa/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5) file from PSRC. Follow the steps below to assemble a base year parcel file.  
 1. Run [`Convert_PSRC_TAZ_to_BKRCastTAZ_in_parcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/PSRC2BKR/Convert_PSRC_TAZ_to_BKRCastTAZ_in_parcel.py) on the PSRC parcel file to convert PSRC TAZ to BKRCast TAZ.
 1. Run [`Convert_PSRC_TAZ_to_BKRCastTAZ_pop.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/PSRC2BKR/Convert_PSRC_TAZ_to_BKRCastTAZ_pop.py) on the PSRC synthetic population to convert PSRC TAZ to BKRCast TAZ.
 1. Run [`replace_kingcounty_sqft_with_local_estimate.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/replace_kingcounty_sqft_with_local_estimate.py) on King County Assessor's data to replace a subset of KCA data with local estimate.
 1. Run[`UpdateParcelFileByParcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/UpdateParcelFileByParcel.py) to assemble final parcel file for BKRCast.  
 
-### Base Year Inconsistent with PSRC Base Years
+### BKRCast Base Year Inconsistent with PSRC Base Years
 If BKRCast base year is inconsistent with PSRC's base year, follow these steps.  
 1. Request parcel file ([`parcels_urbansim.txt`](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt) for two different PSRC's horizon year so that BKRCast base year is in between. Run [`Convert_PSRC_TAZ_to_BKRCastTAZ_in_parcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/PSRC2BKR/Convert_PSRC_TAZ_to_BKRCastTAZ_in_parcel.py) on the PSRC parcel files to convert PSRC TAZ to BKRCast TAZ.
 1. Run PopulationSim to create synthetic population for the base year.
 1. Run [`Interpolate_parcel_files.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/Interpolate_parcel_files.py) on the two converted parcel files to generate an interpolated parcel file that is consistent with BKRCast base year.
 1. Run [`replace_kingcounty_sqft_with_local_estimate.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/replace_kingcounty_sqft_with_local_estimate.py) on King County Assessor's data to replace a subset of KCA data with local estimate.
 1. Run[`UpdateParcelFileByParcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/UpdateParcelFileByParcel.py) to assemble final parcel file for BKRCast.  
-
-
-
-
-### Future Year Consistent with a PSRC Future Year
-
-### Future Year Inconsistent with PSRC Future Years
 
 
