@@ -1,7 +1,6 @@
 Auxiliary models includes the following sections:  
     * [Supplemental](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#supplemental)  
     * [Trucks](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#trucks)  
-    * [Non-motorized](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#non-motorized)  
     * [Update to Future Year](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#update_to_Future_Year)  
 
 # Supplemental
