@@ -1,6 +1,6 @@
 When time comes to upgrade to a new base year, follow these steps.  
 1. Update [`parcels_urbansim.txt`](https://github.com/bellevuewa/BKRCast/wiki/Parcel-File) file, including jobs, students, parking stalls and cost for short term and long term.
-1. Update [synthetic population])https://github.com/bellevuewa/BKRCast/wiki/Synthetic-Population) file.
+1. Update [synthetic population](https://github.com/bellevuewa/BKRCast/wiki/Synthetic-Population) file.
 1. Update [networks](https://github.com/bellevuewa/BKRCast/wiki/Network-Management), including auto, transit, and non-motorized network.
 1. Update [supplemental trips](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#update-to-a-future-year).
 1. Update screenline and local counts.  
