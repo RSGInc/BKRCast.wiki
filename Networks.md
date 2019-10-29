@@ -181,5 +181,38 @@ Below is the method used to create transit network in the master database.
 1. Route labeling was converted to BKR format (eg M111-E) with PSRC numbering preserved in route descriptions.
 1. Frequently, multiple versions of the same route and time period are listed.  We chose the version with the longest route length (most complete) and used the combined headways from all versions of the route.
 
+VEHICLES
+   Vehicle      Mode    Desc           AutoEq  CapS    CapT   Cost/Hr Cost/Km Ener/Hr Ener/Km
+	1	b	bus 2.00	65	100	0.00	0.00	0.00	0.00
+	2	r	train	0.00	300	500	0.00	0.00	0.00	0.00
+	3	f	autoferry	0.00	1000	1000	0.00	0.00	0.00	0.00
+	4	f	Passferry	0.00	300	300	0.00	0.00	0.00	0.00
+	5	c	CmtrRail	0.00	980	1750	0.00	0.00	0.00	0.00
+	6	r	LightRail	0.00	300	800	0.00	0.00	0.00	0.00
+	7	p	CT-Loc-1	2.00	25	33	0.00	0.00	0.00	0.00
+	8	b	CT-Loc-2	2.00	39	51	0.00	0.00	0.00	0.00
+	9	p	CT-Univ	2.00	65	85	0.00	0.00	0.00	0.00
+	10	b	CT-Inc-1	2.00	42	55	0.00	0.00	0.00	0.00
+	11	b	CT-Inc-2	2.00	65	85	0.00	0.00	0.00	0.00
+	12	b	CT-Boe-1	2.00	39	51	0.00	0.00	0.00	0.00
+	13	b	CT-Boe-2	2.00	65	85	0.00	0.00	0.00	0.00
+	14	b	CT-Cbs	2.00	20	26	0.00	0.00	0.00	0.00
+	15	b	EvTran	2.00	50	65	0.00	0.00	0.00	0.00
+	16	b	PRC-Loc	2.00	50	65	0.00	0.00	0.00	0.00
+	17	b	PRC-Ex	2.00	50	65	0.00	0.00	0.00	0.00
+	18	b	KIT	2.00	20	30	0.00	0.00	0.00	0.00
+	19	b	KIT-WD	2.00	20	30	0.00	0.00	0.00	0.00
+	20	p	M-SmMx	2.00	37	48	0.00	0.00	0.00	0.00
+	21	p	M-Std	2.00	44	57	0.00	0.00	0.00	0.00
+	22	b	M-Std-T	2.00	44	57	0.00	0.00	0.00	0.00
+	23	b	M-LgMx	2.00	54	70	0.00	0.00	0.00	0.00
+	24	p	M-Art	2.00	65	85	0.00	0.00	0.00	0.00
+	25	p	M-Art-T	2.00	65	85	0.00	0.00	0.00	0.00
+	26	p	M-Art-D	2.00	65	85	0.00	0.00	0.00	0.00
+	27	b	M-Van	1.00	18	23	0.00	0.00	0.00	0.00
+	28	b	M-DART	1.50	18	23	0.00	0.00	0.00	0.00
+	29	b	M-WFSC	0.00	54	70	0.00	0.00	0.00	0.00
+	30	b	M-Boe	2.00	44	57	0.00	0.00	0.00	0.00
+
 # Peak Hour Factors
 
