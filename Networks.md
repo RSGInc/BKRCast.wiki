@@ -183,7 +183,7 @@ Below is the method used to create transit network in the master database.
 
 VEHICLES
    Vehicle      Mode    Desc           AutoEq  CapS    CapT   Cost/Hr Cost/Km Ener/Hr Ener/Km
-	1	b	bus 2.00	65	100	0.00	0.00	0.00	0.00
+	1|	b|	bus| 2.00|	65|	100|	0.00|	0.00|	0.00|	0.00
 	2	r	train	0.00	300	500	0.00	0.00	0.00	0.00
 	3	f	autoferry	0.00	1000	1000	0.00	0.00	0.00	0.00
 	4	f	Passferry	0.00	300	300	0.00	0.00	0.00	0.00
