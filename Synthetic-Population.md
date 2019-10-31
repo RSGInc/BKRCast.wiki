@@ -72,7 +72,7 @@ If SoundCast's zone system is used in re-generating the population, then the fin
   
 In BKRCast, PopulationSim is used to create synthetic population for not only base year, but also future years. We assume future population characteristics is same as of today. Although it is not as sophisticated as PSRC's approach, it does not require Urbansim modeling which simplifies overall synthesizing procedure.  
 
-Methodology-wise, there are some slight difference in creating a base year and future year synthetic population. In base year, households and population estimate from Small Area Estimates Program (SAEP) of State OFM is used as control totals, unless estimate is provided by local jurisdiction. In future year, control totals (in blockgroup level) come from PSRC's synthetic population, with replacement of latest estimates from local jurisdictions.     
+Methodology-wise, there are some slight difference in creating a base year and future year synthetic population. In base year, households and population estimate from Small Area Estimates Program (SAEP) of State OFM is used as control totals, unless estimate is provided by local jurisdiction.      
 
 Below are the major steps to create a **base year** synthetic population from PopulationSim.  
 1. Download seed files (households and persons) from [PUMPS data](https://www.census.gov/programs-surveys/acs/data/pums.html). They are disaggregate population samples that include demographic variables corresponding to each marginal control variable (household size, income, etc). This dataset includes all seed households and persons available state-wide. Run the python tool [`filter_seed_hhs_persons_by_puma.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/filter_seed_hhs_persons_by_puma.py) to retrieve data only in BKRCast region (counties of King, Snohomish, Pierce and Kitsap).
@@ -82,4 +82,13 @@ Below are the major steps to create a **base year** synthetic population from Po
 1. Run the python tool [`baseyear_synthetic_pop_aggregate_by_blockgroup.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/baseyear_synthetic_pop_aggregate_by_blockgroup.py) to generate control files that will be used as inputs to PopulationSim. This tool will update households and persons by blockgroup in the downloaded marginal distribution from ACS with SAEP data or local estimate from partner cities (if provided). 
 1. Run `PopulationSim`. PopulationSim is able to synthesize a population that matches multidimensional distribution presented in the control file at the block group level.
 1. Run python tool [`parcelization.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/parcelization.py
-) to allocate households to parcels. 
+) to allocate households to parcels.  
+
+
+Creation of future year synthetic population is a little more complicated, because we have to keep consistent with base year population to some degree. The univeral approach is still being developed. Below are steps to create a synthetic population for concurrency.  
+
+
+
+
+
+
