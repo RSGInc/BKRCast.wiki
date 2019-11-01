@@ -43,6 +43,7 @@ If BKRCast base year is inconsistent with PSRC's base year, follow these steps.
 1. Run PopulationSim to create synthetic population for the base year.
 1. Run [`Interpolate_parcel_files.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/Interpolate_parcel_files.py) on the two converted parcel files to generate an interpolated parcel file that is consistent with BKRCast base year.
 1. Run [`replace_kingcounty_sqft_with_local_estimate.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/replace_kingcounty_sqft_with_local_estimate.py) on King County Assessor's data to replace a subset of KCA data with local estimate.
-1. Run[`UpdateParcelFileByParcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/UpdateParcelFileByParcel.py) to assemble final parcel file for BKRCast.  
+1. Run[`UpdateParcelFileByParcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/UpdateParcelFileByParcel.py) to assemble final parcel file for BKRCast. 
+1. (optional)[`restore_parking_cost.py](https://github.com/bellevuewa/BKRCast_Tools/blob/master/restore_parking_cost.py) to restore parking information (number of stalls and cost for short term and long term) to 
 
 
