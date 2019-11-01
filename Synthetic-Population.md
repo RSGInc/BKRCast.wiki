@@ -72,8 +72,9 @@ If SoundCast's zone system is used in re-generating the population, then the fin
   
 In BKRCast, PopulationSim is used to create synthetic population for not only base year, but also future years. We assume future population characteristics is same as of today. Although it is not as sophisticated as PSRC's approach, it does not require Urbansim modeling which simplifies overall synthesizing procedure.  
 
-Methodology-wise, there are some slight difference in creating a base year and future year synthetic population. In base year, households and population estimate from Small Area Estimates Program (SAEP) of State OFM is used as control totals, unless estimate is provided by local jurisdiction.      
+Methodology-wise, there are some slight difference in creating a base year and future year synthetic population. In base year, households and population estimate from Small Area Estimates Program (SAEP) of State OFM is used as control totals, unless estimate is provided by local jurisdiction.   
 
+## Synthetic Population for Base Year
 Below are the major steps to create a **base year** synthetic population from PopulationSim.  
 1. Download seed files (households and persons) from [PUMPS data](https://www.census.gov/programs-surveys/acs/data/pums.html). They are disaggregate population samples that include demographic variables corresponding to each marginal control variable (household size, income, etc). This dataset includes all seed households and persons available state-wide. Run the python tool [`filter_seed_hhs_persons_by_puma.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/filter_seed_hhs_persons_by_puma.py) to retrieve data only in BKRCast region (counties of King, Snohomish, Pierce and Kitsap).
 1. Get local household forecast in parcel level from partner cities. Data will be aggregated to blockgroups as control total to create synthetic population, and be used to allocate households to parcels as well. Number of households in either parcel level or blockgroup level is acceptable. Either of them will generate satisfactory synthetic population. Parcel level data is preferred though because they are very useful in household allocation. 
@@ -85,7 +86,14 @@ Below are the major steps to create a **base year** synthetic population from Po
 ) to allocate households to parcels.  
 
 
-Creation of future year synthetic population is a little more complicated, because we have to keep consistent with base year population to some degree. The univeral approach is still being developed. Below are steps to create a synthetic population for concurrency.  
+Creation of future year synthetic population is a little more complicated, because we have to keep somewhat consistency with base year population. Our solution is to rerun PopulationSim only on the incremental growth, and add these new households to the base year population.  
+
+## Synthetic Population for Concurrency 
+1. Run [`create_popsim_control_file_from_hhs_growth.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/Create_popsim_control_file_from_hhs_growth.py) to generate a PopulationSim control file only for the incremental growth of households.
+1. Run PopulationSim program to synthesize households and population for the incremental growth.
+1. Run [`parcelization.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/parcelization.py
+) to allocate the incremental growth of households to parcels. 
+1. Run [`merge_two_synthetic_populations.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/merge_two_synthetic_populations.py) to add the newly created synthetic population (the incremental growth only) and the base.
 
 
 
