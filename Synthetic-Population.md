@@ -91,7 +91,7 @@ Creation of future year synthetic population is a little more complicated, becau
 ## Synthetic Population for Concurrency 
 1. Run [`create_popsim_control_file_from_hhs_growth.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/Create_popsim_control_file_from_hhs_growth.py) to generate a PopulationSim control file only for the incremental growth of households.
 ![config_Create_popsim_control_file_from_hhs_growth](images/cofig_Create_popsim_control_file_from_hhs_growth.png)
-1. Run PopulationSim program to synthesize households and population for the incremental growth.
+1. Run PopulationSim program to synthesize households and population only for the incremental growth.
 1. Run [`parcelization.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/parcelization.py
 ) to allocate the incremental growth of households to parcels. 
 ![config_Parcelization](images/config_Parcelization.png)
