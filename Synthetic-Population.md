@@ -74,6 +74,8 @@ In BKRCast, PopulationSim is used to create synthetic population for not only ba
 
 Methodology-wise, there are some slight difference in creating a base year and future year synthetic population. In base year, households and population estimate from Small Area Estimates Program (SAEP) of State OFM is used as control totals, unless estimate is provided by local jurisdiction.   
 
+For a future year, we need to find out the household and population growth by parcel. Aggregate the growth to census block group level if necessary. From there run PopulationSim to create a set of synthesized population only for the growth. The newly created households can be easily allocated to parcels based on land use planning data. The future year synthetic population is formed by merging newly created population into base year population.   
+
 ## Synthetic Population for Base Year
 Below are the major steps to create a **base year** synthetic population from PopulationSim.  
 1. Download seed files (households and persons) from [PUMPS data](https://www.census.gov/programs-surveys/acs/data/pums.html). They are disaggregate population samples that include demographic variables corresponding to each marginal control variable (household size, income, etc). This dataset includes all seed households and persons available state-wide. Run the python tool [`filter_seed_hhs_persons_by_puma.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/filter_seed_hhs_persons_by_puma.py) to retrieve data only in BKRCast region (counties of King, Snohomish, Pierce and Kitsap).
