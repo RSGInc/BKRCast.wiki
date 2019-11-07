@@ -79,8 +79,8 @@ The following table lists input files providing cost (tolls or fare) to use the 
 
 |File|Description|
 |:----|:------|
-|[tod]_roadway_tolls.in| Roadway tolls by time of day (tod): am, md, pm, ni; the file does not have a header and structured in the following format: fromnode, tonode, sov toll, hov2 toll, hov3 toll, light truck toll, medium truck toll, heavy truck toll
-|ferry_vehicle_fares.in|Fare for vehicles on ferry; the file does not have a header and structured in the following format: fromnode, tonode, sov fare, hov2 fare, hov3 fare, light truck fare, medium truck fare, heavy truck fare
+|[[tod]_roadway_tolls.in](https://github.com/bellevuewa/BKRCast/wiki/File-Format#tod_roadway_toolsin)| Roadway tolls by time of day (tod): am, md, pm, ni; the file does not have a header and structured in the following format: fromnode, tonode, sov toll, hov2 toll, hov3 toll, light truck toll, medium truck toll, heavy truck toll
+|[ferry_vehicle_fares.in](https://github.com/bellevuewa/BKRCast/wiki/File-Format#ferry_vehicle_faresin)|Fare for vehicles on ferry; the file does not have a header and structured in the following format: fromnode, tonode, sov fare, hov2 fare, hov3 fare, light truck fare, medium truck fare, heavy truck fare
 |bridge_ferry_flags.in| Bridge and ferry flags (not being used?)
 
 ## Land Use
