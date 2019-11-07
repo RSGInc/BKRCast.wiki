@@ -44,7 +44,7 @@ am_turns.in | AM turn penalty file
 md_turns.in | MD turn penalty file
 pm_turns.in | PM turn penalty file
 ni_turns.in | NI turn penalty file
-sc_headways.csv | transit headway file (including headways for four time periods)
+[sc_headways.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#sc_headwayscsv) | transit headway file (including headways for four time periods)
 vdfs6to9.txt | VDF file for AM 
 vdfs9to1530.txt | VDF file for MD
 vdfs1530to1830.txt | VDF file for PM
