@@ -10,4 +10,36 @@ hdw_1830to6 | headway for NI | > 0, <= 999
 id | transit line ID | > 0
 
 
-_Notes: id is identical to LineID._
+_Notes: id is identical to LineID._  
+
+## [tod]_roadway_tools.in
+This file does not have a header. Column means its sequence in the file.
+
+Column |EMME Attribute| Description | Value
+-------|-------------|--------
+1 | i-node | I node | > 0
+2 | j-node | J node | > 0
+3 | @toll1 | toll for SOV | >= 0
+4 | @toll2 | toll for HOV2 | >= 0
+5 | @toll3 | toll for HOV3+ | >= 0
+6 | @trkc1 | toll for light truck | >= 0
+7 | @trkc2 | toll for medium truck | >= 0
+8 | @trkc3 | toll for heavy truck | >= 0
+
+## ferry_vehicle_fares.in
+This file does not have a header. Column means its sequence in the file.
+
+Column |EMME Attribute| Description | Value
+-------|-------------|--------
+1 | i-node | I node | > 0
+2 | j-node | J node | > 0
+3 | @toll1 | fare for SOV vehicle | >= 0
+4 | @toll2 | fare for HOV2 vehicle | >= 0
+5 | @toll3 | fare for HOV3+ vehicle | >= 0
+6 | @trkc1 | fare for light truck | >= 0
+7 | @trkc2 | fare for medium truck | >= 0
+8 | @trkc3 | fare for heavy truck | >= 0
+
+
+
+
