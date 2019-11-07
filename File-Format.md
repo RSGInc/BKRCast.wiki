@@ -16,7 +16,7 @@ _Notes: id is identical to LineID._
 This file does not have a header. Column means its sequence in the file.
 
 Column |EMME Attribute| Description | Value
--------|-------------|--------
+-------|--------------|-------------|-------
 1 | i-node | I node | > 0
 2 | j-node | J node | > 0
 3 | @toll1 | toll for SOV | >= 0
@@ -30,7 +30,7 @@ Column |EMME Attribute| Description | Value
 This file does not have a header. Column means its sequence in the file.
 
 Column |EMME Attribute| Description | Value
--------|-------------|--------
+-------|--------------|-------------|-------
 1 | i-node | I node | > 0
 2 | j-node | J node | > 0
 3 | @toll1 | fare for SOV vehicle | >= 0
