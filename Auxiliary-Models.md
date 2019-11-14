@@ -24,6 +24,21 @@ Below is a list of files residing in `inputs\supplemental` folder.
 |purp_tod_dict.json|File|
 |time_dict.json|File|
 
+Below is a list of files residing in `inputs\supplemental\generation` folder.  
+
+|Name|Type|Description|
+|:----|:----|:-----------|
+external.csv | File | Productions and attractions for externals, used in supplemental module (in new base year)
+externals-2014.csv | File | backup of externals.csv used in 2014 base year model
+pumshhxc_income-collegestudents.xlsx | File | PUMS household crossclassification data for college students
+ensembles | Directory | 
+landuse | Directory | land use for trip model (for EI/IE/EE)
+pums | Directory | PUMS household cross classification
+rates | Directory | trips rates for EI/IE/EE
+specialgenerators | Directory | Not used
+
+Below is a list of files residing in `inputs\supplemental\generation\ensembles` folder.  
+
 The seed supplemental trips are used when `run_skims_and_paths_seed_trips` is set to `True` in input_configuration.py. In that case, BKRCast used DaySim seed trips and seed supplemental trips to assign an initial demand on the network and create an initial set of skims. The seed supplemental trips can be updated from a previous model run outputs.
 
 While transferring PSRC's SoundCast model to BKRCast, the seed supplemental trips were converted from PSRC's 4k zone system to BKR's zone system using [`psrc2bkr_trips.py`](https://github.com/RSGInc/BKRCast/wiki/SoundCast-to-BKRCast#psrc2bkr_tripspy) under `psrc_to_bkrcast_scripts`. The conversion is no longer required as the supplemental trips from a previous BKRCast run (`outputs/supplemental/[tod].h5`) can be used as seed supplemental trips for any new BKRCast run.  
