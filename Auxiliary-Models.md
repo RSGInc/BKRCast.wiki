@@ -28,7 +28,7 @@ Below is a list of files residing in `inputs\supplemental\generation` folder.
 
 |Name|Type|Description|
 |:----|:----|:-----------|
-external.csv | File | Productions and attractions for externals, used in supplemental module (in new base year)
+external.csv | File | Productions and attractions for externals, being used in supplemental module (in new base year)
 externals-2014.csv | File | backup of externals.csv used in 2014 base year model
 pumshhxc_income-collegestudents.xlsx | File | PUMS household crossclassification data for college students
 ensembles | Directory | 
@@ -38,6 +38,35 @@ rates | Directory | trips rates for EI/IE/EE
 specialgenerators | Directory | Not used
 
 Below is a list of files residing in `inputs\supplemental\generation\ensembles` folder.  
+
+|Name|Type|Description|
+|:----|:----|:-----------|
+puma00.ens| |
+
+Below is a list of files residing in `inputs\supplemental\generation\landuse` folder.  
+
+|Name|Type|Description|
+|:----|:----|:-----------|
+[tazdata.in](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models/#tazdatain) | File | PSRC 4K model land use, being used in supplemental module.
+[tazdata_2014.in](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models/#tazdatain) | File | 2014 PSRC 4K model land use, backup only
+tazdata_2014.csv | File | 2014 4K model land use in csv in spreadsheet format
+
+Below is a list of files residing in `inputs\supplemental\generation\pums` folder.  
+
+|Name|Type|Description|
+|:----|:----|:-----------|
+pumshhxc_income-collegestudents.in | File | 
+pumshhxc_income-k12students.in | File | 
+pumshhxc_income-size-workers.in | File | 
+pumshhxc_income-size-workers-vehicles.in | File | 
+
+Below is a list of files residing in `inputs\supplemental\generation\rates` folder.  
+
+|Name|Type|Description|
+|:----|:----|:-----------|
+hh_triprates.in | File | 
+nonhh_triprates.in | File | 
+
 
 The seed supplemental trips are used when `run_skims_and_paths_seed_trips` is set to `True` in input_configuration.py. In that case, BKRCast used DaySim seed trips and seed supplemental trips to assign an initial demand on the network and create an initial set of skims. The seed supplemental trips can be updated from a previous model run outputs.
 
