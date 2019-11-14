@@ -166,6 +166,8 @@ Airport special generator annual growth rate:
 2020 - 2030: 2.69%  
 2030 - 2040: 2.18%  
 
+Airport trips are assumed 75% home based and 25% work based.  
+
 ## Distribution ([`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py)
 Cost and distance between an OD pair are calculated by averaging AM and PM skims. Friction factors are then calculated based on the skims, friction coefficients, auto operating cost and value of time. 
 
