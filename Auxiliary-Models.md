@@ -28,8 +28,8 @@ Below is a list of files residing in `inputs\supplemental\generation` folder.
 
 |Name|Type|Description|
 |:----|:----|:-----------|
-external.csv | File | Productions and attractions for externals, being used in supplemental module (in new base year)
-externals-2014.csv | File | backup of externals.csv used in 2014 base year model
+[external.csv](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models/#externalscsv) | File | Productions and attractions for externals, being used in supplemental module (in new base year)
+[externals-2014.csv](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models/#externalscsv) | File | backup of externals.csv used in 2014 base year model
 pumshhxc_income-collegestudents.xlsx | File | PUMS household crossclassification data for college students
 ensembles | Directory | 
 landuse | Directory | land use for trip model (for EI/IE/EE)
@@ -121,6 +121,38 @@ External stations are defined the same as in Soundcast. Below is the external lo
 
 
 Future projection can be reached by using these annual growth factors.
+
+### externals.csv
+
+Column  | Description | Values
+--------|-------------|-------
+taz     |BKRCast TAZ where external stations are located | 
+hbwpro  | HBW production | 
+colpro  | Home based collection production | 
+hsppro  | Home based shopping production  | 
+hbopro  | Home based others production  |
+schopro | Home based school production |
+wkopro  | Work based others production |
+otopro  | Other based others production |
+empty1  | |
+hbwatt  | Home based work attraction | 
+colatt  | Home based college attraction | 
+hspatt  | Home based shopping attraction | 
+hboatt  | Home based others attraction | 
+schatt  | Home based school attraction | 
+wkoatt  | Work based others attraction | 
+otoatt  | Other based others attraction | 
+empty2  | |
+hw1pro  | |
+hw2pro  | |
+hw3pro  | |
+hw4pro  | |
+hw1att  | |
+hw2att  | |
+hw3att  | |
+hw4att  | |
+
+
 
 ### Special Generators
 No special generators are defined inside BKR area. Three HBO special generators and one airport special generator are defined in externals. The same table can be found in page 34 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
