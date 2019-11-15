@@ -26,7 +26,7 @@ Column |EMME Attribute| Description | Value
 7 | @trkc2 | toll for medium truck | >= 0
 8 | @trkc3 | toll for heavy truck | >= 0
 
-**tod: am, md, pm, ni** 
+_tod: am, md, pm, ni_
   
 ## ferry_vehicle_fares.in
 This file does not have a header. Column means its sequence in the file.
