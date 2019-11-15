@@ -1,4 +1,4 @@
-BKRCast land use file is named as `parcel_urbansim.txt` by default. The parcel file location and default file name are set in [`input_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/master/input_configuration.py#L15). File structure can be found [here](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt).
+BKRCast land use file is named as [`parcel_urbansim.txt`](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt) by default. The parcel file location and default file name are set in [`input_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/master/input_configuration.py#L15).  
 
 Employment data by parcel are ESD data or derived from ESD data, and it is subject to confidential agreement with ESD.  
  
