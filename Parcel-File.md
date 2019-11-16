@@ -51,5 +51,6 @@ If BKRCast base year is inconsistent with PSRC's base year, follow these steps.
   * PIN could be duplicated.
   * PSRC_ID is missing. Need to run GIS to map PIN to PSRC_ID.
   * Some permit data will replace existing land use, while others are incremental.
-1. Run [`Prepare_household_for_concurrency.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/Prepare_household_for_concurrency.py). This could have been done when creating synthetic population for concurrecy. 
-
+2. Run [`prepare_household_for_concurrency.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/Prepare_household_for_concurrency.py). This could have been done when creating synthetic population for concurrecy.  
+3. Run [`replace_kingcounty_sqft_with_local_estimate.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/replace_kingcounty_sqft_with_local_estimate.py).
+4. Run [`UpdateParcelFilebyParcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/UpdateParcelFileByParcel.py).
