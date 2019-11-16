@@ -31,7 +31,7 @@ TAZ adjustment factors|BKR|Certain TAZ may need special treatment due to its uni
 The file assembling is done through a number of Python utility tools. Subject to data availability and horizoon year, exact steps to create a parcel file could be slightly different. Below are major steps for a few scenarios.  
 
 ### BKRCast Base Year Consistent with a PSRC Base Year
-If a BKRCast base year is consistent with PSRC's base year, request parcel file ([`parcels_urbansim.txt`](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt) and synthetic population ([`hhs_and_persons.h5`](https://github.com/bellevuewa/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5) file from PSRC. Follow the steps below to assemble a base year parcel file.  
+If a BKRCast base year is consistent with PSRC's base year, request parcel file ([`parcels_urbansim.txt`](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)) and synthetic population ([`hhs_and_persons.h5`](https://github.com/bellevuewa/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)) file from PSRC. Follow the steps below to assemble a base year parcel file.  
 1. Run [`Convert_PSRC_TAZ_to_BKRCastTAZ_in_parcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/PSRC2BKR/Convert_PSRC_TAZ_to_BKRCastTAZ_in_parcel.py) on the PSRC parcel file to convert PSRC TAZ to BKRCast TAZ.
 1. Run [`Convert_PSRC_TAZ_to_BKRCastTAZ_pop.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/PSRC2BKR/Convert_PSRC_TAZ_to_BKRCastTAZ_pop.py) on the PSRC synthetic population to convert PSRC TAZ to BKRCast TAZ.
 1. Run [`replace_kingcounty_sqft_with_local_estimate.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/replace_kingcounty_sqft_with_local_estimate.py) on King County Assessor's data to replace a subset of KCA data with local estimate.
@@ -46,4 +46,10 @@ If BKRCast base year is inconsistent with PSRC's base year, follow these steps.
 1. Run[`UpdateParcelFileByParcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/UpdateParcelFileByParcel.py) to assemble final parcel file for BKRCast. 
 1. (optional)[`restore_parking_cost.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/restore_parking_cost.py) to restore parking information (number of stalls and cost for short term and long term) to a particular model year settings.
 
+### Create Parcel File for Concurrecy
+1. Clean the permit dataset. There is no tool to automate file cleaning so far. A few things are highlighted:
+  * PIN could be duplicated.
+  * PSRC_ID is missing. Need to run GIS to map PIN to PSRC_ID.
+  * Some permit data will replace existing land use, while others are incremental.
+1. Run [`Prepare_household_for_concurrency.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/Prepare_household_for_concurrency.py). This could have been done when creating synthetic population for concurrecy. 
 
