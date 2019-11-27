@@ -4,7 +4,7 @@ Auxiliary models includes the following sections:
     * [Update to Future Year](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#update_to_Future_Year)  
 
 # Supplemental
-Supplemental models include external trips, group quarters and special generators. These trips are modeled in traditional 4-step trip model. External trips include internal-external, external-internal, and external-external trips. The first two types of external trips are estimated by trip generation model [`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py). [`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py) to distribute trips and create OD matrics.  
+Supplemental models include external trips, group quarters and special generators. These trips are modeled in traditional 4-step trip model. External trips include internal-external, external-internal, and external-external trips. The first two types of external trip ends are estimated by trip generation model [`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py). The trip ends of externals-externals, internal-external, external-internal, group quarters and special generators are then balanced by [`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py), and distributed by [`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py). OD matrices for supplemental passenger trips are then created.  
 
 More details can be found from [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
 
