@@ -217,4 +217,4 @@ VEHICLES
 30|	b|	M-Boe|	2.00|	44|	57|	0.00|	0.00|	0.00|	0.00|
 
 # Peak Hour Factors
-
+We assume PM peak hour take 35% of PM peak period, and AM peak hour 38%.
