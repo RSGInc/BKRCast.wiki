@@ -5,7 +5,7 @@ Network in BKRCast is a combination of Soundcast network and BKR network. Inside
 * [Mode](https://github.com/bellevuewa/BKRCast/wiki/Networks#Mode)
 * [Functions](https://github.com/bellevuewa/BKRCast/wiki/Networks#functions)
 * [Transit Lines](https://github.com/bellevuewa/BKRCast/wiki/Networks#Transit_Lines)
-* [Transit Fare](Networks#Transit_Fare)
+* [Transit Fare](Networks#Transit-Fare)
 * [Peak Hour Factors](https://github.com/bellevuewa/BKRCast/wiki/Networks#Peak_Hour_Factors)
 
 # Node
@@ -218,7 +218,7 @@ VEHICLES
 30|	b|	M-Boe|	2.00|	44|	57|	0.00|	0.00|	0.00|	0.00|
 
 # Transit Fare
-Transit fare for AM and MD time periods are defined in external files located in `[inputs\Fares](https://github.com/bellevuewa/BKRCast/wiki/Inputs#fares)` folder.  
+Transit fare for AM and MD time periods are defined in external files located in [`inputs\Fares`](https://github.com/bellevuewa/BKRCast/wiki/Inputs#fares) folder.  
 
 Transit fare zones are defined as follows.  
 
