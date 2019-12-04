@@ -5,6 +5,7 @@ Network in BKRCast is a combination of Soundcast network and BKR network. Inside
 * [Mode](https://github.com/bellevuewa/BKRCast/wiki/Networks#Mode)
 * [Functions](https://github.com/bellevuewa/BKRCast/wiki/Networks#functions)
 * [Transit Lines](https://github.com/bellevuewa/BKRCast/wiki/Networks#Transit_Lines)
+* [Transit Fare](Networks#Transit_Fare)
 * [Peak Hour Factors](https://github.com/bellevuewa/BKRCast/wiki/Networks#Peak_Hour_Factors)
 
 # Node
@@ -215,6 +216,22 @@ VEHICLES
 28|	b|	M-DART|	1.50|	18|	23|	0.00|	0.00|	0.00|	0.00|
 29|	b|	M-WFSC|	0.00|	54|	70|	0.00|	0.00|	0.00|	0.00|
 30|	b|	M-Boe|	2.00|	44|	57|	0.00|	0.00|	0.00|	0.00|
+
+# Transit Fare
+Transit fare for AM and MD time periods are defined in external files located in `[inputs\Fares](https://github.com/bellevuewa/BKRCast/wiki/Inputs#fares)` folder.  
+
+Transit fare zones are defined as follows.  
+
+Zone | Description
+-----|-------------
+gt1 | Seattle ride free
+gt2 | Seattle 
+gt3 | King County
+gt4 | Everett transit
+gt5 | Snohomish County
+gt6 | Pierce County
+gt7 | Kitsap County
+gt8 | Kitsap - walk to ferry
 
 # Peak Hour Factors
 We assume PM peak hour take 35% of PM peak period, and AM peak hour 38%.
