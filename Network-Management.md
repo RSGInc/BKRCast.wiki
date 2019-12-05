@@ -16,9 +16,9 @@ vdf|@exist_vdf|@imp_vdf
 speed (ul2)|@exist_speed|@imp_speed
 project label||@project_label
 project year||@project_year
-HOT/HOV Flag|@hot|HOV if @hot=1, HOT if @hot=2
-Existing HOT|@exist_hot - 1 for HOV|
-Future HOT||@imp_hot - 2 for HOT
+HOT/HOV Flag|@tolllane|HOV if @tolllane=3, HOT 2 Plus if @tolllane=2, HOT 3 Plus if @tolllane=1
+Existing HOT|@exist_hot - 3 for HOV, 2 for HOT 2 Plus
+Future HOT||@imp_hot - 1 for HOT 3 Plus
 
 The existing condition is for Year 2014. the future improvement includes project upto Year 2035. The macro, "BKRCast_roadnetwork_setup_wbike_wHOT.mac", was developed to populate the network for the desired year. The master network database will be kept up to date when a new project is funded and needs be added to the model network.
 
