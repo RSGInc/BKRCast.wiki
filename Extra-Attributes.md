@@ -26,6 +26,6 @@ LINK|@subarea|BKR Subarea|-1.0
 LINK|@Kirkland_slid|Screenlines for Kirkland only|0.0
 LINK|@project_year|Project Year|0.0
 LINK|@project_label|Project Label|0.0
-LINK|@hot|HOV/HOT Status|0.0
+LINK|@tolllane|HOV/HOT Status|0.0
 TRANSIT_LINE|@nihdwy|headway at night|999.0
 
