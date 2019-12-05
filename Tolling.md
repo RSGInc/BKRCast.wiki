@@ -27,7 +27,7 @@ md   |  10
 pm   |  35
 ni   |  10
 
-HOT lane tolling can be turned on/off using `add_hot_lane_tolls` variable, which is defined in `emme_configuration.py`. The actual toll by link is calculted by `link.length * hot_rate` and saved in `@toll1` (SOV) and `@toll2` (HOV2). HOV3+ does not need to pay toll.  
+HOT lane tolling can be turned on/off using `add_hot_lane_tolls` variable, which is defined in `emme_configuration.py`. The actual toll by link is calculted by `link.length * hot_rate` and saved in `@toll1` (SOV), `@toll2` (HOV2) and `@trkc1` (light truck). HOV3+ does not need to pay toll.  
 
 
 # Distance Tolling (VMT Tolling)
