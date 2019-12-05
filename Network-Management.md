@@ -20,7 +20,7 @@ HOT/HOV Flag|@tolllane|HOV if @tolllane=3, HOT 2 Plus if @tolllane=2, HOT 3 Plus
 Existing HOT|@exist_hot - 3 for HOV, 2 for HOT 2 Plus
 Future HOT||@imp_hot - 1 for HOT 3 Plus
 
-The existing condition is for Year 2014. the future improvement includes project upto Year 2035. The macro, "BKRCast_roadnetwork_setup_wbike_wHOT.mac", was developed to populate the network for the desired year. The master network database will be kept up to date when a new project is funded and needs be added to the model network.
+The existing condition is for Year 2014. the future improvement includes project upto Year 2035. The macro, "BKRCast_ALL_NETWORK_SETUP_wTolllane_120519.mac", was developed and updated to populate the network for the desired year. The master network database will be kept up to date when a new project is funded and needs be added to the model network.
 
 It should be noted that vdf cannot be zero. Therefore, for the links which should not exist when creating the network for a particular year, the vdf is should be set to 24. The function of vdf 24 is equal to 99999 to make sure the travel time is high enough and no trip would be assigned on those links. The @exist_vdf would be coded 24 for the future improvement project links in the master network. On the other hand, the @imp_vdf would be coded 24 for those links would be removed and replaced by new links (roads) for improvements.  
 
