@@ -10,7 +10,7 @@ The following table lists the directories and files in `inputs` folder under the
 |**Land Use**|
 |[accessibility](https://github.com/RSGInc/BKRCast/wiki/Inputs#accessibility)|Directory|Parcel accessibility (buffer) inputs|
 |[2014](https://github.com/RSGInc/BKRCast/wiki/Inputs#2014)|Directory|Land-use and skim inputs for 2014 scenario|
-|[lu_type.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#lu_typecsv)|File|Land-use type definitions (land use type data is not used in the Daysim model)|
+|[lu_type.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format/lu_typecsv)|File|Land-use type definitions (land use type data is not used in the Daysim model)|
 |**DaySim**|
 |[parcels_urbansim.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|File|Primary parcel file; this is an input to accessibility calculations that produces a buffered parcel file for DaySim|
 |[node_index_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-index-file-node_index_2014txt)|File|Node index file|
@@ -94,8 +94,8 @@ The `landuse` subdirectory contains files for accessibility calculations:
 
 |File|Description|
 |:----|:----|
-|daily_parking_costs.csv|Daily parking cost in format: ensemble, avg. daily cost
-|hourly_parking_costs.csv|Hourly parking cost in format: ensemble, avg. hourly cost
+|[daily_parking_costs.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#daily_parking_costscsv)|Daily parking cost in format: ensemble, avg. daily cost
+|[hourly_parking_costs.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#hourly_parking_costscsv)|Hourly parking cost in format: ensemble, avg. hourly cost
 |hh_and_persons.h5|Synthetic population in HDF5 format; the file contains `Household` and `Person` data
 |distribute_jblm_jobs.csv|Format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
 |parcels_urbansum.txt|Input parcel file with land-use data
@@ -139,17 +139,6 @@ The buffer variables that DaySim uses include:
 In addition, DaySim also uses the distance from the parcel centroid to the nearest transit stop (by transit sub-mode, if relevant), as well as the distance to the nearest open space area while simulating models.
 
 The accessibility process requires all street network (all_streets_links_2014.csv and all_streets_nodes_2014.csv) inputs to determine parcel to parcel, parcel to intersection and parcel to transit stop distance. The process calculates buffer variables for a parcel by summing landuse variables of all parcels within a certain buffer distance of the particular parcel. As BKRCast is based on SoundCast, the all-street network is provided by PSRC. The all-street network is generally denser than the EMME highway network. The all-street network can be updated when there are significant changes in the network (more or fewer links). As the accessibility calculations use only link length (distance), the other link or node attributes do not matter. 
-
-### lu_type.csv
-The file contains land-use type definitions:
-
-|Field|Description|
-|:----|:----|
-|description|Land-use description
-|generic_land_use_type_id|Generic land-use ID
-|land_use_name|Land-use type
-|land_use_type_id|Land-use ID
-|unit_name|Unit: building_sqft or parcel_sqft
 
 ## DaySim
 
