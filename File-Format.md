@@ -32,6 +32,19 @@ HR_COST | hourly parking cost
 
 _Location: inputs\\_
 
+### lu_type.csv
+The file contains land-use type definitions:
+
+|Field|Description|
+|:----|:----|
+|description|Land-use description
+|generic_land_use_type_id|Generic land-use ID
+|land_use_name|Land-use type
+|land_use_type_id|Land-use ID
+|unit_name|Unit: building_sqft or parcel_sqft
+
+_Location: inputs\\_
+
 ## parking_gz.csv
 
 Column | Description
