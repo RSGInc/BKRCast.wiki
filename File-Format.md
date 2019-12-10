@@ -1,33 +1,10 @@
-## sc_headways.csv
+## daily_parking_costs.csv
 
-Column | Description | Value
--------|-------------|--------
-LineID | transit line ID | > 0
-hdw_6to9 | headway for AM | > 0, <= 999
-hdw_9to1530 | headway for MD | > 0, <= 999
-hdw_1530to1830 | headway for PM | > 0, <= 999
-hdw_1830to6 | headway for NI | > 0, <= 999
-id | transit line ID | > 0
+Column | Description
+-------|--------------
+ENS | EMME ensemble gz
+DAY_COST | daily parking cost
 
-
-_Notes: id is identical to LineID._  
-
-## [tod]_roadway_tools.in
-This file does not have a header. Column means its sequence in the file.
-
-Column |EMME Attribute| Description | Value
--------|--------------|-------------|-------
-1 | i-node | I node | > 0
-2 | j-node | J node | > 0
-3 | @toll1 | toll for SOV | >= 0
-4 | @toll2 | toll for HOV2 | >= 0
-5 | @toll3 | toll for HOV3+ | >= 0
-6 | @trkc1 | toll for light truck | >= 0
-7 | @trkc2 | toll for medium truck | >= 0
-8 | @trkc3 | toll for heavy truck | >= 0
-
-_tod: am, md, pm, ni_
-  
 ## ferry_vehicle_fares.in
 This file does not have a header. Column means its sequence in the file.
 
@@ -41,14 +18,6 @@ Column |EMME Attribute| Description | Value
 6 | @trkc1 | fare for light truck | >= 0
 7 | @trkc2 | fare for medium truck | >= 0
 8 | @trkc3 | fare for heavy truck | >= 0
-
-
-## daily_parking_costs.csv
-
-Column | Description
--------|--------------
-ENS | EMME ensemble gz
-DAY_COST | daily parking cost
 
 ## hourly_parking_costs.csv
 
@@ -64,4 +33,32 @@ Column | Description
 ENS | EMME ensemble 
 TAZ | PSRC Soundcast TAZ
 
+## [tod]_roadway_tolls.in
+This file does not have a header. Column means its sequence in the file.
+
+Column |EMME Attribute| Description | Value
+-------|--------------|-------------|-------
+1 | i-node | I node | > 0
+2 | j-node | J node | > 0
+3 | @toll1 | toll for SOV | >= 0
+4 | @toll2 | toll for HOV2 | >= 0
+5 | @toll3 | toll for HOV3+ | >= 0
+6 | @trkc1 | toll for light truck | >= 0
+7 | @trkc2 | toll for medium truck | >= 0
+8 | @trkc3 | toll for heavy truck | >= 0
+
+_tod: am, md, pm, ni_
+
+## sc_headways.csv
+
+Column | Description | Value
+-------|-------------|--------
+LineID | transit line ID | > 0
+hdw_6to9 | headway for AM | > 0, <= 999
+hdw_9to1530 | headway for MD | > 0, <= 999
+hdw_1530to1830 | headway for PM | > 0, <= 999
+hdw_1830to6 | headway for NI | > 0, <= 999
+id | transit line ID | > 0
+
+_Notes: id is identical to LineID._  
  
