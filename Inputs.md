@@ -110,36 +110,6 @@ The `seed_skims` sub-directory contains seed skims for four time periods. These 
 |1530to1830.h5|Skims for AM period (3:30 p.m. to 6:30 p.m.)
 |1830to6.h5|Skims for AM period (6:30 p.m. to 6:00 a.m.)
 
-### accessibility
-This directory contains input files for parcel accessibility calculations; the accessibility calculations involve generating a buffered parcel file:
-
-|File|Description|
-|:----|:----|
-|all_streets_links_2014.csv|All street network links in format: from_node, to_node, length
-|all_streets_nodes_2014.csv|All street nodes in format: node_id, x_coord (feet), y_coord (feet)
-|distribute_jblm_jobs.csv|Format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-|enlisted_personnel.csv| Not needed?
-|parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-|parcels_urbansim.txt|Input parcel file with landuse data
-|PugetSoundNetwork.h5|Not needed?
-|PugetSoundNetworkAddons.h5|Not needed?
-|transit_stops_2014.csv|A list of transit stops with submode flags; the file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
-
-In DaySim, it is important to have measures not only of within a particular parcel but also what lies in the area immediately surrounding each parcel. These measures are created by defining a “buffer” area around each parcel and counting what lies inside the buffer. These variables can then be used in DaySim in a way similar to how zonal land use and density variables are used in TAZ-based models, with the advantage that the buffer is defined in exactly the same way for each parcel. The process of calculating buffered variables is called accessibility calculations. 
-
-The buffer variables that DaySim uses include:
-
-* The number of households in the buffer;
-* Employment (number of jobs) in the buffer in various employment sectors;
-* Enrollment in schools in the buffer, segmented by grade schools and colleges;
-* The number of spaces and average price of paid off-street parking in the buffer;
-* The number of transit stops within the buffer (segmented by sub-mode, if relevant);
-* The number of street intersections in the buffer, segmented by 1-node (dead-end or cul-de-sac), 3-node (T-junction), and 4+node intersections
-
-In addition, DaySim also uses the distance from the parcel centroid to the nearest transit stop (by transit sub-mode, if relevant), as well as the distance to the nearest open space area while simulating models.
-
-The accessibility process requires all street network (all_streets_links_2014.csv and all_streets_nodes_2014.csv) inputs to determine parcel to parcel, parcel to intersection and parcel to transit stop distance. The process calculates buffer variables for a parcel by summing landuse variables of all parcels within a certain buffer distance of the particular parcel. As BKRCast is based on SoundCast, the all-street network is provided by PSRC. The all-street network is generally denser than the EMME highway network. The all-street network can be updated when there are significant changes in the network (more or fewer links). As the accessibility calculations use only link length (distance), the other link or node attributes do not matter. 
-
 ## DaySim
 
 ### Primary Parcel File (parcels_urbansim.txt)
