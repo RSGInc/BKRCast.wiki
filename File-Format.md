@@ -102,3 +102,18 @@ id | transit line ID | > 0
 
 _Notes: id is identical to LineID._  
 _Location: inputs\\_ 
+
+## transit_stops_2014.csv
+
+Column | Description | Value
+-------|-------------|--------
+light_rail | flag for light rail stop (1 = yes, 0 = no) | 1/0
+commuter_rail | flag for commuter rail stop (1 = yes, 0 = no) | 1/0
+brt | flag for BRT stop (1 = yes, 0 = no) | 1/0
+ferry | flag for ferry stop (1 = yes, 0 = no) | 1/0
+bus | flag for bus stop (1 = yes, 0 = no) | 1/0
+express | flag for express bus stop (1 = yes, 0 = no) | 1/0
+x | X coordinate | 
+y | Y coordinate | 
+
+_Location: `base_inputs\\landuse`
