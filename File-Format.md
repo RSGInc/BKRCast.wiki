@@ -41,3 +41,27 @@ Column |EMME Attribute| Description | Value
 6 | @trkc1 | fare for light truck | >= 0
 7 | @trkc2 | fare for medium truck | >= 0
 8 | @trkc3 | fare for heavy truck | >= 0
+
+
+## daily_parking_costs.csv
+
+Column | Description
+-------|--------------
+ENS | EMME ensemble gz
+DAY_COST | daily parking cost
+
+## hourly_parking_costs.csv
+
+Column | Description
+-------|--------------
+ENS | EMME ensemble gz
+HR_COST | hourly parking cost
+
+## parking_gz.csv
+
+Column | Description
+-------|------------
+ENS | EMME ensemble 
+TAZ | PSRC Soundcast TAZ
+
+ 
