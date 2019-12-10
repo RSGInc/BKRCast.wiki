@@ -1,3 +1,21 @@
+## all_streets_links_2014.csv
+Column | Description
+-------|--------------
+from_node_id | node id (in all street network)
+to_node_id   | node id (in all street network)
+shape_length | link length
+
+_Location: inputs\\accessibility_
+
+## all_streets_nodes_2014.csv
+Column | Description
+-------|--------------
+node_id| node id (in all street network)
+x      | X coordinate
+y      | y coordinate
+
+_Location: inputs\\accessibility_
+
 ## daily_parking_costs.csv
 
 Column | Description
