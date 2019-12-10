@@ -10,7 +10,7 @@ The following table lists the directories and files in `inputs` folder under the
 |**Land Use**|
 |[accessibility](https://github.com/RSGInc/BKRCast/wiki/Inputs#accessibility)|Directory|Parcel accessibility (buffer) inputs|
 |[2014](https://github.com/RSGInc/BKRCast/wiki/Inputs#2014)|Directory|Land-use and skim inputs for 2014 scenario|
-|[lu_type.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format/lu_typecsv)|File|Land-use type definitions (land use type data is not used in the Daysim model)|
+|[lu_type.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#lu_typecsv)|File|Land-use type definitions (land use type data is not used in the Daysim model)|
 |**DaySim**|
 |[parcels_urbansim.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|File|Primary parcel file; this is an input to accessibility calculations that produces a buffered parcel file for DaySim|
 |[node_index_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-index-file-node_index_2014txt)|File|Node index file|
