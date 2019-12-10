@@ -5,6 +5,8 @@ Column | Description
 ENS | EMME ensemble gz
 DAY_COST | daily parking cost
 
+_Location: inputs\\_
+
 ## ferry_vehicle_fares.in
 This file does not have a header. Column means its sequence in the file.
 
@@ -19,6 +21,8 @@ Column |EMME Attribute| Description | Value
 7 | @trkc2 | fare for medium truck | >= 0
 8 | @trkc3 | fare for heavy truck | >= 0
 
+_Location: inputs\\tolls\\_
+
 ## hourly_parking_costs.csv
 
 Column | Description
@@ -26,12 +30,16 @@ Column | Description
 ENS | EMME ensemble gz
 HR_COST | hourly parking cost
 
+_Location: inputs\\_
+
 ## parking_gz.csv
 
 Column | Description
 -------|------------
 ENS | EMME ensemble 
 TAZ | PSRC Soundcast TAZ
+
+_Location: inputs\\_
 
 ## [tod]_roadway_tolls.in
 This file does not have a header. Column means its sequence in the file.
@@ -47,7 +55,8 @@ Column |EMME Attribute| Description | Value
 7 | @trkc2 | toll for medium truck | >= 0
 8 | @trkc3 | toll for heavy truck | >= 0
 
-_tod: am, md, pm, ni_
+_tod: am, md, pm, ni_  
+_Location: inputs\\tolls\\_
 
 ## sc_headways.csv
 
@@ -61,4 +70,4 @@ hdw_1830to6 | headway for NI | > 0, <= 999
 id | transit line ID | > 0
 
 _Notes: id is identical to LineID._  
- 
+_Location: inputs\\_ 
