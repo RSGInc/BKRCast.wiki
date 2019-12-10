@@ -8,7 +8,7 @@ The following table lists the directories and files in `inputs` folder under the
 |[Fares](https://github.com/RSGInc/BKRCast/wiki/Inputs#fares)|Directory|Transit fare files|
 |[tolls](https://github.com/RSGInc/BKRCast/wiki/Inputs#tolls)|Directory|Toll inputs|
 |**Land Use**|
-|[accessibility](https://github.com/RSGInc/BKRCast/wiki/Inputs#accessibility)|Directory|Parcel accessibility (buffer) inputs|
+|[accessibility](https://github.com/bellevuewa/BKRCast/wiki/Accessibility#accessibility)|Directory|Parcel accessibility (buffer) inputs|
 |[2014](https://github.com/RSGInc/BKRCast/wiki/Inputs#2014)|Directory|Land-use and skim inputs for 2014 scenario|
 |[lu_type.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#lu_typecsv)|File|Land-use type definitions (land use type data is not used in the Daysim model)|
 |**DaySim**|
