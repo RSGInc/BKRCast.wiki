@@ -89,17 +89,19 @@ The following table lists input files providing cost (tolls or fare) to use the 
 The following table lists land-use and seed skim inputs for the 2014 scenario; in the beginning of a model run, these inputs are copied to corresponding directories. The directory contains two subdirectories:
 * landuse
 * seed_skims
+* accessibility
 
 The `landuse` subdirectory contains files for accessibility calculations:
 
-|File|Description|
-|:----|:----|
-|[daily_parking_costs.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#daily_parking_costscsv)|Daily parking cost in format: ensemble, avg. daily cost
-|[hourly_parking_costs.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#hourly_parking_costscsv)|Hourly parking cost in format: ensemble, avg. hourly cost
-|hh_and_persons.h5|Synthetic population in HDF5 format; the file contains `Household` and `Person` data
-|distribute_jblm_jobs.csv|Format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-|parcels_urbansum.txt|Input parcel file with land-use data
-|parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
+File|Description
+----|----
+[daily_parking_costs.csv](File-Format#daily_parking_costscsv)|Daily parking cost 
+[hourly_parking_costs.csv](File-Format#hourly_parking_costscsv)|Hourly parking cost
+hh_and_persons.h5|Synthetic population in HDF5 format; the file contains `Household` and `Person` data
+distribute_jblm_jobs.csv|Format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
+parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
+[transit_stops_2014.csv](File-Format#transit_stops_2014csv) | transit stops 
+[parking_gz.csv](File-Format#parking_gzcsv) | EMME ensemble (gz) for parking
 
 The `seed_skims` sub-directory contains seed skims for four time periods. These skims are used to speed up run time. The seed skims can be updated by simply copying them from a previous model run and put in this sub-folder. When `run_skims_and_paths_seed_trips` is set to `False` and `run_copy_seed_skims` is set to `True` in [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py), the model copies these skims to the `inputs` folder for DaySim to use. Alternatively, if you do not want to use seed skims, set `run_skims_and_paths_seed_trips` to `True` and the model will build an initial set of skims (travel times, costs and distances) using DaySim seed trips.
 
@@ -109,6 +111,13 @@ The `seed_skims` sub-directory contains seed skims for four time periods. These 
 |9to1530.h5|Skims for MD period (9:00 a.m. to 3:30 p.m.)
 |1530to1830.h5|Skims for AM period (3:30 p.m. to 6:30 p.m.)
 |1830to6.h5|Skims for AM period (6:30 p.m. to 6:00 a.m.)
+
+The `accessibility` folder has two files. 
+
+File|Description
+----|-----------
+[all_streets_links_2014.csv](File-Format#all_streets_links_2014csv) | all street network link file
+[all_streets_nodes_2014.csv](File-Format#all_streets_nodes_2014csv) | all street network node file
 
 ## DaySim
 
