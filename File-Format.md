@@ -5,7 +5,7 @@ from_node_id | node id (in all street network)
 to_node_id   | node id (in all street network)
 shape_length | link length
 
-_Location: inputs\\accessibility_
+_Location: `base_inputs`\\accessibility_
 
 ## all_streets_nodes_2014.csv
 Column | Description
@@ -14,7 +14,7 @@ node_id| node id (in all street network)
 x      | X coordinate
 y      | y coordinate
 
-_Location: inputs\\accessibility_
+_Location: `base_inputs`\\accessibility_
 
 ## daily_parking_costs.csv
 
@@ -23,7 +23,7 @@ Column | Description
 ENS | EMME ensemble gz
 DAY_COST | daily parking cost
 
-_Location: inputs\\_
+_Location: `base_inputs`\\landuse_
 
 ## ferry_vehicle_fares.in
 This file does not have a header. Column means its sequence in the file.
@@ -48,7 +48,7 @@ Column | Description
 ENS | EMME ensemble gz
 HR_COST | hourly parking cost
 
-_Location: inputs\\_
+_Location: `base_inputs`\\landuse_
 
 ### lu_type.csv
 The file contains land-use type definitions:
@@ -70,7 +70,7 @@ Column | Description
 ENS | EMME ensemble 
 TAZ | PSRC Soundcast TAZ
 
-_Location: inputs\\_
+_Location: `base_inputs`\\landuse_
 
 ## [tod]_roadway_tolls.in
 This file does not have a header. Column means its sequence in the file.
@@ -101,7 +101,7 @@ hdw_1830to6 | headway for NI | > 0, <= 999
 id | transit line ID | > 0
 
 _Notes: id is identical to LineID._  
-_Location: inputs\\_ 
+_Location: inputs\\networks_ 
 
 ## transit_stops_2014.csv
 
