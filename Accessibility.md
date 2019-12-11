@@ -1,18 +1,44 @@
 # Parking
 If the [`base_year`](https://github.com/bellevuewa/BKRCast/blob/143c9a7afc6a648050690b3fe92d170a3cadcde9/input_configuration.py#L16)is not equal to [`scenario_name`](https://github.com/bellevuewa/BKRCast/blob/143c9a7afc6a648050690b3fe92d170a3cadcde9/input_configuration.py#L17), daily and hourly parking cost residing in the parcel file will be updated by a script named [`update_parking.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/utils/update_parking.py), which is located in `scripts\utils` folder. New parking costs are provided by two external files. File names and formats are shown as follows.  
 
-Input File | Location | Description
------------|----------|-------------
-[daily_parking_costs.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#daily_parking_costscsv)  | inputs\ | new daily parking cost by ensemble
-[hourly_parking_costs.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#hourly_parking_costscsv) | inputs\ | new hourly parking cost by ensemble
-[parking_gz.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#parking_gzcsv) | inputs\ | EMME ensemble (gz) for parking cost 
+Input File | Location | Description | Source 
+-----------|----------|-------------|-------
+[daily_parking_costs.csv](File-Format#daily_parking_costscsv)  | inputs\accessibility | new daily parking cost by ensemble | copied from `base_inputs\landuse` folder
+[hourly_parking_costs.csv](File-Format#hourly_parking_costscsv) | inputs\accessibility | new hourly parking cost by ensemble | copied from `base_inputs\landuse` folder
+[parking_gz.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#parking_gzcsv) | inputs\ | EMME ensemble (gz) for parking cost | copied from `base_inputs\landuse` folder
 
 At this time, PSRCTAZ and its ensemble gz are used to relate parcel file and new parking cost. It is because PSRC has defined districts of parking cost and our BKRCast TAZ outside of Eastside area are too big to incorporate PSRC's parking cost district. It can be changed later.  
 
-Daily and hourly parking spaces (`PARKDY_P` and `PARKHR_P`) will not be updated by `update_parking.py`. This information needs to be manually updated in parcel file. For parcels in districts with non-zero parking costs, each parcel is assumed to have minimum number of parking spaces. For now, **region-wide average parking space per parcel** is assumed for parcels with zero parking spaces and non-zero parking cost.  
+Daily and hourly parking spaces (`PARKDY_P` and `PARKHR_P`) will not be updated by `update_parking.py`. This information needs to be manually updated in parcel file. For parcels in districts with non-zero parking costs, each parcel is assumed to have minimum number of parking spaces. For now, **region-wide average parking space per parcel** is assumed for parcels with zero parking spaces and non-zero parking cost. The parcel file with updated parking price is saved in `inputs\accessibility\` folder.
 
 
 # Accessibility
+This directory contains input files for parcel accessibility calculations; the accessibility calculations involve generating a buffered parcel file:
+
+File | Description | Source
+-----|-------------|--------
+[all_streets_links_2014.csv](File-Format#all_streets_links_2014csv)|All street network links | copied from `base_inputs\accessibility` folder
+[all_streets_nodes_2014.csv](File-Format#all_streets_nodes_2014csv)|All street nodes | copied from `base_inputs\accessibility` folder 
+distribute_jblm_jobs.csv| jobs in JBLM | copied from `base_inputs\landuse` folder
+parcels_military.csv | Military parcel employment | copied from `base_inputs\landuse` folder
+[transit_stops_2014.csv](File-Format#transit_stops_2014csv)|A list of transit stops with submode flags | copied from `base_inputs\landuse` folder
+
+
+In DaySim, it is important to have measures not only of within a particular parcel but also what lies in the area immediately surrounding each parcel. These measures are created by defining a “buffer” area around each parcel and counting what lies inside the buffer. These variables can then be used in DaySim in a way similar to how zonal land use and density variables are used in TAZ-based models, with the advantage that the buffer is defined in exactly the same way for each parcel. The process of calculating buffered variables is called accessibility calculations. 
+
+The buffer variables that DaySim uses include:
+
+* The number of households in the buffer;
+* Employment (number of jobs) in the buffer in various employment sectors;
+* Enrollment in schools in the buffer, segmented by grade schools and colleges;
+* The number of spaces and average price of paid off-street parking in the buffer;
+* The number of transit stops within the buffer (segmented by sub-mode, if relevant);
+* The number of street intersections in the buffer, segmented by 1-node (dead-end or cul-de-sac), 3-node (T-junction), and 4+node intersections
+
+In addition, DaySim also uses the distance from the parcel centroid to the nearest transit stop (by transit sub-mode, if relevant), as well as the distance to the nearest open space area while simulating models.
+
+The accessibility process requires all street network (all_streets_links_2014.csv and all_streets_nodes_2014.csv) inputs to determine parcel to parcel, parcel to intersection and parcel to transit stop distance. The process calculates buffer variables for a parcel by summing landuse variables of all parcels within a certain buffer distance of the particular parcel. As BKRCast is based on SoundCast, the all-street network is provided by PSRC. The all-street network is generally denser than the EMME highway network. The all-street network can be updated when there are significant changes in the network (more or fewer links). As the accessibility calculations use only link length (distance), the other link or node attributes do not matter. 
+
 
 
 
