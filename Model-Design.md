@@ -6,4 +6,9 @@ In preparation for a run, the BKRCast model first performs accessibility calcula
 
 The model system executes iteratively after validating demand model inputs. First, the model system runs only work and school location choice models in DaySim to build stable work and school location shadow prices. After three iterations of the shadow price run, demand estimates are produced. There are two primary types of demand components in the model system: DaySim resident demand and auxiliary demand (trucks, nonresidents, special generators, and group quarters). DaySim predicts the daily activity patterns of all regional residents when they travel within the region. The auxiliary models predict other components of the overall travel demand, such as truck demand, external demand, special generators including airport demand, and group quarters demand. The model system combines the DaySim -generated and auxiliary-models demand, assigns it to highway and transit networks, and generates revised estimates of network impedance. These revised impedance are then fed back into DaySim and the auxiliary models to produce new demand estimates. The model system uses successive averaging to achieve equilibrated results. 
 
-After three feedback loops or user-defined model convergence, whichever is reached first, the model system produces detailed reports containing summaries of model outputs. In the end before completing the run, the intermediate files are organized/cleaned-up.
+After three feedback loops or user-defined model convergence, whichever is reached first, the model system produces detailed reports containing summaries of model outputs. In the end before completing the run, the intermediate files are organized/cleaned-up.  
+
+
+The chart below shall depicts how modules are related in terms of file inputs and outputs.
+
+![model-file_flow.png](images/model-file_flow.png) 
