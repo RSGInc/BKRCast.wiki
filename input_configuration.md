@@ -30,22 +30,23 @@ The following is a complete list of settings and their descriptions:
 |parcels_file_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new/ inputs/ 2014/landuse'| Primary parcel file location; this needs to be updated for a new setup
 |base_year|'2014'|Base year
 |scenario_name|'2014'|Scenario name; this is the name of the folder with scenario inputs under the inputs folder 
-|daysim_code|'[working_folder]/ daysim_2016'|Path of the folder with DaySim executable 
-|main_inputs_folder|'[working_folder]/ inputs'|Path of the inputs folder 
-|base_inputs|main_inputs_folder + scenario_name|Path of the scenario inputs
+|daysim_code|`[working_folder]/ daysim_2016`|Path of the folder with DaySim executable 
+|main_inputs_folder|`[working_folder]/ inputs`|Path of the inputs folder 
+|base_inputs|`main_inputs_folder + Scenario_name`|Path of the scenario inputs
 |modeller_initial|anything less than 4 characters|initial of the model operator
 |master_project|'LoadTripTables'|Master project name
 |**<a name="subprocessflags">Subprocess Flags</a>**|
 |run_update_parking|False|Flag to update parking; set to `True` if new parking data or a future-year scenario|
 |run_accessibility_calcs|True| Flag to run accessibility (parcel buffering) calculations; set to `True` if an updated primary parcel file with new land-use data|
 |run_copy_daysim_code|True|Flag to copy DaySim code to the DaySim directory used in the model; set to `True` if a new setup  is created or DaySim code is updated in the DaySim folder
+|run_copy_input_files|True|Flag to copy scenario input files to appropriate locations for the next model run
 |run_setup_emme_project_folders|True|Flag to set up Emme project folders; set to `True` for a new setup
 |run_setup_emme_bank_folders|True|Flag to set up Emme bank folder; set to `True` for a new setup
 |run_copy_seed_supplemental_trips|True|Flag to copy seed supplemental trips; set to `True` unless trips under `outputs/supplemental` are already available|
 |run_import_networks|True|Flag to import network; this switch can be set to `False` while debugging and once a previous run has already imported the network to the Emme database; it is recommended to set this to `True` while doing a full model run
 |run_copy_seed_skims|True|Flag to copy seed skims that DaySim will use on the first iteration; if this switch is set to `True`, confirm availability of skims under `base_inputs +'/seed_skims'`; set to `False` to have model start building skims using DaySim seed trips or if skims have already been started under the `inputs` folder
 |create_no_toll_network|True|Flag to create no toll network|
-|run_skims_and_paths_seed_trips|True|Flag to build starting skims (skimming and assignment) using DaySim seed trips; this flag is an alternative to `run_copy_seed_skims`; if both flags are set to `False`, make sure that starting skims are available under the `inputs` folder
+|run_skims_and_paths_seed_trips|False|Flag to build starting skims (skimming and assignment) using DaySim seed trips; this flag is an alternative to `run_copy_seed_skims`; if both flags are set to `False`, make sure that starting skims are available under the `inputs/` folder
 |should_build_shadow_price|True|Flag to build shadow prices; if set to `True`, work and school shadow prices are updated using converged skims after the feedback iterations and then DaySim and assignment are run; set to `False` if work and school location shadow prices are not a concern 
 |run_skims_and_paths|True|Flag to run skimming and assignment; it is recommended to keep this switch as `True` as it is useful while debugging; setting the switch to `False` skips it
 |run_truck_model|True|Flag to run truck model; it is recommended to keep this switch as `True` as it is useful while debugging; setting the switch to `False` skips it
