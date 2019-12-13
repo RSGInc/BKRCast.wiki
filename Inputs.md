@@ -1,3 +1,7 @@
+The chart below shall depicts how modules are related in terms of file inputs and outputs.
+
+![model-file_flow.png](images/model-file_flow.png) 
+
 The following table lists the directories and files in `inputs` folder under the master model directory.
 
 |Name|Type|Description|
