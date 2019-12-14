@@ -67,6 +67,10 @@ hhhtaz	|1 – 9999999	|The ID of the zone in which the household lives; this cou
 hhexpfac	|Real >= 0	|The expansion factor for the household; a non-negative real number that is typically 1.0 in a synthetic population
 samptype	|0 - 99	|The type of sample used; this could be made optional as input, as it is not used in the DaySim model code, but can be useful with survey data in model estimation to identify different sample types
 
+Relevant DaySim configuration parameters:
+* RawHouseholdPath  (string file name and path)
+* RawHouseholdDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+
 **Person**
 
 Field	        |Valid Values	|Description
@@ -94,6 +98,10 @@ ppaidprk	|0 – 1	|Worker has to pay to park at work (0=no, 1=yes); this is comp
 pdiary	|0 – 1	|Survey respondent used their diary? (0=no, 1=yes); this is only relevant for survey data in estimation and could be made optional in application mode
 pproxy	|0 – 1	|Survey responses by proxy? (1=no, 2=yes, 3=by mail, 9=missing); this is only relevant for survey data in estimation and could be made optional in application mode
 psexpfac	|Real >= 0	|The expansion factor for the person; a non-negative real number; in application mode, this could be made optional since it is set equal to hhexpfac
+
+Relevant DaySim configuration parameters:
+* RawPersonPath  (string file name and path)
+* RawPersonDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
 _Location: `base_inputs`\\landuse_
 
