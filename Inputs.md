@@ -12,10 +12,12 @@ The following table lists the directories and files in `base_inputs` folder unde
 |[IntraZonals](Inputs#intrazonals)|Directory|Input files for intrazonal travel time calculations|
 [observed](Inputs#observed) | Directory | traffic counts (link counts in peak hours)
 [extra_attributes](Inputs#extra-attributes) | Directory | files of EMME extra attributes 
+[seed_skims](Inputs#seed_skims) | Directory | seed skims
+**Synthetic Population**
+[popsim](Inputs#popsim) | Directory | synthetic population
 |**Land Use**|
 [Land Use](Inputs#Land-use) | Directory | Land use related files
 |[accessibility](Accessibility#accessibility)|Directory (created on the fly)|Parcel accessibility (buffer) inputs|
-|[lu_type.csv](File-Format#lu_typecsv)|File|Land-use type definitions (land use type data is not used in the Daysim model)|
 |**Park and Ride**|
 |[pnr](Inputs#park-and-ride-nodes-p_r_nodescsv)|Directory|Park-and-ride locations|
 |**Auxiliary Models**|
@@ -106,16 +108,18 @@ They are in EMME extra attribute batchout format, created by EMME modeler tool `
 
 File Name|Description|Format
 ----|------|-------
-[daily_parking_costs.csv](File-Format#daily_parking_costscsv) | Updated daily parking cost | in EMME ensemble format
-[hourly_parking_costs.csv](File-Format#hourly_parking_costscsv) | Updated hourly parking cost | in EMME ensemble format
 [distributed_jblm_jobs.csv](File-Format#distribute_jblm_jobscsv)|JBLM jobs | csv file
-[hh_and_persons.h5](File-Format#synthetic-population-hh_and_personsh5) | synthetic population file including `household` and `person` data | h5 format
 [parcels_military.csv](File-Format#parcels_militarycsv) | jobs in military base | csv
 [parking_gz.csv](File-Format#parking_gzcsv) | ensemble gz - PSRC TAZ lookup table | csv
-[transit_stops_2014.csv](File-Format#transit_stops_2014csv) | transit stops in year 2014 | csv, from all street network
+|[lu_type.csv](File-Format#lu_typecsv)|Land-use type definitions (land use type data is not used in the Daysim model) | csv
+
+### popsim
+File Name|Description|Format
+----|------|-------
+[hh_and_persons.h5](File-Format#synthetic-population-hh_and_personsh5) | synthetic population file including `household` and `person` data | h5 format
 
 
-### seed skims
+## seed_skims
 The `seed_skims` sub-directory contains seed skims for four time periods. These skims are used to speed up run time. The seed skims can be updated by simply copying them from a previous model run and put in this sub-folder. When `run_skims_and_paths_seed_trips` is set to `False` and `run_copy_seed_skims` is set to `True` in [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py), the model copies these skims to the `inputs` folder for DaySim to use. Alternatively, if you do not want to use seed skims, set `run_skims_and_paths_seed_trips` to `True` and the model will build an initial set of skims (travel times, costs and distances) using DaySim seed trips.
 
 |File|Description|
@@ -125,41 +129,23 @@ The `seed_skims` sub-directory contains seed skims for four time periods. These 
 |1530to1830.h5|Skims for AM period (3:30 p.m. to 6:30 p.m.)
 |1830to6.h5|Skims for AM period (6:30 p.m. to 6:00 a.m.)
 
-The `accessibility` folder has two files. 
+## accessibility
+The `accessibility` folder has five files. 
 
-File|Description
-----|-----------
+File Name|Description|Format
+----|------|-------
 [all_streets_links_2014.csv](File-Format#all_streets_links_2014csv) | all street network link file
 [all_streets_nodes_2014.csv](File-Format#all_streets_nodes_2014csv) | all street network node file
-
-### Zone-to-District Correspondence (TAZ_District_CrossWalk.csv)
-This file is used by the popsampler process to identify zones corresponding to a district. Seven districts are identified: BKR, Kitsap, Pierce, Rest of King, Seattle, and Snohomish.
-
-This is a comma-delimited file with a header record.
-
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|zone_id | 1-1355|Zone ID|
-|district|"BKR," "Kitsap," "Pierce," "Rest of King," "Seattle," or "Snohomish" |District name
+[daily_parking_costs.csv](File-Format#daily_parking_costscsv) | Updated daily parking cost | in EMME ensemble format
+[hourly_parking_costs.csv](File-Format#hourly_parking_costscsv) | Updated hourly parking cost | in EMME ensemble format
+[transit_stops_2014.csv](File-Format#transit_stops_2014csv) | transit stops in year 2014 | csv, from all street network
 
 ## pnr 
 File|Description
 -----|--------
-[p_r_nodes.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv)|Park-and-ride locations and capacities
+[p_r_nodes.csv](File-Format#p_r_nodescsv)|Park-and-ride locations and capacities
 
-### Park-and-Ride Nodes (p_r_Nodes.csv)
-
-This file is for park and ride lot/path choice in DaySim. This file is an ASCII delimited file with a header record. 
-
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|Node_ID	|1-9999999	|The park-and-ride node ID number; values must be unique positive integers, in ascending order
-|Zone_ID	|1-9999999	|The zone that the lot is associated in; must be a zone ID present in the raw zone file; may be either an internal (destination-eligible zone) or a special park-and-ride zone that allows more accurate zone-to-zone skims for park and ride  
-|xcoord	        |1–9999999	|The x coordinate of the lot, in integer-length units (typically SPF)   
-|ycoord	        |1–9999999	|The y coordinate of the lot, in integer-length units (typically SPF)   
-|capacity	|0–9999999	|The number of parking spaces in the lot. A value of 0 makes the lot unavailable as a choice option, but can be useful for including a lot as a placeholder for future/alternative scenarios   
-|cost	        |0–9999999	|The daily parking cost for the lot, in hundredths of monetary units (typically this is cents)  
-
+This file is for park and ride lot/path choice in DaySim.  
 Relevant DaySim configuration parameters:
 * RawParkAndRideNodePath  (string file name and path)
 * RawParkAndRidePathDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
@@ -491,4 +477,15 @@ The file is ASCII delimited with a header record.
 Relevant DaySim configuration parameters include the following:
 * RawZonePath  (string file name and path)
 * RawZoneDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+
+### Zone-to-District Correspondence (TAZ_District_CrossWalk.csv)
+This file is used by the popsampler process to identify zones corresponding to a district. Seven districts are identified: BKR, Kitsap, Pierce, Rest of King, Seattle, and Snohomish.
+
+This is a comma-delimited file with a header record.
+
+|Field	        |Valid Values	|Description|
+|:------        | :--------------:| :---------|
+|zone_id | 1-1355|Zone ID|
+|district|"BKR," "Kitsap," "Pierce," "Rest of King," "Seattle," or "Snohomish" |District name
+
 
