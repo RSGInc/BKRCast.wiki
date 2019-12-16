@@ -65,6 +65,17 @@ y_coord | Y coordinate (feet)
 
 _Location: `base_inputs`\\landuse_
 
+## p_r_Nodes.csv
+
+Field	        |Valid Values	|Description
+------        | --------------| ---------
+Node_ID	|1-9999999	|The park-and-ride node ID number; values must be unique positive integers, in ascending order
+Zone_ID	|1-9999999	|The zone that the lot is associated in; must be a zone ID present in the raw zone file; may be either an internal (destination-eligible zone) or a special park-and-ride zone that allows more accurate zone-to-zone skims for park and ride  
+xcoord	        |1–9999999	|The x coordinate of the lot, in integer-length units (typically SPF)   
+ycoord	        |1–9999999	|The y coordinate of the lot, in integer-length units (typically SPF)   
+capacity	|0–9999999	|The number of parking spaces in the lot. A value of 0 makes the lot unavailable as a choice option, but can be useful for including a lot as a placeholder for future/alternative scenarios   
+cost	        |0–9999999	|The daily parking cost for the lot, in hundredths of monetary units (typically this is cents)  
+
 ## Synthetic Population (hh_and_persons.h5)
 **Household**
 
