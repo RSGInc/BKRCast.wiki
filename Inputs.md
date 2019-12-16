@@ -108,31 +108,14 @@ File Name|Description|Format
 ----|------|-------
 [daily_parking_costs.csv](File-Format#daily_parking_costscsv) | Updated daily parking cost | in EMME ensemble format
 [hourly_parking_costs.csv](File-Format#hourly_parking_costscsv) | Updated hourly parking cost | in EMME ensemble format
-distributed_jblm_jobs.csv|JBLM jobs | csv file
-hh_and_persons.h5 | synthetic population file | h5 format
-parcels_military.csv | jobs in military base | csv
-parking_gz.csv | ensemble gz - PSRC TAZ lookup table | csv
-transit_stops_2014.csv | transit stops in year 2014 | csv, from all street network
+[distributed_jblm_jobs.csv](File-Format#distribute_jblm_jobscsv)|JBLM jobs | csv file
+[hh_and_persons.h5](File-Format#synthetic-population-hh_and_personsh5) | synthetic population file including `household` and `person` data | h5 format
+[parcels_military.csv](File-Format#parcels_militarycsv) | jobs in military base | csv
+[parking_gz.csv](File-Format#parking_gzcsv) | ensemble gz - PSRC TAZ lookup table | csv
+[transit_stops_2014.csv](File-Format#transit_stops_2014csv) | transit stops in year 2014 | csv, from all street network
 
 
-### 2014
-The following table lists land-use and seed skim inputs for the 2014 scenario; in the beginning of a model run, these inputs are copied to corresponding directories. The directory contains two subdirectories:
-* landuse
-* seed_skims
-* accessibility
-
-The `landuse` subdirectory contains files for accessibility calculations:
-
-File|Description
-----|----
-[daily_parking_costs.csv](File-Format#daily_parking_costscsv)|Daily parking cost 
-[hourly_parking_costs.csv](File-Format#hourly_parking_costscsv)|Hourly parking cost
-hh_and_persons.h5|Synthetic population in HDF5 format; the file contains `Household` and `Person` data
-distribute_jblm_jobs.csv|Format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-[transit_stops_2014.csv](File-Format#transit_stops_2014csv) | transit stops 
-[parking_gz.csv](File-Format#parking_gzcsv) | EMME ensemble (gz) for parking
-
+### seed skims
 The `seed_skims` sub-directory contains seed skims for four time periods. These skims are used to speed up run time. The seed skims can be updated by simply copying them from a previous model run and put in this sub-folder. When `run_skims_and_paths_seed_trips` is set to `False` and `run_copy_seed_skims` is set to `True` in [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py), the model copies these skims to the `inputs` folder for DaySim to use. Alternatively, if you do not want to use seed skims, set `run_skims_and_paths_seed_trips` to `True` and the model will build an initial set of skims (travel times, costs and distances) using DaySim seed trips.
 
 |File|Description|
