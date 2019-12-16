@@ -16,6 +16,14 @@ y      | y coordinate
 
 _Location: `base_inputs`\\accessibility_
 
+## bkr_worker_ixxifractions.dat
+
+|Field	        |Valid Values	|Description|
+|:------        | :--------------:| :---------|
+|Zone_ID	|1-9999999	|The zone ID number; values must be unique positive integers, in ascending order; there must be the same number of records in the same order as in the raw zone file
+|ix_frac	|0.00 – 1.00	|The fraction of workers living in the zone that have a usual work location outside the modeled region (not in a destination-eligible zone)  
+|xi_frac	|0.00 – 1.00	|The fraction of jobs in the zone that are filled by workers living outside of the region (not in a destination-eligible zone)  
+
 ## daily_parking_costs.csv
 
 Column | Description
@@ -70,10 +78,45 @@ The file contains land-use type definitions:
 |description|Land-use description
 |generic_land_use_type_id|Generic land-use ID
 |land_use_name|Land-use type
-|land_use_type_id|Land-use ID
+|[land_use_type_id](File-Format#Generic-Land-Use-Type)|Land-use ID
 |unit_name|Unit: building_sqft or parcel_sqft
 
-_Location: inputs\\_
+_Location: `base_inputs\\landuse`_
+
+### Generic Land Use Type  
+
+|LUTYPE_P	|Land Use Description  
+|:----|:----
+|1     |Agriculture
+|2     |Civic and Quasi-Public
+|3     |Commercial
+|4     |Fisheries
+|5     |Forest, harvestable
+|6     |Forest, protected
+|7     |Government
+|8     |Group Quarters
+|9     |Hospital, Convalescent Center
+|10     |Industrial
+|11     |Military
+|12     |Mining
+|13     |Mobile Home Park
+|14     |Multi-Family Residential
+|15     |Condo Residential
+|16     |n/a
+|17     |No Land Use Code
+|18     |Office
+|19     |Park and Open Space
+|20     |Parking
+|21     |Recreation
+|22     |Right-of-Way
+|23     |School
+|24     |Single Family Residential
+|25     |Transportation, Communications, Utilities
+|26     |Vacant Developable
+|27     |Vacant Undevelopable
+|28     |Warehousing
+|29     |Water
+|30     |Mixed Use
 
 ## parcels_military.csv
 
@@ -86,6 +129,73 @@ x_coord | X coordinate (feet)
 y_coord | Y coordinate (feet)
 
 _Location: `base_inputs`\\landuse_
+
+## node_index_2014.txt (Node Index File)
+This file is ASCII delimited with a header record.
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|ANodeID	|1-9999999	|The ANode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file 
+|FirstRecord	|1-999999999	|The position in the NodeNodeDistances file for the first record with ANodeID as the A node
+|LastRecord	|1-999999999	|The position in the NodeNodeDistances file for the last record with ANodeID as the A node (LastRecord >= FirstRecord)
+
+_Location: `inputs\\`_  
+
+## node_to_node_distance_2014.h5
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|ANodeID	|1-9999999	|The ANode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file
+|BNodeID	|1-9999999	|The BNode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file; the file should be sorted first by ANodeID and then by BNodeID within ANodeID
+|Distance	|1-999999999	|The node-node shortest-path distance, in length units (typically feet)  
+
+_Location: `inputs\\`_  
+
+## parcel_nodes_2014.txt
+
+|Field	        |Valid Values	|Description|
+|:------        | :--------------:| :---------|
+|parcelid	|1-9999999	|The parcel ID number; this file must have the same number of records as the raw parcel file, with the parcel IDs in the same order
+|node_id	|1-999999999	|The ID of the nearest all-streets network node; this is an integer that does not need to be unique in this file (two or more parcels may share the same nearest node.)  
+
+_Location: `inputs\\`_
+
+## Primary Parcel File (parcels_urbansim.txt)
+
+This file is ASCII delimited with a header record. `Real>=0` indicates a non-negative number that does not need to be an integer value.
+
+|Field	        |Valid Values	|Description|
+|:------        | :--------------:| :---------|
+|PARCELID	|1-9999999	|The parcel ID number; values must be unique positive integers, in ascending order (gaps are permitted, but are not efficient for memory)
+|XCOORD_P	|1-999999999	|The x coordinate of the parcel centroid, in integer length units (typically SPF)  
+|YCOORD_P	|1-999999999	|The y coordinate of the parcel centroid, in integer length units (typically SPF)  
+|SQFT_P	|0-999999999	|The area of the parcel, in thousands of square-length units (typically sqft, does not need to be an integer)
+|TAZ_P	|1-9999999	|The zone that the parcel is in; must be a valid zone_id in the “zone” file, BKRCast TAZ
+|PSRCTAZ | 1-9999999 | PSRCTAZ where the parcel is located 
+|[LUTYPE_P](https://github.com/bellevuewa/BKRCast/wiki/Inputs#generic-land-use-type)	|0-9999999	|A land-use type value; this variable currently has no mandatory use in the DaySim code and is available for region-specific use 
+|HH_P	|Real >=0	|The number of households residing on a parcel 
+|STUGRD_P 	|Real >=0	|The number of grade school (K-8) students enrolled in schools on a parcel 
+|STUHGH_P       |Real >=0	|The number of high school (9-12) students enrolled in schools on a parcel; if this is not available separately, then set to 0 and put the number of K-12 students in stugrd_p
+|STUUNI_P	|Real >=0	|The number of university/college students enrolled in schools on a parcel  
+|EMPEDU_P   	|Real >=0	|The number of educational employees working on a parcel 
+|EMPFOO_P 	|Real >=0	|The number of food service employees working on a parcel 
+|EMPGOV_P	|Real >=0	|The number of government employees working on a parcel 
+|EMPIND_P 	|Real >=0	|The number of industrial employees working on a parcel 
+|EMPMED_P       |Real >=0	|The number of medical employees working on a parcel 
+|EMPOFC_P	|Real >=0	|The number of (other) office employees working on a parcel 
+|EMPRET_P	|Real >=0	|The number of retail employees working on a parcel 
+|EMPSVC_P	|Real >=0	|The number of (other) service employees working on a parcel 
+|EMPRSC_P       |Real >=0       |The number of retail and service employees working on a parcel; DaySim does not use this category
+|EMPOTH_P	|Real >=0	|The number of other sector employees working on a parcel; typically contains construction, agriculture, and mining 
+|EMPTOT_P	|Real >=0	|The total number of employees working on a parcel; should equal the sum of the nine previous fields
+|PARKDY_P	|Real >=0	|The number of paid public off-street parking spaces on a parcel with per-day pricing  (May overlap with parkhr_p if have both types of pricing)
+|PARKHR_P	|Real >=0	|The number of paid public off-street parking spaces on a parcel with per-hour pricing (May overlap with parkdy_p if have both types of pricing.)
+|PPRICDYP	|Real >=0	|The average price of public off-street parking spaces on a parcel with per-day pricing (In cents per day)
+|PPRICHRP	|Real >=0	|The average price of public off-street parking spaces on a parcel with per-hour pricing (In cents per hour)
+|APARKS         |Real >=0       |Publicly accessible open-space area on a parcel
+|NPARKS         |Real >=0       |The number of publicly accessible open space areas on a parcel 
+
+_Location: defined in `input_configuration.py`_
 
 ## p_r_Nodes.csv
 
@@ -203,6 +313,19 @@ id | transit line ID | > 0
 
 _Notes: id is identical to LineID._  
 _Location: `base_inputs`\\networks_ 
+
+## TAZIndex.txt
+
+|Field	        |Valid Values	|Description|
+|:------        | :--------------:| :---------|
+|Zone_ID	|1 – 9999999	|The zone ID number used in the network software that produces skims; values must be unique positive integers, in ascending order.
+|Zone_ordinal	|1 – 9999999	 |A zone index number internal to DaySim, which is mapped to Zone_id; values must be unique positive integers in ascending order; values will generally begin at 1 with no gaps in numbering, although gaps are allowed 
+|Dest_eligible	|0 or 1	|A binary variable indicating whether or not a zone is eligible as a destination in Daysim; zones that are not eligible as destinations include external zones or special park-and-ride lot zones 
+|External	|0 – 99	|This variable was originally used as a binary variable to indicate external zones, but was not used in the DaySim code; it is now used to indicate a district mapping of the zones; including district mapping is optional and only necessary if ODShadowPricing is used or if there are other region-specific variables that are district-based
+|xcoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
+|ycoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
+
+_Location: `inputs\\`_
 
 ## transit_stops_2014.csv
 
