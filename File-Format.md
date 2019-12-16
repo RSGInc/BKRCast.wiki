@@ -25,6 +25,18 @@ DAY_COST | daily parking cost
 
 _Location: `base_inputs`\\landuse_
 
+## distribute_jblm_jobs.csv
+
+Column | Description
+-------|--------------
+parcel_id | parcel ID (PSRC_ID)
+taz | BKRCast TAZ
+employment | number of jobs
+x_coord | X coordinate (feet)
+y_coord | Y coordinate (feet)
+
+_Location: `base_inputs`\\landuse_
+
 ## ferry_vehicle_fares.in
 This file does not have a header. Column means its sequence in the file.
 
