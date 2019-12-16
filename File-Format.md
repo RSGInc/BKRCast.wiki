@@ -51,8 +51,19 @@ Column |EMME Attribute| Description | Value
 7 | @trkc2 | fare for medium truck | >= 0
 8 | @trkc3 | fare for heavy truck | >= 0
 
-_Location: inputs\\tolls\\_
+_Location: `base_inputs`\\tolls\\_
 
+## parcels_military.csv
+
+Column | Description
+-------|--------------
+parcel_id | parcel ID (PSRC_ID)
+taz | BKRCast TAZ
+employment | number of jobs
+x_coord | X coordinate (feet)
+y_coord | Y coordinate (feet)
+
+_Location: `base_inputs`\\landuse_
 
 ## Synthetic Population (hh_and_persons.h5)
 **Household**
@@ -163,7 +174,7 @@ Column |EMME Attribute| Description | Value
 8 | @trkc3 | toll for heavy truck | >= 0
 
 _tod: am, md, pm, ni_  
-_Location: inputs\\tolls\\_
+_Location: `base_inputs`\\tolls\\_
 
 ## sc_headways.csv
 
@@ -177,7 +188,7 @@ hdw_1830to6 | headway for NI | > 0, <= 999
 id | transit line ID | > 0
 
 _Notes: id is identical to LineID._  
-_Location: inputs\\networks_ 
+_Location: `base_inputs`\\networks_ 
 
 ## transit_stops_2014.csv
 
