@@ -53,6 +53,28 @@ Column |EMME Attribute| Description | Value
 
 _Location: `base_inputs`\\tolls\\_
 
+## hourly_parking_costs.csv
+
+Column | Description
+-------|--------------
+ENS | EMME ensemble gz
+HR_COST | hourly parking cost
+
+_Location: `base_inputs`\\landuse_
+
+### lu_type.csv
+The file contains land-use type definitions:
+
+|Field|Description|
+|:----|:----|
+|description|Land-use description
+|generic_land_use_type_id|Generic land-use ID
+|land_use_name|Land-use type
+|land_use_type_id|Land-use ID
+|unit_name|Unit: building_sqft or parcel_sqft
+
+_Location: inputs\\_
+
 ## parcels_military.csv
 
 Column | Description
@@ -75,6 +97,8 @@ xcoord	        |1–9999999	|The x coordinate of the lot, in integer-length unit
 ycoord	        |1–9999999	|The y coordinate of the lot, in integer-length units (typically SPF)   
 capacity	|0–9999999	|The number of parking spaces in the lot. A value of 0 makes the lot unavailable as a choice option, but can be useful for including a lot as a placeholder for future/alternative scenarios   
 cost	        |0–9999999	|The daily parking cost for the lot, in hundredths of monetary units (typically this is cents)  
+
+_Location: `base_inputs`\\pnr_  
 
 ## Synthetic Population (hh_and_persons.h5)
 **Household**
@@ -139,27 +163,6 @@ Relevant DaySim configuration parameters:
 
 _Location: `base_inputs`\\landuse_
 
-## hourly_parking_costs.csv
-
-Column | Description
--------|--------------
-ENS | EMME ensemble gz
-HR_COST | hourly parking cost
-
-_Location: `base_inputs`\\landuse_
-
-### lu_type.csv
-The file contains land-use type definitions:
-
-|Field|Description|
-|:----|:----|
-|description|Land-use description
-|generic_land_use_type_id|Generic land-use ID
-|land_use_name|Land-use type
-|land_use_type_id|Land-use ID
-|unit_name|Unit: building_sqft or parcel_sqft
-
-_Location: inputs\\_
 
 ## parking_gz.csv
 
