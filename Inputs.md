@@ -172,61 +172,27 @@ Model specific files are saved in `inputs/` folder.
 Name |Type |Description
 -----|-----|------------
 |**DaySim**|
-|[parcels_urbansim.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|File|Primary parcel file; this is an input to accessibility calculations that produces a buffered parcel file for DaySim|
-|[node_index_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-index-file-node_index_2014txt)|File|Node index file|
-|[node_to_node_distance_2014.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node-to-node shortest distances|
-|[parcel_nodes_2014.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|
-|[bkr_worker_ixxifractions.dat](https://github.com/RSGInc/BKRCast/wiki/Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| 
-|[TAZIndex.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-file-tazindextxt)|File|Zone index file|
-|[hh_and_persons.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|Synthetic population|
-|[TAZ_District_CrossWalk.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|
-|[bkr_roster.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-file-bkr_rostercsv)|File|DaySim impedance roster file|
-|[bkr-roster.combinations.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|
-|[coefficients](https://github.com/RSGInc/BKRCast/wiki/Inputs#coefficients)|Directory|DaySim coefficient files|
-|[shadow_pricing](https://github.com/RSGInc/BKRCast/wiki/Inputs#shadow-pricing)|Directory|Starting shadow prices|
-|[etc](https://github.com/RSGInc/BKRCast/wiki/Inputs#etc)|Directory|Other inputs; see trips and household survey file
-|[skim_params](https://github.com/RSGInc/BKRCast/wiki/Inputs#skim_params)|Directory|Parameter settings for skimming and assignment|
-|[daysim_outputs_seed_trips.h5](https://github.com/RSGInc/BKRCast/wiki/Inputs#daysim_outputs_seed_tripsh5)|File|DaySim seed trips for initial assignment|
-|[skim_flags.csv](https://github.com/RSGInc/BKRCast/wiki/Inputs#skim_flagscsv)|File|
+|[parcels_urbansim.txt](Inputs#parcels_urbansimtxt)|File|Primary parcel file; this is an input to accessibility calculations that produces a buffered parcel file for DaySim|
+|[node_index_2014.txt](Inputs#node-index-file-node_index_2014txt)|File|Node index file|
+|[node_to_node_distance_2014.h5](Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node-to-node shortest distances|
+|[parcel_nodes_2014.txt](Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|
+|[bkr_worker_ixxifractions.dat]Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| 
+|[TAZIndex.txt](Inputs#zone-file-tazindextxt)|File|Zone index file|
+|[hh_and_persons.h5](File-Format#synthetic-population-hh_and_personsh5)|File|Synthetic population|
+|[TAZ_District_CrossWalk.csv](Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|
+|[bkr_roster.csv](Inputs#daysim-roster-file-bkr_rostercsv)|File|DaySim impedance roster file|
+|[bkr-roster.combinations.csv](Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|
+|[coefficients](Inputs#coefficients)|Directory|DaySim coefficient files|
+|[shadow_pricing](Inputs#shadow-pricing)|Directory|Starting shadow prices|
+|[etc](Inputs#etc)|Directory|Other inputs; see trips and household survey file
+|[skim_params](Inputs#skim_params)|Directory|Parameter settings for skimming and assignment|
+|[daysim_outputs_seed_trips.h5](Inputs#daysim_outputs_seed_tripsh5)|File|DaySim seed trips for initial assignment|
+|[skim_flags.csv](Inputs#skim_flagscsv)|File|
 
 
 
 ## DaySim
-
-### Primary Parcel File (parcels_urbansim.txt)
-
-This file is ASCII delimited with a header record. `Real>=0` indicates a non-negative number that does not need to be an integer value.
-
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|PARCELID	|1-9999999	|The parcel ID number; values must be unique positive integers, in ascending order (gaps are permitted, but are not efficient for memory)
-|XCOORD_P	|1-999999999	|The x coordinate of the parcel centroid, in integer length units (typically SPF)  
-|YCOORD_P	|1-999999999	|The y coordinate of the parcel centroid, in integer length units (typically SPF)  
-|SQFT_P	|0-999999999	|The area of the parcel, in thousands of square-length units (typically sqft, does not need to be an integer)
-|TAZ_P	|1-9999999	|The zone that the parcel is in; must be a valid zone_id in the “zone” file, BKRCast TAZ
-|PSRCTAZ | 1-9999999 | PSRCTAZ where the parcel is located 
-|[LUTYPE_P](https://github.com/bellevuewa/BKRCast/wiki/Inputs#generic-land-use-type)	|0-9999999	|A land-use type value; this variable currently has no mandatory use in the DaySim code and is available for region-specific use 
-|HH_P	|Real >=0	|The number of households residing on a parcel 
-|STUGRD_P 	|Real >=0	|The number of grade school (K-8) students enrolled in schools on a parcel 
-|STUHGH_P       |Real >=0	|The number of high school (9-12) students enrolled in schools on a parcel; if this is not available separately, then set to 0 and put the number of K-12 students in stugrd_p
-|STUUNI_P	|Real >=0	|The number of university/college students enrolled in schools on a parcel  
-|EMPEDU_P   	|Real >=0	|The number of educational employees working on a parcel 
-|EMPFOO_P 	|Real >=0	|The number of food service employees working on a parcel 
-|EMPGOV_P	|Real >=0	|The number of government employees working on a parcel 
-|EMPIND_P 	|Real >=0	|The number of industrial employees working on a parcel 
-|EMPMED_P       |Real >=0	|The number of medical employees working on a parcel 
-|EMPOFC_P	|Real >=0	|The number of (other) office employees working on a parcel 
-|EMPRET_P	|Real >=0	|The number of retail employees working on a parcel 
-|EMPSVC_P	|Real >=0	|The number of (other) service employees working on a parcel 
-|EMPRSC_P       |Real >=0       |The number of retail and service employees working on a parcel; DaySim does not use this category
-|EMPOTH_P	|Real >=0	|The number of other sector employees working on a parcel; typically contains construction, agriculture, and mining 
-|EMPTOT_P	|Real >=0	|The total number of employees working on a parcel; should equal the sum of the nine previous fields
-|PARKDY_P	|Real >=0	|The number of paid public off-street parking spaces on a parcel with per-day pricing  (May overlap with parkhr_p if have both types of pricing)
-|PARKHR_P	|Real >=0	|The number of paid public off-street parking spaces on a parcel with per-hour pricing (May overlap with parkdy_p if have both types of pricing.)
-|PPRICDYP	|Real >=0	|The average price of public off-street parking spaces on a parcel with per-day pricing (In cents per day)
-|PPRICHRP	|Real >=0	|The average price of public off-street parking spaces on a parcel with per-hour pricing (In cents per hour)
-|APARKS         |Real >=0       |Publicly accessible open-space area on a parcel
-|NPARKS         |Real >=0       |The number of publicly accessible open space areas on a parcel 
+### parcels_urbansim.txt
 
 The accessibility calculations use this parcel file and produce a buffered parcel file (`buffered_parcels.dat`) that is then used by DaySim. The relevant DaySim configuration parameters for the buffered parcel file include the following:
 * RawParcelPath  (string file name and path)
@@ -235,55 +201,15 @@ The accessibility calculations use this parcel file and produce a buffered parce
 * UseShortDistanceCircuityMeasures (set True if circuity measures are available on the parcel file; the NodeToNodeMeasures setting takes precedence over this one)
 * MaximumBlendingDistance (the maximum distance, in miles, to which the short-distance measures are used to adjust zone-to-zone skim-based travel times) 
 
-### Generic Land Use Type  
+File format can be found [here](File-Format#primary-parcel-file-parcels_urbansimtxt).  
 
-|LUTYPE_P	|Land Use Description  
-|:----|:----
-|1     |Agriculture
-|2     |Civic and Quasi-Public
-|3     |Commercial
-|4     |Fisheries
-|5     |Forest, harvestable
-|6     |Forest, protected
-|7     |Government
-|8     |Group Quarters
-|9     |Hospital, Convalescent Center
-|10     |Industrial
-|11     |Military
-|12     |Mining
-|13     |Mobile Home Park
-|14     |Multi-Family Residential
-|15     |Condo Residential
-|16     |n/a
-|17     |No Land Use Code
-|18     |Office
-|19     |Park and Open Space
-|20     |Parking
-|21     |Recreation
-|22     |Right-of-Way
-|23     |School
-|24     |Single Family Residential
-|25     |Transportation, Communications, Utilities
-|26     |Vacant Developable
-|27     |Vacant Undevelopable
-|28     |Warehousing
-|29     |Water
-|30     |Mixed Use
-
-
-
-### Node Index File (node_index_2014.txt)
-This file is ASCII delimited with a header record.
-
-|Field	        |Valid values	|Description|
-|:------        | :--------------:| :---------|
-|ANodeID	|1-9999999	|The ANode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file 
-|FirstRecord	|1-999999999	|The position in the NodeNodeDistances file for the first record with ANodeID as the A node
-|LastRecord	|1-999999999	|The position in the NodeNodeDistances file for the last record with ANodeID as the A node (LastRecord >= FirstRecord)
+### node_index_2014.txt
 
 Relevant DaySim configuration parameters:
 * NodeIndexPath  (string file name and path)
 * NodeIndexDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+
+The file format can be found [here](File-Format#node_index_2014txt).
 
 ### Node-to-Node Distance File (node_to_node_distance_2014.h5)
 DaySim is designed to take advantage of more accurate distances for short distance on-street trips than are available from the TAZ-to-TAZ road network skims. These more accurate shortest-path node-to-node distances are calculated from an “All Streets Network” which is a network (as the name indicates) that consists of all the streets in the model region. A typical model network would only consist of freeways, expressways, and major and minor arterials.  This coarser network cannot accurately represent the accessibility between small geographies such as parcels. These short distance microzone-level impedances are most important for non-motorized trips such as bike and walk trips. Thus, facilities such a freeways and expressways, freeway ramps, and other facilities that are not available to non-motorized modes are excluded from the all-streets based network path building.  In addition, short driveways (if present) are also typically dropped from the all-streets network in order to reduce the computation burden.  The modified all streets network is then used to generate node-to-node shortest path distance. These short distance impedances are directly used by the Daysim choice models, in conjunction with more typical TAZ-based impedances. 
@@ -292,71 +218,49 @@ The node to node distance file needs to be updated only when there are significa
 
 This file is in HDF5 format.
 
-|Field	        |Valid values	|Description|
-|:------        | :--------------:| :---------|
-|ANodeID	|1-9999999	|The ANode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file
-|BNodeID	|1-9999999	|The BNode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file; the file should be sorted first by ANodeID and then by BNodeID within ANodeID
-|Distance	|1-999999999	|The node-node shortest-path distance, in length units (typically feet)  
-
 Relevant DaySim configuration parameters:
 * NodeDistancesPath  (string file name and path)
 * NodeDistancesDelimiter  (ASCII code, 9=tab, 32=space, 44=comma, 0=binary)
 
+The file format can be found [here](File-Format#node_to_node_distance_2014h5).
+
 ### Parcel-to-Nodes File (parcel_nodes_2014.txt)
 This file is ASCII delimited with a header record.
-
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|parcelid	|1-9999999	|The parcel ID number; this file must have the same number of records as the raw parcel file, with the parcel IDs in the same order
-|node_id	|1-999999999	|The ID of the nearest all-streets network node; this is an integer that does not need to be unique in this file (two or more parcels may share the same nearest node.)  
 
 Relevant DaySim configuration parameters:
 * RawParcelNodePath  (string file name and path)
 * RawParcelNodeDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+
+The file format can be found [here](File-Format#parcel_nodes_2014txt).  
 
 ### IXXI Worker Fractions (bkr_worker_ixxifractions.dat)
 This is a file that DaySim uses for the work location model. This is the file that is used to set the percentage of workers living in each zone that work outside the region and the percentage of jobs in each zone that are filled by workers living outside the region.  DaySim does not select a usual workplace or simulate internal home-work tours for the I-X fraction of workers, and makes the X-I fraction of jobs unavailable as usual work locations for regional residents. Both fractions tend to be larger toward the edges of modeled regions.
 
 The file is an ASCII delimited file with optional header.
 
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|Zone_ID	|1-9999999	|The zone ID number; values must be unique positive integers, in ascending order; there must be the same number of records in the same order as in the raw zone file
-|ix_frac	|0.00 – 1.00	|The fraction of workers living in the zone that have a usual work location outside the modeled region (not in a destination-eligible zone)  
-|xi_frac	|0.00 – 1.00	|The fraction of jobs in the zone that are filled by workers living outside of the region (not in a destination-eligible zone)  
-
 The relevant DaySim configuration parameters are:
 * IxxiPath  (string file name and path)
 * IxxiDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 * IxxiFirstLineIsHeader (if true, DaySim requires a header record)
+
+The file format can be found [here](File-Format#bkr_worker_ixxifractionsdat).  
 
 ### Zone File (TAZIndex.txt)
 This file indicates to DaySim which zone numbers are valid. If there are gaps in the zone numbering (unused zone numbers), then this file is used to set up a mapping from the nominal zone numbers to an internal zone numbering that is used to reduce the amount of memory required to save zone-to-zone skim matrices.
 
 The file is ASCII delimited with a header record.
 
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|Zone_ID	|1 – 9999999	|The zone ID number used in the network software that produces skims; values must be unique positive integers, in ascending order.
-|Zone_ordinal	|1 – 9999999	 |A zone index number internal to DaySim, which is mapped to Zone_id; values must be unique positive integers in ascending order; values will generally begin at 1 with no gaps in numbering, although gaps are allowed 
-|Dest_eligible	|0 or 1	|A binary variable indicating whether or not a zone is eligible as a destination in Daysim; zones that are not eligible as destinations include external zones or special park-and-ride lot zones 
-|External	|0 – 99	|This variable was originally used as a binary variable to indicate external zones, but was not used in the DaySim code; it is now used to indicate a district mapping of the zones; including district mapping is optional and only necessary if ODShadowPricing is used or if there are other region-specific variables that are district-based
-|xcoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
-|ycoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
-
 Relevant DaySim configuration parameters include the following:
 * RawZonePath  (string file name and path)
 * RawZoneDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
+The file format can be found [here](File-Format#TAZIndextxt). 
+
 ### Zone-to-District Correspondence (TAZ_District_CrossWalk.csv)
 This file is used by the popsampler process to identify zones corresponding to a district. Seven districts are identified: BKR, Kitsap, Pierce, Rest of King, Seattle, and Snohomish.
 
-This is a comma-delimited file with a header record.
+This is a comma-delimited file with a header record. The file format can be found [here](File-Format#TAZ_District_CrossWalkcsv).
 
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|zone_id | 1-1355|Zone ID|
-|district|"BKR," "Kitsap," "Pierce," "Rest of King," "Seattle," or "Snohomish" |District name
 
 ### DaySim Roster File (bkr_roster.csv)
 The roster file is a convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables for all times of day. 
