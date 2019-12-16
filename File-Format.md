@@ -314,6 +314,15 @@ id | transit line ID | > 0
 _Notes: id is identical to LineID._  
 _Location: `base_inputs`\\networks_ 
 
+## TAZ_District_CrossWalk.csv
+
+|Field	        |Valid Values	|Description|
+|:------        | :--------------:| :---------|
+|zone_id | 1-1355|Zone ID|
+|district|"BKR," "Kitsap," "Pierce," "Rest of King," "Seattle," or "Snohomish" |District name
+
+_Location: `inputs\\`  
+
 ## TAZIndex.txt
 
 |Field	        |Valid Values	|Description|
