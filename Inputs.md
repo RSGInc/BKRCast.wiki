@@ -169,25 +169,23 @@ Shadow prices are used to constrain employment and school enrollment in a parcel
 # General Specific Files
 Model specific files are saved in `inputs/` folder.  
 
-Name |Type |Description
------|-----|------------
+Name |Type |Description|Location
+-----|-----|-----------|---------
 |**DaySim**|
-|[parcels_urbansim.txt](Inputs#parcels_urbansimtxt)|File|Primary parcel file; this is an input to accessibility calculations that produces a buffered parcel file for DaySim|
-|[node_index_2014.txt](Inputs#node-index-file-node_index_2014txt)|File|Node index file|
-|[node_to_node_distance_2014.h5](Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node-to-node shortest distances|
-|[parcel_nodes_2014.txt](Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|
-|[bkr_worker_ixxifractions.dat](Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| 
-|[TAZIndex.txt](Inputs#zone-file-tazindextxt)|File|Zone index file|
-|[hh_and_persons.h5](File-Format#synthetic-population-hh_and_personsh5)|File|Synthetic population|
-|[TAZ_District_CrossWalk.csv](Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|
-|[bkr_roster.csv](Inputs#daysim-roster-file-bkr_rostercsv)|File|DaySim impedance roster file|
-|[bkr-roster.combinations.csv](Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|
-|[coefficients](Inputs#coefficients)|Directory|DaySim coefficient files|
-|[shadow_pricing](Inputs#shadow-pricing)|Directory|Starting shadow prices|
-|[etc](Inputs#etc)|Directory|Other inputs; see trips and household survey file
-|[skim_params](Inputs#skim_params)|Directory|Parameter settings for skimming and assignment|
-|[daysim_outputs_seed_trips.h5](Inputs#daysim_outputs_seed_tripsh5)|File|DaySim seed trips for initial assignment|
-|[skim_flags.csv](Inputs#skim_flagscsv)|File|
+|[parcels_urbansim.txt](Inputs#parcels_urbansimtxt)|File|Primary parcel file; this is an input to accessibility calculations that produces a buffered parcel file for DaySim|`parcels_file_folder`
+|[node_index_2014.txt](Inputs#node-index-file-node_index_2014txt)|File|Node index file|`inputs/`
+|[node_to_node_distance_2014.h5](Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node-to-node shortest distances|`inputs/`
+|[parcel_nodes_2014.txt](Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|`inputs/`
+|[bkr_worker_ixxifractions.dat](Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| `inputs/`
+|[TAZIndex.txt](Inputs#zone-file-tazindextxt)|File|Zone index file|`inputs/`
+|[hh_and_persons.h5](File-Format#synthetic-population-hh_and_personsh5)|File|Synthetic population|`base_input/landuse`
+|[TAZ_District_CrossWalk.csv](Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|`inputs/`
+|[bkr_roster.csv](Inputs#daysim-roster-file-bkr_rostercsv)|File|DaySim impedance roster file|`inputs/`
+|[bkr-roster.combinations.csv](Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|`inputs/`
+|[coefficients](Inputs#coefficients)|Directory|DaySim coefficient files|`inputs/`
+|[shadow_pricing](Inputs#shadow-pricing)|Directory|Starting shadow prices|`inputs/`
+|[etc](Inputs#etc)|Directory|Other inputs; see trips and household survey file|`inputs/`
+|[skim_params](Inputs#skim_params)|Directory|Parameter settings for skimming and assignment|`inputs/``
 
 
 
@@ -289,29 +287,30 @@ Here is a list of coefficient files in the directory:
 
 |Coefficient File| Model|
 |----------------|------------|
-|[AutoOwnershipModel_psrcper1.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/AutoOwnershipModel_psrcper1.F12)| Auto ownership model
-|[EscortTourModeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/EscortTourModeModel.F12)| Escort tour mode model
-|[IndividualPersonDayPatternModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/IndividualPersonDayPatternModel.F12)| Individual person day pattern model
+|[AutoOwnershipModel_psrcper1.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/AutoOwnershipModel_psrcper1.F12)| Auto ownership model
+|[EscortTourModeModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/EscortTourModeModel.F12)| Escort tour mode model
+|[IndividualPersonDayPatternModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/IndividualPersonDayPatternModel.F12)| Individual person day pattern model
+[IntermediateStopGenerationModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/IntermediateStopGenerationModel.F12) | Intermediate stop generation model
 |[IntermediateStopGenerationModel_psrcper1.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/IntermediateStopGenerationModel_psrcper1.F12)|Intermediate stop generation model
-|[IntermediateStopLocationModel_psrcper1.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/IntermediateStopGenerationModel_psrcper1.F12)| Intermediate stop location model
-|[OtherHomeBasedTourModeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/OtherHomeBasedTourModeModel.F12)|Other home based tour mode model
-|[OtherHomeBasedTourTimeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/OtherHomeBasedTourTimeModel.F12)|Other home based tour time model
-|[OtherTourDestinationModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/OtherTourDestinationModel.F12)|Other tour destination model
-|[PayToParkAtWorkplaceModel_psrcper1.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/PayToParkAtWorkplaceModel_psrcper1.F12)|Pay to park at workplace model
-|[PersonExactNumberOfToursModel_psrcper1.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/PersonExactNumberOfToursModel_psrcper1.F12)|Person exact number of tours model
-|[SchoolLocationModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/SchoolLocationModel.F12)|School location model
-|[SchoolTourModeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/SchoolTourModeModel.F12)|School tour mode model
-|[SchoolTourTimeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/SchoolTourTimeModel.F12)|School tour time model
-|[TransitPassOwnershipModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/TransitPassOwnershipModel.F12)|Transit pass ownership model
-|[TripModeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/TripModeModel.F12)|Trip mode model
-|[TripTimeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/TripTimeModel.F12)|Trip time model
-|[WorkbasedSubtourGenerationCoefficients_SACOG-v1.5.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/WorkbasedSubtourGenerationCoefficients_SACOG-v1.5.F12)|Work-based subtour generation model
-|[WorkBasedSubtourModeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/WorkBasedSubtourModeModel.F12)|Work-based subtour mode model
-|[WorkBasedSubtourTimeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/WorkBasedSubtourTimeModel.F12)|Work-based subtour time model
-|[WorkLocationModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/WorkLocationModel.F12)|Work location model
-|[WorkTourDestinationModel_psrcper1.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/WorkTourDestinationModel_psrcper1.F12)|Work tour destination model
-|[WorkTourModeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/WorkTourModeModel.F12)|Work tour mode model
-|[WorkTourTimeModel.F12](https://github.com/RSGInc/BKRCastInputs/blob/master/inputs/coefficients/WorkTourTimeModel.F12)|Work tour time model
+|[IntermediateStopLocationModel_psrcper1.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/IntermediateStopLocationModel_psrcper1.F12)| Intermediate stop location model
+|[OtherHomeBasedTourModeModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/OtherHomeBasedTourModeModel.F12)|Other home based tour mode model
+|[OtherHomeBasedTourTimeModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/OtherHomeBasedTourTimeModel.F12)|Other home based tour time model
+|[OtherTourDestinationModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/OtherTourDestinationModel.F12)|Other tour destination model
+|[PayToParkAtWorkplaceModel_psrcper1.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/PayToParkAtWorkplaceModel_psrcper1.F12)|Pay to park at workplace model
+|[PersonExactNumberOfToursModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/PersonExactNumberOfToursModel.F12)|Person exact number of tours model
+|[SchoolLocationModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/SchoolLocationModel.F12)|School location model
+|[SchoolTourModeModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/SchoolTourModeModel.F12)|School tour mode model
+|[SchoolTourTimeModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/SchoolTourTimeModel.F12)|School tour time model
+|[TransitPassOwnershipModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/TransitPassOwnershipModel.F12)|Transit pass ownership model
+|[TripModeModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/TripModeModel.F12)|Trip mode model
+|[TripTimeModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/TripTimeModel.F12)|Trip time model
+|[WorkBasedSubtourModeModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/WorkBasedSubtourModeModel.F12)|Work-based subtour mode model
+|[WorkBasedSubtourTimeModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/WorkBasedSubtourTimeModel.F12)|Work-based subtour time model
+|[WorkLocationModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/WorkLocationModel.F12)|Work location model
+|[WorkTourDestinationModel_psrcper1.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/WorkTourDestinationModel_psrcper1.F12)|Work tour destination model
+|[WorkTourModeModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/WorkTourModeModel.F12)|Work tour mode model
+|[WorkTourTimeModel.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/WorkTourTimeModel.F12)|Work tour time model
+|[WorkbasedSubtourGenerationCoefficients_SACOG-v1.5.F12](https://github.com/bellevuewa/BKRCast/blob/master/inputs/coefficients/WorkbasedSubtourGenerationModel.F12)|Work-based subtour generation model
 
 ## Skim and Assignment
 
@@ -352,6 +351,16 @@ This directory contains settings for skimming and assignment.
 |truck_model.json|
 |user_classes.json|
 
+
+## etc
+This directory contains other inputs, such as seed trips for DaySim and survey files for DaySim outputs validation.
+
+File Name|Type|Description|Location
+----|------|--------------|--------
+[daysim_outputs_seed_trips.h5](Inputs#daysim_outputs_seed_tripsh5)|File | Seed trips to use in first iteration of DaySim|`base_inputs/etc`
+survey.h5|File| Household travel survey for DaySim estimation validation summaries|'base_inputs/etc`
+[skim_flags.csv](Inputs#skim_flagscsv)|File|
+
 ### daysim_outputs_seed_trips.h5
 This HDF5 format file contains DaySim seed trips to use in first iteration of DaySim when `run_skims_and_paths_seed_trips` is set to `True` in `input_configuration.py`. This file can be updated using the daysim trip outputs (.h5) from a previous model run. The file contains following data:
 
@@ -363,13 +372,4 @@ This HDF5 format file contains DaySim seed trips to use in first iteration of Da
 |[PersonDay](https://github.com/RSGInc/BKRCast/wiki/Outputs#person-day-file-_person_daytsv)|Person-day pattern
 |[Household](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|Households
 |[HouseholdDay](https://github.com/RSGInc/BKRCast/wiki/Outputs#household-day-file-_household_daytsv)|Household-day pattern
-
-
-## etc
-This directory contains other inputs, such as seed trips for DaySim and survey files for DaySim outputs validation.
-
-|File Name|Description|
-|----|------|
-|daysim_output_seed_trips.h5|Seed trips to use in first iteration of DaySim|
-|survey.h5|Household travel survey for DaySim estimation validation summaries|
 
