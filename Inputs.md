@@ -185,7 +185,7 @@ Name |Type |Description|Location
 |[coefficients](Inputs#coefficients)|Directory|DaySim coefficient files|`inputs/`
 |[shadow_pricing](Inputs#shadow-pricing)|Directory|Starting shadow prices|`inputs/`
 |[etc](Inputs#etc)|Directory|Other inputs; see trips and household survey file|`inputs/`
-|[skim_params](Inputs#skim_params)|Directory|Parameter settings for skimming and assignment|`inputs/``
+|[skim_params](Inputs#skim_params)|Directory|Parameter settings for skimming and assignment|`inputs/`
 
 
 
