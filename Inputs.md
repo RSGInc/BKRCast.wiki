@@ -176,7 +176,7 @@ Name |Type |Description
 |[node_index_2014.txt](Inputs#node-index-file-node_index_2014txt)|File|Node index file|
 |[node_to_node_distance_2014.h5](Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node-to-node shortest distances|
 |[parcel_nodes_2014.txt](Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|
-|[bkr_worker_ixxifractions.dat]Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| 
+|[bkr_worker_ixxifractions.dat](Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| 
 |[TAZIndex.txt](Inputs#zone-file-tazindextxt)|File|Zone index file|
 |[hh_and_persons.h5](File-Format#synthetic-population-hh_and_personsh5)|File|Synthetic population|
 |[TAZ_District_CrossWalk.csv](Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|
@@ -265,25 +265,7 @@ This is a comma-delimited file with a header record. The file format can be foun
 ### DaySim Roster File (bkr_roster.csv)
 The roster file is a convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables for all times of day. 
 
-The file is a CSV file with a header record.
-
-|Field	      |Description|
-|:------      | :---------|
-|#variable	|Skim variable label, as referred to in the DaySim code
-|mode	        |Skim mode label, as referred to in the DaySim code and present in the Roster Combinations file (walk, bike, SOV, HOV2, HOV3, transit, park-and-ride, school-bus, or other)
-|path-type	|Path type label, as refereed to in the DaySim code, and the mode/path type combination must be TRUE in the Roster Combinations file (full-network, no-tolls, local-bus, light-rail, premium-bus, commuter-rail, or ferry)
-|vot-group	|Value of time class, with boundaries set in the properties file; valid values are very-low, low, medium, high, very-high, or all 
-|start-minute	|First minute for which skim applies, in minutes past midnight
-|end-minute	|Last minute for which skim applies, in minutes past midnight; if lower than start-minute, then period spans midnight
-|length	|The “zone” system used for the matrix; “maxzone” uses Zone, “transitstop” uses TransitStopArea, “null” returns a value of 0 instead of reading in a matrix (in which case the “file-type” and “name” columns should also be “null”)|
-|File-type	|The format of the file (text-ij, TransCAD, Cube, Emme, VISUM-binary, HDF5, OMX, BIN, or null)
-|name	|The matrix file name (plus the table name for HDF5 or OMX files); the directory path is assumed to be the same as for the Roster file
-|field	|The matrix number on the file for the particular variable; for “text-ij,” it is the column number; for “Cube,” it is the Cube matrix number
-|transpose	|If TRUE, DaySim will use the transpose of the matrix that is read in; this indicates that the origin and destination zones for the matrix should be “switched” and the transpose should be used 
-|blend-variable	|This is the variable to use for “short-distance blending;” it is only relevant for the walk, bike, and auto modes, but not for transit; in practice, this should always be set as “distance," which is what the DaySim code assumes
-|blend-path-type	|This is the path type to use for “short-distance blending;" if it is set to “null,” then DaySim assumes that the “blend-path-type” is the same as the “path-type” entry on the same row
-|factor	|A factor to be applied to the matrix (e.g., 20 to turn walk distance to time); if null, then factor is 1
-|scaling	|If TRUE, matrix is scaled by 100 before being stored as a 2-byte integer; BIN matrices are assumed to already be scaled
+The file is a CSV file with a header record. Its file format can be found [here](File-Format#bkr_rostercsv).  
 
 ### DaySim Roster Combinations File (bkr-roster.combinations.csv)
 The roster combinations file is used with the Roster file to determine which mode-path type combinations are valid in the Roster file. A “path type” is essentially a “submode” in DaySim, such as tolled versus nontolled networks for auto modes or local bus versus light rail (plus optional bus) networks for transit. The file has columns that enumerate the nine modes used in the current model system (walk, bike, SOV, HOV2, HOV3, transit, park-and-ride, school-bus, and other) and seven rows that enumerate the path types currently used (full-network, no-tolls, local-bus, light-rail, premium-bus, commuter rail, ferry). The cells are TRUE for valid combinations within DaySim and FALSE otherwise.
