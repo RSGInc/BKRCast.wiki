@@ -5,7 +5,7 @@ from_node_id | node id (in all street network)
 to_node_id   | node id (in all street network)
 shape_length | link length
 
-_Location: `base_inputs`\\accessibility_
+_Location: `base_inputs\accessibility`_
 
 ## all_streets_nodes_2014.csv
 Column | Description
@@ -14,7 +14,29 @@ node_id| node id (in all street network)
 x      | X coordinate
 y      | y coordinate
 
-_Location: `base_inputs`\\accessibility_
+_Location: `base_inputs\accessibility`_
+
+## bkr_roster.csv
+
+|Field	      |Description|
+|:------      | :---------|
+|#variable	|Skim variable label, as referred to in the DaySim code
+|mode	        |Skim mode label, as referred to in the DaySim code and present in the Roster Combinations file (walk, bike, SOV, HOV2, HOV3, transit, park-and-ride, school-bus, or other)
+|path-type	|Path type label, as refereed to in the DaySim code, and the mode/path type combination must be TRUE in the Roster Combinations file (full-network, no-tolls, local-bus, light-rail, premium-bus, commuter-rail, or ferry)
+|vot-group	|Value of time class, with boundaries set in the properties file; valid values are very-low, low, medium, high, very-high, or all 
+|start-minute	|First minute for which skim applies, in minutes past midnight
+|end-minute	|Last minute for which skim applies, in minutes past midnight; if lower than start-minute, then period spans midnight
+|length	|The “zone” system used for the matrix; “maxzone” uses Zone, “transitstop” uses TransitStopArea, “null” returns a value of 0 instead of reading in a matrix (in which case the “file-type” and “name” columns should also be “null”)|
+|File-type	|The format of the file (text-ij, TransCAD, Cube, Emme, VISUM-binary, HDF5, OMX, BIN, or null)
+|name	|The matrix file name (plus the table name for HDF5 or OMX files); the directory path is assumed to be the same as for the Roster file
+|field	|The matrix number on the file for the particular variable; for “text-ij,” it is the column number; for “Cube,” it is the Cube matrix number
+|transpose	|If TRUE, DaySim will use the transpose of the matrix that is read in; this indicates that the origin and destination zones for the matrix should be “switched” and the transpose should be used 
+|blend-variable	|This is the variable to use for “short-distance blending;” it is only relevant for the walk, bike, and auto modes, but not for transit; in practice, this should always be set as “distance," which is what the DaySim code assumes
+|blend-path-type	|This is the path type to use for “short-distance blending;" if it is set to “null,” then DaySim assumes that the “blend-path-type” is the same as the “path-type” entry on the same row
+|factor	|A factor to be applied to the matrix (e.g., 20 to turn walk distance to time); if null, then factor is 1
+|scaling	|If TRUE, matrix is scaled by 100 before being stored as a 2-byte integer; BIN matrices are assumed to already be scaled
+
+_Location: `inputs/`.  
 
 ## bkr_worker_ixxifractions.dat
 
@@ -24,6 +46,7 @@ _Location: `base_inputs`\\accessibility_
 |ix_frac	|0.00 – 1.00	|The fraction of workers living in the zone that have a usual work location outside the modeled region (not in a destination-eligible zone)  
 |xi_frac	|0.00 – 1.00	|The fraction of jobs in the zone that are filled by workers living outside of the region (not in a destination-eligible zone)  
 
+_Location: `inputs/`
 ## daily_parking_costs.csv
 
 Column | Description
@@ -31,7 +54,7 @@ Column | Description
 ENS | EMME ensemble gz
 DAY_COST | daily parking cost
 
-_Location: `base_inputs`\\landuse_
+_Location: `base_inputs\landuse`_
 
 ## distribute_jblm_jobs.csv
 
@@ -43,7 +66,7 @@ employment | number of jobs
 x_coord | X coordinate (feet)
 y_coord | Y coordinate (feet)
 
-_Location: `base_inputs`\\landuse_
+_Location: `base_inputs\landuse`_
 
 ## ferry_vehicle_fares.in
 This file does not have a header. Column means its sequence in the file.
@@ -59,7 +82,7 @@ Column |EMME Attribute| Description | Value
 7 | @trkc2 | fare for medium truck | >= 0
 8 | @trkc3 | fare for heavy truck | >= 0
 
-_Location: `base_inputs`\\tolls\\_
+_Location: `base_inputs\tolls\`_
 
 ## hourly_parking_costs.csv
 
@@ -68,7 +91,7 @@ Column | Description
 ENS | EMME ensemble gz
 HR_COST | hourly parking cost
 
-_Location: `base_inputs`\\landuse_
+_Location: `base_inputs\landuse\`_
 
 ### lu_type.csv
 The file contains land-use type definitions:
@@ -81,7 +104,7 @@ The file contains land-use type definitions:
 |[land_use_type_id](File-Format#Generic-Land-Use-Type)|Land-use ID
 |unit_name|Unit: building_sqft or parcel_sqft
 
-_Location: `base_inputs\\landuse`_
+_Location: `base_inputs\landuse`_
 
 ### Generic Land Use Type  
 
@@ -128,7 +151,7 @@ employment | number of jobs
 x_coord | X coordinate (feet)
 y_coord | Y coordinate (feet)
 
-_Location: `base_inputs`\\landuse_
+_Location: `base_inputs\landuse`_
 
 ## node_index_2014.txt (Node Index File)
 This file is ASCII delimited with a header record.
@@ -195,7 +218,7 @@ This file is ASCII delimited with a header record. `Real>=0` indicates a non-neg
 |APARKS         |Real >=0       |Publicly accessible open-space area on a parcel
 |NPARKS         |Real >=0       |The number of publicly accessible open space areas on a parcel 
 
-_Location: defined in `input_configuration.py`_
+_Location: `parcels_file_folder`_
 
 ## p_r_Nodes.csv
 
@@ -208,7 +231,7 @@ ycoord	        |1–9999999	|The y coordinate of the lot, in integer-length unit
 capacity	|0–9999999	|The number of parking spaces in the lot. A value of 0 makes the lot unavailable as a choice option, but can be useful for including a lot as a placeholder for future/alternative scenarios   
 cost	        |0–9999999	|The daily parking cost for the lot, in hundredths of monetary units (typically this is cents)  
 
-_Location: `base_inputs`\\pnr_  
+_Location: `base_inputs\pnr`_  
 
 ## Synthetic Population (hh_and_persons.h5)
 **Household**
@@ -271,7 +294,7 @@ Relevant DaySim configuration parameters:
 * RawPersonPath  (string file name and path)
 * RawPersonDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
-_Location: `base_inputs`\\landuse_
+_Location: `base_inputs\landuse`_
 
 
 ## parking_gz.csv
@@ -281,7 +304,7 @@ Column | Description
 ENS | EMME ensemble 
 TAZ | PSRC Soundcast TAZ
 
-_Location: `base_inputs`\\landuse_
+_Location: `base_inputs\landuse`_
 
 ## [tod]_roadway_tolls.in
 This file does not have a header. Column means its sequence in the file.
@@ -298,7 +321,7 @@ Column |EMME Attribute| Description | Value
 8 | @trkc3 | toll for heavy truck | >= 0
 
 _tod: am, md, pm, ni_  
-_Location: `base_inputs`\\tolls\\_
+_Location: `base_inputs\tolls`_
 
 ## sc_headways.csv
 
@@ -312,7 +335,7 @@ hdw_1830to6 | headway for NI | > 0, <= 999
 id | transit line ID | > 0
 
 _Notes: id is identical to LineID._  
-_Location: `base_inputs`\\networks_ 
+_Location: `base_inputs\networks`_ 
 
 ## TAZ_District_CrossWalk.csv
 
@@ -349,4 +372,4 @@ express | flag for express bus stop (1 = yes, 0 = no) | 1/0
 x | X coordinate | 
 y | Y coordinate | 
 
-_Location: `base_inputs`\\landuse_
+_Location: `base_inputs\landuse`_
