@@ -14,6 +14,10 @@ A complete list of settings and descriptions is provided below:
 |Setting|Value|Description|
 |:-------|:-----|:-----------|
 |**<a name="networkimporter">Network Importer</a>**|
+HORIZON_YEAR | 2018 | > 2014. Used to interpolate special generators 
+distance_rate_dict |'am' : 13.5, 'md' : 8.5, 'pm' : 13.5, 'ni'  | distance tool rate (cents/mile). 3.5 cent carbon tax included.
+add_hot_lane_tolls | True | flag for HOT lane toll
+HOT_rate_dict |'am' : 35, 'md' : 10, 'pm' : 35, 'ni' : 10  | HOT lane toll rate (cents / mile)  
 |master_project|'LoadTripTables'|Master project name in Emme database|
 |project|'Projects/LoadTripTables/ LoadTripTables.emp'|Path of the master project in Emme database|
 |network_summary_project|'Projects/LoadTripTables/ LoadTripTables.emp'|Project name in Emme database to be used in network summary|
@@ -25,11 +29,11 @@ A complete list of settings and descriptions is provided below:
 |base_net_name| '_roadway.in'|Roadway network file name to append to time period|
 |turns_name|'_turns.in'|Turns file name to append to time period|
 |transit_name|'_transit.in'| Transit network file name to append to time period|
-|shape_name|'_link_shape_1002.txt'|N/A
+|shape_name|'_linkshapes.in'|N/A
 |no_toll_modes|['s', 'h', 'i', 'j']|No toll modes|
 |unit_of_length|'mi'|Units of length in Emme|
 |coord_unit_length|0.0001894|Network links measured in feet, converted to miles (1/5280)|
-|headway_file|'sc_headways.csv'|Transit headway file|
+|headway_file|[sc_headways.csv](File-Format#sc_headwayscsv)|Transit headway file|
 |**<a name="skimsandpaths">Skims and Paths</a>**|
 |log_file_name|'skims_log.txt'|Log filename for skimming process|
 |STOP_THRESHOLD| 0.025|N/A
@@ -66,21 +70,21 @@ A complete list of settings and descriptions is provided below:
 |transit_node_constants|{'am': {'4943': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4944': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4945': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4952': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4961':{'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}}, 'pm': {'4943': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4944': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4945': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4952': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4961': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}}}|Transit stop constants, key=time period, value=dictionary of subconstants| 
 |transit_network_tod_dict|sound_cast_net_dict|Transit network time periods and corresponding Emme labels|
 |transit_tod|{'6to9': {'4k_tp':'am', 'num_of_hours':3}, '9to1530': {'4k_tp':'md', 'num_of_hours':6.5}, '1530to1830': {'4k_tp':'pm', 'num_of_hours':3}, '1830to6': {'4k_tp':'ni', 'num_of_hours':3.5}}|Transit time period labels and duration in hours|
-|zone_file|'inputs/Fares/ transit_fare_zones.grt'| Transit fare by zone|
-|peak_fare_box|'inputs/Fares/ am_fares_farebox.in'|N/A
-|peak_monthly_pass|'inputs/Fares/ am_fares_monthly_pass.in'|N/A
-|offpeak_fare_box|'inputs/Fares/ md_fares_farebox.in'|N/A
-|offpeak_monthly_pass|'inputs/Fares/ md_fares_monthly_pass.in'|N/A
+|zone_file|['inputs/Fares/ transit_fare_zones.grt'](Inputs#Fares)| Transit fare by zone|
+|peak_fare_box|['inputs/Fares/am_fares_farebox.in'](Inputs#Fares)|N/A
+|peak_monthly_pass|['inputs/Fares/am_fares_monthly_pass.in'](Inputs#Fares)|N/A
+|offpeak_fare_box|['inputs/Fares/md_fares_farebox.in'](Inputs#Fares)|N/A
+|offpeak_monthly_pass|['inputs/Fares/ md_fares_monthly_pass.in'](Inputs#Fares)|N/A
 |fare_matrices_tod|['6to9', '9to1530']|Time periods for transit fare matrices|
 |intrazonal_dict| {'distance':'izdist', 'time auto':'izatim', 'time bike':'izbtim', 'time walk':'izwtim'}|N/A
-|taz_area_file|'inputs/intrazonals /taz_acres.in'|Zone area file|
-|origin_tt_file|'inputs/intrazonals/ origin_tt.in'|Origin travel time file|
-|destination_tt_file|'inputs/intrazonals/ destination_tt.in'|Destination travel time file|
+|taz_area_file|['inputs/intrazonals /taz_acres.in'](Inputs#IntraZonals)|Zone area file|
+|origin_tt_file|['inputs/intrazonals/ origin_tt.in'](Inputs#IntraZonals)|Origin travel time file|
+|destination_tt_file|['inputs/intrazonals/ destination_tt.in'](Inputs#IntraZonals)|Destination travel time file|
 |**<a name="supplementalmodel">Supplemental Model</a>**|
 |supplemental_loc|'outputs/supplemental/'|Location of supplemental trip files| 
-|hdf_auto_filename|'inputs/4k/auto.h5'|Auto file name|
-|hdf_transit_filename|'inputs/4k/transit.h5'|Transit file name (not used?)|
-|group_quarters_trips|'outputs/supplemental/ group_quarters/'|Group quarter trips label in Emme databank|
+|hdf_auto_filename|['inputs/4k/auto.h5'](Inputs#4k)|Auto file name|
+|hdf_transit_filename|'inputs/4k/transit.h5'|Transit file name (not used)|
+|group_quarters_trips|'outputs/supplemental/group_quarters/'|Group quarter trips label in Emme databank|
 |ext_spg_trips|'outputs/supplemental/ ext_spg/'|External and special generator trips label in Emme databank|
 |supplemental_modes|['svtl2', 'trnst', 'bike', 'h2tl2', 'h3tl2', 'walk', 'lttrk', 'metrk', 'hvtrk']|Supplemental trip modes|
 |hh_trip_loc|'/supplemental/generation/ rates/ hh_triprates.in'|Household trip rates file|
