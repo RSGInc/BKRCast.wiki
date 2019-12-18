@@ -224,19 +224,19 @@ agshar.in | File |
 const.in | File | 
 district19_ga.ens | File | 
 equipshar.in | File
-heavy_trucks_ee.in | File | heavy truck ee, trip ends, for horizon year
-heavy_trucks_ee_2014.in | File | heavy truck ee, trip ends, for 2014
-heavy_trucks_ei.in | File | heavy truck ei, trip ends, for horizon year
-heavy_trucks_ei_2014.in | File | heavy truck ei, trip ends, for 2014
-heavy_trucks_ie.in | File | heavy trucks ie, trip ends, for horizon year
-heavy_trucks_ie_2014.in | File | heavy trucks ie, trip ends, for 2014
+heavy_trucks_ee.in | File | heavy truck ee, trip table, for horizon year
+heavy_trucks_ee_2014.in | File | heavy truck ee, trip table, for 2014
+heavy_trucks_ei.in | File | heavy truck ei, trip table, for horizon year
+heavy_trucks_ei_2014.in | File | heavy truck ei, trip table, for 2014
+heavy_trucks_ie.in | File | heavy trucks ie, trip table, for horizon year
+heavy_trucks_ie_2014.in | File | heavy trucks ie, trip table, for 2014
 input_skims.txt | File | 
-medium_trucks_ee.in | File | medium truck ee, trip ends, for horizon year
-medium_trucks_ee_2014.in | File | medium truck ee, trip ends, for 2014
-medium_trucks_ei.in | File | medium truck ei, trip ends, for horizon year
-medium_trucks_ei_2014.in | File | medium truck ei, trip ends, for 2014
-medium_trucks_ie.in | File | medium truck ie, trip ends, for horizon year
-medium_trucks_ie_2014.in | File | medium truck ie, trip ends, for 2014
+medium_trucks_ee.in | File | medium truck ee, trip table, for horizon year
+medium_trucks_ee_2014.in | File | medium truck ee, trip table, for 2014
+medium_trucks_ei.in | File | medium truck ei, trip table, for horizon year
+medium_trucks_ei_2014.in | File | medium truck ei, trip table, for 2014
+medium_trucks_ie.in | File | medium truck ie, trip table, for horizon year
+medium_trucks_ie_2014.in | File | medium truck ie, trip table, for 2014
 minshar.in | File
 origin_emp_dict.txt | File
 prodshar.in | File | 
