@@ -218,43 +218,46 @@ emme_attr.in | File | Need to investigate
 
 ### trucks
 
-File Name|Type | Description|
-----|------|-------
-agshar.in | File | 
-const.in | File | 
-district19_ga.ens | File | 
-equipshar.in | File
-heavy_trucks_ee.in | File | heavy truck ee, trip table, for horizon year
-heavy_trucks_ee_2014.in | File | heavy truck ee, trip table, for 2014
-heavy_trucks_ei.in | File | heavy truck ei, trip table, for horizon year
-heavy_trucks_ei_2014.in | File | heavy truck ei, trip table, for 2014
-heavy_trucks_ie.in | File | heavy trucks ie, trip table, for horizon year
-heavy_trucks_ie_2014.in | File | heavy trucks ie, trip table, for 2014
-input_skims.txt | File | 
-medium_trucks_ee.in | File | medium truck ee, trip table, for horizon year
-medium_trucks_ee_2014.in | File | medium truck ee, trip table, for 2014
-medium_trucks_ei.in | File | medium truck ei, trip table, for horizon year
-medium_trucks_ei_2014.in | File | medium truck ei, trip table, for 2014
-medium_trucks_ie.in | File | medium truck ie, trip table, for horizon year
-medium_trucks_ie_2014.in | File | medium truck ie, trip table, for 2014
-minshar.in | File
-origin_emp_dict.txt | File
-prodshar.in | File | 
-special_gen_heavy_trucks.in | File | heavy truck special generator, for horizon year
-special_gen_heavy_trucks_2014.in | File | heavy truck special generator, for 2014
-special_gen_light_trucks.in | File | light truck special generator, for horizon year
-special_gen_light_trucks_2014.in | File | light truck special generator, for 2014
-special_gen_medium_trucks.in | File | medium truck special generator, for horizon year
-special_gen_medium_trucks_2014.in | File | medium truck special generator, for 2014
-tazdata.in | File
-tcushar.in | File
-truck_emp_dict.txt | File
-truck_gen_calc_dict.txt | File
-truck_matrices_dict.txt | File
-truck_operating_costs.in | File
-truck_tod_factor_dict.txt | File
-trucks.in | File
-whlsshar.in | File
+Name|Description
+----|-----------
+[`tazdata.in`](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#tazdatain)|Zone land-use variables; households by income, employment, group quarter population, college (full-time) enrollment
+trucks.in|Zones with industrial use allowed
+district19_ga.ens|Zone partions: ga01(Bellevue), ga02(Kirkland), ga03(Redmond), ga04(Bellevue Fringe), ga05(Kirkland Fringe), ga06(Redmond Fringe), ga07(External), ga08(External Stations), ga09(Park and Ride)
+agshar.in|Agricultural/forestry/fishing employment share in TAZ
+equipshar.in|Manufacturing (equipment) employment share in TAZ
+minshar.in|Mining share in TAZ
+prodshar.in|Manufacturing (products) employment share in TAZ
+tcushar.in|Transportation/communication/utilities employment share in TAZ
+whlsshar.in|Wholesale employment share in TAZ
+const.in|Construction employment in TAZ
+medium_trucks_ee.in|External-external medium truck trip table for current horizon year
+medium_trucks_ei.in|External-internal medium truck trip table for current horizon year
+medium_trucks_ie.in|Internal-external medium truck trip table for current horizon year
+medium_trucks_ee_2014.in | medium truck ee, trip table, for 2014
+medium_trucks_ei_2014.in | medium truck ei, trip table, for 2014
+medium_trucks_ie_2014.in | medium truck ie, trip table, for 2014
+heavy_trucks_ee.in|External-external heavy truck trip table for current horizon year
+heavy_trucks_ei.in|External-internal heavy truck trip table for current horizon year
+heavy_trucks_ie.in|Internal-external heavy truck trip table for current horizon year
+heavy_trucks_ee_2014.in | heavy truck ee, trip table, for 2014
+heavy_trucks_ei_2014.in | heavy truck ei, trip table, for 2014
+heavy_trucks_ie_2014.in | heavy trucks ie, trip table, for 2014
+special_gen_light_trucks.in|Light-truck trips to special generators
+special_gen_medium_trucks.in|Medium-truck trips to special generators
+special_gen_heavy_trucks.in|Heavy-truck trips to special generators
+special_gen_heavy_trucks_2014.in | heavy truck special generator, for 2014
+special_gen_light_trucks_2014.in | light truck special generator, for 2014
+special_gen_medium_trucks_2014.in | medium truck special generator, for 2014
+truck_operating_costs.in|Truck operating cost (cents per mile) by truck type
+matrix_balancing_spec.txt|Matrix balancing specifications for Emme module
+matrix_calc_spec.txt|Matrix calculation specifications for Emme module
+origin_emp_dict.txt|
+parcels_allowable_lu.txt|
+truck_emp_dict.txt|
+truck_gen_calc_dict.txt|
+truck_matrices_dict.txt|
+truck_tod_factor_dict.txt|
+input_skims.txt|
 
 ## 4k
 This directory contains truck model inputs based on estimates from the trip-based 4k model.
