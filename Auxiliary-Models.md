@@ -168,7 +168,7 @@ Airport special generator annual growth rate:
 
 Airport trips are assumed 75% home based and 25% work based.  
 
-## Distribution ([`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py)
+## Distribution ([`distribution.py`])(https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py)
 Cost and distance between an OD pair are calculated by averaging AM and PM skims. Friction factors are then calculated based on the skims, friction coefficients, auto operating cost and value of time. 
 
 |Name|Description|
@@ -181,39 +181,6 @@ After distribution, only external and special generator trips (daily trips) are 
 
 # Trucks
 Truck model is also implemented in traditional four step model format. This `inputs\trucks` folder contains input data and settings for the truck model. It is borrowed from PSRC's 4K model and modified to fit BKRCast condition. For details about this truck model, read [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
-
-|Name|Description|
-|----|-----------|
-|[`tazdata.in`](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#tazdatain)|Zone land-use variables; households by income, employment, group quarter population, college (full-time) enrollment
-|trucks.in|Zones with industrial use allowed
-|district19_ga.ens|Zone partions: ga01(Bellevue), ga02(Kirkland), ga03(Redmond), ga04(Bellevue Fringe), ga05(Kirkland Fringe), ga06(Redmond Fringe), ga07(External), ga08(External Stations), ga09(Park and Ride)
-|agshar.in|Agricultural/forestry/fishing employment share in TAZ
-|equipshar.in|Manufacturing (equipment) employment share in TAZ
-|minshar.in|Mining share in TAZ
-|prodshar.in|Manufacturing (products) employment share in TAZ
-|tcushar.in|Transportation/communication/utilities employment share in TAZ
-|whlsshar.in|Wholesale employment share in TAZ
-|const.in|Construction employment in TAZ
-|medium_trucks_ee.in|External-external medium truck trips (2014)
-|medium_trucks_ei.in|External-internal medium truck trips (2014)
-|medium_trucks_ie.in|Internal-external medium truck trips (2014)
-|heavy_trucks_ee.in|External-external heavy truck trips (2014)
-|heavy_trucks_ei.in|External-internal heavy truck trips (2014)
-|heavy_trucks_ie.in|Internal-external heavy truck trips (2014)
-|special_gen_light_trucks.in|Light-truck trips to special generators
-|special_gen_medium_trucks.in|Medium-truck trips to special generators
-|special_gen_heavy_trucks.in|Heavy-truck trips to special generators
-|truck_operating_costs.in|Truck operating cost (cents per mile) by truck type
-|matrix_balancing_spec.txt|Matrix balancing specifications for Emme module
-|matrix_calc_spec.txt|Matrix calculation specifications for Emme module
-|origin_emp_dict.txt|
-|parcels_allowable_lu.txt|
-|truck_emp_dict.txt|
-|truck_gen_calc_dict.txt|
-|truck_matrices_dict.txt|
-|truck_tod_factor_dict.txt|
-|input_skims.txt|
-
 
 AM auto network is also used as truck model network. [`truck_model.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/trucks/truck_model.py) is called to generate truck trips, distribute trips to appropriate TAZs, and create OD matrices in four time periods. Three truck classes are modeled: light truck, medium truck and heavy truck.  
 
