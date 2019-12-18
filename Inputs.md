@@ -208,7 +208,7 @@ File Name|Type | Description|
 hh_triprates.in | File | trip generation rate in EMME batchout format
 nonhh_triprates.in | File | trip attraction rate in EMME batchout format
 
-## bikes
+### bikes
 
 File Name|Type | Description|
 ----|------|-------
@@ -216,7 +216,45 @@ bike_counts.csv | File | ??? Need to investigate
 bkwt.in | File | bike weight for ??? Need to investigate
 emme_attr.in | File | Need to investigate
 
+### trucks
 
+File Name|Type | Description|
+----|------|-------
+agshar.in | File | 
+const.in | File | 
+district19_ga.ens | File | 
+equipshar.in | File
+heavy_trucks_ee.in | File | heavy truck ee, trip ends, for horizon year
+heavy_trucks_ee_2014.in | File | heavy truck ee, trip ends, for 2014
+heavy_trucks_ei.in | File | heavy truck ei, trip ends, for horizon year
+heavy_trucks_ei_2014.in | File | heavy truck ei, trip ends, for 2014
+heavy_trucks_ie.in | File | heavy trucks ie, trip ends, for horizon year
+heavy_trucks_ie_2014.in | File | heavy trucks ie, trip ends, for 2014
+input_skims.txt | File | 
+medium_trucks_ee.in | File | medium truck ee, trip ends, for horizon year
+medium_trucks_ee_2014.in | File | medium truck ee, trip ends, for 2014
+medium_trucks_ei.in | File | medium truck ei, trip ends, for horizon year
+medium_trucks_ei_2014.in | File | medium truck ei, trip ends, for 2014
+medium_trucks_ie.in | File | medium truck ie, trip ends, for horizon year
+medium_trucks_ie_2014.in | File | medium truck ie, trip ends, for 2014
+minshar.in | File
+origin_emp_dict.txt | File
+prodshar.in | File | 
+special_gen_heavy_trucks.in | File | heavy truck special generator, for horizon year
+special_gen_heavy_trucks_2014.in | File | heavy truck special generator, for 2014
+special_gen_light_trucks.in | File | light truck special generator, for horizon year
+special_gen_light_trucks_2014.in | File | light truck special generator, for 2014
+special_gen_medium_trucks.in | File | medium truck special generator, for horizon year
+special_gen_medium_trucks_2014.in | File | medium truck special generator, for 2014
+tazdata.in | File
+tcushar.in | File
+truck_emp_dict.txt | File
+truck_gen_calc_dict.txt | File
+truck_matrices_dict.txt | File
+truck_operating_costs.in | File
+truck_tod_factor_dict.txt | File
+trucks.in | File
+whlsshar.in | File
 
 ## 4k
 This directory contains truck model inputs based on estimates from the trip-based 4k model.
