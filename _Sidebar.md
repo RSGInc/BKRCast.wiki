@@ -24,7 +24,7 @@
   - [[Synthetic Population]]
 - Model Components
   - [[Daysim Customization]]
-  - [[Initialization]]
+  - [[Initialization and Cleanup]]
   - [[Accessibility]]
   - [[Network Assignment]]
   - [[Non-motorized Model]]
