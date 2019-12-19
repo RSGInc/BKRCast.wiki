@@ -1,6 +1,6 @@
-BKRCast uses EMME to assign traffic (auto, transit, and bike trips) to network. In each time period, 21 OD matrices are assigned to auto network. In addition, transit trips and bike trips are also assigned.  
+BKRCast uses EMME to assign traffic (auto, transit, and bike trips) to network. In each time period, 21 OD matrices are assigned to auto network using multiclass . In addition, transit trips and bike trips are also assigned.  
 
-Below is the list of trip tables used in the assignment.  
+Below is the list of trip tables used in the auto trip assignment.  
 
 Matrix | Name | Description
 -------|------|------------
@@ -29,5 +29,5 @@ mf22 | walk | Walk Trips
 mf23 | bike | Bike Trips
 mf24 | trnst | Transit Trips
 
-
+Value of time can be found [here](https://github.com/psrc/soundcast/wiki/Network#highway-assignment).  
 
