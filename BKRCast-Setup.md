@@ -15,7 +15,7 @@ The following steps are recommended to prepare a machine for a BKRCast model run
 * Under Anaconda prompt console, change directory to the folder where you just downloaded the configuration file. Run the following command to build a virtual environment called "BKRCast" for running BKRCast:  
   `conda env create -f bkrcast.yml`    
     
-If you need to install pandana, follow the steps below (Your do not need it if you installed BKRCast virtual environment).
+If you need to install pandana, follow the steps below (Your do not need it if you have successfully installed BKRCast virtual environment).
 * Open an Anaconda prompt window and install Pandana.   
   `conda config --add channels udst`(udst could be already added as a anaconda channel)  
   `conda install pandana`  (if pandana was not found, try `conda config --add channels conda-forge` first and then do conda install again)  
