@@ -49,9 +49,14 @@ Emme's Python libraries can conflict with the Anaconda install used to run Pytho
 * Start Git LFS by entering `git lfs install` in a command line window
 ![Start Git LFS](images/start_git_lfs.png)
 
+### Git Installation
+Download Git from https://git-scm.com/download/win. Choose latest 64-bit Windows version. Follow the installation instructions to complete installation. 
+
 ### Git Credential Manager
 It is recommended to download and install [git credential manager for Windows](https://github.com/Microsoft/Git-Credential-Manager-for-Windows/releases/tag/v1.16.1).
 
+### TortoiseGit Installation
+Download TortoiseGit from https://tortoisegit.org/download/. Choose latest 64-bit version. Follow the installation instruction to complete installation. 
 
 ## Model Setup
 
