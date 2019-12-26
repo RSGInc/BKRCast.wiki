@@ -25,7 +25,6 @@ The BKRCast model is based on PSRC's [SoundCast](https://github.com/psrc/soundca
   - [[Subarea]]
   - [[Networks]]
   - [[Extra Attributes]]
-  - [[Tolling]]
   - [[Network Management]]
 - Land Use
   - [[Parcel File]]
@@ -34,6 +33,7 @@ The BKRCast model is based on PSRC's [SoundCast](https://github.com/psrc/soundca
   - [[Daysim Customization]]
   - [[Initialization and Cleanup]]
   - [[Accessibility]]
+  - [[Tolling]]
   - [[Network Assignment]]
   - [[Non-motorized Model]]
   - [[Auxiliary Models]]
