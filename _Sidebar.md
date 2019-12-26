@@ -17,7 +17,6 @@
   - [[Subarea]]
   - [[Networks]]
   - [[Extra Attributes]]
-  - [[Tolling]]
   - [[Network Management]]
 - Land Use
   - [[Parcel File]]
@@ -26,6 +25,7 @@
   - [[Daysim Customization]]
   - [[Initialization and Cleanup]]
   - [[Accessibility]]
+  - [[Tolling]]
   - [[Network Assignment]]
   - [[Non-motorized Model]]
   - [[Auxiliary Models]]
