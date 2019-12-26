@@ -18,7 +18,7 @@
   - [[Networks]]
   - [[Extra Attributes]]
   - [[Tolling]]
-  - [Network Management](https://github.com/bellevuewa/BKRCast/wiki/Network-Management)
+  - [[Network Management]]
 - Land Use
   - [[Parcel File]]
   - [[Synthetic Population]]
@@ -39,7 +39,7 @@
   - [[File Format]]
 
 - Calibration
-  - [Calibration](https://github.com/RSGInc/BKRCast/wiki/Calibration)
+  - [[Calibration]]
   - [[Validation]]
   - [DaySim Calibration Summaries](calibration-summaries)
 - [[Create a Scenario]]
