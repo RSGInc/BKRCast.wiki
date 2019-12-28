@@ -1,7 +1,7 @@
 Auxiliary models includes the following sections:  
     * [Supplemental](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#supplemental)  
     * [Trucks](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#trucks)  
-    * [Update to Future Year](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#update_to_Future_Year)  
+    * [Update to Future Year](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#update-to-a-future-year)  
 
 # Supplemental
 Supplemental models include external trips, group quarters and special generators. These trips are modeled in traditional 4-step trip model. External trips include internal-external, external-internal, and external-external trips. The first two types of external trip ends are estimated by trip generation model [`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py). The trip ends of externals-externals, internal-external, external-internal, group quarters and special generators are then balanced by [`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py), and distributed by [`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py). OD matrices for supplemental passenger trips are then created.  
@@ -75,7 +75,7 @@ While transferring PSRC's SoundCast model to BKRCast, the seed supplemental trip
 **Supplemental trips are generated only once and it does not change through feedback loop.**
 
 ## Generation ([`generation.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/generation.py))
-Production and attraction trip ends by purpose (all region) are calculated by multiplying the cross-classification table (tazdata.in) and trip rate tables (`hh_triprates.in` and `nonhh_triprates.in`). The following purposes are modeled:  
+**Trip generation model only estimate internal-external and external-internal trips.** Production and attraction trip ends by purpose (all region) are calculated by multiplying the cross-classification table (tazdata.in) and trip rate tables (`hh_triprates.in` and `nonhh_triprates.in`). The following purposes are modeled:  
  * Home-based work (hbw)
  * Home-based college (col)
  * Home-based school (sch)
@@ -83,6 +83,8 @@ Production and attraction trip ends by purpose (all region) are calculated by mu
  * Home-based other (hbo)
  * Non-home-based work (wko)
  * Non-home-based other (oto)
+
+
 
 Group quarters include college dormitories, military, and others(retired homes).  
 The outcome from the cross classification model is a production/attraction (PA) table, with 24 columns representing productions and attractions, and 1359 rows representing each individual TAZ. Special generators are then added to this PA table. The table is balanced to production (except col which is balanced to attraction). Some placeholders, like park_and_ride and dummy zones, are then added to make it complete TAZ system. The final products from `generation.py` are exported to `prod_att.csv` and `gp_prod_att.csv` in `outputs` folder.
@@ -168,7 +170,7 @@ Airport special generator annual growth rate:
 
 Airport trips are assumed 75% home based and 25% work based.  
 
-## Distribution ([`distribution.py`])(https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py)
+## Distribution ([`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py))
 Cost and distance between an OD pair are calculated by averaging AM and PM skims. Friction factors are then calculated based on the skims, friction coefficients, auto operating cost and value of time. 
 
 |Name|Description|
