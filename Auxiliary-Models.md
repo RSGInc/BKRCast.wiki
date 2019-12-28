@@ -84,11 +84,6 @@ While transferring PSRC's SoundCast model to BKRCast, the seed supplemental trip
  * Non-home-based work (wko)
  * Non-home-based other (oto)
 
-
-
-Group quarters include college dormitories, military, and others(retired homes).  
-The outcome from the cross classification model is a production/attraction (PA) table, with 24 columns representing productions and attractions, and 1359 rows representing each individual TAZ. Special generators are then added to this PA table. The table is balanced to production (except col which is balanced to attraction). Some placeholders, like park_and_ride and dummy zones, are then added to make it complete TAZ system. The final products from `generation.py` are exported to `prod_att.csv` and `gp_prod_att.csv` in `outputs` folder.
-
 ### tazdata.in
 Column|Name|Description|
 ---|---|---|
@@ -117,12 +112,11 @@ Column|Name|Description|
 123|GQMILH|Group Quarters - Military Housing|
 124|GQOTH|Group Quarters - Other|
 
+
 ### External Stations
-External stations are defined the same as in Soundcast. Below is the external locations. The handwritten numbers are BKR TAZ numbers used for external stations. The same table can be found in page 35 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
+There are 18 external stations are defined in BKRCast, same as in Soundcast. Below is the external locations. The handwritten numbers are BKR TAZ numbers used for external stations. The same table can be found in page 35 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
 ![External_Stations](images/External_stations.PNG)
 
-
-Future projection can be reached by using these annual growth factors.
 
 ### externals.csv
 
@@ -154,8 +148,6 @@ hw2att  | |
 hw3att  | |
 hw4att  | |
 
-
-
 ### Special Generators
 No special generators are defined inside BKR area. Three HBO special generators and one airport special generator are defined in externals. The same table can be found in page 34 of [PSRC 4K model documentation](https://www.psrc.org/sites/default/files/4kmodeldocumentation4.0.3.pdf).  
 ![special generators](images/Special_generator.PNG)   
@@ -169,6 +161,10 @@ Airport special generator annual growth rate:
 2030 - 2040: 2.18%  
 
 Airport trips are assumed 75% home based and 25% work based.  
+
+### Group Quarters
+Group quarters include college dormitories, military, and others(retired homes).  
+The outcome from the cross classification model is a production/attraction (PA) table, with 24 columns representing productions and attractions, and 1359 rows representing each individual TAZ. Special generators are then added to this PA table. The table is balanced to production (except col which is balanced to attraction). Some placeholders, like park_and_ride and dummy zones, are then added to make it complete TAZ system. The final products from `generation.py` are exported to `prod_att.csv` and `gp_prod_att.csv` in `outputs` folder.
 
 ## Distribution ([`distribution.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/supplemental/distribution.py))
 Cost and distance between an OD pair are calculated by averaging AM and PM skims. Friction factors are then calculated based on the skims, friction coefficients, auto operating cost and value of time. 
@@ -219,6 +215,7 @@ All special generators in auto model will be automatically updated based on the 
 2014 - 2025: 1.37%  
 2025 - 2040: 1.48%  
 1. Group quarters are not updated at this time. We will update it when data becomes available.  
+Future projection can be reached by using these annual growth factors.
 
 ## Trucks
 Follow the following steps to update the truck model.  
