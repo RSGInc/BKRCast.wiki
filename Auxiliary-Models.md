@@ -197,6 +197,44 @@ Retail                        |mo9(ret1)
 FIRES                         |mo12(fires)
 Education and government      |mo29(govedu)
 
+Truck productions are then calculated by  
+* Light:  `moltpro = 0.4102 * (moagffsh + momining + moconst) + 0.3466 * (momanup + momanue + motcu + mowhls) + 0.3281 * moretail + 0.1615 * (mofires + mogovedu) + 0.0928 * mohhlds`
+* Medium: `momtpro = 0.0889 * (moagffsh + momining) + 0.0998 * moconst + 0.0858 * (momanup + momanue) + 0.2079 * motcu + 0.2552 * mowhls + 0.1637 * moretail + 0.0434 * mofires + 0.0297 * mogovedu + 0.0358 * mohhlds`
+* Heavy: `mohtpro = 0.2366 * moagffsh + 0.3405 * momining + 0.0856 * moconst + 0.2661 * momanup + 0.0953 * momanue + 0.1075 * motcu + 0.1337 * mowhls + 0.0463 * moretail + 0.0000 * mofires + 0.0000 * mogovedu + 0.0000 * mohhlds`  
+
+
+
+Truck attractions:  
+* Light: `moltatt = 1.3161 * moagffsh + 47.9052 * momining + 0.2585 * moconst + 0.2581 * (momanup + momanue) + 0.5082 * motcu + 0.1464 * mowhls + 0.0501 * moretail + 0.1591 * mofires + 0.0966 * mogovedu + 0.1732 * mohhlds`
+* Medium: `momtatt = 0.2831 * moagffsh + 14.8073 * momining + 0.0876 * moconst + 0.0538 * (momanup + momanue) + 0.0998 * motcu + 0.0352 * mowhls + 0.0123 * moretail + 0.0375 * mofires + 0.0160 * mogovedu + 0.0385 * mohhlds`
+* Heavy: `mohtatt = motruck * 0.0988 * moagffsh + 5.0897 * momining + 0.0290 * moconst + 0.0208 * (momanup + momanue) + 0.0378 * motcu + 0.0087 * mowhls + 0.0032 * moretail + 0.000 * mofires + 0.000 * mogovedu + 0.000 * mohhlds`
+
+
+Land use restrictions for heavy trucks are applied to zones without allowable industrial parcels in both production and attraction. Truck special generators are then added to attraction. Both production and attraction are then further adjusted by a set of factors, which is defined in [`input_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/2c92ab451ac937c21e2829159e0f55e97bbcd1c9/input_configuration.py#L329).  
+
+Truck Type | Adjustment Factor
+-----------|------------------
+`ltpro`    | 0.544
+`mtpro`    | 0.545
+`htpro`    | 0.530
+`ltatt`    | 0.749
+`mtatt`    | 0.75
+`htatt`    | 1.0
+
+Attractions are balanced to productions. Impedance for three classes are calculated based on matrices from `inputs/4k`. Trip tables are balanced and converted to OD format.  
+
+Annual external medium and heavy truck trips are converted to daily and then added to medium and heavy truck trip tables respectively. Medium and heavy trucks are converted to passenger vehicles by:
+* 1 medium = 1.5 passenger cars
+* 1 heavy = 2 passenger cars
+
+Time of day are applied to daily truck trip table.  
+
+Class| AM | MD | PM | NI
+-----|----|----|----|----
+Light  |0.194|0.346|0.240|0.220
+Medium |0.208|0.417|0.204|0.171
+Heavy  |0.209|0.468|0.189|0.134
+
 Final truck matrices are exported to `auto.h5` in `inputs/4k` folder. 
 
 
