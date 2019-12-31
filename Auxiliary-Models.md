@@ -85,8 +85,8 @@ While transferring PSRC's SoundCast model to BKRCast, the seed supplemental trip
  * Non-home-based other (oto)
 
 ### tazdata.in
-Column|Name|Description|
----|---|---|
+Column|Name|Description
+---|---|---
 101|PCTMF|Pct MF - Not used|
 102|HH1|HH - income1|
 103|HH2|HH - income2|
@@ -182,18 +182,20 @@ Truck model is also implemented in traditional four step model format. This `inp
 
 AM auto network is also used as truck model network. [`truck_model.py`](https://github.com/bellevuewa/BKRCast/blob/master/scripts/trucks/truck_model.py) is called to generate truck trips, distribute trips to appropriate TAZs, and create OD matrices in four time periods. Three truck classes are modeled: light truck, medium truck and heavy truck.  
 
-The socioeconomic data (`tazdata.in`, cross classification table) in the truck model is consistent with the auto model, except that the employment data are further stratified into more categories for more accurate estimate truck travel. The employment categories used in the truck model are as follows.  
-* Agriculture/Forestry/Fishing  
-* Mining
-* Construction
-* Manufacturing (products and equipment)
-* Transportation/Communication/utilities
-* Wholesale
-* Retail
-* FIRES
-* Education and government 
+The socioeconomic data (`tazdata.in`, cross classification table) in the truck model is consistent with the auto model, except that the employment data are further split into more categories by multiplying MANU or WTCU jobs by factors. The employment categories used in the truck model are as follows.  
 
-These extra employment data are further split from factors stored in `whlsshar.in`, `prodshar.in`, `tcushar.in`, `minshar.in`, `agshar.in`, `const.in`, and `equipshar.in`.  
+Employment Category           | Matrix | Split Factor | Factor Matrix | Notes
+------------------------------|--------|--------------|---------------|------
+Agriculture/Forestry/Fishing  |mo21(agffsh)|`agshar.in`| mo1 (agshar) | `mo'manu' * mo'agshar'`
+Mining                        |mo22(mining)|`minshar.in`|mo2 (minshr)|`mo'manu' * mo'minshr'`
+Construction                  |mo7(const)  |            |            | stored in`const.in`
+Manufacturing (products)      |mo23(manup) |`prodshar.in`|mo3 (prodsh)|`mo'manu' * mo'prodshar'`
+Manufacturing (equipment)     |mo24(manue) |`equipshar.in`|mo4 (eqshar)|`mo'manu' * mo'eqshar'`
+Transportation/Communication/utilities|mo25(tcu)|`tchshar.in`|mo5 (tchshr)|`mo'wtcu' * mo'tcushr'`
+Wholesale                     |mo25(whls)|`whlsshar.in`|mo6 (whlssh) | `mo'wtcu' * mo'whlssh'`
+Retail                        |mo9(ret1)   
+FIRES                         |mo12(fires)
+Education and government      |mo29(govedu)
 
 Final truck matrices are exported to `auto.h5` in `inputs/4k` folder. 
 
