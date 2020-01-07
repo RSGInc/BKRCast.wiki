@@ -272,7 +272,7 @@ This directory contains "shadow_pricing.txt" file. This file, if `should_build_s
 Shadow prices are used to constrain employment and school enrollment in a parcel by its actual capacity. In every feedback loop, BKRCast runs three iterations of DaySim with only work and school location choice models to create stable shadow prices. At each iteration of running the work location model, the shadow price for a particular parcel (or the corresponding TAZ if the number of workers in the parcel is smaller than a user-specified threshold) is incremented by an amount equal to `LN(Jobs in the land use data / Workers predicted to work there)*StepSize`, where StepSize is also a user-specified input.  There are other user-specified threshold-values that tell DaySim what is “close enough”, so that it doesn’t try to match everything exactly. 
 
 
-# General Specific Files
+# General Input Files
 Model specific files are saved in `inputs/` folder.  
 
 Name |Type |Description|Location
