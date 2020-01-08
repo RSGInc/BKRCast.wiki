@@ -19,8 +19,10 @@ If you need to install pandana, follow the steps below (Your do not need it if y
 * Open an Anaconda prompt window and install Pandana.   
   `conda config --add channels udst`(udst could be already added as a anaconda channel)  
   `conda install pandana`  (if pandana was not found, try `conda config --add channels conda-forge` first and then do conda install again)  
-  In prompt window, type 'python' to start a python session. Type `import pandana as pdna`. If you see any import error, these errors need to be addressed before move on.
+  In prompt window, type 'python' to start a python session. Type `import pandana as pdna`. If you see any import error, these errors need to be addressed before move on.  
 
+  
+_The PATH variable change (below) is not required on the latest Windows platform_
 * Update PATH in your system variables:
    * Open the Windows environment variables menu
    * Locate the PATH system variable, and select the "edit" button 
@@ -28,9 +30,11 @@ If you need to install pandana, follow the steps below (Your do not need it if y
      `C:\Anaconda2;C:\Anaconda2\Scripts;C:\Anaconda2\Library\bin;C:\Anaconda2\Lib;C:\Anaconda2\Lib\site-packages;`
    * Click "Save"
 
+
 ### Anaconda Python
 * Locate the target Python install folder using Windows File Explorer and delete the folder "ply" under `Ananconda2\Lib\site-packages`
-* Copy the file `[Emme Path]\Python27\Lib\site-packages\Inro.pth` to Anaconda python install : `Anaconda2\env\BKRCast\Lib\site-packages`
+* **(for EMME 4.2.9 only)** Copy the file `[Emme Path]\Python27\Lib\site-packages\Inro.pth` to Anaconda python install : `Anaconda2\env\BKRCast\Lib\site-packages`  
+* **(for EMME 4.4+ only)** Copy the file `[Emme Path]\emme.pth` to Anaconda python install : `Anaconda2\env\BKRCast\Lib\site-packages`
 
 Emme's Python libraries can conflict with the Anaconda install used to run Python. As of Emme release 4.2.3, there is a known conflict with the Anaconda libraries. The "ply" library from Anaconda clashes with Emme. INRO's solution is to remove this library from the Anaconda install and rely on the Emme version instead. This can be done from the command prompt with `conda uninstall ply`. Emme looks to its local install of these packages when the "ply" library is removed from Anaconda, which should eliminate the known conflict.
 
