@@ -241,10 +241,18 @@ Final truck matrices are exported to `auto.h5` in `inputs/4k` folder.
 # Update to a Future Year
 ## Supplemental Trips
 When creating a future year model, we should also update supplemental trips. Follow the following steps.   
-1. Update `tazdata.in` file and `externals.csv` file.  Use the utility tool [`update_externals.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/supplemental/update_externals.py).  
+1. Update [`tazdata.in`](Auxiliary-Models#tazdatain) file and `externals.csv` file.  Use the utility tool [`update_externals.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/supplemental/update_externals.py).  
 Use the following annual growth rate for external stations (`external.csv`).   
 2014 - 2025: 1.14%  
 2025 - 2040: 0.77%  
+
+The aggregation from parcel file to 4K land use format (`tazdata.in`) is as follows.  
+* `Retail = EMPFOO_P + EMPRET_P`
+* `FIRES = EMPMED_P + EMPOFC_P + EMPSVC_P`
+* `GOV = EMPGOV_P`
+* `EDU = EMPEDU_P`
+* `IND = EMPIND_P + EMPOTH_P`
+ 
 1. Change [`HORIZON_YEAR`](https://github.com/bellevuewa/BKRCast/blob/7bdbf7b5ecc4d33bf8c592d1b74ad6ad8e29b6b0/emme_configuration.py#L3) variable to appropriate year.  
 All special generators in auto model will be automatically updated based on the following growth rates.  
 **Airport special generator** annual growth rate:  
