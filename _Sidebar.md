@@ -29,7 +29,7 @@
   - [[Network Assignment]]
   - [[Non-motorized Model]]
   - [[Auxiliary Models]]
-  - [[Other Cost Assumptions]]
+  - [[Other Assumptions]]
   - [[View Outputs]]
   - [[Upgrade to a New Base Year]]
 - Model Directory
