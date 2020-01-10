@@ -11,8 +11,8 @@ In addition, the following updates are optional.
 
 Below is the file update list for your reference.
 
-Files | Description | Action | Notes
-------|-------------|--------|--------
+Files | Description | Action 
+------|-------------|--------
 parcels_urbansim.txt | land use | update
 hhs_and_persons.h5   | synthetic population | update
 emme_configuration.py | configuration file | update
@@ -34,7 +34,7 @@ md_roadway_tolls.in | fixed toll on bridges | review
 pm_roadway_tolls.in | fixed toll on bridges | review
 ni_roadway_tolls.in | fixed toll on bridges | review
 bridge_ferry_flags.in | toll | review
-ferry_vehicle_fares.in | ferry fare | review | 2040: 21% increase. 2035: 17% increase
+ferry_vehicle_fares.in | ferry fare | review 
 special_gen_heavy_trucks.in | truck | update
 special_gen_light_trucks.in | truck | update
 special_gen_medium_trucks.in | truck | update
