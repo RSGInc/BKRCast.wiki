@@ -16,9 +16,15 @@ vdf|@exist_vdf|@imp_vdf
 speed (ul2)|@exist_speed|@imp_speed
 project label||@project_label
 project year||@project_year
-HOT/HOV Flag|@tolllane|HOV if @tolllane=3, HOT 2 Plus if @tolllane=2, HOT 3 Plus if @tolllane=1
-Existing HOT|@exist_hot - 3 for HOV, 2 for HOT 2 Plus
-Future HOT||@imp_hot - 1 for HOT 3 Plus
+@tolllane|@exist_hot|@imp_hot 
+
+@tolllane/@exist_hot/@imp_hot values:  
+1:I405 north section, leaving Bel  
+2: I405 north section, going Bel  
+3: I405 south section, leaving Bel  
+4: I405 south section, going Bel  
+5: HOV  
+6: HOV2+ free (for SR167) 
 
 The existing condition is for Year 2014. the future improvement includes project upto Year 2035. The macro, "BKRCast_ALL_NETWORK_SETUP_wTolllane_120519.mac", was developed and updated to populate the network for the desired year. The master network database will be kept up to date when a new project is funded and needs be added to the model network.
 
