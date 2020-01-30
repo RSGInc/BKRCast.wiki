@@ -29,14 +29,31 @@ Future Year | Rate Increase (from 2014)
 
 
 # Freeway Tolling  
-At this time, toll lanes only exist in SR167 and I405. Toll lanes are flagged in an extra attribute `@tolllane`. Toll rate varies by time of day and is set in `hot_rate` variable located in `emme_configuration.py`. Current HOT rate is given below.    
+As of 2018, toll lanes only exist in SR167 and I405. In the [master network database](https://github.com/bellevuewa/BKRCast/wiki/Network-Management), toll lanes are flagged in `@exist_hot` for the existing (2014) HOT lanes and `@imp_hot` for any future HOT lanes. When populating a network for an horizon year, appropriate HOT flags are copied from `@exist_hot` and `@imp_hot` to `@tolllane`.  
 
-TOD  |  Rate (cents/mile)
------|------
-am   |  35
-md   |  10
-pm   |  35
-ni   |  10
+Values | `@tolllane`/`@exist_hot`/`@imp_hot`
+-------|------------------------------------
+1|I405 north section, leaving Bel
+2| I405 north section, going Bel
+3| I405 south section, leaving Bel
+4| I405 south section, going Bel
+5| HOV
+6| HOV2+ free (for SR167)
+
+
+Toll rate, set in `HOT_rate_dict` variable located in `emme_configuration.py`, varies by toll lane section, direction and time of day. 
+ 
+
+Toll Rate by TOD and `@tolllane`  
+
+ TOD |  1  | 2 | 3 | 4 | 6
+-----|-----|---|---|---|---
+am   | 10  | 35 |10|35|35
+md   | 10  |10|10|10|10
+pm   | 35  |10|35|10|35
+ni   | 10  |10|10|10|10
+
+_unit: cents/mile_  
 
 HOT lane tolling can be turned on/off using `add_hot_lane_tolls` variable, which is defined in `emme_configuration.py`. The actual toll by link is calculted by `link.length * hot_rate` and saved in `@toll1` (SOV), `@toll2` (HOV2) and `@trkc1` (light truck). HOV3+ does not need to pay toll.  
 
