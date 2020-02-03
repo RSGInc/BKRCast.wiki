@@ -15,9 +15,10 @@ A complete list of settings and descriptions is provided below:
 |:-------|:-----|:-----------|
 |**<a name="networkimporter">Network Importer</a>**|
 HORIZON_YEAR | 2018 | > 2014. Used to interpolate special generators 
+add_distance_pricing | False | VMT tax is not set by default
 distance_rate_dict |'am' : 13.5, 'md' : 8.5, 'pm' : 13.5, 'ni'  | distance tool rate (cents/mile). 3.5 cent carbon tax included.
 add_hot_lane_tolls | True | flag for HOT lane toll
-HOT_rate_dict |'am' : 35, 'md' : 10, 'pm' : 35, 'ni' : 10  | HOT lane toll rate (cents / mile)  
+[HOT_rate_dict](https://github.com/bellevuewa/BKRCast/wiki/Tolling#toll-rate-by-tod-and-tolllane) |{'am' : {1: 10, 2: 35, 3: 10, 4: 35, 6: 35}, 'md' : {1: 10, 2: 10, 3: 10, 4: 10, 6: 10}, 'pm' : {1: 35, 2: 10, 3: 35, 4: 10, 6: 35}, 'ni' : {1: 10, 2: 10, 3: 10, 4: 10, 6: 10}} | HOT lane toll rate (cents / mile)  
 |master_project|'LoadTripTables'|Master project name in Emme database|
 |project|'Projects/LoadTripTables/ LoadTripTables.emp'|Path of the master project in Emme database|
 |network_summary_project|'Projects/LoadTripTables/ LoadTripTables.emp'|Project name in Emme database to be used in network summary|
@@ -36,7 +37,7 @@ HOT_rate_dict |'am' : 35, 'md' : 10, 'pm' : 35, 'ni' : 10  | HOT lane toll rate 
 |headway_file|[sc_headways.csv](File-Format#sc_headwayscsv)|Transit headway file|
 |**<a name="skimsandpaths">Skims and Paths</a>**|
 |log_file_name|'skims_log.txt'|Log filename for skimming process|
-|STOP_THRESHOLD| 0.025|N/A
+|STOP_THRESHOLD| 0.025|Stop criteria for feedback loop
 |parallel_instances|4|Number of simultaneous parallel processes; must be a factor of four|
 |max_iter|50 |Assignment convergence criteria|
 |best_relative_gap|0.01 |Assignment convergence criteria|
