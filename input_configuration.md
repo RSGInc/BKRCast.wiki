@@ -38,6 +38,7 @@ The following is a complete list of settings and their descriptions:
 |**<a name="subprocessflags">Subprocess Flags</a>**|
 |run_update_parking|False|Flag to update parking; set to `True` if new parking data or a future-year scenario|
 |run_accessibility_calcs|True| Flag to run accessibility (parcel buffering) calculations; set to `True` if an updated primary parcel file with new land-use data|
+|run_copy_input_files|True|Copy input files to various locations
 |run_copy_daysim_code|True|Flag to copy DaySim code to the DaySim directory used in the model; set to `True` if a new setup  is created or DaySim code is updated in the DaySim folder
 |run_copy_input_files|True|Flag to copy scenario input files to appropriate locations for the next model run
 |run_setup_emme_project_folders|True|Flag to set up Emme project folders; set to `True` for a new setup
