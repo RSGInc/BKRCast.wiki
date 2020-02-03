@@ -31,7 +31,7 @@ add_hot_lane_tolls | True | flag for HOT lane toll
 |turns_name|'_turns.in'|Turns file name to append to time period|
 |transit_name|'_transit.in'| Transit network file name to append to time period|
 |shape_name|'_linkshapes.in'|N/A
-|no_toll_modes|['s', 'h', 'i', 'j']|No toll modes|
+|no_toll_modes|['s', 'h', 'i', 'j']|people who will not be able to use toll road|
 |unit_of_length|'mi'|Units of length in Emme|
 |coord_unit_length|0.0001894|Network links measured in feet, converted to miles (1/5280)|
 |headway_file|[sc_headways.csv](File-Format#sc_headwayscsv)|Transit headway file|
