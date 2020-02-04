@@ -5,7 +5,7 @@ from_node_id | node id (in all street network)
 to_node_id   | node id (in all street network)
 shape_length | link length
 
-_Location: `base_inputs\accessibility`_
+_Location: `[base_inputs]\accessibility`_
 
 ## all_streets_nodes_2014.csv
 Column | Description
@@ -14,7 +14,7 @@ node_id| node id (in all street network)
 x      | X coordinate
 y      | y coordinate
 
-_Location: `base_inputs\accessibility`_
+_Location: `[base_inputs]\accessibility`_
 
 ## bkr_roster.csv
 
@@ -36,7 +36,7 @@ _Location: `base_inputs\accessibility`_
 |factor	|A factor to be applied to the matrix (e.g., 20 to turn walk distance to time); if null, then factor is 1
 |scaling	|If TRUE, matrix is scaled by 100 before being stored as a 2-byte integer; BIN matrices are assumed to already be scaled
 
-_Location: `inputs/`.  
+_Location: `inputs/`_  
 
 ## bkr_worker_ixxifractions.dat
 
@@ -46,7 +46,7 @@ _Location: `inputs/`.
 |ix_frac	|0.00 – 1.00	|The fraction of workers living in the zone that have a usual work location outside the modeled region (not in a destination-eligible zone)  
 |xi_frac	|0.00 – 1.00	|The fraction of jobs in the zone that are filled by workers living outside of the region (not in a destination-eligible zone)  
 
-_Location: `inputs/`
+_Location: `inputs/`_
 ## daily_parking_costs.csv
 
 Column | Description
@@ -54,7 +54,7 @@ Column | Description
 ENS | EMME ensemble gz
 DAY_COST | daily parking cost
 
-_Location: `base_inputs\landuse`_
+_Location: `[base_inputs]\landuse`_
 
 ## distribute_jblm_jobs.csv
 
@@ -66,7 +66,7 @@ employment | number of jobs
 x_coord | X coordinate (feet)
 y_coord | Y coordinate (feet)
 
-_Location: `base_inputs\landuse`_
+_Location: `[base_inputs]\landuse`_
 
 ## ferry_vehicle_fares.in
 This file does not have a header. Column means its sequence in the file.
@@ -82,7 +82,7 @@ Column |EMME Attribute| Description | Value
 7 | @trkc2 | fare for medium truck | >= 0
 8 | @trkc3 | fare for heavy truck | >= 0
 
-_Location: `base_inputs\tolls\`_
+_Location: `[base_inputs]\tolls\`_
 
 ## hourly_parking_costs.csv
 
@@ -91,7 +91,7 @@ Column | Description
 ENS | EMME ensemble gz
 HR_COST | hourly parking cost
 
-_Location: `base_inputs\landuse\`_
+_Location: `[base_inputs]\landuse\`_
 
 ### lu_type.csv
 The file contains land-use type definitions:
@@ -104,7 +104,7 @@ The file contains land-use type definitions:
 |[land_use_type_id](File-Format#Generic-Land-Use-Type)|Land-use ID
 |unit_name|Unit: building_sqft or parcel_sqft
 
-_Location: `base_inputs\landuse`_
+_Location: `[base_inputs]\landuse`_
 
 ### Generic Land Use Type  
 
@@ -151,7 +151,7 @@ employment | number of jobs
 x_coord | X coordinate (feet)
 y_coord | Y coordinate (feet)
 
-_Location: `base_inputs\landuse`_
+_Location: `[base_inputs]\landuse`_
 
 ## node_index_2014.txt (Node Index File)
 This file is ASCII delimited with a header record.
@@ -231,7 +231,7 @@ ycoord	        |1–9999999	|The y coordinate of the lot, in integer-length unit
 capacity	|0–9999999	|The number of parking spaces in the lot. A value of 0 makes the lot unavailable as a choice option, but can be useful for including a lot as a placeholder for future/alternative scenarios   
 cost	        |0–9999999	|The daily parking cost for the lot, in hundredths of monetary units (typically this is cents)  
 
-_Location: `base_inputs\pnr`_  
+_Location: `[base_inputs]\pnr`_  
 
 ## Synthetic Population (hh_and_persons.h5)
 **Household**
@@ -294,7 +294,7 @@ Relevant DaySim configuration parameters:
 * RawPersonPath  (string file name and path)
 * RawPersonDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
-_Location: `base_inputs\landuse`_
+_Location: `[base_inputs]\landuse`_
 
 
 ## parking_gz.csv
@@ -304,7 +304,7 @@ Column | Description
 ENS | EMME ensemble 
 TAZ | PSRC Soundcast TAZ
 
-_Location: `base_inputs\landuse`_
+_Location: `[base_inputs]\landuse`_
 
 ## [tod]_roadway_tolls.in
 This file does not have a header. Column means its sequence in the file.
@@ -321,7 +321,7 @@ Column |EMME Attribute| Description | Value
 8 | @trkc3 | toll for heavy truck | >= 0
 
 _tod: am, md, pm, ni_  
-_Location: `base_inputs\tolls`_
+_Location: `[base_inputs]\tolls`_
 
 ## sc_headways.csv
 
@@ -335,7 +335,7 @@ hdw_1830to6 | headway for NI | > 0, <= 999
 id | transit line ID | > 0
 
 _Notes: id is identical to LineID._  
-_Location: `base_inputs\networks`_ 
+_Location: `[base_inputs]\networks`_ 
 
 ## TAZ_District_CrossWalk.csv
 
@@ -344,7 +344,7 @@ _Location: `base_inputs\networks`_
 |zone_id | 1-1355|Zone ID|
 |district|"BKR," "Kitsap," "Pierce," "Rest of King," "Seattle," or "Snohomish" |District name
 
-_Location: `inputs\\`  
+_Location: `inputs\\`_  
 
 ## TAZIndex.txt
 
@@ -372,4 +372,4 @@ express | flag for express bus stop (1 = yes, 0 = no) | 1/0
 x | X coordinate | 
 y | Y coordinate | 
 
-_Location: `base_inputs\landuse`_
+_Location: `[base_inputs]\landuse`_
