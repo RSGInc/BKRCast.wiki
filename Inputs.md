@@ -1,5 +1,5 @@
-* [Scenario Specific Input Files](scenario-specific-input-files)
-* [General Input Files](general-input-files)
+* [Scenario Specific Input Files](#scenario-specific-input-files)
+* [General Input Files](#general-input-files)
 
 # Scenario Specific Input Files
 Scenario specific input files are saved in [`base_inputs`](https://github.com/bellevuewa/BKRCast/blob/9d0ebf7297ecf428f1ebbba9ef095901c52a0bbe/input_configuration.py#L22) folder. 
