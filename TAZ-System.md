@@ -51,11 +51,11 @@ DistrictionFlowID | Descritioin
 ### Auto Terminal Time
 ![auto terminal time](images/auto_terminal_time_option2.PNG)
 
-Terminal time is saved in `destination_tt.in` and `origin_tt.in`, located in `input\IntraZonals`.  
+Terminal time is saved in `destination_tt.in` and `origin_tt.in`, located in `[base_inputs]\IntraZonals`.  
 Click [here](https://github.com/bellevuewa/BKRCast/wiki/TAZ-List) for the complete list of TAZ.  
 
 ## Park and Ride
-Park and ride are coded in centroids. So far ui2 has the base year capacity values but it is _for information only_. The PnR capacity is hard coded in an external file named `p_r_nodes.csv` located in `input` folder.   
+Park and ride are coded in centroids. So far ui2 has the base year capacity values but it is _for information only_. The PnR capacity is hard coded in an external file named `p_r_nodes.csv` located in `[base_inputs]\pnr` folder.   
 
 
 Column | Description | Values
