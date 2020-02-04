@@ -6,7 +6,6 @@
   - [[Model Design]]
   - [[Activity-Based Model]]
   - [[Other Demand Models]]
-  - [[Network Models]]
 - Model Setup
   - [[System Requirements]]
   - [Setup](BKRCast-Setup)
