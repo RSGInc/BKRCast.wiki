@@ -145,10 +145,10 @@ The model also produces travel time skims for bike and walk modes. The skims are
 
 |Skim|Description|
 |------|--------|
-|biket| Bike travel time
-|walkt| Walk travel time
-|mfbkat	|Actual auxiliary transit times
-|mfbkpt	|	
+|mf'biket'| Bike travel time
+|mf'walkt'| Walk travel time
+|mf'bkat'|Actual auxiliary transit times
+|mf'bkpt'|	
 
 
 
