@@ -52,8 +52,9 @@ The multiclass assignment is performed for 21 vehicle classes, which are develop
 
 The highway assignment procedure is applied iteratively; travel times are updated after each iteration to reflect congestion occurring on the network. These updates to travel time are based on a [volume-delay function](https://github.com/bellevuewa/BKRCast/wiki/Networks#vdf) for each link. The majority of roads use a derivative of the volume-delay function originally developed by the Bureau of Public Roads (BPR). The free-flow time is based initially on the network data provided for each link and then updated in each iteration to represent the travel time from the last iteration. This process continues until “equilibrium" is reached, which is based on achieving one of the following criteria:
 
-* The best relative gap is less than 0.01% (0.001). This is the difference between the current assignment and a perfect equilibrium assignment.
-* The normalized gap or trip time difference is less than 0.001. This is the difference between the mean trip time of the current assignment and the mean minimal trip time.
+* The [best relative gap](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/emme_configuration.py#L83) is less than 0.01% (0.0001). This is the difference between the current assignment and a perfect equilibrium assignment.
+* The [normalized gap](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/emme_configuration.py#L85) or trip time difference is less than 0.01. This is the difference between the mean trip time of the current assignment and the mean minimal trip time.
+* The [relative gap](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/emme_configuration.py#L84) is the % difference between total travel time on network and that on the shortest paths. 
 
 All volume-delay functions use a time period factor (TPF) to convert daily volume-to-capacity ratios to time-period-specific ratios. The time period factors used for all modes are as follows:
 
@@ -61,7 +62,7 @@ All volume-delay functions use a time period factor (TPF) to convert daily volum
 
 |AM | MD | PM | NI|
 |-------|----|-----|------|
-|0.350| 0.184| 0.350| 0.354| 0.255
+|0.380| 0.184| 0.350| 0.354| 0.255
 
 Turn penalties are included in the trip assignment model to either prohibit certain turn movements or to penalize certain turn movements. These are included in the model by identifying specific turn movements by their node numbers, and then coding the penalty function that will apply to these turn movements. The current model includes turn penalty functions to prohibit turns that cannot be made under “real world” conditions and to prohibit direct access from interchanges to HOV lanes where direct access ramps do not exist. Examples of different types of turn penalty functions are listed in the following table:
 
@@ -100,7 +101,7 @@ The transit mode contains five transit submodes:
 |f| Passenger Ferry
 
 # Network Skimming
-Network skims are produced by time period in HDF5 format and are stored [here](`inputs/[tod].h5`). The files contain both highway and transit skims.
+Network skims are produced by time period in HDF5 format and are stored `inputs/[tod].h5`. The files contain both highway and transit skims. The seed skims are stored in `[base_inputs]\seed_skims`.
 
 ## Highway
 Four travel attributes are skimmed for every highway vehicle class: travel time (t), distance (d), cost (c), and generalized cost (g). The following table presents highway skims produced by the model. In the table, an `x` represents availability of the attribute for the vehicle class. For example, three skims are available for svtl1: travel time (svtl1t), travel distance (svtl1d), and travel cost (svtl1c).
@@ -164,4 +165,4 @@ BKRCast has a separate bike assignment model that uses generalized cost based on
 1. Bike facility - premium (Trail/Separated bike lane), standard (bike lane striped, Bike shoulder, and Wider lane/shared shoulder), or none
 1. Elevation gain (up slope) on the roadway
 
-The weights (perception factor) for the above attributes are provided by a user in [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py). Based on the weights for the three attributes, a total weight for biking on a link is calculated. This total weight is then used to assign bike trips on the network. After the assignment , bike skims are also generated based on the total weight.
+The weights ([roadway volume factor](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/input_configuration.py#L268), [facility factor](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/input_configuration.py#L281), [slope factors](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/input_configuration.py#L286))  for the above attributes are user-defined. Based on the weights for the three attributes, a total weight for biking on a link is calculated. This total weight is then used to assign bike trips on the network. After the assignment , bike skims are also generated based on the total weight.
