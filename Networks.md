@@ -218,9 +218,9 @@ VEHICLES
 30|	b|	M-Boe|	2.00|	44|	57|	0.00|	0.00|	0.00|	0.00|
 
 # Transit Fare
-Transit fare for AM and MD time periods are defined in external files located in [`inputs\Fares`](https://github.com/bellevuewa/BKRCast/wiki/Inputs#fares) folder.  
+Transit fare for AM and MD time periods are defined in external files located in [`[base_inputs]\Fares`](https://github.com/bellevuewa/BKRCast/wiki/Inputs#fares) folder.  
 
-Transit fare zones are defined as follows.  
+Transit fare zones are defined as follows, and saved in `transit_fare_zones.grt`.  
 
 Zone | Description
 -----|-------------
