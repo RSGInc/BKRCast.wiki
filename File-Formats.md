@@ -16,6 +16,15 @@ y      | y coordinate
 
 _Location: `[base_inputs]\accessibility`_
 
+## bike_counts.csv
+Column | Description
+-------|------------
+INode  | EMME link inode
+JNode  | EMME link jnode
+BikeType | `@biketype`
+
+_Location: `[base_inputs]\bikes`
+
 ## bkr_roster.csv
 
 |Field	      |Description|
@@ -46,7 +55,17 @@ _Location: `inputs/`_
 |ix_frac	|0.00 – 1.00	|The fraction of workers living in the zone that have a usual work location outside the modeled region (not in a destination-eligible zone)  
 |xi_frac	|0.00 – 1.00	|The fraction of jobs in the zone that are filled by workers living outside of the region (not in a destination-eligible zone)  
 
-_Location: `inputs/`_
+_Location: `inputs/`_  
+
+## bkwt.in
+Column | Description
+-------|--------------
+inode  | EMME link inode
+jnode  | EMME link jnode
+@bkwt  | total weight for bike lanes
+
+_Location: `[base_inputs]\bikes`_
+
 ## daily_parking_costs.csv
 
 Column | Description
@@ -67,6 +86,18 @@ x_coord | X coordinate (feet)
 y_coord | Y coordinate (feet)
 
 _Location: `[base_inputs]\landuse`_
+
+## emme_attr.in
+Column | Description
+-------|--------------
+inode  | EMME link inode
+jnode  | EMME link jnode
+@bkfac | bike type `@biketype`
+@upslp | bike lane slope (+ uphill, - downhill)
+
+_Location: `[base_inputs]\bikes_
+
+
 
 ## ferry_vehicle_fares.in
 This file does not have a header. Column means its sequence in the file.
