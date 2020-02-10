@@ -11,7 +11,7 @@ AADT Range | [volume_wt](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f48
 \>30k      | 7.157
 
 2. facility_wt  
-Different weights are assigned to bike lanes or trails, categorized by [`@biketype`](https://github.com/bellevuewa/BKRCast/wiki/Networks#biketype). So far the bike model has ability to differentiate three types of facilities, named **premium** (Trail/Separated bike lane), **standard** (bike lane striped, Bike shoulder, and Wider lane/shared shoulder), or **none**. The facility types are saved in `@bkfac`. Be aware that this attribute is only used in DaySim, not in EMME databanks.
+Different facility weights are assigned to bike lanes or trails, categorized by [`@biketype`](https://github.com/bellevuewa/BKRCast/wiki/Networks#biketype). So far the bike model has ability to differentiate three types of facilities, named **premium** (Trail/Separated bike lane), **standard** (bike lane striped, Bike shoulder, and Wider lane/shared shoulder), or **none**. The facility types are saved in `@bkfac`. Be aware that this attribute is only used in DaySim, not in EMME databanks.
 
 `@biketype` | `@bkfac`  | [facility_wt](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/input_configuration.py#L281) 
 ------------|-----------|--------------
@@ -34,6 +34,8 @@ Total weight is calculated by adding one and inverse of premium bike coefficient
 
 Weight calculation results are exported to `bike_attr.csv` for off model analysis. The total weight is exported to an EMME attribute file named `@bkwt.in`.  
 
+## Assignment
+Bike volume are assigned to bike network through EMME's extended transit assignment tool.
 
 ## Input Files
 The input files are saved in `[base_inputs]\bikes` folder.  
