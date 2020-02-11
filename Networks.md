@@ -63,16 +63,6 @@ Capacity for local arterials is mainly defined by functional classification, and
 60 |	Trail
 0  |	Others
 
-## @biketype
-@biketype flags different bike facilities. Not sure if this attribute is used in DaySim.  
-
-Value | Description
-------|------------	
-1 |	Trail/Separated bike lane
-2 |	bike lane striped
-3 |	Bike shoulder (Kirkland does not have this category)
-4 |	Wider lane/shared shoulder (Redmond does not have this category)
-
 ## @bkrlink
 @bkrlink flags links inside and outside of BKR area.  
 
