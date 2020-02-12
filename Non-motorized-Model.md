@@ -29,6 +29,7 @@ E|Wide outside lane|4
 F|Shared wide outside lane|4
 G|Sharrows (i.e., shared lane markings)|4
 
+`@biketype` is used to calculate facility weight which is given below.  
 
 ## Bike Weights
 Three important attributes(bike weights) are used in the calculation of bike cost: volume weight, facility weight, and slope weight. 
@@ -77,8 +78,8 @@ Bike volume are assigned to bike network through EMME's extended transit assignm
 matrix name | Description |Data Source 
 ------------|-------------|------------
 `mf'bike'`  |bike demand  | Daysim output
-`mf'bkpt'`  |perceived travel time |output of bike model
-`mf'bkat'`  |actual travel time    |output of bike model
+`mf'bkpt'`  |perceived travel time |bike model output
+`mf'bkat'`  |actual travel time    |bike model output
  
 The assigned link volume is saved in `@bvol`. 
 
