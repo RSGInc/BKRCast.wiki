@@ -1,5 +1,37 @@
 # Bike Model
-BKRCast has a separate bike assignment model that uses generalized cost based on multiple attributes that affect likelihood of biking on a roadway. Three important attributes(bike weight) are used in the calculation of bike cost: volume weight, facility weight, and slope weight.  
+Slope, adjacent traffic volume and bicycle provisions are three factors used to estimate perceived travel cost for bike mode.  
+
+## Slope Calculation
+So far slope in BKRCast is calculated in ArcGIS software. Elevation for each node is saved in `@elevation` attribute. And slope is calculated based on elevations on both ends. This method is simple but does not measure the total amount of climbing along a link. We should consider to use [PSRC's calculation method](https://github.com/psrc/soundcast/wiki/Bike-Model#network-modification) in the next update. 
+
+## Network Coding
+Bike facility in EMME network is flagged in `@biketype` attribute.
+
+### @biketype
+Value | Description
+------|------------	
+1 |	Trail/Separated bike lane
+2 |	bike lane striped
+3 |	Bike shoulder (Kirkland does not have this category)
+4 |	Wider lane/shared shoulder (Redmond does not have this category)
+
+City of Bellevue uses more bike facility categories in bike lane planning. The lookup table is given below.  
+
+COB Bike Facility Code	| Description	| `@biketype`
+------------------------|---------------|-------------
+O|Offstreet path - Bidirectional on one side of the street (e.g. NE 12th St) or independent of street network (e.g. ERC Trail), or one-way on both sides of the street (i.e., Spring Blvd raised bikeway) |1
+AA|Two-way protected bikeway (on-street)|1
+A|Protected bikeway (on-street bike lane with vertical separation, e.g. posts and planter boxes)|1
+B|Bike lanes – striped (paint line) or buffered (painted horizontal separation only)|2
+C|Bike shoulder|3
+D|Shared shoulder (paved)|4
+E|Wide outside lane|4
+F|Shared wide outside lane|4
+G|Sharrows (i.e., shared lane markings)|4
+
+
+## Bike Weights
+Three important attributes(bike weights) are used in the calculation of bike cost: volume weight, facility weight, and slope weight. 
  
 1. volume_wt
 
@@ -10,6 +42,7 @@ AADT Range | [volume_wt](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f48
 20k - 30k  | 1.40
 \>30k      | 7.157
 
+
 2. facility_wt  
 Different facility weights are assigned to bike lanes or trails, categorized by [`@biketype`](https://github.com/bellevuewa/BKRCast/wiki/Networks#biketype). So far the bike model has ability to differentiate three types of facilities, named **premium** (Trail/Separated bike lane), **standard** (bike lane striped, Bike shoulder, and Wider lane/shared shoulder), or **none**. The facility types are saved in `@bkfac`. Be aware that this attribute is only used in DaySim, not in EMME databanks.
 
@@ -18,6 +51,7 @@ Different facility weights are assigned to bike lanes or trails, categorized by 
 0 | `none`    | 0
 1 | `premium` | -0.160
 2, 3, 4 | `standard` | -0.108
+
 
 3. slope_wt  
     Slopes are grouped to three categories and different weights are assigned.  
@@ -32,10 +66,23 @@ Different facility weights are assigned to bike lanes or trails, categorized by 
 Total weight is calculated by adding one and inverse of premium bike coefficient to the sum of the three weights.  
 `total_wt = 1 - premium_bike_weight + facility_wt + slope_wt + volume_wt`
 
-Weight calculation results are exported to `bike_attr.csv` for off model analysis. The total weight is exported to an EMME attribute file named `@bkwt.in`.  
+Total weight is used to model people's perception when comparing bike facilities, relative to a base of a separated bike trail with no slope. Weight calculation results are exported to `bike_attr.csv` for off model analysis. The total weight is exported to an EMME attribute file named `bkwt.in`.  
 
-## Assignment
-Bike volume are assigned to bike network through EMME's extended transit assignment tool.
+## Assignment and Skimming
+Bike volume are assigned to bike network through EMME's extended transit assignment tool. 
+
+> Note that in Emme, non-motorized trips are assigned using transit assignment, and are considered “auxiliary modes.” Traditionally these modes were only used to access transit, but in this case since we only provide bike demand and no transit options, the assignment occurs only for bikes.
+
+
+matrix name | Description |Data Source 
+------------|-------------|------------
+`mf'bike'`  |bike demand  | Daysim output
+`mf'bkpt'`  |perceived travel time |output of bike model
+`mf'bkat'`  |actual travel time    |output of bike model
+ 
+The assigned link volume is saved in `@bvol`. 
+
+
 
 ## Input Files
 The input files are saved in `[base_inputs]\bikes` folder.  
