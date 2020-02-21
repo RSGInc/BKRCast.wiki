@@ -1,8 +1,8 @@
 BKRCast creates EMME databanks for different time period from scratch through Python code. It creates EMME databanks, EMME project folders, and then constructs EMME models by importing networks into databanks. Basic extra attributes including traffic counts are also imported.  
 
-Network files including but not limited to attributes, functions and traffic counts, need to be created as network input files. Together with other files, they form BKRInputs to feed into BKRCast. All the input files are saved in inputs folder.  
+Network files including but not limited to attributes, functions and traffic counts, need to be created as part of network input files. Together with other files, they form BKRInputs to feed into BKRCast. All input files are saved in [`base_inputs`](https://github.com/bellevuewa/BKRCast/blob/63c1557c54985253f58144d72c08003c385c417e/input_configuration.py#L22) folder.  
 
-To keep network consistent between different horizon years and scenarios, we decide to manage the auto, transit and non-motorized network in one EMME database named network master database. All future projects (with different opening year) are coded in one scenario. Project attributes are recorded as current values and improved values. An EMME macro is used to populate network for a specific horizon year.  An EMME modeler tool is used to generate networks for four different time periods, as well as other network input files.  
+To keep network consistent between different horizon years and scenarios, we decide to manage the auto, transit and non-motorized network in one EMME database named network master database. All future projects (with different opening year) are coded in one scenario. Project attributes are recorded as current values (prefix @exist_) and improved values (prefix @imp_). An EMME macro is used to populate network for a specific horizon year.  An EMME modeler tool is used to generate networks for four different time periods, as well as other network input files.  
 
 # Network Master Database
 
@@ -10,13 +10,20 @@ Currently the future projects including CIP and TFP projects have been incorpora
 
 Data|Existing Attribute|Improvement Attribute
 --|--|--|
-lanes|@exist_lanes|@imp_lanes
-lane capacity(ul1)|@exist_lanecap|@imp_lanecap
-vdf|@exist_vdf|@imp_vdf
-speed (ul2)|@exist_speed|@imp_speed
-project label||@project_label
-project year||@project_year
-@tolllane|@exist_hot|@imp_hot 
+lanes|`@exist_lanes`|`@imp_lanes`
+lane capacity(ul1)|`@exist_lanecap`|`@imp_lanecap`
+vdf|`@exist_vdf`|`@imp_vdf`
+speed (ul2)|`@exist_speed`|`@imp_speed`
+`@tolllane`|`@exist_hot`|@imp_hot` 
+[`@biketype`](https://github.com/bellevuewa/BKRCast/wiki/Non-motorized-Model#biketype)|`@exist_biketype`|`@imp_biketype`
+
+Other relevant attributes are listed below.  
+
+Attribute | Description
+----------|------------
+`@bike_year` | bike facility project year (for non-motorized only)
+`@project_label` | project label
+`@project_year`  | project year (for auto mode only)
 
 @tolllane/@exist_hot/@imp_hot values:  
 1:I405 north section, leaving Bel  
@@ -26,7 +33,9 @@ project year||@project_year
 5: HOV  
 6: HOV2+ free (for SR167) 
 
-The existing condition refers to Year 2014. the future improvement includes project upto Year 2035. The macro, "BKRCast_ALL_NETWORK_SETUP_wTolllane_120519.mac", was developed and updated to populate the network for the desired year. The master network database will be kept up to date when a new project is funded and needs be added to the model network.
+
+
+The existing condition refers to Year 2014. the future improvement includes project up to Year 2035. The macro, "BKRCast_Network_SETUP_021120.mac", was developed and updated to populate the network for the desired year. The master network database will be kept up to date when a new project is funded and needs be added to the model network.
 
 It should be noted that vdf cannot be zero. Therefore, for the links which should not exist when creating the network for a particular year, the vdf is should be set to 24. The function of vdf 24 is equal to 99999 to make sure the travel time is high enough and no trip would be assigned on those links. The @exist_vdf would be coded 24 for the future improvement project links in the master network. On the other hand, the @imp_vdf would be coded 24 for those links would be removed and replaced by new links (roads) for improvements.  
 
@@ -60,5 +69,12 @@ Attributes can be exported by another utility [Export Attributes](https://github
 
 Exceptions:  
 1. As of EMME 4.3.5, outputs from function export tool cannot be imported back by import tool. INRO is aware of this problem and a fix is coming in the upcoming update. Before the fix, EMME console mode should be used to export functions.  
-1. As of EMME 4.3.5, extra attribute export tool does not have capability to set filters. Transit headway at night period `@nihdwy` is direct output from this export tool and it includes headway value for all transit lines including AM, MD and PM period. **This file cannot be imported to NI network** because it contains additional routes that do not exist in NI network. Before the fix is available, we need to use transit line table or console mode to export `@nihdwy`, and make sure each column is **separated by a space, not a tab**. 
 
+# Network Editing
+The basic rules for network editing need to be followed.  
+1. If a non-motorized link (`modes == 'wk'`) is created,  set  
+
+Value | Description
+------|-------------
+`@exist_biketype` == 1 and `@imp_biketype` == 1 | existing facility
+`@exist_biketype` == 0 and `@imp_biketype` == 1 | future facility
