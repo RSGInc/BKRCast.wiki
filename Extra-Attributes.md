@@ -28,4 +28,6 @@ LINK|@project_year|Project Year|0.0
 LINK|@project_label|Project Label|0.0
 LINK|@tolllane|HOV/HOT Status|0.0
 TRANSIT_LINE|@nihdwy|headway at night|999.0
+LINK|@bike_year|project year for non-motorized only | 0.0
+LINK|@biketype | bike facility type | 0
 
