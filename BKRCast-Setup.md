@@ -11,7 +11,7 @@ The following steps are recommended to prepare a machine for a BKRCast model run
 * Select the 64-bit version with Python 2.7 `Anaconda2-5.0.1-Windows-x86_64.exe`
 * Install Microsoft Visual C++ 9.0 from http://aka.ms/vcpython27.
 * It is highly recommended to install Anaconda virtual environment on your computer. Follow steps below to install the BKRCast virtual environment.
-* Download the configuration file [here](Documents/bkrcast.yml)
+* Download the configuration file [here](documents/bkrcast.yml)
 * Under Anaconda prompt console, change directory to the folder where you just downloaded the configuration file. Run the following command to build a virtual environment called "BKRCast" for running BKRCast:  
   `conda env create -f bkrcast.yml`    
     
