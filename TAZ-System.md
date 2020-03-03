@@ -8,7 +8,26 @@ This section includes the following items:
 
 ## TAZ Numbering  
 The table below shows how the TAZ numbers are assigned including dummy zones for future use.  
-![TAZ_Numbers](images/TAZNumbers.PNG)
+
+Jurisdiction    | Existing BKR | BKRCast | TAZ Range
+----------------|--------------|---------|----------
+Bellevue        |238           |616      |1..616
+Bellevue Fringe |14            |42       |617..658
+Bellevue Dummy  |              |22       |659..680
+Kirkland        |90            |217      |681..897
+Kirkland Fringe |10            |21       |898..918
+Kirkland Dummy  |              |12       |919..930
+Redmond         |146           |253      |931..1183
+Redmond Fringe  |24            |32       |1184..1215
+Redmond Dummy   |              |15       |1216..1230
+External        |117           |125      |1231..1355
+Special Generator|             |4        |1356..1359
+External Dummy  |8             |1        |1360
+Park and Ride   |146           |134      |1361..1494
+PnR Dummy       |54            |16       |1495..1510
+External Station|              |18       |1511..1528
+Station Dummy   |              |2        |1529..1530
+Total           |850           |1530     |
 
 ## TAZ Jurisdiction, Subarea, and Other Districts  
 **Subarea**1 to 14 represent subarea in Bellevue; 15 to 29 represent subarea in Kirkland; 30 to 40 represent subarea in Redmond, 41 to 50 represent fringe area.  
