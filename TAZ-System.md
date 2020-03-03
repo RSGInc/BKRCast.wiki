@@ -34,7 +34,7 @@ Total           |850           |1530     |
 **Auto terminal** time is determined by subarea.  
 **BKRDistrict** is only used in **Daysim BKR customization**. See [BKR Customization](https://github.com/bellevuewa/DaySim/wiki/Daysim-Customization) for details.
 
-BKRDistrict ID| Descritioin
+BKRDistrict ID| Description
 ----|----
 1|Most Snohomish county (excluded 2)
 2|Everett, Mukilteo, Lynnwood, Edmonds
