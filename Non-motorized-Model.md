@@ -92,7 +92,7 @@ The input files are saved in `[base_inputs]\bikes` folder.
 |----|-----------|
 |[bike_counts.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#bike_countscsv)|Bike counts in roadway network
 |[emme_attr.in](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#emme_attrin)|Bike attributes in roadway network
-|[bkwt.in](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#bkwtin)|Total bike weight for roadway links
+|[bkwt.in](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#bkwtin)|Total bike weight for roadway links. Exported by the bike model script.
 
 
 ## Output Files
