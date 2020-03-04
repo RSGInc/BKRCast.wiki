@@ -2,7 +2,11 @@
 Slope, adjacent traffic volume and bicycle provisions are three factors used to estimate perceived travel cost for bike mode.  
 
 ## Slope Calculation
-So far slope in BKRCast is calculated in ArcGIS software. Elevation for each node is saved in `@elevation` attribute. And slope is calculated based on elevations on both ends. This method is simple but does not measure the total amount of climbing along a link. We should consider to use [PSRC's calculation method](https://github.com/psrc/soundcast/wiki/Bike-Model#network-modification) in the next update. 
+The slope used in the model is cumulative slopes every 30 feet along a link. It is calculated in ArcGIS software through two utility tools [`bkr_slope.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/Network/bkr_slope.py) and [`bkr_slope_step2.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/Network/bkr_slope_step2.py), originally developed by PSRC.  
+
+Slope calculation will take hours to finish. There is no need to rerun the calculation unless a new link is added to the network.  
+
+Click [here](https://github.com/psrc/soundcast/wiki/Bike-Model#network-modification) to find more info regarding the slope calculation.  
 
 ## Network Coding
 Bike facility in EMME network is flagged in `@biketype` attribute.
