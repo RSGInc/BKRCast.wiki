@@ -13,7 +13,13 @@ To merge Soundcast nodes (outside of BKR area) and BKR nodes (inside BKR area), 
 
 After merge, minor adjustments were made around the BKR boundary. The following node IDs were changed accordingly.
 
-![BKR boundary nodes](images/BKR_boundary_nodes.PNG)
+PSRC Nodes (+10996) | New ID in BKRCast Model
+--------------------|------------------------
+61421               |7200
+61570               |2828
+62089               |4368
+61814               |8397
+62152               |9590
 
 # Link
 Capacity per hour per lane is stored in ul1. Speed is saved in ul2. ul3 is not in use in BKRCast.  
@@ -48,7 +54,20 @@ Capacity for local arterials is mainly defined by functional classification, and
 
 
 ## Type
-![link type](images/link_type.PNG)
+type | Description
+-----|------------
+1    | Freeway
+5    | On ramp
+10   | Off ramp
+15   | Fwy-fwy ramp without weaving
+20   | Fwy-fwy ramp with weaving/confict
+25   | Road with center turn lanes
+30   | On street parking
+35   | Center lane + on street parking
+40   | GP-HOV connection
+45   | Centroid connector
+50   | Non-motorized trail
+99   | else
 
 ## Functional Classification
 
