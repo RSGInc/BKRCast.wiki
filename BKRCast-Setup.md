@@ -7,21 +7,17 @@ This section contains two subsections that describe the BKRCast model setup proc
 The following steps are recommended to prepare a machine for a BKRCast model run:
 
 ### Anaconda Installation
-* Download Anaconda [here](https://repo.continuum.io/archive/)
-* Select the 64-bit version with Python 2.7 `Anaconda2-5.0.1-Windows-x86_64.exe`
+* Download Anaconda [here](https://www.anaconda.com/distribution/#download-section)
+* Select the latest 64-bit version with Python 2.7.
 * Install Microsoft Visual C++ 9.0 from http://aka.ms/vcpython27.
-* It is highly recommended to install Anaconda virtual environment on your computer. Follow steps below to install the BKRCast virtual environment.
-* Download the configuration file [here](documents/bkrcast.yml)
-* Under Anaconda prompt console, change directory to the folder where you just downloaded the configuration file. Run the following command to build a virtual environment called "BKRCast" for running BKRCast:  
-  `conda env create -f bkrcast.yml`    
-    
-If you need to install pandana, follow the steps below (Your do not need it if you have successfully installed BKRCast virtual environment).
-* Open an Anaconda prompt window and install Pandana.   
-  `conda config --add channels udst`(udst could be already added as a anaconda channel)  
-  `conda install pandana`  (if pandana was not found, try `conda config --add channels conda-forge` first and then do conda install again)  
-  In prompt window, type 'python' to start a python session. Type `import pandana as pdna`. If you see any import error, these errors need to be addressed before move on.  
+* Download the [`bkrcast.txt`](documents/bkrcast.txt)  configuration file.
+* Under Anaconda prompt console, change directory to the folder where you just downloaded the configuration file. Run the following command to build a virtual environment called **BKRCast** for running *BKRCast Model*:  
+  `conda create --name BKRCast --file bkrcast.txt`
+  `conda activate BKRCast`
+  `pip install backports.shutil-get-terminal-size==1.0.0 `
+  `pip install backports.ssl-match-hostname==3.4.0.2 census==0.8.3 jellyfish==0.5.1` 
+  `pip install pandana==0.2.0 tables==3.2.2 us==0.9.1`
 
-  
 _The PATH variable change (below) is not required on the latest Windows platform_
 * Update PATH in your system variables:
    * Open the Windows environment variables menu
@@ -44,7 +40,8 @@ Emme's Python libraries can conflict with the Anaconda install used to run Pytho
 
 ![Setup EMME](images/setup_emme.png)
 
-* Change "Python path" to point to the target Anaconda install folder and click “OK”
+* Change **Python Path** to the **BKRCast** environment folder that was created in the steps above. In most cases it will reside within Anaconda install folder i.e. `C:\Anaconda2\envs\BKRCast`.
+* Select `Install Package` or `Update Modeller Package` and click **OK**.
 * Close Emme
 
 ### GitHub Installation
