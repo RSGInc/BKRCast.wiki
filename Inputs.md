@@ -119,7 +119,7 @@ File Name|Description|Format
 ### popsim
 File Name|Description|Format
 ----|------|-------
-[hh_and_persons.h5](File-Format#synthetic-population-hh_and_personsh5) | synthetic population file including `household` and `person` data | h5 format
+[hh_and_persons.h5](File-Formats#synthetic-population-hh_and_personsh5) | synthetic population file including `household` and `person` data | h5 format
 
 
 ## seed_skims
