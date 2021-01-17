@@ -39,3 +39,11 @@ After the removal, if you encounter another issue with `geos`, `geos` needs to b
 If the crash occurs at shadow pricing calculation, likely it is caused by data type/value issues inside synthetic population `hh_and_person.h5` or `parcels_urbansim.txt`. Data values could be out of range. For example, `hhtaz` in hh_and_person.h5 could be negative number or missing value. Or data type could be questionable. For example, `PSRC_ID` in parcels_urbansim.txt` could be in float type (xxx.00000) instead of integer. For some unknown reason, it could cause unexpected crash.  
 
 If crash occurs during trip table or other data loading, likely it could be caused by TAZ problem. The first thing is to check TAZ number are within valid range.
+
+## Unexpected error in `SkimsAndPaths.py`
+If the crash occurs somewhere during EMME assignment (`SkimsAndPaths.py`), with the error message below, it is caused by internal data inconsistency in the supplemental submodel.  
+![No_Flow_Change_error](No_Flow_Change_error.png)
+The solution is to turn on two switches in the configuration file `input_configuration.py`.  
+`run_copy_seed_skims = True`  
+`run_copy_seed_supplemental_trips = True`
+
