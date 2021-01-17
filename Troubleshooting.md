@@ -42,7 +42,7 @@ If crash occurs during trip table or other data loading, likely it could be caus
 
 ## Unexpected error in `SkimsAndPaths.py`
 If the crash occurs somewhere during EMME assignment (`SkimsAndPaths.py`), with the error message below, it is caused by internal data inconsistency in the supplemental submodel.  
-![No_Flow_Change_error](No_Flow_Change_error.png)
+![No_Flow_Change_error](images/No_Flow_Change_error.png)
 The solution is to turn on two switches in the configuration file `input_configuration.py`.  
 `run_copy_seed_skims = True`  
 `run_copy_seed_supplemental_trips = True`
