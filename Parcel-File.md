@@ -7,9 +7,11 @@ Subject to data availability and horizon year, some or all of the following data
 
 1. Parcel files (base year and future years) from PSRC
 1. Parcel data of Commercial sqft by category and density and number of households, derived from King County Assessor's data (only available for base year)
-1. Detailed local estimate of commercial sqft (by category and density) and number of households by parcel provided by partner cities of Bellevue, Kirkland and Redmond.
+1. Detailed local estimate of commercial sqft (by category and density) and number of households by parcel provided by partner cities of Bellevue, Kirkland and Redmond.  
 
-## How to Assemble a Parcel File
+If employment data is provided by local jurisdiction, we can replace the PSRC's job estimate with the local estimate.
+
+## How to Assemble a Parcel File from SQFT Data
 ### General Approach
 Use an appropriate parcel file from PSRC as the base. Replace jobs in BKR area with local estimates. If the derived King County assessor's data is available, use it to replace PSRC's data. In addition to number of jobs, number of parking stalls and parking rate (both short term and long term) are also needed. Usually PSRC's data is used unless better data is available.  
 
@@ -20,7 +22,7 @@ All input files are text file, except synthetic population file, which is in `H5
 
 File | Data Source | Purpose  | File Type
 -----|-------------|----------|-----------
-[Parcel File](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|SoundCast or BKRCast|As base. Data to be carried forward if not replaced by other data| text, separated by ' '
+[Parcel File](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|SoundCast or BKRCast|As base. Data will be carried forward if not replaced by other data| text, separated by ' '
 King County derived data|King County|use converted jobs in King County area (except BKR)|csv 
 Local commercial sqft estimate |Partner cities|local estimate for its jurisdication|csv
 Conversion factors|BKR|to convert sqft to jobs|csv
@@ -57,4 +59,29 @@ If BKRCast base year is inconsistent with PSRC's base year, follow these steps.
 ![replace_kingcounty_sqft_with_local_estimate](images/replace_kingcounty_sqft_with_local_estimate.png)
 4. Run [`UpdateParcelFilebyParcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/UpdateParcelFileByParcel.py) to assemble final parcel file.  
 ![UpdateParcelFileByParcel](images/UpdateParcelFileByParcel.png)
+
+## How to Assemble a Parcel File from Employment Data
+## General Approach
+This approach is much more straightforward. Starting from the PSRC parcel file, replace its number of jobs with job estimate from local jurisdiction. In the end, we need to transfer number of households data from synthetized population to the parcel file. If necessary, the parking cost needs to be adjusted as well.
+
+### Input Files
+All input files are text file, except synthetic population file, which is in `H5` format.  
+
+File | Data Source | Purpose  | File Type
+-----|-------------|----------|-----------
+[Parcel File](https://github.com/bellevuewa/BKRCast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|SoundCast or BKRCast|As base. Data will be carried forward if not replaced by other data| text, separated by ' '
+[Synthetic population](https://github.com/bellevuewa/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|BKR or PSRC|Provide number of households by parcel to parcel file|h5
+Job estimate from local jurisdiction|Local jurisdiction|This data will replace PSRC's job estimate. | text file, separated by ','
+
+### Base Year Parcels
+1. Run `prepare_land_use_step_1.py`.
+This script will retrieve jobs and sqft data from land use file provided by local jurisdiction and save them to different data files.
+2. Run `interpolate_parcel_file2.py`, if the base year is not consistent with PSRC's base year.
+This script will generate a `parcels_urbansim.txt` by interpolating PSRC's base year and future year parcel files. We do not need to run this script if base year happens to be consistent with PSRC's base year. 
+3. Run `restore_parking_cost.py`.
+This script will set the parking cost to a source parcel file.
+4. Run `replace_parcel_columns_with_new_tables.py`.
+This script will replace PSRC's job estimate with estimate from local jurisdiction.
+5. Run `sync_population_to_parcel.py`.
+This script will copy number of households per parcel from synthetic population to the parcel file.
 
