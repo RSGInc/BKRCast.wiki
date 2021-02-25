@@ -5,7 +5,7 @@ BKRCast is based on PSRC's SoundCast and most of the inputs to BKRCast are borro
 * [PopulationSim](https://github.com/RSGInc/BKRCast/wiki/Synthetic-Population#PopulationSim)
 
 
-# Existing Process
+# Existing Process (Obsolete)
 The generation of the synthetic population consists of the following sequential steps:
 
 **Step 1. Create Synthetic Population**
@@ -34,7 +34,7 @@ This step uses UrbanSim to assign households (Step 1) to buildings (Step 2), thu
 
 The outputs from UrbanSim (Step 4) are reformatted and converted to DaySim HDF5 format. The HDF5 format file is an input to BKRCast.
 
-# Update Population
+# Update Population (Obsolete)
 
 As the process of (re)generating the synthetic population is a long and complex process, here are a few alternatives for updating the synthetic population for BKRCast:
 
@@ -83,6 +83,8 @@ Below are the major steps to create a **base year** synthetic population from Po
 1. Get local household forecast in parcel level from partner cities. Data will be aggregated to blockgroups as control total to create synthetic population, and be used to allocate households to parcels as well. Number of households in either parcel level or blockgroup level is acceptable. Either of them will generate satisfactory synthetic population. Parcel level data is preferred though because they are very useful in household allocation. 
 1. Download control file, or base-year marginal distribution of person and households through American Community Survey (ACS) using the tool named [`census_getter`](https://github.com/psrc/census_getter), developed by PSRC. The control file provides rich information about the distribution of various important household characteristics within each census block group. 
 1. Download estimates from [OFM SAEP program](https://www.ofm.wa.gov/washington-data-research/population-demographics/population-estimates/small-area-estimates-program). 
+1.Run `generate_COB_local_hhs_estimate.py`.
+This script will convert from dwelling units estimated by local jurisdictions to households, and aggregate number of households to census blockgroup level. 
 1. Run the python tool [`baseyear_synthetic_pop_aggregate_by_blockgroup.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/baseyear_synthetic_pop_aggregate_by_blockgroup.py) to generate control files that will be used as inputs to PopulationSim. This tool will update households and persons by blockgroup in the downloaded marginal distribution from ACS with SAEP data or local estimate from partner cities (if provided).  
 ![baseyear_synthetic_pop_aggregate_by_blockgroup](images/baseyear_synthetic_pop_aggregate_by_blockgroup.png)
 1. Run `PopulationSim`. PopulationSim is able to synthesize a population that matches multidimensional distribution presented in the control file at the block group level.
