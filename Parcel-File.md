@@ -74,18 +74,18 @@ File | Data Source | Purpose  | File Type
 Job estimate from local jurisdiction|Local jurisdiction|This data will replace PSRC's job estimate. | text file, separated by ','
 
 ### Base Year Parcels
-1. Run `prepare_land_use_step_1.py`.
+1. Run [`prepare_land_use_step_1.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/prepare_land_use_step_1.py).
 This script will retrieve jobs and sqft data from land use file provided by local jurisdiction and save them to different data files.  
 ![prepare_land_use_step_1_py.png](images/prepare_land_use_step_1_py.png)
-2. Run `interpolate_parcel_file2.py`, if the base year is not consistent with PSRC's base year.
+2. Run [`interpolate_parcel_file2.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/Interpolate_parcel_files2.py), if the base year is not consistent with PSRC's base year.
 This script will generate a `parcels_urbansim.txt` by interpolating PSRC's base year and future year parcel files. We do not need to run this script if base year happens to be consistent with PSRC's base year.  
 ![interpolate_parcel_file2_py.png](images/interpolate_parcel_file2_py.png)
 3. Run [`restore_parking_cost.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/restore_parking_cost.py).
 This script will set the parking cost to a source parcel file.  
 ![restore_parking_cost_py.png](images/restore_parking_cost_py.png)
-4. Run `replace_parcel_columns_with_new_tables.py`.
+4. Run [`replace_parcel_columns_with_new_tables.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/replace_parcel_columns_with_new_tables.py).
 This script will replace PSRC's job estimate with estimate from local jurisdiction.  
 ![replace_parcel_columns_with_new_tables_py.png](images/replace_parcel_columns_with_new_tables_py.png)
-5. Run `sync_population_to_parcel.py`.
+5. Run [`sync_population_to_parcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/sync_population_to_parcel.py).
 This script will copy number of households per parcel from synthetic population to the parcel file.  
 ![sync_population_to_parcel_py.png](images/sync_population_to_parcel_py.png)
