@@ -46,7 +46,7 @@ If BKRCast base year is inconsistent with PSRC's base year, follow these steps.
 1. Run [`Interpolate_parcel_files.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/Interpolate_parcel_files.py) on the two converted parcel files to generate an interpolated parcel file that is consistent with BKRCast base year.
 1. Run [`replace_kingcounty_sqft_with_local_estimate.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/replace_kingcounty_sqft_with_local_estimate.py) on King County Assessor's data to replace a subset of KCA data with local estimate.
 1. Run[`UpdateParcelFileByParcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/UpdateParcelFileByParcel.py) to assemble final parcel file for BKRCast. 
-1. (optional)[`restore_parking_cost.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/restore_parking_cost.py) to restore parking information (number of stalls and cost for short term and long term) to a particular model year settings.
+1. (optional)[`restore_parking_cost.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/restore_parking_cost.py) to restore parking information (number of stalls and cost for short term and long term) to a particular model year settings.
 
 ### Create Parcel File for Concurrecy
 1. Clean the permit dataset. There is no tool to automate file cleaning so far. A few things are highlighted:
@@ -75,13 +75,17 @@ Job estimate from local jurisdiction|Local jurisdiction|This data will replace P
 
 ### Base Year Parcels
 1. Run `prepare_land_use_step_1.py`.
-This script will retrieve jobs and sqft data from land use file provided by local jurisdiction and save them to different data files.
+This script will retrieve jobs and sqft data from land use file provided by local jurisdiction and save them to different data files.  
+![prepare_land_use_step_1_py.png](images/prepare_land_use_step_1_py.png)
 2. Run `interpolate_parcel_file2.py`, if the base year is not consistent with PSRC's base year.
-This script will generate a `parcels_urbansim.txt` by interpolating PSRC's base year and future year parcel files. We do not need to run this script if base year happens to be consistent with PSRC's base year. 
-3. Run `restore_parking_cost.py`.
-This script will set the parking cost to a source parcel file.
+This script will generate a `parcels_urbansim.txt` by interpolating PSRC's base year and future year parcel files. We do not need to run this script if base year happens to be consistent with PSRC's base year.  
+![interpolate_parcel_file2_py.png](images/interpolate_parcel_file2_py.png)
+3. Run [`restore_parking_cost.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/restore_parking_cost.py).
+This script will set the parking cost to a source parcel file.  
+![restore_parking_cost_py.png](images/restore_parking_cost_py.png)
 4. Run `replace_parcel_columns_with_new_tables.py`.
-This script will replace PSRC's job estimate with estimate from local jurisdiction.
+This script will replace PSRC's job estimate with estimate from local jurisdiction.  
+![replace_parcel_columns_with_new_tables_py.png](images/replace_parcel_columns_with_new_tables_py.png)
 5. Run `sync_population_to_parcel.py`.
-This script will copy number of households per parcel from synthetic population to the parcel file.
-
+This script will copy number of households per parcel from synthetic population to the parcel file.  
+![sync_population_to_parcel_py.png](images/sync_population_to_parcel_py.png)
