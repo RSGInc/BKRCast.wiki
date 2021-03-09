@@ -147,9 +147,27 @@ Where:
 * el2: transit vehicles (@trnv3)  
 
 VDFs are assigned by facility type.  
-![vdf assignment](images/vdf_assignment.PNG)  
+
+Type | Type Definition | VDF
+-----|-----------------|-----
+1 | Freeway | fd1
+5 | Onramp metered | fd5 or fd11
+6 | Onramp not metered | fd3
+10 | Off ramps | fd3
+15 | Fwy-fwy ramps without weaving | fd3
+20 | Fwy-fwy ramps with weaving/conflict | fd3
+25 | Road with center turn lanes or sea curbs | fd3
+30 | On street parking | fd5
+35 | Center lane + on street parking | fd5
+40 | GP-HOV connection | fd3
+45 | Centroid connector |fd9
+98 | else & speed >= 35 | fd7
+99 | else & speed < 35 | fd5
+rail links | modes = "rc" | fd40
+
 Notes:  
-`fd6` only applies to 148th Ave between SR520 and I90, and Bel-Red Road between 124th Ave NE and NE 20th St. `fd6` is designed to add more travel cost to local arterials.
+1. `fd6` only applies to 148th Ave between SR520 and I90, and Bel-Red Road between 124th Ave NE and NE 20th St. `fd6` is designed to add more travel cost to local arterials.
+1. **No vdf = 0 is allowed**.  
 
 ## TTF
 All SoundCast TDF functions are transferred to BKRCast.  
