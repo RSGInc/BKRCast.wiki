@@ -106,7 +106,18 @@ Creation of future year synthetic population is a little more complicated, becau
 ![config_merge_two_synthetic_populations](images/config_merge_two_synthetic_populations.png)
 
 
-
-
+## Synthetic Population for Other Future Scenarios
+If the future horizon year matches PSRC's future horizon year, we can skip the step 1 and use PSRC's synthetic population as base, and replace number of households and persons with local estimate.  
+1. Interpolate number of households and persons by blockgroup (GEOID10) between PSRC's 2035 and 2014 synthetic population.  
+This step can be done within an Excel spreadsheet.  
+1. Run [`generate_COB_local_hhs_estimate.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/generate_COB_local_hhs_estimate.py).
+This script will convert from dwelling units estimated by local jurisdictions to households, and aggregate number of households to census blockgroup level. You may need to run [`prepare_land_use_step_1.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/prepare_land_use_step_1.py) first if you haven't done so.  
+![generation_COB_local_hhs_estimate_py.png](images/future_generate_cob_local_hhs_estimate.png)
+1. Run the python tool [`baseyear_synthetic_pop_aggregate_by_blockgroup.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/baseyear_synthetic_pop_aggregate_by_blockgroup.py) to generate control files that will be used as inputs to PopulationSim. This tool will update households and persons by blockgroup in the downloaded marginal distribution from ACS with SAEP data or local estimate from partner cities (if provided).  
+![baseyear_synthetic_pop_aggregate_by_blockgroup](images/future_baseyear_synthetic_pop_aggregate_by_blockgroup.png)
+1. Run `PopulationSim`. PopulationSim is able to synthesize a population that matches multidimensional distribution presented in the control file at the block group level.
+1. Run python tool [`parcelization.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/parcelization.py
+) to allocate households to parcels.  
+![parcelization](images/future_parcelization.png)
 
 
