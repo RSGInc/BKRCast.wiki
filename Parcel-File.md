@@ -62,7 +62,7 @@ If BKRCast base year is inconsistent with PSRC's base year, follow these steps.
 
 ## How to Assemble a Parcel File from Employment Data
 ## General Approach
-This approach is much more straightforward. Starting from the PSRC parcel file, replace its number of jobs with job estimate from local jurisdiction. In the end, we need to transfer number of households data from synthetized population to the parcel file. If necessary, the parking cost needs to be adjusted as well.
+This approach is much more straightforward. Starting from the PSRC parcel file, replace its number of jobs with job estimate from local jurisdiction. At the end, we need to transfer number of households data from synthetized population to the parcel file. If necessary, the parking cost needs to be adjusted as well.
 
 ### Input Files
 All input files are text file, except synthetic population file, which is in `H5` format.  
