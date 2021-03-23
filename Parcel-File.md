@@ -73,7 +73,8 @@ File | Data Source | Purpose  | File Type
 [Synthetic population](https://github.com/bellevuewa/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|BKR or PSRC|Provide number of households by parcel to parcel file|h5
 Job estimate from local jurisdiction|Local jurisdiction|This data will replace PSRC's job estimate. | text file, separated by ','
 
-### Base Year Parcels
+### Base Year and Future Year Parcels
+The step-by-step procedure of creating a parcel file for base year or future year scenario is identical. The differences are input files.  
 1. Run [`prepare_land_use_step_1.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/prepare_land_use_step_1.py).
 This script will retrieve jobs and sqft data from land use file provided by local jurisdiction and save them to different data files.  
 ![prepare_land_use_step_1_py.png](images/prepare_land_use_step_1_py.png)
