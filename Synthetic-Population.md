@@ -107,7 +107,7 @@ Creation of future year synthetic population is a little more complicated, becau
 
 
 ## Synthetic Population for Other Future Scenarios
-If the future horizon year matches PSRC's future horizon year, we can skip the step 1 and use PSRC's synthetic population as base, and replace number of households and persons with local estimate.  
+If the future horizon year matches PSRC's future horizon year, we can skip the step 1 and use PSRC's synthetic population as base, and replace number of households and persons with local estimate. If the PSRC's synthetic population is based on PSRC's TAZ system, you need to run [`psrc2bkr_hhs.py`](https://github.com/bellevuewa/BKRCast/blob/master/psrc_to_bkrcast_scripts/psrc2bkr_hhs.py) to convert it to BKRCast TAZ system.  
 1. Run [`interpolate_hhs_and_persons_by_GEOID_btw_two_horizon_years.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/interpolate_hhs_and_persons_by_GEOID_btw_two_horizon_years.py) to interpolate number of households and persons by blockgroup (GEOID10) between PSRC's 2035 and 2014 synthetic population.  
 ![interpolate_hhs_and_persons_btw_two_horizon_years.PNG](images/interpolate_hhs_and_persons_btw_two_horizon_years.PNG) 
 1. Run [`generate_COB_local_hhs_estimate.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/generate_COB_local_hhs_estimate.py).
