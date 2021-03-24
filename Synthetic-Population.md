@@ -108,8 +108,8 @@ Creation of future year synthetic population is a little more complicated, becau
 
 ## Synthetic Population for Other Future Scenarios
 If the future horizon year matches PSRC's future horizon year, we can skip the step 1 and use PSRC's synthetic population as base, and replace number of households and persons with local estimate.  
-1. Interpolate number of households and persons by blockgroup (GEOID10) between PSRC's 2035 and 2014 synthetic population.  
-This step can be done within an Excel spreadsheet.  
+1. Run [`interpolate_hhs_and_persons_by_GEOID_btw_two_horizon_years.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/interpolate_hhs_and_persons_by_GEOID_btw_two_horizon_years.py) to interpolate number of households and persons by blockgroup (GEOID10) between PSRC's 2035 and 2014 synthetic population.  
+![interpolate_hhs_and_persons_btw_two_horizon_years.PNG](images/interpolate_hhs_and_persons_btw_two_horizon_years.PNG) 
 1. Run [`generate_COB_local_hhs_estimate.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/generate_COB_local_hhs_estimate.py).
 This script will convert from dwelling units estimated by local jurisdictions to households, and aggregate number of households to census blockgroup level. You may need to run [`prepare_land_use_step_1.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/prepare_land_use_step_1.py) first if you haven't done so.  
 ![generation_COB_local_hhs_estimate_py.png](images/future_generate_cob_local_hhs_estimate.PNG)
