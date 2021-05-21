@@ -9,7 +9,7 @@ The following steps are recommended to prepare a machine for a BKRCast model run
 ### Anaconda Installation
 * Download Anaconda [here](https://www.anaconda.com/distribution/#download-section)
 * Select the latest 64-bit version with Python 2.7.
-* Install Microsoft Visual C++ 9.0 from http://aka.ms/vcpython27.
+* Install Microsoft Visual C++ 9.0 from http://aka.ms/vcpython27. Choose 64-bit version.
 * Download the [`bkrcast.txt`](documents/bkrcast.txt)  configuration file.
 * Under Anaconda prompt console, change directory to the folder where you just downloaded the configuration file. Run the following command to build a virtual environment called **BKRCast** for running *BKRCast Model*:  
   ```
@@ -19,7 +19,7 @@ The following steps are recommended to prepare a machine for a BKRCast model run
   pip install backports.ssl-match-hostname==3.4.0.2 census==0.8.3 jellyfish==0.5.1
   pip install pandana==0.2.0 tables==3.2.2 us==0.9.1
   ```
-
+   If `conda activate BKRCast` does not work, try `activate BKRCast`.  
 _The PATH variable change (below) is not required on the latest Windows platform_
 * Update PATH in your system variables:
    * Open the Windows environment variables menu
