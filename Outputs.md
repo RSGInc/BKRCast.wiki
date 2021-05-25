@@ -7,8 +7,8 @@ The following is a list of files produced by the model in the `outputs` folder u
 |[_tour.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#tour-file-_tourtsv)|Tours|
 |[_person_day.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#person-day-file-_person_daytsv)|Person-day pattern|
 |[_household_day.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#household-day-file-_household_daytsv)|Household-day pattern|
-|[_person.tsv](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|Persons|
-|[_household.tsv](https://github.com/RSGInc/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5)|Households|
+|[_person.tsv](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#synthetic-population-hh_and_personsh5)|Persons|
+|[_household.tsv](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#synthetic-population-hh_and_personsh5)|Households|
 |_full_half_tour.tsv|Full half tours (empty)|
 |_joint_tour.tsv|Joint tours (empty)|
 |_partial_half_tour.tsv|Partial half tours (empty)
