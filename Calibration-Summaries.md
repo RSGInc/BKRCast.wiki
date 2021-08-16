@@ -17,7 +17,7 @@ It is a separate set of tools from BKRCast.
     `install.packages("Hmisc")`  
     `install.packages("data.table")`  
     `install.packages("plyr")`  
-    `install.packages("reshape")`
+    `install.packages("reshape")` 
     `install.packages("Rcpp")`
  
      Note: Package `XLConnect` also installs dependency `XLConnectJars` which requires Java on the machine.
