@@ -8,7 +8,8 @@
   - [[Other Demand Models]]
 - Model Setup
   - [[System Requirements]]
-  - [Setup](BKRCast-Setup)
+  - [Setup (Python 2.7 Platform)](BKRCast-Setup)
+  - [Setup (Python 3 Platform)](BKRCast-Setup-(Python-3-platform))
   - [[Model Run Settings]]
   - [[Run Model]]
 - Model Network
