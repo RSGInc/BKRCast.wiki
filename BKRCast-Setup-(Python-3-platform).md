@@ -15,11 +15,13 @@ Download python 3.7.6 from [here](https://www.python.org/downloads/release/pytho
 `python -m pip install virtualenv`
 
 ### Step 4. Create a virtual environment named BKRCastVE
-Change current directory to your preferred one where you want to have BKRCastVE installed by using `cd` command.
+Change current directory to your preferred one where you want to have BKRCastVE installed by using `cd` command. For example, `cd d:\`. Then run the command line:  
 `python -m virtualenv BKRCastVE`
 
 ### Step 5. Activate the virtual environment BKRCastVE
-`BKRCastVE\Scripts\activate`
+`BKRCastVE\Scripts\activate`  
+If you want to exit the BKRCastVE virtual environment, run the command line:  
+`deactivate`
 
 ### Step 6. Install packages for BKRCastVE
 Download the [requirement file](../documents/bkrcast_python3_environment.txt). Save it to the current directory.  
