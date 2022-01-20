@@ -1,40 +1,8 @@
 This section contains two subsections that describe the BKRCast model setup process:
-- [System Setup](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#system-setup)
-- [Model Setup](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#model-setup)
+- [System Setup](https://github.com/bellevuewa/BKRCast/wiki/BKRCast-Setup-%28Python-3-platform%29#system-setup)
+- [Model Setup](https://github.com/bellevuewa/BKRCast/wiki/BKRCast-Setup-%28Python-3-platform%29#model-setup)
 
 ## System Setup
-
-The following steps are recommended to prepare a machine for a BKRCast model run:
-
-### Anaconda Installation (If use python 2.7)
-* Download Anaconda [here](https://www.anaconda.com/distribution/#download-section)
-* Select the latest 64-bit version with Python 2.7.
-* Install Microsoft Visual C++ 9.0 from http://aka.ms/vcpython27. Choose 64-bit version.
-* Download the [`bkrcast.txt`](documents/bkrcast.txt)  configuration file.
-* Under Anaconda prompt console, change directory to the folder where you just downloaded the configuration file. Run the following command to build a virtual environment called **BKRCast** for running *BKRCast Model*:  
-  ```
-  conda create --name BKRCast --file bkrcast.txt
-  conda activate BKRCast
-  pip install backports.shutil-get-terminal-size==1.0.0 
-  pip install backports.ssl-match-hostname==3.4.0.2 census==0.8.3 jellyfish==0.5.1
-  pip install pandana==0.2.0 tables==3.2.2 us==0.9.1
-  ```
-   If `conda activate BKRCast` does not work, try `activate BKRCast`.  
-_The PATH variable change (below) is not required on the latest Windows platform_
-* Update PATH in your system variables:
-   * Open the Windows environment variables menu
-   * Locate the PATH system variable, and select the "edit" button 
-   * Move all Anaconda-related paths (often found at the end) to the beginning. If you do not see any anaconda related paths, manually add the following entries at the very beginning, separated by ';':  
-     `C:\Anaconda2;C:\Anaconda2\Scripts;C:\Anaconda2\Library\bin;C:\Anaconda2\Lib;C:\Anaconda2\Lib\site-packages;`
-   * Click "Save"
-
-
-### Anaconda Python
-* Locate the target Python install folder using Windows File Explorer and delete the folder "ply" under `Ananconda2\Lib\site-packages`
-* **(for EMME 4.2.9 only)** Copy the file `[Emme Path]\Python27\Lib\site-packages\Inro.pth` to Anaconda python install : `Anaconda2\env\BKRCast\Lib\site-packages`  
-* **(for EMME 4.4+ only)** Copy the file `[Emme Path]\emme.pth` to Anaconda python install : `Anaconda2\env\BKRCast\Lib\site-packages`
-
-Emme's Python libraries can conflict with the Anaconda install used to run Python. As of Emme release 4.2.3, there is a known conflict with the Anaconda libraries. The "ply" library from Anaconda clashes with Emme. INRO's solution is to remove this library from the Anaconda install and rely on the Emme version instead. This can be done from the command prompt with `conda uninstall ply`. Emme looks to its local install of these packages when the "ply" library is removed from Anaconda, which should eliminate the known conflict.
 
 ### Follow the steps below if python 3.7 is used.
 ### Step 1. Python 3.7 installation
@@ -57,15 +25,15 @@ Change current directory to your preferred one where you want to have BKRCastVE 
 Download the [requirement file](../documents/bkrcast_python3_environment.txt). Save it to the current directory.  
 `pi pinstall -r bkrcast_python3_environment.txt`
 
-
-
 ### Emme
+* So far, EMME 4.5.1 works with this setting. EMME 4.6.0 has some possible compatibility issues waiting for resolution.
 * Open Emme Desktop
 * Go to Tools → Application Options → Modeller
+* Copy the file [Emme Path]\emme.pth to the created virtual environment `BKRCastVE\Lib\site-packages`
 
 ![Setup EMME](images/setup_emme.png)
 
-* Change **Python Path** to the **BKRCast** environment folder that was created in the steps above. In most cases it will reside within Anaconda install folder i.e. `C:\Anaconda2\envs\BKRCast`.
+* Change **Python Path** to the **BKRCast** environment folder that was created in the steps above. For example, `D:\BKRCastVE\Scripts`.
 * Select `Install Package` or `Update Modeller Package` and click **OK**.
 * Close Emme
 
@@ -89,9 +57,9 @@ Download TortoiseGit from https://tortoisegit.org/download/. Choose latest 64-bi
 The following steps are recommended to set up the BKRCast model on a machine:
 
 1. Download setup:
-  * Open Anaconda prompt window (console mode). Change current directory to the working directory.
+  * Open command prompt window (console mode). Change current directory to the working directory.
   * Run command `git clone https://github.com/bellevuewa/BKRCast`. This command is to clone the [BKRCast repository](https://github.com/bellevuewa/BKRCast). This is a public repository and primarily contains scripts/programs and configuration files.   
-    [Daysim](https://github.com/RSGInc/DaySim/wiki) is installed in daysim_2016 subfolder. The current Daysim version BKRCast is using is 2.2.0-beta.427.
+    [Daysim](https://github.com/RSGInc/DaySim/wiki) is installed in daysim_2019 subfolder. The current Daysim version BKRCast is using is 2.2.0-beta.427.
   * Get the BKRCast input files. Save input files under BKRCast/inputs. We no longer keep BKRCastInputs on GitHub. 
 
 2. Update [input_configuration.py](https://github.com/bellevuewa/BKRCast/blob/master/input_configuration.py):
