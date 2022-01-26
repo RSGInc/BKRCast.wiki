@@ -6,7 +6,9 @@ This section contains two subsections that describe the BKRCast model setup proc
 
 ### Follow the steps below if python 3.7 is used.
 ### Step 1. Python 3.7 installation
-Download python 3.7.6 from [here](https://www.python.org/downloads/release/python-376/). Choose 64-bit version. When installing the software, choose default settings. **Do not choose to install for all users.**
+Download python 3.7.6 from [here](https://www.python.org/downloads/release/python-376/). Choose 64-bit version (`Windows x86-64 executable installer`). When installing the software, choose default settings. **Do not choose to install for all users.**  
+
+Open Windows `command prompt`. Run the commands by following the steps below.  
 
 ### Step 2. Upgrade pip
 `python -m pip install --upgrade pop`
