@@ -27,7 +27,7 @@ If you want to exit the BKRCastVE virtual environment, run the command line:
 
 ### Step 6. Install packages for BKRCastVE
 Download the [requirement file](../documents/bkrcast_python3_environment.txt). Save it to the current directory.  
-`pi pinstall -r bkrcast_python3_environment.txt`
+`pip install -r bkrcast_python3_environment.txt`
 
 ### Emme
 * So far, EMME 4.5.1 works with this setting. EMME 4.6.0 has some possible compatibility issues waiting for resolution.
