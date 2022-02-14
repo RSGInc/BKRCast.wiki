@@ -11,7 +11,7 @@ Download python 3.7.6 from [here](https://www.python.org/downloads/release/pytho
 Open Windows `command prompt`. Run the commands by following the steps below.  
 
 ### Step 2. Upgrade pip
-`python -m pip install --upgrade pop`
+`python -m pip install --upgrade pip`
 
 ### Step 3. Install virtualenv package
 `python -m pip install virtualenv`
