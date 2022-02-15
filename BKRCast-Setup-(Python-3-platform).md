@@ -26,7 +26,7 @@ If you want to exit the BKRCastVE virtual environment, run the command line:
 `deactivate`
 
 ### Step 6. Install packages for BKRCastVE
-Download the [requirement file](../documents/bkrcast_python3_environment.txt). Save it to the current directory.  
+Download the [requirement file](documents/bkrcast_python3_environment.txt). Save it to the current directory.  
 `pip install -r bkrcast_python3_environment.txt`
 
 ### Emme
