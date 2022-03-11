@@ -246,8 +246,6 @@ Use the following annual growth rate for external stations (`external.csv`).
 2014 - 2025: 1.14%  
 2025 - 2040: 0.77%  
 
-[`Create_tazdata_in.py`](https://github.com/bellevuewa/BKRCast_Tools/wiki/Create_tazdata_in.py) is used to generate updated `tazdata.in` file.  
-
 The aggregation from parcel file to 4K land use format (`tazdata.in`) is as follows.  
 * `Retail = EMPFOO_P + EMPRET_P`
 * `FIRES = EMPMED_P + EMPOFC_P + EMPSVC_P`
@@ -256,14 +254,12 @@ The aggregation from parcel file to 4K land use format (`tazdata.in`) is as foll
 * `IND = EMPIND_P + EMPOTH_P`
  
 1. Change [`HORIZON_YEAR`](https://github.com/bellevuewa/BKRCast/blob/7bdbf7b5ecc4d33bf8c592d1b74ad6ad8e29b6b0/emme_configuration.py#L3) variable to appropriate year.  
-All special generators in auto model will be automatically updated based on the following growth rates.  
+All special generators in auto model will be **automatically** updated based on the following growth rates.  
 **Airport special generator** annual growth rate:  
 2014 - 2020: 3.65%  
 2020 - 2030: 2.69%  
 2030 - 2040: 2.18%  
-**Truck special generator** annual growth rate:  
-2014 - 2025: 1.37%  
-2025 - 2040: 1.48%  
+
 1. Group quarters are not updated at this time. We will update it when data becomes available.  
 Future projection can be reached by using these annual growth factors.
 
@@ -297,5 +293,5 @@ special_gen_light_trucks.in
 special_gen_medium_trucks.in
 special_gen_heavy_trucks.in
 
-4. Other input files may be updated, subject to data availability.  
-These files are employment split factor files, truck time of day factors, gravity model coefficients, and truck operating cost
+4. Other input files may need update as well, subject to data availability.  
+These files are employment split factor files, truck time of day factors, gravity model coefficients, and truck operating cost.
