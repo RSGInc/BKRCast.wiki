@@ -4,9 +4,9 @@ Network in BKRCast is a combination of Soundcast network and BKR network. Inside
 * [Link](https://github.com/bellevuewa/BKRCast/wiki/Networks#link)
 * [Mode](https://github.com/bellevuewa/BKRCast/wiki/Networks#modes)
 * [Functions](https://github.com/bellevuewa/BKRCast/wiki/Networks#functions)
-* [Transit Lines](https://github.com/bellevuewa/BKRCast/wiki/Networks#Transit_Lines)
+* [Transit Lines](https://github.com/bellevuewa/BKRCast/wiki/Networks#Transit-Lines)
 * [Transit Fare](Networks#Transit-Fare)
-* [Peak Hour Factors](https://github.com/bellevuewa/BKRCast/wiki/Networks#Peak_Hour_Factors)
+* [Peak Hour Factors](https://github.com/bellevuewa/BKRCast/wiki/Networks#Peak-Hour-Factors)
 
 # Node
 To merge Soundcast nodes (outside of BKR area) and BKR nodes (inside BKR area), we need to uniformly shift the Soundcast node ID number by +10996. The external node ID starts from **15000**. Internal node ID starts from **1550**. Internal BKR nodes are flagged by @bkrnode.  
