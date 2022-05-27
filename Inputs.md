@@ -440,7 +440,7 @@ This directory contains settings for skimming and assignment.
 |bike_walk_assignment.json|
 |bike_walk_matrix_dict.json|
 |demand_crosswalk_ab_4k_dictionary.json|
-|demand_matrix_dictionary.json|
+|[demand_matrix_dictionary.json](Inputs#demand_matrix_dictionaryjson)|
 |extended_transit_assignment.json|
 |general_attribute_based_skim.json|
 |general_generalized_cost_skim.json|
@@ -459,6 +459,14 @@ This directory contains settings for skimming and assignment.
 |transit_skim_setup.json|
 |truck_model.json|
 |user_classes.json|
+
+#### demand_matrix_dictionary.json
+record example: `(a, b, c):matrix_name`  
+The value of dictionary is matrix name. The key is a tuple of three values:
+* `a:` [trip mode](Outputs#trip-file-_triptsv)  
+* `b:` value of time (three levels of VOT, 1 if income < 15K, 2 if income < 25K, or 3 if income >= 25K)  
+* `c:` [trip path type](Outputs#trip-file-_triptsv)
+
 
 
 ## etc
