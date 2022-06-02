@@ -102,16 +102,6 @@ Travel time skims and demand for five transit submodes (given below) are generat
 |c| Commuter Rail
 |f| Ferry
 
-There is transit submode hierarchy in place when travel time skims are calculated. For example, light rail has access to regular bus, BRT, street car, light rail, walk and walk access mode when transit journey is developed. If certain submode is not available, travel time on that particular submode would be much higher than other applicable submode, which makes that particular submode much less attractive.
-
-|              | b | c | p | n | o | r | f | w | x |
-|--------------|---|---|---|---|---|---|---|---|---|
-| b            | X |   |   | X | X |   |   | X | X |
-| c            | X | X |   | X | X | X |   | X | X |
-| p            | X | X | X | X | X | X |   | X | X |
-| f            | X | X | X | X | X | X | X | X | X |
-| r            | X |   |   | X | X | X |   | X | X |
-
 
 # Network Skimming
 Network skims are produced by time period in HDF5 format and are stored `inputs/[tod].h5`. The files contain both highway and transit skims. The seed skims are stored in `[base_inputs]\seed_skims`.
@@ -148,19 +138,30 @@ Note:
 * Distance (d) and generalized cost (g) skims are produced only for the AM and PM time periods
 
 ## Transit
-Transit skims are produced for all four time periods (except transit fare which is generated only for AM period). The following table presents a list of transit skims produced by the model:
+There is transit submode hierarchy in place when travel time skims are calculated. For example, light rail journey must include light rail mode and could includes a combination of regular bus, BRT, street car, light rail, walk or walk access mode. If certain submode is not available, travel time on that particular submode would be much higher than other applicable submode, which makes that particular submode much less attractive.
+
+|Transit Journey| b | c | p | n | o | r | f | w | x |
+|--------------|---|---|---|---|---|---|---|---|---|
+| b            | X |   |   | X | X |   |   | X | X |
+| c            | X | X |   | X | X | X |   | X | X |
+| p            | X | X | X | X | X | X |   | X | X |
+| f            | X | X | X | X | X | X | X | X | X |
+| r            | X |   |   | X | X | X |   | X | X |
+
+Transit skims are produced for all four time periods by submodes and pathtype (except transit fare which is generated only for AM period). The following table presents a list of transit skims produced by the model:
 
 |Skim|Description|
 |------|--------|
-|ivtwa[sub-mode]*	|In-vehicle time by mode	
-|xfrwa	|Transfer wait time
-|ndbwa	|Avg. boardings all mode
-|iwtwa	|First wait time all modes
-|twtwa	|Total wait time all modes
-|ivtwa	|Actual IVTs all modes
+|ivtw[Journey-type]*	|Total actual in-vehicle time on Journey-type(journey must including that specific journey-type)
+|ivtw[Journey-type][sub-mode]*	|actual in-vehicle time of sub-mode on path-type (journey including sub-mode on that specific journey-type)	
+|xfrw[Journey-type]*	|Total transfer wait time on specific journey-type. `xfrw[Journey-type] = twtw[Journey-type] - iwtw[Journey-type]`
+|ndbw[Journey-type]*	|Avg. boardings (all applicable mode) on specific journey-type
+|iwtw[Journey-type]*	|First wait time (all applicable modes) on specific journey-type
+|twtw[Journey-type]*	|Total wait time (all applicable modes) on specific journey-type
 |mfafarbx |Transit fare (generated only for AM period)
 
-*Transit sub-modes: local bus (b), express bus (p), commuter rail (c), light rail (r), and passenger ferry (f)
+*Journey-type: local bus (a), passenger ferry (p), commuter rail (c), light rail (r), and ferry (f).  
+*Transit sub-modes: local bus (b), passenger ferry (p), commuter rail (c), light rail (r), and ferry (f).
 
 ## Other
 The model also produces travel time skims for bike and walk modes. The skims are produced only for the AM period and are shown in the following table.
