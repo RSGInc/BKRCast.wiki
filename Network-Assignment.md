@@ -79,17 +79,39 @@ The model system uses Emme to perform a frequency-based transit assignment using
 * Initial boardings (`inboaj`) and final alightings (`fialij`) at nodes
 * Auxiliary transit volumes on links (`volax`)
 
-The transit mode contains five transit submodes:
+Transit Submodes in EMME
+|Sub-mode|Description|
+|----|-----------|
+|b| Local Bus
+|p| Passenger only Ferry
+|r| Light Rail
+|c| Commuter Rail
+|f| Ferry
+|n| BRT
+|o| Street Car
+|w| Walk
+|x| Walk Access
 
-**Transit Submodes**
+Travel time skims and demand for five transit submodes (given below) are generated in transit module. 
 
 |Sub-mode|Description|
 |----|-----------|
 |b| Local Bus
-|p| Express Bus
+|p| Passenger only Ferry
 |r| Light Rail
 |c| Commuter Rail
-|f| Passenger Ferry
+|f| Ferry
+
+There is transit submode hierarchy in place when travel time skims are calculated. For example, light rail has access to regular bus, BRT, street car, light rail, walk and walk access mode when transit journey is developed. If certain submode is not available, travel time on that particular submode would be much higher than other applicable submode, which makes that particular submode much less attractive.
+
+|              | b | c | p | n | o | r | f | w | x |
+|--------------|---|---|---|---|---|---|---|---|---|
+| b            | X |   |   | X | X |   |   | X | X |
+| c            | X | X |   | X | X | X |   | X | X |
+| p            | X | X | X | X | X | X |   | X | X |
+| f            | X | X | X | X | X | X | X | X | X |
+| r            | X |   |   | X | X | X |   | X | X |
+
 
 # Network Skimming
 Network skims are produced by time period in HDF5 format and are stored `inputs/[tod].h5`. The files contain both highway and transit skims. The seed skims are stored in `[base_inputs]\seed_skims`.
