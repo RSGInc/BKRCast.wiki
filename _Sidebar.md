@@ -9,7 +9,7 @@
 - Model Setup
   - [[System Requirements]]
   - [Setup (Python 2.7 Platform)](BKRCast-Setup)
-  - [Setup (Python 3 Platform)](BKRCast-Setup-(Python-3-platform))
+  - [Setup (Python 3 Platform)](BKRCast-Setup-(pip-virtual-environment-with-Python-3))
   - [[Model Run Settings]]
   - [[Run Model]]
 - Model Network
