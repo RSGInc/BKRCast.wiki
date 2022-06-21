@@ -92,6 +92,8 @@ Transit Submodes in EMME
 |w| Walk
 |x| Walk Access
 
+_BRT mode (n) is not activated yet._ 
+
 Travel time skims and demand for five transit submodes (given below) are generated in transit module. 
 
 |Sub-mode|Description|
