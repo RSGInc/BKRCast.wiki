@@ -15,7 +15,6 @@ The following table lists the directories and files in `base_inputs` folder unde
 |[IntraZonals](Inputs#intrazonals)|Directory|Input files for intrazonal travel time calculations|
 [observed](Inputs#observed) | Directory | traffic counts (link counts in peak hours)
 [extra_attributes](Inputs#extra-attributes) | Directory | files of EMME extra attributes 
-[seed_skims](Inputs#seed_skims) | Directory | seed skims
 **Synthetic Population**
 [popsim](Inputs#popsim) | Directory | synthetic population
 |**Land Use**|
@@ -29,7 +28,7 @@ The following table lists the directories and files in `base_inputs` folder unde
 |[trucks](Inputs#trucks)|Directory|Truck model inputs|
 |[4k](Inputs#4k)|Directory|Truck model inputs based on estimates from trip-based 4k model
 **shadow_pricing** | 
-[shadow_pricing](Inputs#shadow-pricing) | Directory | shadow pricing
+[shadow_pricing](Inputs#shadow-pricing) | Directory | shadow pricing for daysim if [`should_build_shadow_price`](https://github.com/bellevuewa/BKRCast/blob/824c10cd962d153434ae972e1a22fb14ca9c61c9/input_configuration.py#L48) is set to `True`.
 
 
 ## Network
