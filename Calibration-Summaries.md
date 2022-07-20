@@ -6,7 +6,7 @@ It is a separate set of tools from BKRCast.
 # Installation of R
 1. Install [R](https://cran.revolutionanalytics.com/) and [R Studio](https://www.rstudio.com/products/rstudio/download/). Use 64-bit version if possible.             
   Recommended version:  
-     * R: 4.0.5
+     * R: 4.1.1
      * RStudio: 1.4.1717
 1. Install Java. If you are using 64-bit R, be sure to install 64-bit Java. If you are not sure which R you are using, install both 32-bit and 64-bit Java on your computer.
 1. Install [`Rtools`](https://cran.r-project.org/bin/windows/Rtools/).
