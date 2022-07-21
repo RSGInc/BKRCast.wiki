@@ -26,10 +26,16 @@ Run the command line:
 * Close Emme.
 
 ### Step 7: Change Windows system path environment variable.
-Right click the `Start` icon and choose `Settings`. To the right column, click `Advanced system settings`, then `Environment Variables`. Double click `Path` under `System variables` section. 
+Right click the `Start` icon and choose `Settings`. To the right column, click `Advanced system settings`, then `Environment Variables`. Double click `Path` under `System variables` section.  Add two paths to the path variable.  
+`C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin`  
+`C:\Users\hdong\Anaconda3\envs\BKRCast`  
+![system_variable](images/system_variable.png)
+![path_variable](images/path_variable.png)
 
+### Step 8: Delete `sip.pyd` from `env\BKRCast\Lib\site-packages`.
+The sip.pyd would create conflicts with emme 4.6 installation. As a workaround just delete this file.
 
-### Step 8: Test
+### Step 9: Test
 Open anaconda powershell prompt window.  Run the following command lines.  
 `conda activate BKRCast`  
 `python`  
@@ -38,6 +44,6 @@ If no error message is popped up, it means you have successfully installed emme 
 
 Try to open emme modeler. If it opens without any issue, you have successfully set Ananconda BKRCast environmnet.
 
-### Step 9: Install git from [here](https://gitforwindows.org/).
-### Step 10: Install tortoisegit from https://download.tortoisegit.org/tgit/2.13.0.0/TortoiseGit-2.13.0.1-64bit.msi
+### Step 10: Install git from [here](https://gitforwindows.org/).
+### Step 11: Install tortoisegit from https://download.tortoisegit.org/tgit/2.13.0.0/TortoiseGit-2.13.0.1-64bit.msi
 
