@@ -44,6 +44,15 @@ If no error message is popped up, it means you have successfully installed emme 
 
 Try to open emme modeler. If it opens without any issue, you have successfully set Ananconda BKRCast environmnet.
 
-### Step 10: Install git from [here](https://gitforwindows.org/).
-### Step 11: Install tortoisegit from https://download.tortoisegit.org/tgit/2.13.0.0/TortoiseGit-2.13.0.1-64bit.msi
+## Optional software tools 
+### Git 
+Download Git from https://git-scm.com/download/win. Choose latest 64-bit Windows version. Follow the installation instructions to complete installation. 
 
+### Git Credential Manager
+It is recommended to download and install [git credential manager for Windows](https://github.com/Microsoft/Git-Credential-Manager-for-Windows/releases/tag/v1.16.1).
+
+### TortoiseGit 
+Download TortoiseGit from https://tortoisegit.org/download/. Choose latest 64-bit version. Follow the installation instruction to complete installation. 
+
+### Notepad++
+Notepad++ is a powerful open source text editor. [here](https://notepad-plus-plus.org/downloads/) is the download link.
