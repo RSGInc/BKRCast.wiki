@@ -29,8 +29,8 @@ Run the command line:
 Right click the `Start` icon and choose `Settings`. To the right column, click `Advanced system settings`, then `Environment Variables`. Double click `Path` under `System variables` section.  Add two paths to the path variable.  
 `C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin`  
 `C:\Users\hdong\Anaconda3\envs\BKRCast`  
-![system_variable](images/system_variable.png)
-![path_variable](images/path_variable.png)
+![system_variable](images/system_variable.PNG)
+![path_variable](images/path_variable.PNG)
 
 ### Step 8: Delete `sip.pyd` from `env\BKRCast\Lib\site-packages`.
 The sip.pyd would create conflicts with emme 4.6 installation. As a workaround just delete this file.
