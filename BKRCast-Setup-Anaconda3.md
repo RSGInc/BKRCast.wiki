@@ -56,3 +56,24 @@ Download TortoiseGit from https://tortoisegit.org/download/. Choose latest 64-bi
 
 ### Notepad++
 Notepad++ is a powerful open source text editor. [here](https://notepad-plus-plus.org/downloads/) is the download link.
+
+## Model Setup
+
+The following steps are recommended to set up the BKRCast model on a machine:
+
+1. Download setup:
+  * Open command prompt window (console mode). Change current directory to the working directory.
+  * Run command `git clone https://github.com/bellevuewa/BKRCast`. This command is to clone the [BKRCast repository](https://github.com/bellevuewa/BKRCast). This is a public repository and primarily contains scripts/programs and configuration files.   
+    [Daysim](https://github.com/RSGInc/DaySim/wiki) is installed in daysim_2019 subfolder. The current Daysim version BKRCast is using is 2.2.0-beta.427.
+  * Get the BKRCast input files. Save input files under BKRCast/inputs. We no longer keep BKRCastInputs on GitHub. 
+
+2. Update [input_configuration.py](https://github.com/bellevuewa/BKRCast/blob/master/input_configuration.py):
+  * Under BKRCast root folder, open input_configuration.py in a text editor.
+  * Set `project_folder` to the BKRCast folder on the target machine
+  * Set `parcels_file_folder` to the directory of the primary parcel file
+
+  ![Update input_configuration.py](images/update_input_config.png)
+
+The following tree diagram represents a BKRCast model directory that is ready for a model run based on the aforementioned setup guidance.
+
+![BKRCast Model Directory](images/bkrcast_directory_tree.png)
