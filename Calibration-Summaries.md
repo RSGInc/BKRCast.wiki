@@ -9,7 +9,7 @@ It is a separate set of tools from BKRCast.
      * R: 4.1.1
      * RStudio: 1.4.1717
 1. Install Java. If you are using 64-bit R, be sure to install 64-bit Java. If you are not sure which R you are using, install both 32-bit and 64-bit Java on your computer.
-1. Install [`Rtools`](https://cran.r-project.org/bin/windows/Rtools/).
+1. Install [`Rtools`](https://cran.r-project.org/bin/windows/Rtools/rtools40.html). Be sure to install [`rtools40-x86_64.exe`](https://github.com/r-windows/rtools-installer/releases/download/2022-02-06/rtools40-x86_64.exe).  
 1. Install required R libraries by using the following commands in R console:  
     `install.packages("foreign")`  
     `install.packages("XLConnect")`  
