@@ -51,7 +51,7 @@ Open anaconda powershell prompt window.  Run the following command lines.
 `cd d:\`  
 `set_path_for_BKRCast.bat`  
 `python`  
-`import inro.emme.desktop.app` 
+`import inro.emme.desktop.app`  
 `import inro.modeller`   
 If no error message is popped up, it means you have successfully installed emme packages in anaconda.  
 
