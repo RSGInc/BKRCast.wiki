@@ -6,7 +6,7 @@
 * Install Anaconda 3. 
 ### Step 3: create a virtual environment named BKRCast through environment file
 Save this [environment file](documents/BKRCast_py37_conda_environment.yml) to your current directory. Open the anaconda powershell prompt console from Start menu. Run the command line:  
-`conda env create --file BKRCast_python3_environment_conda.yml`  
+`conda env create --file BKRCast_py37_conda_environment.yml`  
 ### Step 4: Activate the virtual environment by using this command line:  
 `conda activate BKRCast`  
 If you want to exit the BKRCast virtual environment, run the command line:  
