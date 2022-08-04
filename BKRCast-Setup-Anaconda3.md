@@ -4,19 +4,15 @@
 ### Step 2: Install Anaconda 3
 * Download Anaconda 3 from [Anaconda3-2020.02-Windows-x86_64.exe](https://repo.anaconda.com/archive/Anaconda3-2020.02-Windows-x86_64.exe). 
 * Install Anaconda 3. 
-### Step 3: create a virtual environment named BKRCast
-Open the anaconda powershell prompt console from Start menu. Run the command line:  
-`conda create --name BKRCast --clone base`  
+### Step 3: create a virtual environment named BKRCast through environment file
+Save this [environment file](documents/BKRCast_python3_environment_conda.yml) to your current directory. Open the anaconda powershell prompt console from Start menu. Run the command line:  
+`conda env create --file BKRCast_python3_environment_conda.yml`  
 ### Step 4: Activate the virtual environment by using this command line:  
 `conda activate BKRCast`  
 If you want to exit the BKRCast virtual environment, run the command line:  
 `conda deactivate`
 
-### Step 5: Install pandana package to the newly created BKRCast virtual environment
-Run the command line:  
-`conda install pandana --channel conda-forge`
-
-### Step 6: Change python path in EMME to the BKRCast virtual environment
+### Step 5: Change python path in EMME to the BKRCast virtual environment
 * Open EMME Desktop
 * Go to Tools → Application Options → Modeller
 ![Setup EMME](images/setup_emme.png)
@@ -25,17 +21,17 @@ Run the command line:
 * Go to BKRCast virutal environment `BKRCast\Lib\site-packages`. Verify emme.pth file has been copied to this location. Otherwise, manually copy this file [Emme Path]\emme.pth to `env\BKRCast\Lib\site-packages`.
 * Close Emme.
 
-### Step 7: Change Windows system path environment variable.
+### Step 6: Change Windows system path environment variable.
 Right click the `Start` icon and choose `Settings`. To the right column, click `Advanced system settings`, then `Environment Variables`. Double click `Path` under `System variables` section.  Add two paths to the path variable.  
 `C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin`  
 `C:\Users\hdong\Anaconda3\envs\BKRCast`  
 ![system_variable](images/system_variable.PNG)
 ![path_variable](images/path_variable.PNG)
 
-### Step 8: Delete `sip.pyd` from `env\BKRCast\Lib\site-packages`.
+### Step 7: Delete `sip.pyd` from `env\BKRCast\Lib\site-packages`.
 The sip.pyd would create conflicts with emme 4.6 installation. As a workaround just delete this file.
 
-### Step 9: Test
+### Step 8: Test
 Open anaconda powershell prompt window.  Run the following command lines.  
 `conda activate BKRCast`  
 `python`  
