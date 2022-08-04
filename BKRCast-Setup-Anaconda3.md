@@ -22,9 +22,16 @@ If you want to exit the BKRCast virtual environment, run the command line:
 * Close Emme.
 
 ### Step 6: Change Windows system path environment variable.
-Right click the `Start` icon and choose `Settings`. To the right column, click `Advanced system settings`, then `Environment Variables`. Double click `Path` under `System variables` section.  Add two paths to the path variable.  
-`C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin`  
-`C:\Users\hdong\Anaconda3\envs\BKRCast`  
+Right click the `Start` icon and choose `Settings`. To the right column, click `Advanced system settings`, then `Environment Variables`. Double click `Path` under `System variables` section.  Add the following paths to the path variable.  
+	`C:\Users\hdong\Anaconda3\env\BKRCast\`  
+	`C:\Users\hdong\Anaconda3\envs\BKRCast\Library\mingw-w64\bin`  
+	`C:\Users\hdong\Anaconda3\envs\BKRCast\Library\usr\bin`  
+	`C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin`  
+	`C:\Users\hdong\Anaconda3\envs\BKRCast\Scripts`  
+	`C:\Users\hdong\Anaconda3\envs\BKRCast\bin`  
+	`C:\Users\hdong\Anaconda3\condabin`  
+
+
 ![system_variable](images/system_variable.PNG)
 ![path_variable](images/path_variable.PNG)
 
