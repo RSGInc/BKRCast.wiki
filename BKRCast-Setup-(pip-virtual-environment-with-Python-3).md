@@ -30,7 +30,7 @@ Download the [requirement file](documents/bkrcast_python3_environment.txt). Save
 `pip install -r bkrcast_python3_environment.txt`
 
 ### Emme
-* So far, EMME 4.5.1 works with this setting. EMME 4.6.0 has some possible compatibility issues waiting for resolution.
+* So far, EMME 4.5.1 works with this setting. **EMME 4.6.0 has some possible compatibility issues waiting for resolution.**
 * Open Emme Desktop
 * Go to Tools → Application Options → Modeller
 * Copy the file [Emme Path]\emme.pth to the created virtual environment `BKRCastVE\Lib\site-packages`
