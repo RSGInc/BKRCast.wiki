@@ -74,3 +74,27 @@ A future scenario may require modifying existing zones in the BKRCast model syst
   * _External trips_ (`medium_trucks_ee.in`, `medium_trucks_ie.in`, `medium_trucks_ei.in`, `heavy_trucks_ee.in`, `heavy_trucks_ie.in`, `heavy_trucks_ei.in`). Update/add internal-external trips by truck type (medium or heavy) for the affected zones, if applicable.
 
    Details of the truck files are provided [here](https://github.com/RSGInc/BKRCast/wiki/Inputs#trucks).
+
+## Split a Zone
+The steps below describes necessary changes in land use, network, and other supporting input files are needed for a zone split.  
+1. Modify parcel/BKRCastTAZ columns in land use input file provided by community Development to reflect the latest change in zone split.
+2. In I:\Modeling and Analysis Group\07_ModelDevelopment&Upgrade\NextgenerationModel, copy BasicData to BasicData_for_zone_split_test.
+3. Revise all files inside this folder (AND subfolders) to reflect the latest changes made for the new zone split.
+4. In Z:\Modeling Group\BKRCast. Copy CommonData to CommonData_for_zone_split_test.
+5. Revise all files inside this folder to reflect the latest changes made for the new zone split.
+6. Copy Z:\Modeling Group\BKRCast\SoundCast\2050_Inputs\2050_SC_parcels_bkr.txt to "Z:\Modeling Group\BKRCast\CommonData_for_zone_split_test\2050_SC_parcels_bkr.txt". Revise this file to reflect the latest change in zone split.
+7. Run Convert_PSRC_TAZ_to_BKRCastTAZ_pop.py to regenerate 2014 and 2050 (or other horizon years that will be used to do interpolation) synthetic population in BKRCast TAZ format. 
+8. Run scripts to generate parcel files and synthetic population as regular steps.
+9. Inputs\
+		TAZ_District_CrossWalk.csv
+		TAZ_TAD_County.csv
+		TAZIndex.txt
+		parking_gz.csv
+		IntraZonals\
+			destination.in 
+			origin.in
+			taz_acres.in
+		Subarea_definition\
+			All applicable files
+10. Applicable files in Truck and supplemental models should also be revised to accommodate the latest changes in TAZ.
+
