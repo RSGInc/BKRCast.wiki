@@ -14,7 +14,9 @@ a. Create virtual environment named BKRCast
 b. Install pandana  
 `conda install pandana --channel conda-forge`  
 c. Install service_identity  
-`conda install service_identity`
+`conda install service_identity`  
+
+The BKRCast virtual environment folder is located in `[anaconda_installation_folder]\envs\BKRCast`.  
 
 ### Step 4: Activate the virtual environment by using this command line:  
 `conda activate BKRCast`  
@@ -25,7 +27,7 @@ If you want to exit the BKRCast virtual environment, run the command line:
 * Open EMME Desktop
 * Go to Tools → Application Options → Modeller
 ![Setup EMME](images/setup_emme.png)
-* Change **Python Path** to the **BKRCast** environment folder that was created in the steps above. For example, `C:\Users\hdong\Anaconda3\envs\BKRCast`.
+* Change **Python Path** to the **BKRCast** environment folder that was created in Step 3. For example, `C:\Users\hdong\Anaconda3\envs\BKRCast`.
 * Select Install Package or Update Modeller Package and click OK.
 * Go to BKRCast virutal environment `BKRCast\Lib\site-packages`. Verify emme.pth file has been copied to this location. Otherwise, manually copy this file [Emme Path]\emme.pth to `env\BKRCast\Lib\site-packages`.
 * Close Emme.
