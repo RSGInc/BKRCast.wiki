@@ -325,7 +325,7 @@ Relevant DaySim configuration parameters:
 * RawPersonPath  (string file name and path)
 * RawPersonDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
-_Location: `[base_inputs]\landuse`_
+_Location: `[base_inputs]\popsim`_
 
 
 ## parking_gz.csv
