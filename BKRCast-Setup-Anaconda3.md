@@ -56,7 +56,7 @@ Add the following two lines to this batch file.
 
 This batch file will enforce the python package search starts from emme installation otherwise some packages will not be found and unexpected errors will occur.  
 
-### Step 8: Test
+### Step 9: Test
 Open anaconda powershell prompt window.  Run the following command lines.  
 `conda activate BKRCast`  
 `cd d:\`  
