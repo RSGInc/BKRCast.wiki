@@ -11,6 +11,7 @@ Save this [environment file](documents/BKRCast_py37_conda_environment.yml) to yo
 If you do not use environment file, you can take the following procedures, otherwise move to the Step 4.  
 a. Create virtual environment named BKRCast  
 `conda create --name BKRCast --clone base`  
+`conda activate BKRCast`   
 b. Install pandana  
 `conda install pandana --channel conda-forge`  
 c. Install service_identity  
