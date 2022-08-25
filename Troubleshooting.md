@@ -31,11 +31,15 @@ Be aware that the EMME modeler tool for exporting functions does not produce a c
 ## Unexpected Modeller Tool Missing Error
 Occasionally, we may encounter an issue saying a certain EMME modeler tool or procedure is missing when importing network into data bank. Similar error message is below. ![Modeller_tool_missing](images/Modeller_tool_missing.PNG)
 
+Possible fix 1:  
 This issue is caused by a version of `gdal` provided with Anaconda. The fix is to remove `gdal` from Anaconda.  
 `conda remove gdal`  
 
 After the removal, if you encounter another issue with `geos`, `geos` needs to be removed from Anaconda as well.  
 `conda remove geos`  
+
+Possible fix 2:  
+If the anaconda paths are missing from the system `path` environment variable, some packages will be found and loaded properly. Follow this [link]( https://github.com/bellevuewa/BKRCast/wiki/BKRCast-Setup-Anaconda3#step-6-change-windows-system-path-environment-variable) to add anaconda paths to `path` variable.   
 
 ## Unexpected error in `SkimsAndPaths.py`
 If the crash occurs at shadow pricing calculation, likely it is caused by data type/value issues inside synthetic population `hh_and_person.h5` or `parcels_urbansim.txt`. Data values could be out of range. For example, `hhtaz` in hh_and_person.h5 could be negative number or missing value. Or data type could be questionable. For example, `PSRC_ID` in parcels_urbansim.txt` could be in float type (xxx.00000) instead of integer. For some unknown reason, it could cause unexpected crash.  
