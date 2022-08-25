@@ -53,6 +53,6 @@ The solution is to turn on two switches in the configuration file `input_configu
 `run_copy_seed_skims = True`  
 `run_copy_seed_supplemental_trips = True`
 
-## Modeller (or logbook or Modeller shell does not open)
+## Modeller (or logbook or Modeller shell) does not open
 In EMME 4.6.0, after pointing the python environment to anaconda, modeller or logbook or modeller shell could not open under some circumstance. The file `sip.pyd` could cause conflict with EMME installation. Just delete this file from your anaconda environment to which EMME python environment is pointing. Possible location `env\BKRCast\Lib\site-packages`.
   
