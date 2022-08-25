@@ -1,11 +1,11 @@
 Here is list of some common problems faced by users:
-* [Import Error: No module named inro.emme.desktop.app](import-error-no-module-named-inroemmedesktopapp)
-* [Debugging problem using Visual Studio 2017](debugging-problem-using-visual-studio-2017)
-* [Unexpected Error in Skims](unexpected-error-in-skims)
-* [Unexpected Modeller Tool Missing Error](unexpected-modeller-tool-missing-error)  
-* [Unexpected error in SkimsAndPaths.py](unexpected-error-in-skimsandpathspy)
-* [No_Flow_Change error in SkimsAndPaths.py](no_flow_change-error-in-skimsandpathspy)
-* [Modeller does not open](modeller-or-logbook-or-modeller-shell-does-not-open)
+* [Import Error: No module named inro.emme.desktop.app](Troubleshooting#import-error-no-module-named-inroemmedesktopapp)
+* [Debugging problem using Visual Studio 2017](Troubleshooting#debugging-problem-using-visual-studio-2017)
+* [Unexpected Error in Skims](Troubleshooting#unexpected-error-in-skims)
+* [Unexpected Modeller Tool Missing Error](Troubleshooting#unexpected-modeller-tool-missing-error)  
+* [Unexpected error in SkimsAndPaths.py](Troubleshooting#unexpected-error-in-skimsandpathspy)
+* [No_Flow_Change error in SkimsAndPaths.py](Troubleshooting#no_flow_change-error-in-skimsandpathspy)
+* [Modeller does not open](Troubleshooting#modeller-or-logbook-or-modeller-shell-does-not-open)
 ## Import Error: No module named inro.emme.desktop.app
 An incomplete Python setup is often the cause of this error. See python setup instructions [here](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#anaconda-python).  
 
