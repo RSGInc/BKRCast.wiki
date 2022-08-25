@@ -6,7 +6,7 @@ Here is list of some common problems faced by users:
 * [Unexpected error in SkimsAndPaths.py](Troubleshooting#unexpected-error-in-skimsandpathspy)
 * [No_Flow_Change error in SkimsAndPaths.py](Troubleshooting#no_flow_change-error-in-skimsandpathspy)
 * [Modeller does not open](Troubleshooting#modeller-or-logbook-or-modeller-shell-does-not-open)
-* [Daysim memory access error](Troubleshooting#Daysim-Memory-access-error)
+* [Daysim memory access error](Troubleshooting#Daysim-memory-access-error)
 
 ## Import Error: No module named inro.emme.desktop.app
 An incomplete Python setup is often the cause of this error. See python setup instructions [here](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#anaconda-python).  
@@ -58,7 +58,7 @@ The solution is to turn on two switches in the configuration file `input_configu
 ## Modeller (or logbook or Modeller shell) does not open
 In EMME 4.6.0, after pointing the python environment to anaconda, modeller or logbook or modeller shell could not open under some circumstance. The file `sip.pyd` could cause conflict with EMME installation. Just delete this file from your anaconda environment to which EMME python environment is pointing. Possible location `env\BKRCast\Lib\site-packages`.
   
-## Daysim Memory access error
+## Daysim memory access error
 If Daysim is crashed because of memory access error when reading synthetic population file, you could see the similar error message as below. 
 ![daysim_memory_access_error](images/daysim_memory_access_error.png)
 You need to make sure the synthetic population is not in 64-bit. Daysim only reads 32-bit data from the synthetic population.  

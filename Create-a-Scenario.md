@@ -86,17 +86,17 @@ The steps below describes necessary changes in land use, network, and other supp
 7. Run Convert_PSRC_TAZ_to_BKRCastTAZ_pop.py to regenerate 2014 and 2050 (or other horizon years that will be used for interpolation) synthetic population in BKRCast TAZ format. 
 8. Run scripts to generate parcel files and synthetic population as regular steps.
 9. The following files need to be modified to reflect all changes due to a zone split.  
-Inputs\  
-    TAZ_District_CrossWalk.csv   
-        TAZ_TAD_County.csv  
-        TAZIndex.txt  
-		parking_gz.csv  
-		IntraZonals\  
-			destination.in  
-			origin.in  
-			taz_acres.in  
-		Subarea_definition\  
-			All applicable files 
+inputs\  
+    * TAZ_District_CrossWalk.csv   
+    * TAZ_TAD_County.csv  
+    * TAZIndex.txt  
+    * parking_gz.csv    
+IntraZonals\  
+    * destination.in  
+    * origin.in  
+    * taz_acres.in    
+Subarea_definition\  
+    * All applicable files 
  
 10. Applicable files in Truck and supplemental models should also be revised to accommodate the latest changes in TAZ.
 
