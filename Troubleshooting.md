@@ -5,6 +5,7 @@ Here is list of some common problems faced by users:
 * [Unexpected Modeller Tool Missing Error](unexpected-modeller-tool-missing-error)  
 * [Unexpected error in SkimsAndPaths.py](unexpected-error-in-skimsandpathspy)
 * [No_Flow_Change error in SkimsAndPaths.py](no_flow_change-error-in-skimsandpathspy)
+* [Modeller does not open](modeller-or-logbook-or-modeller-shell-does-not-open)
 ## Import Error: No module named inro.emme.desktop.app
 An incomplete Python setup is often the cause of this error. See python setup instructions [here](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#anaconda-python).  
 
@@ -48,3 +49,6 @@ The solution is to turn on two switches in the configuration file `input_configu
 `run_copy_seed_skims = True`  
 `run_copy_seed_supplemental_trips = True`
 
+## Modeller (or logbook or Modeller shell does not open)
+In EMME 4.6.0, after pointing the python environment to anaconda, modeller or logbook or modeller shell could not open under some circumstance. The file `sip.pyd` could cause conflict with EMME installation. Just delete this file from your anaconda environment to which EMME python environment is pointing. Possible location `env\BKRCast\Lib\site-packages`.
+  
