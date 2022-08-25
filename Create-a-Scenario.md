@@ -91,12 +91,12 @@ inputs\
     * TAZ_TAD_County.csv  
     * TAZIndex.txt  
     * parking_gz.csv  
-		IntraZonals\  
-			destination.in  
-			origin.in  
-			taz_acres.in  
-		Subarea_definition\  
-			All applicable files 
+IntraZonals\  
+    * destination.in  
+    * origin.in  
+    * taz_acres.in  
+Subarea_definition\  
+    * All applicable files 
  
 10. Applicable files in Truck and supplemental models should also be revised to accommodate the latest changes in TAZ.
 
