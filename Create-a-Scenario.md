@@ -91,10 +91,12 @@ inputs\
     * TAZ_TAD_County.csv  
     * TAZIndex.txt  
     * parking_gz.csv  
+
 IntraZonals\  
     * destination.in  
     * origin.in  
     * taz_acres.in  
+
 Subarea_definition\  
     * All applicable files 
  
