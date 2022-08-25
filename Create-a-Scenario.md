@@ -90,12 +90,12 @@ inputs\
     * TAZ_District_CrossWalk.csv   
     * TAZ_TAD_County.csv  
     * TAZIndex.txt  
-    * parking_gz.csv  
+    * parking_gz.csv    
 
 IntraZonals\  
     * destination.in  
     * origin.in  
-    * taz_acres.in  
+    * taz_acres.in    
 
 Subarea_definition\  
     * All applicable files 
