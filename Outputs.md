@@ -3,7 +3,7 @@ The following is a list of files produced by the model in the `outputs` folder u
 |File Name|Description|
 |----|-----------|
 |**DaySim**|
-|[_trip.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#trip-file-_triptsv)|Trips|
+|[_trip.tsv](https://github.com/bellevuewa/BKRCast/wiki/Outputs#trip-file-_triptsv)|Trips|
 |[_tour.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#tour-file-_tourtsv)|Tours|
 |[_person_day.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#person-day-file-_person_daytsv)|Person-day pattern|
 |[_household_day.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#household-day-file-_household_daytsv)|Household-day pattern|
