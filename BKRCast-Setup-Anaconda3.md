@@ -35,27 +35,19 @@ If you want to exit the BKRCast virtual environment, run the command line:
 
 ### Step 6: Change Windows system path environment variable.
 Right click the `Start` icon and choose `Settings`. To the right column, click `Advanced system settings`, then `Environment Variables`. Double click `Path` under `System variables` section.  Add the following paths to the path variable.  
-	`C:\Users\hdong\Anaconda3\env\BKRCast\`  
-	`C:\Users\hdong\Anaconda3\envs\BKRCast\Library\mingw-w64\bin`  
-	`C:\Users\hdong\Anaconda3\envs\BKRCast\Library\usr\bin`  
-	`C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin`  
-	`C:\Users\hdong\Anaconda3\envs\BKRCast\Scripts`  
-	`C:\Users\hdong\Anaconda3\envs\BKRCast\bin`  
-	`C:\Users\hdong\Anaconda3\condabin`  
-
+        `C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin` 
 
 ![system_variable](images/system_variable.PNG)
 ![path_variable](images/path_variable.PNG)
 
-### Step 7: Delete `sip.pyd` from `env\BKRCast\Lib\site-packages`.
+### Step 7: Create `PYTHONPATH` system variable.  
+Copy the following path to `PYTHONPATH`.  
+`%EMMEPATH%\programs;%EMMEPATH%\Python37\modeller;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin;C:\Users\hdong\Anaconda3\envs\BKRCast;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\mingw-w64\bin;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\usr\bin;C:\Users\hdong\Anaconda3\envs\BKRCast\Scripts;C:\Users\hdong\Anaconda3\envs\BKRCast\bin;C:\Users\hdong\Anaconda3\condabin`
+![PYTHONPATH](images/PYTHONPATH.png)
+
+### Step 8: Delete `sip.pyd` from `env\BKRCast\Lib\site-packages`.
 The sip.pyd would create conflicts with emme 4.6 installation. As a workaround just delete this file.
 
-### Step 8: Create a text file named `set_path_for_BKRCast.bat` in the root directory of D drive. 
-Add the following two lines to this batch file.  
-`set EMMEPATH=C:\Program Files\INRO\Emme\Emme 4\Emme-4.6.0`  
-`set PATH=%EMMEPATH%\programs;%EMMEPATH%\Python37\modeller;%PATH%`
-
-This batch file will enforce the python package search starts from emme installation otherwise some packages will not be found and unexpected errors will occur.  
 
 ### Step 9: Test
 Open anaconda powershell prompt window.  Run the following command lines.  
@@ -66,6 +58,15 @@ Open anaconda powershell prompt window.  Run the following command lines.
 `import inro.emme.desktop.app`  
 `import inro.modeller`   
 If no error message is popped up, it means you have successfully installed emme packages in anaconda.  
+
+If you encounter a message saying some dll is not loaded, try this additional step below:
+* Create a text file named `set_path_for_BKRCast.bat` in the root directory of D drive. 
+* Add the following two lines to this batch file.  
+`set EMMEPATH=C:\Program Files\INRO\Emme\Emme 4\Emme-4.6.0`  
+`set PATH=%EMMEPATH%\programs;%EMMEPATH%\Python37\modeller;%PATH%`
+
+This batch file will enforce the python package search starts from emme installation otherwise some packages will not be found and unexpected errors will occur.  
+
 
 Try to open emme modeler. If it opens without any issue, you have successfully set Ananconda BKRCast environmnet.
 
