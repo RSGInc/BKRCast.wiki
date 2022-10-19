@@ -29,7 +29,7 @@
   - [[Tolling]]
   - [[Network Assignment]]
   - [[Non-motorized Model]]
-  - [[Supplemental Model (updated in 2022)]
+  - [[Supplemental Model (updated in 2022)]]
   - [[Auxiliary Models]]
   - [[Other Assumptions]]
   - [[View Outputs]]
