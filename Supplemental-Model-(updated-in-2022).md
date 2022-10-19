@@ -1,4 +1,4 @@
-The information below is valid for model commit #693038bf58447a6ff268b432b90b1afc4958a9b1 or earlier. For latest supplemental model documentation, please click [this link]().  
+Supplemental module was updated in late 2022 to be consistent with Soundcast's implementation. The information below valid for BKRCast commit #7b5f827f21b0da3abe4256d131217a0ad7b4c75b or later. For earlier documentation, please click [this link](Auxiliary-Models) 
 
 Auxiliary models includes the following sections:  
     * [Supplemental](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#supplemental)  
