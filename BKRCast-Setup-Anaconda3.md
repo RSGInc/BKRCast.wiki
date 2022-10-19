@@ -59,7 +59,7 @@ Open anaconda powershell prompt window.  Run the following command lines.
 `import inro.modeller`   
 If no error message is popped up, it means you have successfully installed emme packages in anaconda.  
 
-If you encounter a message saying some dll is not loaded, try this additional step below:
+If you encounter an error message saying **some dll is not loaded**, try this additional step below:
 * Create a text file named `set_path_for_BKRCast.bat` in the root directory of D drive. 
 * Add the following two lines to this batch file.  
 `set EMMEPATH=C:\Program Files\INRO\Emme\Emme 4\Emme-4.6.0`  
