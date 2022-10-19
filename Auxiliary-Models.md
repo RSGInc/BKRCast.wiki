@@ -1,3 +1,5 @@
+The information below is valid for model commit #693038bf58447a6ff268b432b90b1afc4958a9b1 or earlier. For latest supplemental model documentation, please click [this link]().  
+
 Auxiliary models includes the following sections:  
     * [Supplemental](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#supplemental)  
     * [Trucks](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#trucks)  
