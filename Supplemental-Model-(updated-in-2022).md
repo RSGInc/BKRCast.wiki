@@ -10,6 +10,9 @@ PSRC implemented supplemental module to address these missing pieces. The implem
 * Airport
 
 ## Trucks
+Refer to [Soundcast's wiki page](https://github.com/psrc/soundcast/wiki/Trucks) for technical details.
+
+
 
 Auxiliary models includes the following sections:  
     * [Supplemental](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#supplemental)  
