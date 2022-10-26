@@ -113,7 +113,7 @@ File Name|Description|Format
 [distributed_jblm_jobs.csv](File-Formats#distribute_jblm_jobscsv)|JBLM jobs | csv file
 [parcels_military.csv](File-Formats#parcels_militarycsv) | jobs in military base | csv
 [parking_gz.csv](File-Formats#parking_gzcsv) | ensemble gz - PSRC TAZ lookup table | csv
-|[lu_type.csv]Z(File-Formats#lu_typecsv)|Land-use type definitions (land use type data is not used in the Daysim model) | csv
+|[lu_type.csv](File-Formats#lu_typecsv)|Land-use type definitions (land use type data is not used in the Daysim model) | csv
 
 ### popsim
 File Name|Description|Format
