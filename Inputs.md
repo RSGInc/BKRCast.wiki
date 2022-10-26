@@ -43,7 +43,7 @@ Name|Type| Description|Data Source
 [tod]_turns.in|File|Turns network file by time of day (tod): am, md, pm, ni | `populate network` Modeller tool
 vehicles.txt|File|List of transit vehicles and characteristics | `populate network` Modeller tool
 modes.txt|File|List of modes and their characteristics | `populate network` Modeller tool
-[sc_headways.csv](File-Format#sc_headwayscsv)|File|Transit headways by route and time period | `populate network` Modeller tool
+[sc_headways.csv](File-Formats#sc_headwayscsv)|File|Transit headways by route and time period | `populate network` Modeller tool
 rdly|Directory|Contains `[tod]_rdly.txt` files; road delays by time of day (tod): am, md, pm, ni | `populate network` Modeller tool
 fixes|Directory|Contains a subdirectory `ferries` that contains `[tod]_roadway.in` files; roadway network changes for ferries by time of day (tod): am, md, pm, ni | manual edits
 
@@ -73,8 +73,8 @@ The following table lists input files providing cost (tolls or fare) to use the 
 
 |File|Description|Data Source
 |:----|:------|------
-|[[tod]_roadway_tolls.in](File-Format#tod_roadway_toolsin)| Roadway tolls by time of day (tod): am, md, pm, ni; the file does not have a header | manual edit
-|[ferry_vehicle_fares.in](/File-Format#ferry_vehicle_faresin)|Fare for vehicles on ferry; the file does not have a header 
+|[[tod]_roadway_tolls.in](File-Formats#tod_roadway_toolsin)| Roadway tolls by time of day (tod): am, md, pm, ni; the file does not have a header | manual edit
+|[ferry_vehicle_fares.in](/File-Formats#ferry_vehicle_faresin)|Fare for vehicles on ferry; the file does not have a header 
 |bridge_ferry_flags.in| Bridge and ferry flags (not being used?) | manual edit
 
 ### IntraZonals
@@ -110,10 +110,10 @@ They are in EMME extra attribute batchout format, created by EMME modeler tool `
 
 File Name|Description|Format
 ----|------|-------
-[distributed_jblm_jobs.csv](File-Format#distribute_jblm_jobscsv)|JBLM jobs | csv file
-[parcels_military.csv](File-Format#parcels_militarycsv) | jobs in military base | csv
-[parking_gz.csv](File-Format#parking_gzcsv) | ensemble gz - PSRC TAZ lookup table | csv
-|[lu_type.csv](File-Format#lu_typecsv)|Land-use type definitions (land use type data is not used in the Daysim model) | csv
+[distributed_jblm_jobs.csv](File-Formats#distribute_jblm_jobscsv)|JBLM jobs | csv file
+[parcels_military.csv](File-Formats#parcels_militarycsv) | jobs in military base | csv
+[parking_gz.csv](File-Formats#parking_gzcsv) | ensemble gz - PSRC TAZ lookup table | csv
+|[lu_type.csv]Z(File-Formats#lu_typecsv)|Land-use type definitions (land use type data is not used in the Daysim model) | csv
 
 ### popsim
 File Name|Description|Format
@@ -136,16 +136,16 @@ The `accessibility` folder has five files.
 
 File Name|Description|Format
 ----|------|-------
-[all_streets_links_2014.csv](File-Format#all_streets_links_2014csv) | all street network link file
-[all_streets_nodes_2014.csv](File-Format#all_streets_nodes_2014csv) | all street network node file
-[daily_parking_costs.csv](File-Format#daily_parking_costscsv) | Updated daily parking cost | in EMME ensemble format
-[hourly_parking_costs.csv](File-Format#hourly_parking_costscsv) | Updated hourly parking cost | in EMME ensemble format
-[transit_stops_2014.csv](File-Format#transit_stops_2014csv) | transit stops in year 2014 | csv, from all street network
+[all_streets_links_2014.csv](File-Formats#all_streets_links_2014csv) | all street network link file
+[all_streets_nodes_2014.csv](File-Formats#all_streets_nodes_2014csv) | all street network node file
+[daily_parking_costs.csv](File-Formats#daily_parking_costscsv) | Updated daily parking cost | in EMME ensemble format
+[hourly_parking_costs.csv](File-Formats#hourly_parking_costscsv) | Updated hourly parking cost | in EMME ensemble format
+[transit_stops_2014.csv](File-Formats#transit_stops_2014csv) | transit stops in year 2014 | csv, from all street network
 
 ## pnr 
 File|Description
 -----|--------
-[p_r_nodes.csv](File-Format#p_r_nodescsv)|Park-and-ride locations and capacities
+[p_r_nodes.csv](File-Formats#p_r_nodescsv)|Park-and-ride locations and capacities
 
 This file is for park and ride lot/path choice in DaySim.  
 Relevant DaySim configuration parameters:
@@ -286,7 +286,7 @@ Name |Type |Description|Location
 |[parcel_nodes_2014.txt](Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|`inputs/`
 |[bkr_worker_ixxifractions.dat](Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| `inputs/`
 |[TAZIndex.txt](Inputs#zone-file-tazindextxt)|File|Zone index file|`inputs/`
-|[hh_and_persons.h5](File-Format#synthetic-population-hh_and_personsh5)|File|Synthetic population|`base_input/landuse`
+|[hh_and_persons.h5](File-Formats#synthetic-population-hh_and_personsh5)|File|Synthetic population|`base_input/landuse`
 |[TAZ_District_CrossWalk.csv](Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|`inputs/`
 |[bkr_roster.csv](Inputs#daysim-roster-file-bkr_rostercsv)|File|DaySim impedance roster file|`inputs/`
 |[bkr-roster.combinations.csv](Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|`inputs/`
@@ -307,7 +307,7 @@ The accessibility calculations use this parcel file and produce a buffered parce
 * UseShortDistanceCircuityMeasures (set True if circuity measures are available on the parcel file; the NodeToNodeMeasures setting takes precedence over this one)
 * MaximumBlendingDistance (the maximum distance, in miles, to which the short-distance measures are used to adjust zone-to-zone skim-based travel times) 
 
-File format can be found [here](File-Format#primary-parcel-file-parcels_urbansimtxt).  
+File format can be found [here](File-Formats#primary-parcel-file-parcels_urbansimtxt).  
 
 ### node_index_2014.txt
 
@@ -315,7 +315,7 @@ Relevant DaySim configuration parameters:
 * NodeIndexPath  (string file name and path)
 * NodeIndexDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
-The file format can be found [here](File-Format#node_index_2014txt).
+The file format can be found [here](File-Formats#node_index_2014txt).
 
 ### Node-to-Node Distance File (node_to_node_distance_2014.h5)
 DaySim is designed to take advantage of more accurate distances for short distance on-street trips than are available from the TAZ-to-TAZ road network skims. These more accurate shortest-path node-to-node distances are calculated from an “All Streets Network” which is a network (as the name indicates) that consists of all the streets in the model region. A typical model network would only consist of freeways, expressways, and major and minor arterials.  This coarser network cannot accurately represent the accessibility between small geographies such as parcels. These short distance microzone-level impedances are most important for non-motorized trips such as bike and walk trips. Thus, facilities such a freeways and expressways, freeway ramps, and other facilities that are not available to non-motorized modes are excluded from the all-streets based network path building.  In addition, short driveways (if present) are also typically dropped from the all-streets network in order to reduce the computation burden.  The modified all streets network is then used to generate node-to-node shortest path distance. These short distance impedances are directly used by the Daysim choice models, in conjunction with more typical TAZ-based impedances. 
@@ -328,7 +328,7 @@ Relevant DaySim configuration parameters:
 * NodeDistancesPath  (string file name and path)
 * NodeDistancesDelimiter  (ASCII code, 9=tab, 32=space, 44=comma, 0=binary)
 
-The file format can be found [here](File-Format#node_to_node_distance_2014h5).
+The file format can be found [here](File-Formats#node_to_node_distance_2014h5).
 
 ### Parcel-to-Nodes File (parcel_nodes_2014.txt)
 This file is ASCII delimited with a header record.
@@ -337,7 +337,7 @@ Relevant DaySim configuration parameters:
 * RawParcelNodePath  (string file name and path)
 * RawParcelNodeDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
-The file format can be found [here](File-Format#parcel_nodes_2014txt).  
+The file format can be found [here](File-Formats#parcel_nodes_2014txt).  
 
 ### IXXI Worker Fractions (bkr_worker_ixxifractions.dat)
 This is a file that DaySim uses for the work location model. This is the file that is used to set the percentage of workers living in each zone that work outside the region and the percentage of jobs in each zone that are filled by workers living outside the region.  DaySim does not select a usual workplace or simulate internal home-work tours for the I-X fraction of workers, and makes the X-I fraction of jobs unavailable as usual work locations for regional residents. Both fractions tend to be larger toward the edges of modeled regions.
@@ -349,7 +349,7 @@ The relevant DaySim configuration parameters are:
 * IxxiDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 * IxxiFirstLineIsHeader (if true, DaySim requires a header record)
 
-The file format can be found [here](File-Format#bkr_worker_ixxifractionsdat).  
+The file format can be found [here](File-Formats#bkr_worker_ixxifractionsdat).  
 
 ### Zone File (TAZIndex.txt)
 This file indicates to DaySim which zone numbers are valid. If there are gaps in the zone numbering (unused zone numbers), then this file is used to set up a mapping from the nominal zone numbers to an internal zone numbering that is used to reduce the amount of memory required to save zone-to-zone skim matrices.
@@ -360,18 +360,18 @@ Relevant DaySim configuration parameters include the following:
 * RawZonePath  (string file name and path)
 * RawZoneDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
-The file format can be found [here](File-Format#TAZIndextxt). 
+The file format can be found [here](File-Formats#TAZIndextxt). 
 
 ### Zone-to-District Correspondence (TAZ_District_CrossWalk.csv)
 This file is used by the popsampler process to identify zones corresponding to a district. Seven districts are identified: BKR, Kitsap, Pierce, Rest of King, Seattle, and Snohomish.
 
-This is a comma-delimited file with a header record. The file format can be found [here](File-Format#TAZ_District_CrossWalkcsv).
+This is a comma-delimited file with a header record. The file format can be found [here](File-Formats#TAZ_District_CrossWalkcsv).
 
 
 ### DaySim Roster File (bkr_roster.csv)
 The roster file is a convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables for all times of day. 
 
-The file is a CSV file with a header record. Its file format can be found [here](File-Format#bkr_rostercsv).  
+The file is a CSV file with a header record. Its file format can be found [here](File-Formats#bkr_rostercsv).  
 
 ### DaySim Roster Combinations File (bkr-roster.combinations.csv)
 The roster combinations file is used with the Roster file to determine which mode-path type combinations are valid in the Roster file. A “path type” is essentially a “submode” in DaySim, such as tolled versus nontolled networks for auto modes or local bus versus light rail (plus optional bus) networks for transit. The file has columns that enumerate the nine modes used in the current model system (walk, bike, SOV, HOV2, HOV3, transit, park-and-ride, school-bus, and other) and seven rows that enumerate the path types currently used (full-network, no-tolls, local-bus, light-rail, premium-bus, commuter rail, ferry). The cells are TRUE for valid combinations within DaySim and FALSE otherwise.
