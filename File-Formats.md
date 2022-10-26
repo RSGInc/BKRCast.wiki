@@ -132,14 +132,14 @@ The file contains land-use type definitions:
 |description|Land-use description
 |generic_land_use_type_id|Generic land-use ID
 |land_use_name|Land-use type
-|[land_use_type_id](File-Format#Generic-Land-Use-Type)|Land-use ID
+|[land_use_type_id](File-Format#Land-Use-Type)|Land-use ID
 |unit_name|Unit: building_sqft or parcel_sqft
 
 _Location: `[base_inputs]\landuse`_
 
-### Generic Land Use Type  
+### Land Use Type  
 
-|LUTYPE_P	|Land Use Description  
+|land_use_type_id|Land Use Description  
 |:----|:----
 |1     |Agriculture
 |2     |Civic and Quasi-Public
