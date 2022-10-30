@@ -75,7 +75,7 @@ DAY_COST | daily parking cost
 
 _Location: `[base_inputs]\landuse`_
 
-## distribute_jblm_jobs.csv
+## distribute_jblm_jobs.csv (**outdated)
 
 Column | Description
 -------|--------------
@@ -172,17 +172,13 @@ _Location: `[base_inputs]\landuse`_
 |29     |Water
 |30     |Mixed Use
 
-## parcels_military.csv
 
-Column | Description
--------|--------------
-parcel_id | parcel ID (PSRC_ID)
-taz | BKRCast TAZ
-employment | number of jobs
-x_coord | X coordinate (feet)
-y_coord | Y coordinate (feet)
-
-_Location: `[base_inputs]\landuse`_
+## military_jobs_added.csv
+This file is an output file from `create_ixxi_work_trips.py`.  
+Field | Value
+------|-------
+TAZ_P | BKRCastTAZ number
+military_jobs | number of military jobs added
 
 ## node_index_2014.txt (Node Index File)
 This file is ASCII delimited with a header record.
@@ -204,6 +200,18 @@ _Location: `inputs\\`_
 |Distance	|1-999999999	|The node-node shortest-path distance, in length units (typically feet)  
 
 _Location: `inputs\\`_  
+
+
+## parcels_military.csv (**outdated)
+Column | Description
+-------|--------------
+parcel_id | parcel ID (PSRC_ID)
+taz | BKRCast TAZ
+employment | number of jobs
+x_coord | X coordinate (feet)
+y_coord | Y coordinate (feet)
+
+_Location: `[base_inputs]\landuse`_
 
 ## parcel_nodes_2014.txt
 
