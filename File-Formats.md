@@ -16,6 +16,16 @@ y      | y coordinate
 
 _Location: `[base_inputs]\accessibility`_
 
+## base_year_scaling.csv
+This is an input file used in `create_ixxi_work_trips.csv`. This file should be updated every year after annual base year model is updated.  
+
+Column | Description
+-------|---------------
+field  | total jobs (emptot_p) or total hhs (hh_p) in the region
+value  | number of jobs or hhs
+year |  the year total jobs/hhs are estimated.
+
+
 ## bike_counts.csv
 Column | Description
 -------|------------
@@ -96,6 +106,21 @@ jnode  | EMME link jnode
 @upslp | bike lane slope (+ uphill, - downhill)
 
 _Location: `[base_inputs]\bikes_
+
+## external_trip_distribution_bkr.csv
+This file is an input file used in `create_ixxi_work_trips.csv`.  
+Attribute Name | Value
+---------------|--------
+BKRCastTAZ     | BKRCast TAZ 
+External_Station | External station in BKRCast TAZ
+Total_IE | Total daily IE trips
+Total EI | Total daily EI trips
+SOV_Veh_IE | SOV daily vehicle IE trips
+SOV_Veh_EI | SOV daily vehicle EI trips
+HOV2_Veh_IE | HOV2 daily vehicle IE trips
+HOV2_Veh_EI | HOV2 daily vehicle EI trips
+HOV3_Veh_IE | HOV3 daily vehicle IE trips
+HOV3_Veh_EI | HOV3 daily vehicle EI trips
 
 
 
