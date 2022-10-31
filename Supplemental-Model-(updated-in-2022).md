@@ -49,7 +49,7 @@ Interal-external (IE) work trips are given in the input file [`external_trip_dis
 
 The IE/EI trips will be scaled to `model_year` by a scaling factor, which is calculated by the ratio of `model_year`'s total jobs over that of 2014. The `model_year`'s total jobs and hhs are saved in the input file [`base_year_scaling.csv`](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#base_year_scalingcsv).  The scaled EI/IE trip tables by SOV, HOV2, and HOV3 are exported to `external_work_tod_.h5`, where _tod_ is time of day in the selection of 'am, md, pm or ni'.  
 
-Percent of workers in each TAZ that do not work in the region and percent of jobs in each TAZ that are occupied by workers from external are also calculated and exported to file `bkr_workers_ixxifractions.dat`, which will be used in daysim's workplace location choice model.
+Percent of workers in each TAZ that do not work in the region and percent of jobs in each TAZ that are occupied by workers from external are also calculated and exported to file [`bkr_workers_ixxifractions.dat`](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#bkr_worker_ixxifractionsdat), which will be used in daysim's workplace location choice model.
 
 ## Military Trips
 Total military jobs in `model_year` by parcel and adds them to government jobs and total jobs by parcel as well. The newly added military jobs are exported to `military_job_added.csv` in `outputs\supplemental` folder. 
