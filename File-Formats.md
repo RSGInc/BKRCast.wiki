@@ -105,7 +105,19 @@ jnode  | EMME link jnode
 @bkfac | bike type `@biketype`
 @upslp | bike lane slope (+ uphill, - downhill)
 
-_Location: `[base_inputs]\bikes_
+_Location: `[base_inputs]\bikes`_
+
+## enlisted_personnel_bkr.csv
+Column | Description
+-------|--------------
+year   | data year
+military_jobs | number of military jobs
+w_geocode | Census block group id for where jobs are located
+Base   | base
+PSRC_ID | Parcel ID
+BKRCastTAZ | BKRCast TAZ
+
+_Location: `[base_inputs]\supplemental`_
 
 ## external_trip_distribution_bkr.csv
 This file is an input file used in `create_ixxi_work_trips.csv`.  
@@ -122,6 +134,7 @@ HOV2_Veh_EI | HOV2 daily vehicle EI trips
 HOV3_Veh_IE | HOV3 daily vehicle IE trips
 HOV3_Veh_EI | HOV3 daily vehicle EI trips
 
+_Location: `[base_inputs]\supplemental`_
 
 
 ## ferry_vehicle_fares.in
