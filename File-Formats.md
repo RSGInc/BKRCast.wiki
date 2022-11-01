@@ -16,6 +16,34 @@ y      | y coordinate
 
 _Location: `[base_inputs]\accessibility`_
 
+## auto_external_bkr.csv
+Column | Description
+-------|---------------
+BKRCastTAZ | BKRCast TAZ
+year | data year
+colpro | production of college 
+colatt | attraction of college 
+hbopro | production of hbo
+hboatt | attraction of hbo
+schpro | production of school
+schatt | attraction of school
+hsppro | production of hsppro
+hspatt | attraction of hspatt
+hbw1pro | production of hbw income level 1
+hbw1att | attraction of hbw income level 1
+hbw2pro | production of hbw income level 2
+hbw2att | attraction of hbw income level 2
+hbw3pro | production of hbw income level 3
+hbw3att | attraction of hbw income level 3
+hbw4pro | production of hbw income level 4
+hbw4att | attraction of hbw income level 4
+otopro  | production of oto
+otoatt  | attraction of oto
+wtopro  | production of wto
+wtoatt  | attraction of oto
+
+_Location: `[base_inputs]/supplemental`_
+
 ## base_year_scaling.csv
 This is an input file used in `create_ixxi_work_trips.csv`. This file should be updated every year after annual base year model is updated.  
 
@@ -65,7 +93,7 @@ _Location: `inputs/`_
 |ix_frac	|0.00 – 1.00	|The fraction of workers living in the zone that have a usual work location outside the modeled region (not in a destination-eligible zone)  
 |xi_frac	|0.00 – 1.00	|The fraction of jobs in the zone that are filled by workers living outside of the region (not in a destination-eligible zone)  
 
-_Location: `inputs/`_  
+_Location: `outputs/landuse`_  
 
 ## bkwt.in
 Column | Description
@@ -152,6 +180,20 @@ Column |EMME Attribute| Description | Value
 8 | @trkc3 | fare for heavy truck | >= 0
 
 _Location: `[base_inputs]\tolls\`_
+
+
+## group_quarters_bkr.csv
+Column | Description
+-------|--------------
+geoid10  | 2010 Census black group id
+dorm_share | % of dorm share
+military_share | % of military share
+other_share | % of other group quarter share
+group_quarters | total number of persons in group quarter
+year | data year
+BKRCastTAZ | BKRCast TAZ
+
+_Location: `[base_inputs]/supplemental`_
 
 ## hourly_parking_costs.csv
 
