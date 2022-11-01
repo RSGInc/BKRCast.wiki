@@ -364,6 +364,14 @@ cost	        |0–9999999	|The daily parking cost for the lot, in hundredths of 
 
 _Location: `[base_inputs]\pnr`_  
 
+## seatac_bkr.csv
+Column | Description
+-------|--------------
+BKRCastTAZ | BKRCast TAZ
+enplanement | daily boarding and transfer
+year | data year
+
+
 ## Synthetic Population (hh_and_persons.h5)
 **Household**
 
