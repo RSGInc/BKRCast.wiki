@@ -371,6 +371,17 @@ BKRCastTAZ | BKRCast TAZ
 enplanement | daily boarding and transfer
 year | data year
 
+_Location: `[base_inputs]/supplemental`_  
+
+## special_generators_bkr.csv
+Column | Description
+-------|--------------
+BKRCastTAZ |BKRCast TAZ
+trips | number of trips
+location | special generator location
+year | data year
+
+_Location: `[base_inputs]/supplemental`_  
 
 ## Synthetic Population (hh_and_persons.h5)
 **Household**
