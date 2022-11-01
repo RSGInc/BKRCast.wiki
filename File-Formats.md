@@ -195,6 +195,18 @@ BKRCastTAZ | BKRCast TAZ
 
 _Location: `[base_inputs]/supplemental`_
 
+## heavy_trucks_bkr.csv
+Column | Description
+-------|--------------
+year  | data year
+htkpro | heavy truck production
+htkatt | heavy truck attraction
+BKRCastTAZ | BKRCast TAZ
+
+_Location: `[base_inputs]/trucks`_
+
+
+
 ## hourly_parking_costs.csv
 
 Column | Description
