@@ -18,7 +18,7 @@ scripts | input files | output files
 The following submodel components are included: 
 * [IE/EI/EE trips](IXXIEE-Trips) 
 * [Military Trips](Military)
-* [Special Generators}(Special-Generators)
+* [Special Generators](Special-Generators)
 * [Group Quarters](Group-Quarters)
 * [Airport](Airport)
 * [Trucks](#Trucks)
