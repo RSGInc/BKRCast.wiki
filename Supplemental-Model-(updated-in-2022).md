@@ -1,4 +1,4 @@
-Supplemental module was updated in late 2022 to be consistent with [Soundcast's implementation](https://github.com/psrc/soundcast/wiki/Submodels). The information below valid for BKRCast commit #7b5f827f21b0da3abe4256d131217a0ad7b4c75b or later. For earlier documentation, please click [this link](Auxiliary-Models).  
+Supplemental module was updated in late 2022 to be consistent with [Soundcast's implementation](https://github.com/psrc/soundcast/wiki/Submodels). The information below valid for BKRCast commit #7b5f827f21b0da3abe4256d131217a0ad7b4c75b or later. For earlier documentation, please click [this link](Auxiliary-Models).  To read documentation of Soundcast's supplemental module, click [here](https://github.com/psrc/soundcast/wiki/Submodels).
 
 Soundcast uses soundcast_inputs.db file as a container to hold all inputs as tables for supplemental module. Soundcast_inputs.db will need to be converted to BKRCast compatible format by [`export_soundcast_input_db_to_tables.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/python3/Soundcast/export_soundcast_input_db_to_tables.py).
 ***
@@ -62,7 +62,37 @@ Percent of workers in each TAZ that do not work in the region and percent of job
 
 
 ### IE/EI/EE non-work trips
-Other non-work purpose of trip productions and attractions at each external station are given in the file [`auto_externals_bkr.csv`](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#auto_external_bkrcsv), and are adjusted by annual simple growth rate of 0.0096.
+Other non-work purpose of trip productions and attractions at each external station are given in the file [`auto_externals_bkr.csv`](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#auto_external_bkrcsv), and are adjusted by annual simple growth rate of 0.0096.  
+
+Non-work trips are distributed through a gravity model. We use averaged AM and PM generalized cost skim of SOV toll income level 2 as cost skim; and averaged AM and PM distance skim of SOV toll income level 1 as distance skim; to calculate friction matrices and then OD trip tables. Trip tables are further split into different modes using the following mode split. All non-work trips are assumed to be home based shopping trips.
+
+Major parameters:  
+* auto operating cost: 16.75 
+* auto VOT drive alone: 0.0303
+
+gravity mode coefficients:  
+
+purpose | coefficient_value
+-- | --
+col | -0.1382
+hbo | -0.1423
+sch | -0.229
+hsp | -0.2223
+hw1 | -0.0858
+hw2 | -0.0775
+hw3 | -0.074
+hw4 | -0.0629
+oto | -0.1493
+wko | -0.091
+
+mode | ixxi_mode_share split
+-- | --
+sov | 0.8
+hov2 | 0.13
+hov3 | 0.07
+
+
+
 
 ## Military Trips
 Total military jobs in `model_year` by parcel and adds them to government jobs and total jobs by parcel as well. The newly added military jobs are exported to `military_job_added.csv` in `outputs\supplemental` folder.  
