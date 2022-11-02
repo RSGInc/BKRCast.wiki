@@ -12,7 +12,7 @@ scripts | input files | output files
 `create_ixxi_work_trips.py`  |enlisted_personnel_bkr.csv, parcels_urbansim.txt, external_trip_distribution_bkr.csv, base_year_scaling.csv | military_jobs_added.csv, external_work_tod.h5, bkr_worker_ixxifractions.dat
 `generation.py`  | lu_type.csv, BKR_zones.csv, auto_externals_bkr.csv, enlisted_personnel_bkr, trip_rates.csv, group_quarters_bkr.csv, jblm_trips_bkr, heavy_trucks_bkr.csv, seatac_bkr.csv, special_generators_bkr.csv, hhs_and_persons.h5, job_attractions, job_productions.csv, externals_unadjusted_bkr.csv, rate_adjustments.csv |1_unadjusted_unbalanced.csv, 2_add_group_quarters.csv, 3_add_enlisted_personnel.csv,  4_add_special_generators.csv, 5_add_externals.csv, 6_adjust_trip_ends.csv, 7_balance_trip_ends.csv
 `distribute_non_work_ixxi.py`  |gravity_model_coefficients.csv, 7_balance_trip_ends.csv, 6to9.h5, 1530to1830.h5, ixxi_mode_share.csv, | external_non_work.h5, 
-`create_airport_trips.py`  |
+`create_airport_trips.py`  | 6to9.h5, 1530to1830.h5, parcels_urbansim.txt, mode_choice_parameters.csv, time_of_day_factors_bkr.csv|
 `truck_model.py` |
 
 The following submodel components are included: 
