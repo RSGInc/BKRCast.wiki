@@ -1,4 +1,6 @@
-Supplemental module was updated in late 2022 to be consistent with Soundcast's implementation. The information below valid for BKRCast commit #7b5f827f21b0da3abe4256d131217a0ad7b4c75b or later. For earlier documentation, please click [this link](Auxiliary-Models).
+Supplemental module was updated in late 2022 to be consistent with [Soundcast's implementation](https://github.com/psrc/soundcast/wiki/Submodels). The information below valid for BKRCast commit #7b5f827f21b0da3abe4256d131217a0ad7b4c75b or later. For earlier documentation, please click [this link](Auxiliary-Models).  
+
+Soundcast uses soundcast_inputs.db file as a container to hold all inputs as tables for supplemental module. Soundcast_inputs.db will need to be converted to BKRCast compatible format by [`export_soundcast_input_db_to_tables.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/python3/Soundcast/export_soundcast_input_db_to_tables.py).
 ***
 
 Daysim model only estimate travels inside the four counties (PSRC region). Trips across the PSRC region limit line are not included in the daysim estimate but they have to be included as internal-external (IX), external-internal(XI) and external-external trips (XX). In addition, truck trips, military trips and airport trips are important components but they are beyond the capability of Daysim model. These missing components are made up through supplemental module. 
