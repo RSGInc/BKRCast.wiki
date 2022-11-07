@@ -1,3 +1,29 @@
+## airport_veh_trips.csv
+Column | Description
+-------|--------------
+mode | svtl2, h2tl2, h3tl3, walk, bike, trnst, litrat, commuter_rail, ferry, passenger_ferry
+total | total daily trips
+
+_Location: `outputs/supplemental`_
+
+## airport_veh_trips_by_tod.csv
+Column | Description
+-------|--------------
+mode | svtl2, h2tl2, h3tl3, walk, bike, trnst, litrat, commuter_rail, ferry, passenger_ferry
+tod | time of day
+total | total daily trips
+
+_Location: `outputs/supplemental`_
+
+## airport_veh_trips_with_externals.csv
+Column | Description
+-------|--------------
+mode | svtl2, h2tl2, h3tl3, walk, bike, trnst, litrat, commuter_rail, ferry, passenger_ferry
+total | total daily trips
+
+_Location: `outputs/supplemental`_
+
+
 ## all_streets_links_2014.csv
 Column | Description
 -------|--------------
@@ -15,6 +41,24 @@ x      | X coordinate
 y      | y coordinate
 
 _Location: `[base_inputs]\accessibility`_
+
+## avg_mode_share_origins.csv
+Column | Description
+-------|---------------
+BKRCastTAZ | BKRCast TAZ ID
+svtl2 | mode share of SOV toll income level 2
+h2tl2 | mode share of HOV2 toll income level 2
+h3tl2 | mode share of HOV3+ toll income level 2
+walk | mode share of walk
+bike | mode share of bike
+trnst | mode share of bus
+litrat | mode share of LRT
+commuter_rail | mode share of commuter rail
+ferry | mode share of ferry
+passenger_ferry | mode share of passenger ferry
+
+_Location: `outputs/supplemental`_
+
 
 ## auto_external_bkr.csv
 Column | Description
@@ -264,6 +308,18 @@ _Location: `[base_inputs]\landuse`_
 |29     |Water
 |30     |Mixed Use
 
+_Location: `inputs\\`_ 
+
+## mode_choice_parameters.csv
+|land_use_type_id|Land Use Description  
+|:----|:----
+purpose| trip purpose
+parameter | 
+variable | variable name
+value | variable value
+description | variable description
+
+_Location: `inputs\\supplemental`_ 
 
 ## military_jobs_added.csv
 This file is an output file from `create_ixxi_work_trips.py`.  
