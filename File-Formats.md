@@ -601,6 +601,15 @@ description | matrix description
 
 _Location: `[base_inputs]/trucks`_
 
+## trucks_summary.csv
+Column | Description | Value
+-------|-------------|--------
+truck_type | type of truck | [mt, ht, dt]
+prod | production | total truck production
+attr | attraction | total truck attraction
+
+_Location: `outputs/trucks`_
+
 ## truck_time_of_day_factors_bkr.csv
 for splitting truck daily od trip tables. 
 
