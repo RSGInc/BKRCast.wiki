@@ -599,5 +599,15 @@ matrix_type | matrix type in EMME | [scalar, origin, destination, full]
 matrix_name | matrix name | string
 description | matrix description
 
-_Location: `inputs/trucks/`_
+_Location: `[base_inputs]/trucks`_
 
+## truck_time_of_day_factors_bkr.csv
+for splitting truck daily od trip tables. 
+
+Column | Description | Value
+-------|-------------|--------
+truck_type | type of truck | [deltrk, medtrk, hvytrk]
+time_period | time of day | [am, md, pm, ni]
+value| time of day factor | factor
+
+_Location: `[base_inputs]/trucks`_
