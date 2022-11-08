@@ -13,7 +13,7 @@ scripts | input files | output files
 `generation.py`  | lu_type.csv, BKR_zones.csv, auto_externals_bkr.csv, enlisted_personnel_bkr, trip_rates.csv, group_quarters_bkr.csv, jblm_trips_bkr, heavy_trucks_bkr.csv, seatac_bkr.csv, special_generators_bkr.csv, hhs_and_persons.h5, job_attractions, job_productions.csv, externals_unadjusted_bkr.csv, rate_adjustments.csv |1_unadjusted_unbalanced.csv, 2_add_group_quarters.csv, 3_add_enlisted_personnel.csv,  4_add_special_generators.csv, 5_add_externals.csv, 6_adjust_trip_ends.csv, 7_balance_trip_ends.csv
 `distribute_non_work_ixxi.py`  |gravity_model_coefficients.csv, 7_balance_trip_ends.csv, 6to9.h5, 1530to1830.h5, ixxi_mode_share.csv, | external_non_work.h5, 
 `create_airport_trips.py`  | 6to9.h5,  1530to1830.h5,  parcels_urbansim.txt,  mode_choice_parameters.csv, time_of_day_factors_bkr.csv, hhs_and_persons.h5|mode_shares.h5, [tod].h5 (in `outputs/supplemental`), avg_mode_shares_origins.csv, airport_veh_trips.csv, airport_veh_trips_with_externals.csv, airport_veh_trips_by_tod.csv
-`truck_model.py` |
+`truck_model.py` | truck_matrices.csv, 7_balanced_trip_ends.csv, districts19_ga.ens, truck_inputs.csv, [tod.h5], input_skims.txt, truck_time_of_day_factors_bkr.csv, 
 
 The following submodel components are included: 
 * [IE/EI/EE trips](IXXIEE-Trips) 
@@ -136,9 +136,20 @@ time_of_day | mode | value
 
 
 ## Trucks
-Refer to [Soundcast's wiki page](https://github.com/psrc/soundcast/wiki/Trucks) for technical details.
+Refer to [Soundcast's wiki page](https://github.com/psrc/soundcast/wiki/Trucks) for technical details.  
 
 Heavy truck production and attraction are given in file [`heavy_truck_bkr.csv`](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#heavy_trucks_bkrcsv), and are adjusted by annual simple growth rate of 0.0135. Heavy truck is only allowed access in the following appropriate industrial use: agriculture, forest, industrial, military, mining, warehousing. These land uses are defined in [`lu_type.csv`](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#lu_typecsv).  
 
+Operating cost for medium and heavy trucks are set to 99 cents per mile in 2010, and the cost is adjusted by annual simple growth rate of 0.015.  
 
+Truck(medium and heavy trucks) daily generalized cost skim is computed by averaging am and pm truck generalized cost skims, and daily distance skim is by averaging am and pm distance skims. Both cost and distance are used in calculating impedance.  
 
+Truck impedance is calculated using the following equation:  
+`impedance = exp(distribution_coeff * (generated_cost + distance * operating_cost + value_of_time)`  
+
+The truck daily od matrices are convertd to passenger vehicles by applying the following vehicle equivalency factors:  
+* delivery truck = 1.5  
+* medium truck = 1.5  
+* heavy truck = 2.5  
+
+Daily od matrices are then split into different time of day by applying truck TOD factors.
