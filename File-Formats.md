@@ -31,7 +31,7 @@ from_node_id | node id (in all street network)
 to_node_id   | node id (in all street network)
 shape_length | link length
 
-_Location: `[base_inputs]\accessibility`_
+_Location: `[base_inputs]/accessibility`_
 
 ## all_streets_nodes_2014.csv
 Column | Description
@@ -40,7 +40,7 @@ node_id| node id (in all street network)
 x      | X coordinate
 y      | y coordinate
 
-_Location: `[base_inputs]\accessibility`_
+_Location: `[base_inputs]/accessibility`_
 
 ## avg_mode_share_origins.csv
 Column | Description
@@ -105,7 +105,7 @@ INode  | EMME link inode
 JNode  | EMME link jnode
 BikeType | `@biketype`
 
-_Location: `[base_inputs]\bikes`
+_Location: `[base_inputs]/bikes`
 
 ## bkr_roster.csv
 
@@ -146,7 +146,7 @@ inode  | EMME link inode
 jnode  | EMME link jnode
 @bkwt  | total weight for bike lanes
 
-_Location: `[base_inputs]\bikes`_
+_Location: `[base_inputs]/bikes`_
 
 ## daily_parking_costs.csv
 
@@ -155,7 +155,7 @@ Column | Description
 ENS | EMME ensemble gz
 DAY_COST | daily parking cost
 
-_Location: `[base_inputs]\landuse`_
+_Location: `[base_inputs]/landuse`_
 
 ## distribute_jblm_jobs.csv (**outdated)
 
@@ -167,7 +167,7 @@ employment | number of jobs
 x_coord | X coordinate (feet)
 y_coord | Y coordinate (feet)
 
-_Location: `[base_inputs]\landuse`_
+_Location: `[base_inputs]/landuse`_
 
 ## emme_attr.in
 Column | Description
@@ -177,7 +177,7 @@ jnode  | EMME link jnode
 @bkfac | bike type `@biketype`
 @upslp | bike lane slope (+ uphill, - downhill)
 
-_Location: `[base_inputs]\bikes`_
+_Location: `[base_inputs]/bikes`_
 
 ## enlisted_personnel_bkr.csv
 Column | Description
@@ -189,7 +189,7 @@ Base   | base
 PSRC_ID | Parcel ID
 BKRCastTAZ | BKRCast TAZ
 
-_Location: `[base_inputs]\supplemental`_
+_Location: `[base_inputs]/supplemental`_
 
 ## external_trip_distribution_bkr.csv
 This file is an input file used in `create_ixxi_work_trips.csv`.  
@@ -206,7 +206,7 @@ HOV2_Veh_EI | HOV2 daily vehicle EI trips
 HOV3_Veh_IE | HOV3 daily vehicle IE trips
 HOV3_Veh_EI | HOV3 daily vehicle EI trips
 
-_Location: `[base_inputs]\supplemental`_
+_Location: `[base_inputs]/supplemental`_
 
 
 ## ferry_vehicle_fares.in
@@ -223,7 +223,7 @@ Column |EMME Attribute| Description | Value
 7 | @trkc2 | fare for medium truck | >= 0
 8 | @trkc3 | fare for heavy truck | >= 0
 
-_Location: `[base_inputs]\tolls\`_
+_Location: `[base_inputs]/tolls/`_
 
 
 ## group_quarters_bkr.csv
@@ -258,7 +258,7 @@ Column | Description
 ENS | EMME ensemble gz
 HR_COST | hourly parking cost
 
-_Location: `[base_inputs]\landuse\`_
+_Location: `[base_inputs]/landuse/`_
 
 ### lu_type.csv
 The file contains land-use type definitions:
@@ -271,7 +271,7 @@ The file contains land-use type definitions:
 |[land_use_type_id](File-Format#Land-Use-Type)|Land-use ID
 |unit_name|Unit: building_sqft or parcel_sqft
 
-_Location: `[base_inputs]\landuse`_
+_Location: `[base_inputs]/landuse`_
 
 ### Land Use Type  
 
@@ -308,7 +308,7 @@ _Location: `[base_inputs]\landuse`_
 |29     |Water
 |30     |Mixed Use
 
-_Location: `inputs\\`_ 
+_Location: `inputs/`_ 
 
 ## mode_choice_parameters.csv
 |land_use_type_id|Land Use Description  
@@ -319,7 +319,7 @@ variable | variable name
 value | variable value
 description | variable description
 
-_Location: `inputs\\supplemental`_ 
+_Location: `[base_inputs]/supplemental`_ 
 
 ## military_jobs_added.csv
 This file is an output file from `create_ixxi_work_trips.py`.  
@@ -337,7 +337,7 @@ This file is ASCII delimited with a header record.
 |FirstRecord	|1-999999999	|The position in the NodeNodeDistances file for the first record with ANodeID as the A node
 |LastRecord	|1-999999999	|The position in the NodeNodeDistances file for the last record with ANodeID as the A node (LastRecord >= FirstRecord)
 
-_Location: `inputs\\`_  
+_Location: `[base_inputs]/`_  
 
 ## node_to_node_distance_2014.h5
 
@@ -347,7 +347,7 @@ _Location: `inputs\\`_
 |BNodeID	|1-9999999	|The BNode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file; the file should be sorted first by ANodeID and then by BNodeID within ANodeID
 |Distance	|1-999999999	|The node-node shortest-path distance, in length units (typically feet)  
 
-_Location: `inputs\\`_  
+_Location: `[base_inputs]/`_  
 
 
 ## parcels_military.csv (**outdated)
@@ -359,7 +359,7 @@ employment | number of jobs
 x_coord | X coordinate (feet)
 y_coord | Y coordinate (feet)
 
-_Location: `[base_inputs]\landuse`_
+_Location: `[base_inputs]/landuse`_
 
 ## parcel_nodes_2014.txt
 
@@ -368,7 +368,7 @@ _Location: `[base_inputs]\landuse`_
 |parcelid	|1-9999999	|The parcel ID number; this file must have the same number of records as the raw parcel file, with the parcel IDs in the same order
 |node_id	|1-999999999	|The ID of the nearest all-streets network node; this is an integer that does not need to be unique in this file (two or more parcels may share the same nearest node.)  
 
-_Location: `inputs\\`_
+_Location: `[base_inputs]/`_
 
 ## Primary Parcel File (parcels_urbansim.txt)
 
@@ -418,7 +418,7 @@ ycoord	        |1–9999999	|The y coordinate of the lot, in integer-length unit
 capacity	|0–9999999	|The number of parking spaces in the lot. A value of 0 makes the lot unavailable as a choice option, but can be useful for including a lot as a placeholder for future/alternative scenarios   
 cost	        |0–9999999	|The daily parking cost for the lot, in hundredths of monetary units (typically this is cents)  
 
-_Location: `[base_inputs]\pnr`_  
+_Location: `[base_inputs]/pnr`_  
 
 ## seatac_bkr.csv
 Column | Description
@@ -500,7 +500,7 @@ Relevant DaySim configuration parameters:
 * RawPersonPath  (string file name and path)
 * RawPersonDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
-_Location: `[base_inputs]\popsim`_
+_Location: `[base_inputs]/popsim`_
 
 
 ## parking_gz.csv
@@ -510,7 +510,7 @@ Column | Description
 ENS | EMME ensemble 
 TAZ | PSRC Soundcast TAZ
 
-_Location: `[base_inputs]\landuse`_
+_Location: `[base_inputs]/landuse`_
 
 ## [tod]_roadway_tolls.in
 This file does not have a header. Column means its sequence in the file.
@@ -527,7 +527,7 @@ Column |EMME Attribute| Description | Value
 8 | @trkc3 | toll for heavy truck | >= 0
 
 _tod: am, md, pm, ni_  
-_Location: `[base_inputs]\tolls`_
+_Location: `[base_inputs]/tolls`_
 
 ## sc_headways.csv
 
@@ -541,7 +541,7 @@ hdw_1830to6 | headway for NI | > 0, <= 999
 id | transit line ID | > 0
 
 _Notes: id is identical to LineID._  
-_Location: `[base_inputs]\networks`_ 
+_Location: `[base_inputs]/networks`_ 
 
 ## TAZ_District_CrossWalk.csv
 
@@ -550,7 +550,7 @@ _Location: `[base_inputs]\networks`_
 |zone_id | 1-1355|Zone ID|
 |district|"BKR," "Kitsap," "Pierce," "Rest of King," "Seattle," or "Snohomish" |District name
 
-_Location: `inputs\\`_  
+_Location: `[base_inputs]/`_  
 
 ## TAZIndex.txt
 
@@ -563,7 +563,7 @@ _Location: `inputs\\`_
 |xcoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
 |ycoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
 
-_Location: `inputs\\`_
+_Location: `[base_inputs]/`_
 
 ## transit_stops_2014.csv
 
@@ -578,4 +578,26 @@ express | flag for express bus stop (1 = yes, 0 = no) | 1/0
 x | X coordinate | 
 y | Y coordinate | 
 
-_Location: `[base_inputs]\landuse`_
+_Location: `[base_inputs]/landuse`_
+
+## truck_inputs.csv
+Column | Description | Value
+-------|-------------|--------
+year | data year | optional
+data_type | what kind data it is | so far [operating_cost, distribution_coeff, vot]
+truck_type | what kind of truck | [medium, heavy]
+description | data description | 
+
+_Location: `[base_inputs]/trucks`_
+
+## truck_matrices.csv
+to create truck matrices in EMME.
+
+Column | Description | Value
+-------|-------------|--------
+matrix_type | matrix type in EMME | [scalar, origin, destination, full]
+matrix_name | matrix name | string
+description | matrix description
+
+_Location: `inputs/trucks/`_
+
