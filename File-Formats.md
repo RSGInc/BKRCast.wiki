@@ -565,7 +565,7 @@ _Location: `[base_inputs]/`_
 
 _Location: `[base_inputs]/`_
 
-## transit_stops_2014.csv
+## transit_stops.csv
 
 Column | Description | Value
 -------|-------------|--------
