@@ -14,7 +14,7 @@ lanes|`@exist_lanes`|`@imp_lanes`
 lane capacity(ul1)|`@exist_lanecap`|`@imp_lanecap`
 vdf|`@exist_vdf`|`@imp_vdf`
 speed (ul2)|`@exist_speed`|`@imp_speed`
-`@tolllane`|`@exist_hot`|@imp_hot` 
+`@tolllane`|`@exist_hot`|`@imp_hot` 
 [`@biketype`](https://github.com/bellevuewa/BKRCast/wiki/Non-motorized-Model#biketype)|`@exist_biketype`|`@imp_biketype`
 
 Other relevant attributes are listed below.  
