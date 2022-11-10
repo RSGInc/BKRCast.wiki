@@ -37,7 +37,9 @@ The existing condition refers to Year 2014. When a future project becomes availa
 
 VDF cannot be zero. Therefore, if a link is created for a future year, its @exist_vdf value should be set to 24. The function of vdf 24 makes sure the travel time is high enough so that no trip would be assigned on those links. 
 
-Slight difference does exist in auto network between each time period, due to I-5 reversible lanes. @revlane is used to flag reversible lanes, where 1 is for northbound and 2 is for southbound. 
+Slight difference does exist in auto network between each time period, due to I-5 reversible lanes. @revlane is used to flag reversible lanes, where 1 is for northbound and 2 is for southbound.  
+
+Link shape should be coded as well.  
 
 File  | Description
 ------|------------
