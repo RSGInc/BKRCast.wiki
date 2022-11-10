@@ -1,12 +1,12 @@
-BKRCast creates EMME databanks for different time period from scratch through Python code. It creates EMME databanks, EMME project folders, and then constructs EMME models by importing networks into databanks. Basic extra attributes including traffic counts are also imported.  
+BKRCast creates EMME databanks for different time period from scratch through Python code. It creates EMME databanks, EMME project folders, and then constructs EMME models by importing networks and attributes into databanks. Basic extra attributes including traffic counts are also imported.  
 
 Network files including but not limited to attributes, functions and traffic counts, need to be created as part of network input files. Together with other files, they form BKRInputs to feed into BKRCast. All input files are saved in [`base_inputs`](https://github.com/bellevuewa/BKRCast/blob/63c1557c54985253f58144d72c08003c385c417e/input_configuration.py#L22) folder.  
 
-To keep network consistent between different horizon years and scenarios, we decide to manage the auto, transit and non-motorized network in one EMME database named network master database. All future projects (with different opening year) are coded in one scenario. Project attributes are recorded as current values (prefix @exist_) and improved values (prefix @imp_). An EMME macro is used to populate network for a specific horizon year.  An EMME modeler tool is used to generate networks for four different time periods, as well as other network input files.  
+To keep network consistent between different horizon years and scenarios, we decide to manage the auto, transit and non-motorized network in one EMME database named network master database. All future projects (with different opening year) are coded in one scenario. Project attributes are recorded as current values (prefix @exist_) and improved values (prefix @imp_). A EMME modeler tool named [Populate Network](https://github.com/bellevuewa/BKRCast_Tools/blob/master/PopulateNetworkV2.py) is used to generate networks input files and attributes for four different time periods. **That means if we need to modify model network, we always go to this master database for modification. Then run the utility tool to populate a new set of network files.** 
 
 # Network Master Database
 
-Currently the future projects including CIP and TFP projects have been incorporated into the master network database. several link extra attributes were used to store the existing conditions and the future improvements. The following table lists those attributes.
+Currently the future projects including CIP and TFP projects have been incorporated into the master network database. Several link extra attributes are used to store the existing conditions and the future improvements. The following table lists those attributes.
 
 Data|Existing Attribute|Improvement Attribute
 --|--|--|
@@ -33,13 +33,27 @@ Attribute | Description
 5: HOV  
 6: HOV2+ free (for SR167) 
 
+## Transit Line Coding
+Similar approach is used in transit line coding to include all future transit lines. The relevant attributes are listed below.  
+
+Attribute | Description
+----------|------------
+ut1 | AM headway
+ut2 | MD headway
+ut3 | PM headway
+@nihdwy | NI headway
+@tstart | start year
+@tend | end year
 
 
-The existing condition refers to Year 2014. the future improvement includes project up to Year 2035. The macro, "BKRCast_Network_SETUP_021120.mac", was developed and updated to populate the network for the desired year. The master network database will be kept up to date when a new project is funded and needs be added to the model network.
+@tactive is only used for flagging transit lines that would be active in horizon year when network is populated, and **there is no need to manually update its values**.   
 
-It should be noted that vdf cannot be zero. Therefore, for the links which should not exist when creating the network for a particular year, the vdf is should be set to 24. The function of vdf 24 is equal to 99999 to make sure the travel time is high enough and no trip would be assigned on those links. The @exist_vdf would be coded 24 for the future improvement project links in the master network. On the other hand, the @imp_vdf would be coded 24 for those links would be removed and replaced by new links (roads) for improvements.  
 
-There are some slight differences in auto network between each time period, due to I-5 reversible lanes and time-dependent traffic controls. Transit network also varies from time periods. To make auto and transit network manageable, we create a master EMME database where all network elements and attributes are saved in one scenario, from which we can populate network files for different time periods through a utility tool named [Populate Network](https://github.com/bellevuewa/BKRCast_Tools/blob/master/PopulateNetwork.py). **That means if we need to modify model network, we always go to this master database for modification. Then run the utility tool to populate a new set of network files.** This utility tool populates roadway (node and link), turns, linkshapes, transit lines, and functions for all time periods. Below is the list of files generated by this tool.  
+The existing condition refers to Year 2014. When a future project becomes available, it should be coded in the master database with the attributes listed above.  
+
+VDF cannot be zero. Therefore, if a link is created for a future year, its @exist_vdf value should be set to 24. The function of vdf 24 makes sure the travel time is high enough so that no trip would be assigned on those links. 
+
+Slight difference does exist in auto network between each time period, due to I-5 reversible lanes. @revlane is used to flag reversible lanes, where 1 is for northbound and 2 is for southbound. 
 
 File  | Description
 ------|------------
@@ -70,11 +84,8 @@ Attributes can be exported by another utility [Export Attributes](https://github
 Exceptions:  
 1. As of EMME 4.3.5, outputs from function export tool cannot be imported back by import tool. INRO is aware of this problem and a fix is coming in the upcoming update. Before the fix, EMME console mode should be used to export functions.  
 
-# Network Editing
-The basic rules for network editing need to be followed.  
-1. If a non-motorized link (`modes == 'wk'`) is created,  set  
+When updating network, we need to make sure values are appropriately set to attributes. Common mistakes include:
+* zero values in vdf, ul1, ul2, lanes, or other attributes
+* default mode on new links
+* wrong link length or counts copied from other links.
 
-Value | Description
-------|-------------
-`@exist_biketype` == 1 and `@imp_biketype` == 1 | existing facility
-`@exist_biketype` == 0 and `@imp_biketype` == 1 | future facility
