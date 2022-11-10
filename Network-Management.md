@@ -84,9 +84,30 @@ ut3 | PM headway
 
 @tactive is only used for flagging transit lines that would be active in horizon year when network is populated, and **there is no need to manually update its values**.   
 
+# Key points in master database update  
+## Node
+When creating a new node, need to make sure the following attributes are correct:  
+`@bkrnode`
 
-When updating network, we need to make sure values are appropriately set to attributes. Common mistakes include:
-* zero values in vdf, ul1, ul2, lanes, or other attributes
-* default mode on new links
-* wrong link length or counts copied from other links.
+## Links
+When creating a new auto link, need to make sure the following attributes **shouldn't** be zeros, or have blanks or default values):  
+`@exist_vdf`, `@imp_vdf`, `length`, `mode`, `type`, `@class`      
+`@exist_lanes`, `@imp_vdf`
+`@exist_speed`, `@imp_speed`  
+`@exist_lanecap`, `@imp_lanecap`  
+`@exist_biketype`, `@imp_biketype`  
+ 
+
+the following attributes, in general, **should be zeros**:  
+`@slid`, `@slcnt_pm_2014`, `@slcnt_am_2014`, `@slcnt_pm_2018`, `@slcnt_am_2018`  
+`@local_cnts_pm_2014`, `@local_cnts_am_2014`, `@local_cnts_pm_2014`, `@local_cnts_am_2018`  
+`@slcnt_md_2014`, `@local_cnts_md_2014`  
+`@kirkland_slid`  
+`@red_tube_cnt_tag`, `@red_tubecnt_am_2018`, `@red_tubecnt_pm_2018`  
+`@revlane`, `@revlane_cap`  
+`@rdly`    
+
+
+the following attributes are dependent on locations:  
+`@bkrlink`, `@subarea`, `@belcbd`, `@exist_hot`, `@imp_hot`        
 
