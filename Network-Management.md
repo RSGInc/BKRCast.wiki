@@ -33,22 +33,6 @@ Attribute | Description
 5: HOV  
 6: HOV2+ free (for SR167) 
 
-## Transit Line Coding
-Similar approach is used in transit line coding to include all future transit lines. The relevant attributes are listed below.  
-
-Attribute | Description
-----------|------------
-ut1 | AM headway
-ut2 | MD headway
-ut3 | PM headway
-@nihdwy | NI headway
-@tstart | start year
-@tend | end year
-
-
-@tactive is only used for flagging transit lines that would be active in horizon year when network is populated, and **there is no need to manually update its values**.   
-
-
 The existing condition refers to Year 2014. When a future project becomes available, it should be coded in the master database with the attributes listed above.  
 
 VDF cannot be zero. Therefore, if a link is created for a future year, its @exist_vdf value should be set to 24. The function of vdf 24 makes sure the travel time is high enough so that no trip would be assigned on those links. 
@@ -83,6 +67,22 @@ Attributes can be exported by another utility [Export Attributes](https://github
 
 Exceptions:  
 1. As of EMME 4.3.5, outputs from function export tool cannot be imported back by import tool. INRO is aware of this problem and a fix is coming in the upcoming update. Before the fix, EMME console mode should be used to export functions.  
+
+## Transit Line Coding
+Similar approach is used in transit line coding to include all future transit lines. The relevant attributes are listed below.  
+
+Attribute | Description
+----------|------------
+ut1 | AM headway
+ut2 | MD headway
+ut3 | PM headway
+@nihdwy | NI headway
+@tstart | start year
+@tend | end year
+
+
+@tactive is only used for flagging transit lines that would be active in horizon year when network is populated, and **there is no need to manually update its values**.   
+
 
 When updating network, we need to make sure values are appropriately set to attributes. Common mistakes include:
 * zero values in vdf, ul1, ul2, lanes, or other attributes
