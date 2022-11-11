@@ -3,7 +3,7 @@ The following extra attributes will be created as part of input files to feed in
 Type|Name|Description|Default Value|Inputs Folder
 --|--|--|--|----
 NODE|@bkrnode|flag for BKR internal nodes|0.0 | `[base_inputs]/extra_attributes`
-NODE|@elevation|elevation (from ArcGIS| KC 5ft contour)|0.0| `[base_inputs]/extra_attributes`
+NODE|@elevation|elevation (from ArcGIS KC 5ft contour)|0.0| `[base_inputs]/extra_attributes`
 LINK|@belcbd|flag for Bellevue CBD|0.0| `[base_inputs]/extra_attributes`
 LINK|@biketype|bike lane type for BKR area|0.0| `[base_inputs]/extra_attributes`
 LINK|@bkrlink|flag for BKR internal links|1.0| `[base_inputs]/extra_attributes`
