@@ -41,31 +41,32 @@ Slight difference does exist in auto network between each time period, due to I-
 
 Link shape should be coded as well.  
 
-File  | Description
-------|------------
-am_transit.in | AM transit network
-md_transit.in | MD transit network
-pm_transit.in | PM transit network
-ni_transit.in | NI transit network
-am_roadway.in | AM roadway network
-md_roadway.in | MD roadway network
-pm_roadway.in | PM roadway network
-ni_roadway.in | NI roadway network
-am_linkshapes.in | shape file for AM roadway network
-md_linkshapes.in | shape file for MD roadway network
-pm_linkshapes.in | shape file for PM roadway network
-ni_linkshapes.in | shape file for NI roadway network
-am_turns.in | AM turn penalty file
-md_turns.in | MD turn penalty file
-pm_turns.in | PM turn penalty file
-ni_turns.in | NI turn penalty file
-[sc_headways.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#sc_headwayscsv) | transit headway file (including headways for four time periods)
-[transit_stops.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#transit_stopscsv) | stops locations for transit submodes bus, ferry, commuter_rail, light_rail, and express
-vdfs6to9.txt | VDF file for AM 
-vdfs9to1530.txt | VDF file for MD
-vdfs1530to1830.txt | VDF file for PM
-vdfs1830to6.txt | VDF file for NI
+File  | Description| Inputs Folder
+------|------------|------------ 
+am_transit.in | AM transit network | `[base_inputs]/networks`
+md_transit.in | MD transit network | `[base_inputs]/networks`
+pm_transit.in | PM transit network | `[base_inputs]/networks`
+ni_transit.in | NI transit network | `[base_inputs]/networks`
+am_roadway.in | AM roadway network | `[base_inputs]/networks`
+md_roadway.in | MD roadway network | `[base_inputs]/networks`
+pm_roadway.in | PM roadway network | `[base_inputs]/networks`
+ni_roadway.in | NI roadway network | `[base_inputs]/networks`
+am_linkshapes.in | shape file for AM roadway network | `[base_inputs]/networks`
+md_linkshapes.in | shape file for MD roadway network | `[base_inputs]/networks`
+pm_linkshapes.in | shape file for PM roadway network | `[base_inputs]/networks`
+ni_linkshapes.in | shape file for NI roadway network | `[base_inputs]/networks`
+am_turns.in | AM turn penalty file | `[base_inputs]/networks`
+md_turns.in | MD turn penalty file | `[base_inputs]/networks`
+pm_turns.in | PM turn penalty file | `[base_inputs]/networks`
+ni_turns.in | NI turn penalty file | `[base_inputs]/networks`
+[sc_headways.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Format#sc_headwayscsv) | transit headway file (including headways for four time periods) | `[base_inputs]/networks`
+[transit_stops.csv](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#transit_stopscsv) | stops locations for transit submodes bus, ferry, commuter_rail, light_rail, and express | `[base_inputs]/networks`
+vdfs6to9.txt | VDF file for AM | `[base_inputs]/vdfs`
+vdfs9to1530.txt | VDF file for MD | `[base_inputs]/vdfs`
+vdfs1530to1830.txt | VDF file for PM | `[base_inputs]/vdfs`
+vdfs1830to6.txt | VDF file for NI | `[base_inputs]/vdfs`
 
+The network input files should be copied to [base_inputs]
 Attributes can be exported by another utility [Export Attributes](https://github.com/bellevuewa/BKRCast_Tools/blob/master/ExportAllAttributes.py). The attribute list is [here](https://github.com/bellevuewa/BKRCast/wiki/Extra-Attributes).  
 
 Exceptions:  
