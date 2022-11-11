@@ -66,7 +66,7 @@ vdfs9to1530.txt | VDF file for MD | `[base_inputs]/vdfs`
 vdfs1530to1830.txt | VDF file for PM | `[base_inputs]/vdfs`
 vdfs1830to6.txt | VDF file for NI | `[base_inputs]/vdfs`
 
-The network input files should be copied to [base_inputs]
+The network input files should be copied to [base_inputs].  
 Attributes can be exported by another utility [Export Attributes](https://github.com/bellevuewa/BKRCast_Tools/blob/master/ExportAllAttributes.py). The attribute list is [here](https://github.com/bellevuewa/BKRCast/wiki/Extra-Attributes).  
 
 Exceptions:  
