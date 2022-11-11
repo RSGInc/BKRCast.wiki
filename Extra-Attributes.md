@@ -25,7 +25,7 @@ LINK|@slcnt_am_2018|Screenline counts 2018 AM peak hour|0.0| `[base_inputs]/obse
 LINK|@slid|Screen line ID|0.0| `[base_inputs]/extra_attributes`
 LINK|@slope|splope (calculated in GIS from KC 5ft)|0.0| `[base_inputs]/extra_attributes`
 LINK|@subarea|BKR Subarea|-1.0| `[base_inputs]/extra_attributes`
-LINK|@Kirkland_slid|Screenlines for Kirkland only|0.0
+LINK|@Kirkland_slid|Screenlines for Kirkland only|0.0`[base_inputs]/observed`
 LINK|@project_year|Project Year|0.0| `[base_inputs]/extra_attributes`
 LINK|@project_label|Project Label|0.0| `[base_inputs]/extra_attributes`
 LINK|@tolllane|HOV/HOT Status|0.0| `[base_inputs]/extra_attributes`
