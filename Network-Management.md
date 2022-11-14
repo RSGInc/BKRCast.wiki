@@ -102,7 +102,7 @@ When creating a new auto link, need to make sure the following attributes **shou
 `@exist_biketype`, `@imp_biketype`  
  
 
-the following attributes, in general, **should be zeros**:  
+the following attributes, in general, **should be zeros**, unless we have counts on that specific link:  
 `@slid`, `@slcnt_pm_2014`, `@slcnt_am_2014`, `@slcnt_pm_2018`, `@slcnt_am_2018`  
 `@local_cnts_pm_2014`, `@local_cnts_am_2014`, `@local_cnts_pm_2014`, `@local_cnts_am_2018`  
 `@slcnt_md_2014`, `@local_cnts_md_2014`  
@@ -112,6 +112,6 @@ the following attributes, in general, **should be zeros**:
 `@rdly`    
 
 
-the following attributes are dependent on locations:  
+values of the following attributes are dependent on locations:  
 `@bkrlink`, `@subarea`, `@belcbd`, `@exist_hot`, `@imp_hot`        
 
