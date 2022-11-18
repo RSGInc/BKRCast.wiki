@@ -23,7 +23,7 @@
   - [[Parcel File]]
   - [[Synthetic Population]]
 - Model Components
-  - [[Daysim Customization]]
+  - [[Daysim]]
   - [[Initialization and Cleanup]]
   - [[Accessibility]]
   - [[Tolling]]
