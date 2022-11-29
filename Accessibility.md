@@ -19,9 +19,7 @@ File | Description | Source
 -----|-------------|--------
 [all_streets_links_2014.csv](File-Format#all_streets_links_2014csv)|All street network links | copied from `base_inputs\accessibility` folder
 [all_streets_nodes_2014.csv](File-Format#all_streets_nodes_2014csv)|All street nodes | copied from `base_inputs\accessibility` folder 
-distribute_jblm_jobs.csv| jobs in JBLM | copied from `base_inputs\landuse` folder
-parcels_military.csv | Military parcel employment | copied from `base_inputs\landuse` folder
-[transit_stops_2014.csv](File-Format#transit_stops_2014csv)|A list of transit stops with submode flags | copied from `base_inputs\landuse` folder
+[transit_stops.csv](File-Format#transit_stops_2014csv)|A list of transit stops with submode flags | copied from `base_inputs\network` folder
 
 
 In DaySim, it is important to have measures not only of within a particular parcel but also what lies in the area immediately surrounding each parcel. These measures are created by defining a “buffer” area around each parcel and counting what lies inside the buffer. These variables can then be used in DaySim in a way similar to how zonal land use and density variables are used in TAZ-based models, with the advantage that the buffer is defined in exactly the same way for each parcel. The process of calculating buffered variables is called accessibility calculations. 
