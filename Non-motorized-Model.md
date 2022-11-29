@@ -68,11 +68,11 @@ Different facility weights are assigned to bike lanes or trails, categorized by 
 4% - 6% | 1.203
 \>6%    | 3.239
 
-Total weight is calculated by adding one and inverse of premium bike weight to the sum of the three weights.  
-For premium facilities, total weight is calculated by:  
-`total_wt = 1 - premium_bike_weight + facility_wt    
-For other facilities, total weight is calculated by:  
-`total_wt = 1 - premium_bike_weight + facility_wt + slope_wt + volume_wt`  
+Total weight is calculated by adding one and inverse of premium bike weight to facility weight or the sum of the three weights.   
+For premium facilities, total weight is calculated by:   
+`total_wt = 1 - premium_bike_weight + facility_wt`    
+For other facilities, total weight is calculated by:   
+`total_wt = 1 - premium_bike_weight + facility_wt + slope_wt + volume_wt`   
 
 Total weight is used to model people's perception when comparing bike facilities, relative to a base of a separated bike trail (premium facility) with no slope. Weight calculation results are exported to `bike_attr.csv` for off model analysis. The total weight is exported to an EMME attribute file named `bkwt.in`.  
 
