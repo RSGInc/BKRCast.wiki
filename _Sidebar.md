@@ -11,6 +11,7 @@
   - [Setup (pip virtual environment with Python 3)](BKRCast-Setup-(pip-virtual-environment-with-Python-3))
   - [Setup (Anaconda 3 platform)](BKRCast-Setup-Anaconda3)
   - [[Model Run Settings]]
+  - [[Receive the Latest Code]]
   - [[Run Model]]
 - Model Network
   - [[TAZ System]]
