@@ -27,14 +27,13 @@ The following folders will be removed by this script.
 * `banks`
 * `daysim`
 * `working`
+* `inputs/popsim`
 
 The following files will be removed by the script.  
-* `inputs/parking_gz.csv`
-* `inputs/lu_type.csv`
-* `inputs/p_r_nodes.csv`
-* `households_persons_file`
 * `inputs/6to9.h5`
 * `inputs/9to1530.h5`
 * `inputs/1530to1830.h5`
 * `inputs/1830to6.h5`
+* `inputs/buffered_parcels.txt`
+* `inputs/buffered_parcels.csv`
 
