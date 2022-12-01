@@ -25,21 +25,21 @@ File | Description | Source
 The configuration is saved in `accessibility_configuration.py`, located in `scripts\accessibility` folder.  
 |Setting|Value|Description|
 |-------|-----|-----------|
-|parcels_file_name|'parcels_urbansim.txt'|Primary parcel file with land-use data|
-|buffered_parcels|'buffered_parcels.dat'|Buffered parcel file name|
-|output_parcels|'inputs/ buffered_parcels.dat'|Output buffered parcel file|
-|transit_stops_name|'inputs/accessibility/ transit_stops_2014.csv'|Transit stops file|
-|nodes_file_name|'inputs/accessibility/ all_streets_nodes_2014.csv'|All street nodes file|
-|links_file_name|'inputs/accessibility/ all_streets_links_2014.csv'|All street links file|
-|daily_parking_cost|'inputs\\accessibility\\ daily_parking_costs.csv'|Daily parking cost
+|parcels_file_name|`parcels_urbansim.txt`|Primary parcel file with land-use data|
+|buffered_parcels|`buffered_parcels.txt`|Buffered parcel file name|
+|land_use_output_folder|`outputs/landuse`|land use output folder
+|output_parcels|`outputs/landuse/buffered_parcels.dat`|Output buffered parcel file|
+|transit_stops_name|`inputs/network/transit_stops.csv`|Transit stops file|
+|nodes_file_name|`inputs/accessibility/all_streets_nodes_2014.csv`|All street nodes file|
+|links_file_name|`inputs/accessibility/all_streets_links_2014.csv`|All street links file|
+|daily_parking_cost|`inputs\\accessibility\\daily_parking_costs.csv`|Daily parking cost
 |hourly_parking_cost|'inputs\\accessibility\\ hourly_parking_costs.csv'|Hourly parking cost
-|input_ensemble|'inputs\\parking_gz.csv'|
 |max_dist|24140.2|Maximum buffered distance in meters (15 miles?)|
 |distances|{1: 2640,2: 5280}|Buffer distances, key=buffer type (1 or 2), value=distance in feet. The two buffer distances are used in calculating accessibilities to different land-use. The two buffer distances are sort of for walk and bike, but buffer variables are used in a lot of models, including destination choice, and we tested whether a somewhat smaller or large buffer worked better in destination and used that. For transit accessibility, there are fields in the buffered parcel file providing distance to transit stops.|
 |parcel_attributes|{"sum": ["HH_P", "STUGRD_P", "STUHGH_P", "STUUNI_P", "EMPMED_P", "EMPOFC_P", "EMPEDU_P", "EMPFOO_P", "EMPGOV_P", "EMPIND_P","EMPSVC_P", "EMPOTH_P", "EMPTOT_P", "EMPRET_P","PARKDY_P", "PARKHR_P", "NPARKS", "aparks", "daily_weighted_spaces", "hourly_weighted_spaces"], "ave": [ "PPRICDYP", "PPRICHRP"],}|Attributes of the input parcel file; key = functions applied when aggregating over buffers, value = fields|
 |col_order|[u'parcelid', u'xcoord_p', u'ycoord_p', u'sqft_p', u'taz_p', u'lutype_p', u'hh_p',u'stugrd_p', u'stuhgh_p', u'stuuni_p', u'empedu_p', u'empfoo_p',u'empgov_p', u'empind_p', u'empmed_p', u'empofc_p', u'empret_p',u'empsvc_p', u'empoth_p', u'emptot_p', u'parkdy_p', u'parkhr_p',u'ppricdyp', u'pprichrp', u'hh_1', u'stugrd_1', u'stuhgh_1',u'stuuni_1', u'empedu_1', u'empfoo_1', u'empgov_1', u'empind_1',u'empmed_1', u'empofc_1', u'empret_1', u'empsvc_1', u'empoth_1',u'emptot_1', u'parkdy_1', u'parkhr_1', u'ppricdy1', u'pprichr1',u'nodes1_1', u'nodes3_1', u'nodes4_1', u'tstops_1', u'nparks_1',u'aparks_1', u'hh_2', u'stugrd_2', u'stuhgh_2', u'stuuni_2',u'empedu_2', u'empfoo_2', u'empgov_2', u'empind_2', u'empmed_2',u'empofc_2', u'empret_2', u'empsvc_2', u'empoth_2', u'emptot_2',u'parkdy_2', u'parkhr_2', u'ppricdy2', u'pprichr2', u'nodes1_2',u'nodes3_2', u'nodes4_2', u'tstops_2', u'nparks_2', u'aparks_2',u'dist_lbus', u'dist_ebus', u'dist_crt', u'dist_fry', u'dist_lrt', u'dist_park']|Column names in the output buffered parcel file. The order of the fields matters in all DaySim files.|
-|transit_attributes|["tstops"]|Attribute in the transit file|
-|intersections|["nodes1", "nodes3", "nodes4"]|Attributes in the intersection file|
+|transit_attributes|["tstops"]|Attribute in the transit file|1 if a node is a transit stop
+|intersections|["nodes1", "nodes3", "nodes4"]|Attributes in the intersection file|nodes1 for a dead end node, nodes3 for T intersection, nodes4 for a four-or-more-leg intersection
 
 
 In DaySim, it is important to have measures not only of within a particular parcel but also what lies in the area immediately surrounding each parcel. These measures are created by defining a “buffer” area around each parcel and counting what lies inside the buffer. These variables can then be used in DaySim in a way similar to how zonal land use and density variables are used in TAZ-based models, with the advantage that the buffer is defined in exactly the same way for each parcel. The process of calculating buffered variables is called accessibility calculations. 
