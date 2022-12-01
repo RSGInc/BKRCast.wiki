@@ -37,3 +37,5 @@ The following files will be removed by the script.
 * `inputs/buffered_parcels.txt`
 * `inputs/buffered_parcels.csv`
 
+## Reset Project Folders
+When a model is copied to another location, the EMME model project files (`.imp`) are still linked to the databanks located in their original locations. To fix this issue, user can run `reset_project_folders.py` to rebuild EMME project folders, including relinking correct databanks to `.imp` files.  
