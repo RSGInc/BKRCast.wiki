@@ -28,24 +28,22 @@ The following is a complete list of settings and their descriptions:
 |**<a name="primarysettings">Primary Settings</a>**|||
 |project_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new'|BKRCast model directory; this needs to be updated for a new setup
 |parcels_file_folder|'E:/Projects/Clients/ bkr/ model/ bkrcast_tod_new/ inputs/ 2014/landuse'| Primary parcel file location; this needs to be updated for a new setup
-|base_year|'2014'|Base year
+|base_year|'2018'|Base year
+|model_year|'2018'|Model year
+|supplemental_module_base_year|'2018'|base year for supplemental module data (supplemental module inputs from Soundcast model)
 |scenario_name|'2014'|Scenario name; this is the name of the folder with scenario inputs under the inputs folder 
 |daysim_code|`[working_folder]/ daysim_2016`|Path of the folder with DaySim executable 
 |main_inputs_folder|`[working_folder]/ inputs`|Path of the inputs folder 
 |base_inputs|`main_inputs_folder + Scenario_name`|Path of the scenario inputs
 |modeller_initial|anything less than 4 characters|initial of the model operator
-|master_project|'LoadTripTables'|Master project name
 |**<a name="subprocessflags">Subprocess Flags</a>**|
 |run_update_parking|False|Flag to update parking; set to `True` if new parking data or a future-year scenario|
 |run_accessibility_calcs|True| Flag to run accessibility (parcel buffering) calculations; set to `True` if an updated primary parcel file with new land-use data|
-|run_copy_input_files|True|Copy input files to various locations
 |run_copy_daysim_code|True|Flag to copy DaySim code to the DaySim directory used in the model; set to `True` if a new setup  is created or DaySim code is updated in the DaySim folder
 |run_copy_input_files|True|Flag to copy scenario input files to appropriate locations for the next model run
 |run_setup_emme_project_folders|True|Flag to set up Emme project folders; set to `True` for a new setup
 |run_setup_emme_bank_folders|True|Flag to set up Emme bank folder; set to `True` for a new setup
-|run_copy_seed_supplemental_trips|True|Flag to copy seed supplemental trips; set to `True` unless trips under `outputs/supplemental` are already available|
 |run_import_networks|True|Flag to import network; this switch can be set to `False` while debugging and once a previous run has already imported the network to the Emme database; it is recommended to set this to `True` while doing a full model run
-|run_copy_seed_skims|True|Flag to copy seed skims that DaySim will use on the first iteration; if this switch is set to `True`, confirm availability of skims under `base_inputs +'/seed_skims'`; set to `False` to have model start building skims using DaySim seed trips or if skims have already been started under the `inputs` folder
 |create_no_toll_network|True|Flag to create no toll network|
 |run_skims_and_paths_seed_trips|False|Flag to build starting skims (skimming and assignment) using DaySim seed trips; this flag is an alternative to `run_copy_seed_skims`; if both flags are set to `False`, make sure that starting skims are available under the `inputs/` folder
 |should_build_shadow_price|True|Flag to build shadow prices; if set to `True`, work and school shadow prices are updated using converged skims after the feedback iterations and then DaySim and assignment are run; set to `False` if work and school location shadow prices are not a concern 
@@ -53,10 +51,10 @@ The following is a complete list of settings and their descriptions:
 |run_truck_model|True|Flag to run truck model; it is recommended to keep this switch as `True` as it is useful while debugging; setting the switch to `False` skips it
 |run_supplemental_trips|True|Flag to run supplemental trips model; it is recommended to keep this switch as `True` as it is useful while debugging; setting the switch to `False` skips it
 |run_daysim|True|Flag to run DaySim; it is recommended to keep this switch as `True` so that DaySim is run; setting the switch to `False` skips running DaySim
-|run_daysim_popsampler|True|Flag to run DaySim population sampler; it is recommended to keep this switch as `True` so that before DaySim, the population sampler is run to generate a new synthetic population file; setting the switch to `False` skips running the population sampler and the original synthetic population is used in DaySim.
+|run_daysim_popsampler|False|Flag to run DaySim population sampler; this feature is no longer used.
 |run_accessibility_summary|True|Flag to run accessibility summaries; set to `False` if buffered file statistics are not needed
 |run_bkrcast_summary|True|Flag to run BKRCast demand summaries; set to `False` if demand summaries are not needed
-|run_create_daily_bank|False|Flag to create daily network with volumes; this will add counts and daily assignment summary to a new Emme project. It outputs a csv file daily link-level results; this flag is useful for assignment validation
+|run_create_daily_bank|True|Flag to create daily network with volumes; this will add counts and daily assignment summary to a new Emme project. It outputs a csv file daily link-level results; this flag is useful for assignment validation
 |run_truck_summary|True|Flag to run truck summaries after truck model is run; set to `False` truck summaries are not needed
 |run_daysim_report|True|Flag to run DaySim report; this flag is activated only if `run_bkrcast_summary` is set to `True`
 |run_day_pattern_report|True|Flag to run day pattern report; this flag is activated only if `run_bkrcast_summary` is set to `True`
@@ -82,8 +80,6 @@ The following is a complete list of settings and their descriptions:
 |transit_stops_name|'inputs/accessibility/ transit_stops_2014.csv'|Transit stops file|
 |nodes_file_name|'inputs/accessibility/ all_streets_nodes_2014.csv'|All street nodes file|
 |links_file_name|'inputs/accessibility/ all_streets_links_2014.csv'|All street links file|
-|military_file|'inputs\\accessibility\\ parcels_military.csv'|Parcels with military employment
-|jblm_file|'inputs\\accessibility\\\ distribute_jblm_jobs.csv'|
 |daily_parking_cost|'inputs\\accessibility\\ daily_parking_costs.csv'|Daily parking cost
 |hourly_parking_cost|'inputs\\accessibility\\ hourly_parking_costs.csv'|Hourly parking cost
 |input_ensemble|'inputs\\parking_gz.csv'|
