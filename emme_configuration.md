@@ -91,4 +91,4 @@ add_hot_lane_tolls | `True` | flag for HOT lane toll
 |bal_iters|`5`|N/A
 |autoop|`16.75`|Auto operation costs (in hundreds of cents per mile?)|
 |avotda|`0.0303`|Value of time for drive-alone|
-|toll_modes_dict|{'asehdimjvutbpfl' : 'aedmvutbpfl', 'asehdimjvutbpwl' :'aedmvutbpwl', 'ahdimjbp' : 'admbp'}|N/A|
+|toll_modes_dict|`{'asehdimjvutbpfl' : 'aedmvutbpfl', 'asehdimjvutbpwl' :'aedmvutbpwl', 'ahdimjbp' : 'admbp'}`|N/A|
