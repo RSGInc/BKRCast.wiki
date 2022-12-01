@@ -48,7 +48,7 @@ add_hot_lane_tolls | `True` | flag for HOT lane toll
 |LOW_PNR|`1360` |Minimum park and ride zone ID|
 |HIGH_PNR|`1510`|Maximum park and ride zone ID|
 |SPECIAL_GENERATORS|`{"SeaTac":1356, "Tacoma Dome":1357, "exhibition center":1359, "Seattle Center":1358}`|Special generators, key=name, value=zone ID|
-|feedback_list|['Banks/6to9/emmebank', 'Banks/1530to1830/emmebank']|N/A
+|feedback_list|`['Banks/6to9/emmebank', 'Banks/1530to1830/emmebank']`|N/A
 |hwy_tod|`{'am':4,'md':6,'pm':3,'ni':11}`|Duration for highway time periods, in hours|
 |tods|`['6to9', '9to1530', '1530to1830', '1830to6']`|Time period labels in Emme|
 |project_list|`['Projects/' + tod + '/' + tod + '.emp' for tod in tods]`|List of projects in Emme|
@@ -66,8 +66,8 @@ add_hot_lane_tolls | `True` | flag for HOT lane toll
 |bike_walk_skim_tod|`['6to9']`|Time period for bike and walk skims|
 |transit_skim_tod|load_transit_tod|Time period for transit skims|
 |transit_submodes|`['b', 'c', 'f', 'p', 'r']`|Transit submodes: local bus (b), commuter rail (c), passenger ferry (f), express bus (p), and light rail (r)
-|transit_node_attributes|`{'headway_fraction': {'name':'@hdwfr', 'init_value':.5}, 'wait_time_perception':  {'name':'@wait', 'init_value':2}, 'in_vehicle_time':  {'name':'@invt', 'init_value':1}}|Transit stop attributes, key=attribute, value=dictionary of subattributes|
-|transit_node_constants|{'am': {'4943': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4944': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4945': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4952': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4961':{'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}}, 'pm': {'4943': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4944': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4945': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4952': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4961': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}}}`|Transit stop constants, key=time period, value=dictionary of subconstants| 
+|transit_node_attributes|`{'headway_fraction': {'name':'@hdwfr', 'init_value':.5}, 'wait_time_perception':  {'name':'@wait', 'init_value':2}, 'in_vehicle_time':  {'name':'@invt', 'init_value':1}}`|Transit stop attributes, key=attribute, value=dictionary of subattributes|
+|transit_node_constants|`{'am': {'4943': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4944': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4945': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4952': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4961':{'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}}, 'pm': {'4943': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4944': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4945': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4952': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}, '4961': {'@hdwfr':'.1', '@wait':'1', '@invt':'.70'}}}`|Transit stop constants, key=time period, value=dictionary of subconstants| 
 |transit_network_tod_dict|`sound_cast_net_dict`|Transit network time periods and corresponding Emme labels|
 |transit_tod|`{'6to9': {'4k_tp':'am', 'num_of_hours':3}, '9to1530': {'4k_tp':'md', 'num_of_hours':6.5}, '1530to1830': {'4k_tp':'pm', 'num_of_hours':3}, '1830to6': {'4k_tp':'ni', 'num_of_hours':3.5}}`|Transit time period labels and duration in hours|
 |zone_file|`['inputs/Fares/ transit_fare_zones.grt'](Inputs#Fares)`| Transit fare by zone|
@@ -88,7 +88,7 @@ add_hot_lane_tolls | `True` | flag for HOT lane toll
 |supplemental_output_dir|`outputs/supplemental`|location of supplemental trip files|
 |supplemental_non_work_file|`outputs/supplemental/external_non_work.h5`|non-work external trips|
 |supplemental_project|`projects/supplementals/supplementals.emp`|Supplemental trips project name |
-|bal_iters|5|N/A
-|autoop|16.75|Auto operation costs (in hundreds of cents per mile?)|
-|avotda|0.0303|Value of time for drive-alone|
+|bal_iters|`5`|N/A
+|autoop|`16.75`|Auto operation costs (in hundreds of cents per mile?)|
+|avotda|`0.0303`|Value of time for drive-alone|
 |toll_modes_dict|{'asehdimjvutbpfl' : 'aedmvutbpfl', 'asehdimjvutbpwl' :'aedmvutbpwl', 'ahdimjbp' : 'admbp'}|N/A|
