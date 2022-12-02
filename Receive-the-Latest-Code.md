@@ -9,11 +9,12 @@ Step 2: check the current commit# of your BKRCast.
 Step 3: Fetch all from remote.  
 `git fetch -a`
 
-If the code you want to update is in the same brach, take Step 4a. Otherwise take Step 4b.
-Step 4a: Hard set the head to the desired branch. Most likely the only changes a user could make are few lines on the first part of `input_configuration.py`. You can revise the configuration file to meet your needs after the code is updated. Or make a copy if you are not sure how to configure the model.  
+If the code you want to update is in the same branch, take Step 4a. Otherwise take Step 4b.  
+
+Step 4a: Hard set the head. Most likely the only changes a user could make are few lines on the first part of `input_configuration.py`. You can revise the configuration file to meet your needs after the code is updated. Or make a copy if you are not sure how to configure the model.  
 `git reset --hard origin/develop`  
 
-Step 4b: Force switch branch to the branch you want. For example, if you want to switch to develop branch:  
+Step 4b: Force switch branch to the branch you want. The following command line will switch to develop branch. All uncommitted changes will be discarded.     
 `git checkout -f develop`
 
 Step 5: Check the commit# to ensure you receive the desired commit. The first line in the log indicates the commit # of what you have received.  
