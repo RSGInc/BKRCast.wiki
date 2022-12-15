@@ -563,7 +563,7 @@ _Location: `[base_inputs]/`_
 |xcoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
 |ycoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
 
-_Location: `[base_inputs]/`_
+_Location: `[base_inputs]/model`_
 
 ## transit_stops.csv
 
