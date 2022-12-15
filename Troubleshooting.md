@@ -43,6 +43,15 @@ After the removal, if you encounter another issue with `geos`, `geos` needs to b
 Possible fix 2:  
 If the anaconda paths are missing from the system `path` environment variable, some packages will be found and loaded properly. Follow this [link]( https://github.com/bellevuewa/BKRCast/wiki/BKRCast-Setup-Anaconda3#step-6-change-windows-system-path-environment-variable) to add anaconda paths to `path` variable.   
 
+## Unexpected error in `daysim` shadow pricing calculation
+The crash could be similar like this screenshot.  
+![shadow_pricing_error.png](images/shadow_pricing_error.png)
+
+If a worker cannot successfully find a job, the parcel ID of work place will be -1, and other attributes related to work will be -1 as well. As a result, daysim will crash.  
+
+Fix 1: make sure the network connectivity is OK, especially the connectivity to/from the TAZ where the home of the worker is located.  
+Fix 2: make sure the concerned TAZs in `TAZindex.txt` file are not set to 0 in dest_eligible field. `TAZindex.txt` should be located in `inputs/model` folder, or `inputs/` if your BKRCast code is not updated for long time.  
+
 ## Unexpected error in `SkimsAndPaths.py`
 If the crash occurs at shadow pricing calculation, likely it is caused by data type/value issues inside synthetic population `hh_and_person.h5` or `parcels_urbansim.txt`. Data values could be out of range. For example, `hhtaz` in hh_and_person.h5 could be negative number or missing value. Or data type could be questionable. For example, `PSRC_ID` in parcels_urbansim.txt` could be in float type (xxx.00000) instead of integer. For some unknown reason, it could cause unexpected crash.  
 
