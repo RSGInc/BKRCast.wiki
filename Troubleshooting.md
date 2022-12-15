@@ -2,6 +2,7 @@ Here is list of some common problems faced by users:
 * [Import Error: No module named inro.emme.desktop.app](Troubleshooting#import-error-no-module-named-inroemmedesktopapp)
 * [Debugging problem using Visual Studio 2017](Troubleshooting#debugging-problem-using-visual-studio-2017)
 * [Unexpected Error in Skims](Troubleshooting#unexpected-error-in-skims)
+* [Crash in shadow pricing calculation](Troubleshooting#unexpected-error-in-daysim-shadow-pricing-calculation)
 * [Unexpected Modeller Tool Missing Error](Troubleshooting#unexpected-modeller-tool-missing-error)  
 * [Unexpected error in SkimsAndPaths.py](Troubleshooting#unexpected-error-in-skimsandpathspy)
 * [No_Flow_Change error in SkimsAndPaths.py](Troubleshooting#no_flow_change-error-in-skimsandpathspy)
