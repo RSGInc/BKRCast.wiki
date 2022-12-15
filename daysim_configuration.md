@@ -233,7 +233,7 @@ A complete list of settings and their descriptions is provided below. A setting 
 |ShouldRunTripTime Model | $RUN_ALL| A toggle switch to run the trip time model; can be used for partial runs, `true` can be overridden by more general switches above
 |**<a name="pathimpedanceparameters">Path Impedance Parameters</a>**|
 |PathImpedance_ PathChoiceScaleFactor | 1.5 |A scale factor for the coefficients of the path-type models; the inverse of a logsum coefficient in upper-level models. Not really used in BKRCast as BKRCast has only local bus under transit so don't have any path type competing under any modes.
-|PathImpedance_ AutoOperating CostPerMile | 0.10 |Auto operating cost, in monetary units per distance unit
+|PathImpedance_ AutoOperating CostPerMile | 0.20 |Auto operating cost, in monetary units per distance unit
 |PathImpedance_ TransitInVehicle TimeWeight | 1.0 |Relative weight on transit in-vehicle time in the transit and park-and-ride path type models. These are all multiples of the auto in-vehicle time coeffcient, which is set in the VOT parameters.
 |PathImpedance_ TransitFirst WaitTimeWeight | 2.0 |Relative weight on transit first wait time in the transit and park-and-ride path-type models
 |PathImpedance_ TransitTransfer WaitTimeWeight | 2.0 |Relative weight on transit transfer wait time in the transit and park-and-ride path-type models
