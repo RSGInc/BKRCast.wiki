@@ -13,5 +13,5 @@ It is fairly easy to setup multiple model runs in one Windows batch file (*.bat)
 `python run_bkrcast.py`  
 
 ## Run Time
-A full model run with three feedback iterations takes approximately 7.5 hours on a machine with 24 CPUs, two Intel Xeon E5-2690 v3 2.60 GHz processors, and 256 GB of RAM.
+A full model run with three feedback iterations takes approximately 7.5 hours on a machine with 24 CPUs, two Intel Xeon E5-2690 v3 2.60 GHz processors, and 32 GB of RAM.
 
