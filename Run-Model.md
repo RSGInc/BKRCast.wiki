@@ -5,7 +5,7 @@
 ![Start a Model Run](images/start_model_run.png)
 
 ## Multiple Run
-It is fairly easy to setup multiple model runs in one Windows batch file (*.bat). Each model needs to be setup appropriately per the guide. Below is the sample of multi-run script.  
+It is fairly easy to setup multiple model runs in one Windows batch file (*.bat). Each model needs to be setup appropriately per the guide, before the batch file is run. Below is the sample of multi-run script.  
 `cd BKRCast_Run19-S41`  
 `python run_bkrcast.py`  
 `cd ..`  
