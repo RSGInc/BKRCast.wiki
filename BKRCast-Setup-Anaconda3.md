@@ -53,7 +53,6 @@ The sip.pyd would create conflicts with emme 4.6 installation. As a workaround j
 Open anaconda powershell prompt window.  Run the following command lines.  
 `conda activate BKRCast`  
 `cd d:\`  
-`set_path_for_BKRCast.bat`  
 `python`  
 `import inro.emme.desktop.app`  
 `import inro.modeller`   
