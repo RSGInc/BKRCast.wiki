@@ -50,7 +50,11 @@ The multiclass assignment is performed for 21 vehicle classes, which are develop
 |mf21| hvtrk	 |Heavy Trucks	|5000
 |mf22| walk | Walk Trips
 |mf23| bike | Bike Trips
-|mf24| trnst | Transit Trips
+|mf24| trnst | Transit Trips (regular bus)
+|mf25| litrat| Light rail trips
+|mf26| ferry | Ferry trips
+|mf27| commuter_rail | Commuter rail trips
+|mf28| passenger_ferry | Passenger ferry trips
 
 Value of time can be found [here](https://github.com/psrc/soundcast/wiki/Network#highway-assignment).  
 
