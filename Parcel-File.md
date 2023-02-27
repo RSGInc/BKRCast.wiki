@@ -11,6 +11,28 @@ Subject to data availability and horizon year, some or all of the following data
 
 If employment data is provided by local jurisdiction, we can replace the PSRC's job estimate with the local estimate.
 
+## Employment Category
+
+
+Land Use   Grouping | NAICS Codes | Definitions
+-- | -- | --
+Educational | 6111 - Public Educ   (K-12) | 6111     Elementary and Secondary Schools
+Food Service | 722 | 722 Food   Services and Drinking Places
+Government | 92,   6113, Gov, Public Educ (higher) | 92     Public Administration  <br> 6113 Colleges, Universities, and Professional Schools
+Industrial | 22,   31-33, 42, 48-49 | 22     Utilities <br>31-33     Manufacturing<br>42     Wholesale Trade<br>48-49     Transportation and Warehousing
+Medical | 62 | 62     Health Care and Social Assistance
+Office (other) | 51-56 | 51     Information<br>52     Finance and Insurance<br>53     Real Estate and Rental and Leasing<br>54     Professional, Scientific, and Technical Services<br>55     Management of Companies and Enterprises<br>56     Administrative and Support, Waste Management and Remediation   Services
+Retail | 44-45 | 44-45     Retail Trade
+Service (other) | 71,721,81 | 71     Arts, Entertainment, and Recreation<br>721     Accommodation<br>81     Other Services (except Public Administration)
+Other Sector | 11,21,23 | 11     Agriculture, Forestry, Fishing and Hunting<br>21     Mining, Quarrying, and Oil and Gas Extraction<br>23     Construction
+
+
+
+</body>
+
+</html>
+
+
 ## How to Assemble a Parcel File from SQFT Data
 ### General Approach
 Use an appropriate parcel file from PSRC as the base. Replace jobs in BKR area with local estimates. If the derived King County assessor's data is available, use it to replace PSRC's data. In addition to number of jobs, number of parking stalls and parking rate (both short term and long term) are also needed. Usually PSRC's data is used unless better data is available.  
@@ -90,3 +112,26 @@ This script will replace PSRC's job estimate with estimate from local jurisdicti
 5. Run [`sync_population_to_parcel.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/LandUse/sync_population_to_parcel.py).
 This script will copy number of households per parcel from synthetic population to the parcel file.  
 ![sync_population_to_parcel_py.png](images/sync_population_to_parcel_py.png)
+Land Use Grouping	NAICS Codes	Definitions
+Educational	6111 - Public Educ (K-12)	[6111   Elementary and Secondary Schools](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=6111&search=2012%20NAICS%20Search)
+Food Service	722	722 Food Services and Drinking Places
+Government	92, 6113, Gov, Public Educ (higher)	[92   Public Administration](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=92&search=2012%20NAICS%20Search)
+		6113 Colleges, Universities, and Professional Schools
+Industrial	22, 31-33, 42, 48-49	[22   Utilities](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=22&search=2012%20NAICS%20Search)
+		[31-33   Manufacturing](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=31&search=2012%20NAICS%20Search)
+		[42   Wholesale Trade](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=42&search=2012%20NAICS%20Search)
+		[48-49   Transportation and Warehousing](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=48&search=2012%20NAICS%20Search)
+Medical	62	[62   Health Care and Social Assistance](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=62&search=2012%20NAICS%20Search)
+Office (other)	51-56	[51   Information](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=51&search=2012%20NAICS%20Search)
+		[52   Finance and Insurance](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=52&search=2012%20NAICS%20Search)
+		[53   Real Estate and Rental and Leasing](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=53&search=2012%20NAICS%20Search)
+		[54   Professional, Scientific, and Technical Services](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=54&search=2012%20NAICS%20Search)
+		[55   Management of Companies and Enterprises](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=55&search=2012%20NAICS%20Search)
+		[56   Administrative and Support, Waste Management and Remediation Services](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=56&search=2012%20NAICS%20Search)
+Retail	44-45	[44-45   Retail Trade](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=44&search=2012%20NAICS%20Search)
+Service (other)	71,721,81	[71   Arts, Entertainment, and Recreation](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=71&search=2012%20NAICS%20Search)
+		[721   Accommodation](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=721&search=2012%20NAICS%20Search)
+		[81   Other Services (except Public Administration)](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=81&search=2012%20NAICS%20Search)
+Other Sector	11,21,23	[11   Agriculture, Forestry, Fishing and Hunting](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=11&search=2012%20NAICS%20Search)
+		[21   Mining, Quarrying, and Oil and Gas Extraction](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=21&search=2012%20NAICS%20Search)
+		[23   Construction](http://www.census.gov/cgi-bin/sssd/naics/naicsrch?code=23&search=2012%20NAICS%20Search)
