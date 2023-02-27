@@ -26,13 +26,6 @@ Retail | 44-45 | 44-45     Retail Trade
 Service (other) | 71,721,81 | 71     Arts, Entertainment, and Recreation<br>721     Accommodation<br>81     Other Services (except Public Administration)
 Other Sector | 11,21,23 | 11     Agriculture, Forestry, Fishing and Hunting<br>21     Mining, Quarrying, and Oil and Gas Extraction<br>23     Construction
 
-
-
-</body>
-
-</html>
-
-
 ## How to Assemble a Parcel File from SQFT Data
 ### General Approach
 Use an appropriate parcel file from PSRC as the base. Replace jobs in BKR area with local estimates. If the derived King County assessor's data is available, use it to replace PSRC's data. In addition to number of jobs, number of parking stalls and parking rate (both short term and long term) are also needed. Usually PSRC's data is used unless better data is available.  
