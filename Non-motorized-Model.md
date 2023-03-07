@@ -54,7 +54,7 @@ Different facility weights are assigned to bike lanes or trails, categorized by 
 `@biketype` | `@bkfac`  | [facility_wt](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/input_configuration.py#L281) 
 ------------|-----------|--------------
 0 | `none`    | 0
-1 | `premium` | -0.160
+1 | `premium` | -0.860
 2, 3, 4 | `standard` | -0.108
 
 
