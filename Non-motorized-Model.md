@@ -1,5 +1,7 @@
 # Bike Model
-Slope, adjacent traffic volume and bicycle provisions are three factors used to estimate perceived travel cost for bike mode.  
+Slope, adjacent traffic volume and bicycle provisions are three factors used to estimate perceived travel cost for bike mode.
+
+For additional information on the Bike Model see the SoundCast Wiki: https://github.com/psrc/soundcast/wiki/Bike-Model   
 
 ## Slope Calculation
 The slope used in the model is cumulative slopes every 30 feet along a link. It is calculated in ArcGIS software through two utility tools [`bkr_slope.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/Network/bkr_slope.py) and [`bkr_slope_step2.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/Network/bkr_slope_step2.py), originally developed by PSRC.  
