@@ -372,7 +372,7 @@ _Location: `[base_inputs]/`_
 
 ## Primary Parcel File (parcels_urbansim.txt)
 
-This file is ASCII delimited with a header record. `Real>=0` indicates a non-negative number that does not need to be an integer value.
+This file is ASCII delimited with a header record. `Real>=0` indicates a non-negative number that does not need to be an integer value. `STUGRD_P`, `STUHGH_P` and `STUUNI_P`are school enrollment.
 
 |Field	        |Valid Values	|Description|
 |:------        | :--------------:| :---------|
@@ -383,7 +383,7 @@ This file is ASCII delimited with a header record. `Real>=0` indicates a non-neg
 |TAZ_P	|1-9999999	|The zone that the parcel is in; must be a valid zone_id in the “zone” file, BKRCast TAZ
 |PSRCTAZ | 1-9999999 | PSRCTAZ where the parcel is located 
 |[LUTYPE_P](https://github.com/bellevuewa/BKRCast/wiki/Inputs#generic-land-use-type)	|0-9999999	|A land-use type value; this variable currently has no mandatory use in the DaySim code and is available for region-specific use 
-|HH_P	|Real >=0	|The number of households residing on a parcel 
+|HH_P	|Real >=0	|The number of households residing on a parcel. This number should be consistent with the synthetic population.  
 |STUGRD_P 	|Real >=0	|The number of grade school (K-8) students enrolled in schools on a parcel 
 |STUHGH_P       |Real >=0	|The number of high school (9-12) students enrolled in schools on a parcel; if this is not available separately, then set to 0 and put the number of K-12 students in stugrd_p
 |STUUNI_P	|Real >=0	|The number of university/college students enrolled in schools on a parcel  
