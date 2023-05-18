@@ -372,7 +372,8 @@ _Location: `[base_inputs]/`_
 
 ## Primary Parcel File (parcels_urbansim.txt)
 
-This file is ASCII delimited with a header record. `Real>=0` indicates a non-negative number that does not need to be an integer value. `STUGRD_P`, `STUHGH_P` and `STUUNI_P`are school enrollment.
+This file is ASCII delimited with a header record. `Real>=0` indicates a non-negative number that does not need to be an integer value. `STUGRD_P`, `STUHGH_P` and `STUUNI_P` are school enrollment (supply side). The school enrollment data is available from https://nces.ed.gov/ccd/elsi/. 
+
 
 |Field	        |Valid Values	|Description|
 |:------        | :--------------:| :---------|
@@ -384,7 +385,7 @@ This file is ASCII delimited with a header record. `Real>=0` indicates a non-neg
 |PSRCTAZ | 1-9999999 | PSRCTAZ where the parcel is located 
 |[LUTYPE_P](https://github.com/bellevuewa/BKRCast/wiki/Inputs#generic-land-use-type)	|0-9999999	|A land-use type value; this variable currently has no mandatory use in the DaySim code and is available for region-specific use 
 |HH_P	|Real >=0	|The number of households residing on a parcel. This number should be consistent with the synthetic population.  
-|STUGRD_P 	|Real >=0	|The number of grade school (K-8) students enrolled in schools on a parcel 
+|STUGRD_P 	|Real >=0	|The number of grade school (K-8) students enrolled in schools on a parcel. See additional notes above this table. 
 |STUHGH_P       |Real >=0	|The number of high school (9-12) students enrolled in schools on a parcel; if this is not available separately, then set to 0 and put the number of K-12 students in stugrd_p
 |STUUNI_P	|Real >=0	|The number of university/college students enrolled in schools on a parcel  
 |EMPEDU_P   	|Real >=0	|The number of educational employees working on a parcel 
