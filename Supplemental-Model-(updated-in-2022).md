@@ -1,6 +1,22 @@
 Supplemental module was updated in late 2022 to be consistent with [Soundcast's implementation](https://github.com/psrc/soundcast/wiki/Submodels). The information below is valid for BKRCast commit #7b5f827f21b0da3abe4256d131217a0ad7b4c75b or later. For earlier documentation, please click [this link](Auxiliary-Models).  To read documentation of Soundcast's supplemental module, click [here](https://github.com/psrc/soundcast/wiki/Submodels).
 
-Soundcast uses soundcast_inputs.db file as a container to hold all inputs for supplemental module. Soundcast_inputs.db can be converted to BKRCast compatible format by [`export_soundcast_input_db_to_tables.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/python3/Soundcast/export_soundcast_input_db_to_tables.py).
+Soundcast uses soundcast_inputs.db file as a container to hold all inputs for supplemental module. For the purpose of easy access and easy edit, BKRCast uses csv files as inputs. Soundcast_inputs.db can be converted to BKRCast compatible format by [`export_soundcast_input_db_to_tables.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/python3/Soundcast/export_soundcast_input_db_to_tables.py).  
+
+Files related to BKRCast's supplemental module are:
+
+* enlisted_personnel_bkr.csv
+* external_trip_distribution_bkr.csv
+* psrc_zones_bkr.csv
+* auto_externals_bkr.csv
+* group_quarters_bkr.csv
+* heavy_trucks_bkr.csv
+* seatac_bkr.csv
+* special_generator_bkr.csv
+* externals_unadjusted_bkr.csv
+* jblm_trips_bkr.csv
+* time_of_day_factors_bkr.csv
+* truck_time_of_day_factors_bkr.csv
+
 ***
 
 Daysim model only estimate travels inside the four counties (PSRC region). Trips across the PSRC region limit line are not included in the daysim estimate but they have to be included as internal-external (IX), external-internal(XI) and external-external trips (XX). In addition, truck trips, military trips and airport trips are important components but they are beyond the capability of Daysim model. These missing components are addressed through supplemental module.  
