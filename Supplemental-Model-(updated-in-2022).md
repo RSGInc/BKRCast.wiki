@@ -4,16 +4,24 @@ Soundcast uses soundcast_inputs.db file as a container to hold all inputs for su
 
 Files related to BKRCast's supplemental module are:
 
+* auto_externals_bkr.csv
+* base_year_scaling.csv (Need to update this file annually by adding total jobs and hhs in latest base year model)
+* bkr_zones.csv
 * enlisted_personnel_bkr.csv
 * external_trip_distribution_bkr.csv
-* psrc_zones_bkr.csv
-* auto_externals_bkr.csv
+* externals_unadjusted_bkr.csv
+* gravity_model_coefficients.csv
 * group_quarters_bkr.csv
 * heavy_trucks_bkr.csv
+* ixxi_mode_share.csv
+* jblm_trips_bkr.csv
+* job_attractions.csv
+* job_productions.csv
+* mode_share_parameters.csv
+* psrc_zones_bkr.csv
+* rate_adjustments.csv
 * seatac_bkr.csv
 * special_generator_bkr.csv
-* externals_unadjusted_bkr.csv
-* jblm_trips_bkr.csv
 * time_of_day_factors_bkr.csv
 * truck_time_of_day_factors_bkr.csv
 
