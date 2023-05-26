@@ -262,3 +262,17 @@ gt8 | Kitsap - walk to ferry
 
 # Peak Hour Factors
 We assume PM peak hour take 35% of PM peak period, and AM peak hour 38%.
+
+# PMA Zone Partition and Link Type 
+PMA code for zone partition and links. 
+
+Zone | Description
+-----|-------------
+gc0 | Outside Bellevue
+gc11 | Downtown
+gc12 | Wilburton
+gc13 | BelRed
+gc21 | Factoria
+gc22 | Eastgate
+gc23 | Crossroads
+gc30 | Residential
