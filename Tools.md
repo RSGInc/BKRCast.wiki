@@ -4,9 +4,12 @@ In general, you can use '-h' option to read short description of each python too
 
 
 # Scripts on Console Mode
-`reset_project_folders.py`
+1. `reset_project_folders.py`  
+located in project root folder. 
 
-`reset_model_structure.py`
+1. `reset_model_structure.py`  
+located in project root folder. 
 
-`build_toolbox.py`
+1. `build_toolbox.py`  
+located in project root folder. 
 Build the modeller toolbox through the command line. 
