@@ -8,6 +8,7 @@ Here is list of some common problems faced by users:
 * [No_Flow_Change error in SkimsAndPaths.py](Troubleshooting#no_flow_change-error-in-skimsandpathspy)
 * [Modeller does not open](Troubleshooting#modeller-or-logbook-or-modeller-shell-does-not-open)
 * [Daysim memory access error](Troubleshooting#Daysim-memory-access-error)
+* [Dll cannot be found when running update_data.py](Troubleshooting#import-error-when-running-update_datapy)
 
 ## Import Error: No module named inro.emme.desktop.app
 An incomplete Python setup is often the cause of this error. See python setup instructions [here](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#anaconda-python).  
@@ -72,3 +73,17 @@ In EMME 4.6.0, after pointing the python environment to anaconda, modeller or lo
 If Daysim is crashed because of memory access error when reading synthetic population file, you could see the similar error message as below. 
 ![daysim_memory_access_error](images/daysim_memory_access_error.png)
 You need to make sure the synthetic population is not in 64-bit. Daysim only reads 32-bit data from the synthetic population.  
+
+## Import error when running `update_data.py`
+When running `update_data.py` (a script inside daysim_summaries), it is possible to encounter a 'dll load failed' error.
+![image](https://github.com/bellevuewa/BKRCast/assets/23224185/30536f45-cb83-4961-9475-0edd3221e0fc)
+This is likely caused by pywin32 version conflict. The easy solution is run this script under EMME shell. You may need to install two python packages in EMME shell under admin right. To run shell under admin right, go to start, find Emme shell, right click and choose more | run as administrator. Then,  
+`pip install openpyxl`  
+`pip install xlrd==1.2.0`  
+
+Be sure to include version number when installing xlrd. Newer version of xlrd does not support Excel xlsx format.  
+
+
+
+
+
