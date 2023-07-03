@@ -18,6 +18,8 @@ Export intersection volume plot in batch mode. Use a node file as the input file
 Export turning movement volumes in table format, one intersection per line.
 
 # Scripts on Console Mode
+For the tools below, use `-h` option to read short help description.  
+  
 1. `reset_project_folders.py`   
 located in project root folder. 
 
