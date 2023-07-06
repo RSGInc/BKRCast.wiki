@@ -2,7 +2,7 @@ The following is a list of files produced by the model in the `outputs` folder u
 
 |File Name|Description|
 |----|-----------|
-|**DaySim**|
+|**outputs/daysim**|
 |[_trip.tsv](https://github.com/bellevuewa/BKRCast/wiki/Outputs#trip-file-_triptsv)|Trips|
 |[_tour.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#tour-file-_tourtsv)|Tours|
 |[_person_day.tsv](https://github.com/RSGInc/BKRCast/wiki/Outputs#person-day-file-_person_daytsv)|Person-day pattern|
@@ -14,17 +14,6 @@ The following is a list of files produced by the model in the `outputs` folder u
 |_partial_half_tour.tsv|Partial half tours (empty)
 |daysim_outputs.h5|DaySim outputs in HDF5 format|
 |aggregate_logsums.*.dat|Aggregate logsum files|
-|archive_daysim_configuration.properties|DaySim configuration file|
-|archive_park_and_ride_shadow_prices.txt|Park-and-ride shadow prices|
-|[archive_shadow_prices.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#shadow-pricing)|Shadow prices|
-|[buffered_parcels.dat](https://github.com/RSGInc/BKRCast/wiki/Outputs#buffered-parcel-file-buffered_parcelsdat)|Buffered parcel file; this is an output from accessibility calculations and an input to DaySim|
-|**Others**||
-|bike_volumes.csv|Assigned bike volumes|
-|bike_attr.csv|Bike attributes|
-|gq_prod_att.csv|Group quarter productions and attractions|
-|prod_att.csv|Productions and attractions in the region|
-|supplemental_summary.csv|Supplemental models summary; under `outputs/supplemental`|
-|**Summaries**| |
 |WorkFAZReport.xslx|Summary of work locations by FAZ|
 |TimeChoiceReport.xlsx|DaySim time-of-day model summary|
 |LongTermReport.xlsx|Long-term choice models summary|
@@ -33,6 +22,26 @@ The following is a list of files produced by the model in the `outputs` folder u
 |DayPatternReport.xlsx|Day pattern model summary|
 |DaysimReport.xlsx|DaySim demand summary|
 |landuse_summary.xlsx|Land-use data (buffered parcel file) and synthetic population summary|
+|**outputs/**|
+|archive_daysim_configuration.properties|DaySim configuration file|
+|archive_park_and_ride_shadow_prices.txt|Park-and-ride shadow prices|
+|[archive_shadow_prices.txt](https://github.com/RSGInc/BKRCast/wiki/Inputs#shadow-pricing)|Shadow prices|
+|**outputs/bikes**||
+|bike_volumes.csv|Assigned bike volumes|
+|bike_attr.csv|Bike attributes|
+|**outputs/landuse**|
+|[buffered_parcels.dat](https://github.com/RSGInc/BKRCast/wiki/Outputs#buffered-parcel-file-buffered_parcelsdat)|Buffered parcel file; this is an output from accessibility calculations and an input to DaySim|
+|bkr_worker_ixxifractions.dat|
+|workers_jobs.csv|
+|**outputs/network**|
+|COB_system_metrics.txt|
+|daily_network_results.csv|
+|gq_prod_att.csv|Group quarter productions and attractions|
+|prod_att.csv|Productions and attractions in the region|
+|supplemental_summary.csv|Supplemental models summary; under `outputs/supplemental`|
+|**outputs/summary**| Output files from most summary scripts
+|**outputs/supplemental**| Output files from supplemental module
+|**outputs/trucks**| Output files from truck module
 
 ## DaySim
 
