@@ -386,20 +386,6 @@ This directory contains other inputs, such as seed trips for DaySim and survey f
 
 File Name|Type|Description|Location
 ----|------|--------------|--------
-Media | Directory | EMME media files
-worksheets|Directory|EMME predefined worksheets
-[daysim_outputs_seed_trips.h5](Inputs#daysim_outputs_seed_tripsh5)|File | Seed trips to use in first iteration of DaySim|`base_inputs/etc`
-survey.h5|File| Household travel survey for DaySim estimation validation summaries|'base_inputs/etc`
-
-### daysim_outputs_seed_trips.h5
-This HDF5 format file contains DaySim seed trips to use in first iteration of DaySim when `run_skims_and_paths_seed_trips` is set to `True` in `input_configuration.py`. This file can be updated using the daysim trip outputs (.h5) from a previous model run. The file contains following data:
-
-Name|Description
-----|------
-[Trip](Outputs#trip-file-_triptsv)|Trips
-[Tour](Outputs#tour-file-_tourtsv)|Tours
-[Person](Inputs#synthetic-population-hh_and_personsh5)|Persons
-[PersonDay](Outputs#person-day-file-_person_daytsv)|Person-day pattern
-[Household](Inputs#synthetic-population-hh_and_personsh5)|Households
-[HouseholdDay](Outputs#household-day-file-_household_daytsv)|Household-day pattern
-
+Media | Directory | EMME media files | `inputs\model\Media
+worksheets|Directory|EMME predefined worksheets | `inputs\model\worksheets
+survey.h5|File| Household travel survey for DaySim estimation validation summaries|'inputs\model\survey`
