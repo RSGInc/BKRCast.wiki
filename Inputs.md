@@ -26,7 +26,6 @@ The following table lists the directories and files in `base_inputs` folder unde
 |[supplemental](Inputs#supplemental)|Directory|Supplemental model inputs|
 |[bikes](Inputs#bikes)|Directory|Bike model inputs|
 |[trucks](Inputs#trucks)|Directory|Truck model inputs|
-|[4k](Inputs#4k)|Directory|Truck model inputs based on estimates from trip-based 4k model
 **shadow_pricing** | 
 [shadow_pricing](Inputs#shadow-pricing) | Directory | shadow pricing for daysim if [`should_build_shadow_price`](https://github.com/bellevuewa/BKRCast/blob/824c10cd962d153434ae972e1a22fb14ca9c61c9/input_configuration.py#L48) is set to `True`.
 
@@ -45,7 +44,7 @@ vehicles.txt|File|List of transit vehicles and characteristics | `populate netwo
 modes.txt|File|List of modes and their characteristics | `populate network` Modeller tool
 [sc_headways.csv](File-Formats#sc_headwayscsv)|File|Transit headways by route and time period | `populate network` Modeller tool
 [tod]_linkshapes.in|File|Link shapes by time of day (tod): am, md, pm, ni|`populate network` Modeller tool
-transit_stops.csv|File|Transit stop location file|`populate network` Modeller tool
+transit_stops.csv|File|Transit stop location file|`populate network` Modeller tool, for accessibility calculation.
 zone_partitions.txt|File|Partition file|`populate network` Modeller tool
 rdly|Directory|Contains `[tod]_rdly.txt` files; road delays by time of day (tod): am, md, pm, ni | `populate network` Modeller tool
 fixes|Directory|Contains a subdirectory `ferries` that contains `[tod]_roadway.in` files; roadway network changes for ferries by time of day (tod): am, md, pm, ni | manual edits
@@ -131,7 +130,7 @@ File Name|Description|Format
 [hh_and_persons.h5](File-Formats#synthetic-population-hh_and_personsh5) | synthetic population file including `household` and `person` data | h5 format
 
 
-## seed_skims
+## seed_skims (No longer needed)
 The `seed_skims` sub-directory contains seed skims for four time periods. These skims are used to speed up run time. The seed skims can be updated by simply copying them from a previous model run and put in this sub-folder. When `run_skims_and_paths_seed_trips` is set to `False` and `run_copy_seed_skims` is set to `True` in [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py), the model copies these skims to the `inputs` folder for DaySim to use. Alternatively, if you do not want to use seed skims, set `run_skims_and_paths_seed_trips` to `True` and the model will build an initial set of skims (travel times, costs and distances) using DaySim seed trips.
 
 |File|Description|
@@ -142,7 +141,7 @@ The `seed_skims` sub-directory contains seed skims for four time periods. These 
 |1830to6.h5|Skims for AM period (6:30 p.m. to 6:00 a.m.)
 
 ## accessibility
-The `accessibility` folder has five files. 
+The `accessibility` folder has four files. 
 
 File Name|Description|Format
 ----|------|-------
@@ -150,7 +149,6 @@ File Name|Description|Format
 [all_streets_nodes_2014.csv](File-Formats#all_streets_nodes_2014csv) | all street network node file
 [daily_parking_costs.csv](File-Formats#daily_parking_costscsv) | Updated daily parking cost | in EMME ensemble format
 [hourly_parking_costs.csv](File-Formats#hourly_parking_costscsv) | Updated hourly parking cost | in EMME ensemble format
-[transit_stops_2014.csv](File-Formats#transit_stops_2014csv) | transit stops in year 2014 | csv, from all street network
 
 ## pnr 
 File|Description
@@ -166,117 +164,22 @@ Relevant DaySim configuration parameters:
 * MaximumRatioDriveToParkAndRdieVersusDriveToDestination (to save run time and avoid illogical lot choices, a limit on the ratio of the drive access distance to park-and-ride and the drive access distance to the final destination)
 
 ## supplemental
+Supplemental module was updated in 2022. Click [here](https://github.com/bellevuewa/BKRCast/wiki/Supplemental-Model-%28updated-in-2022%29) to read the supplemental module input files.  
 
-File Name|Type | Description|
-----|------|-------
-[generation](Inputs#generation) | Directory | supplemental trip generation and distribution 
-trips | Directory | seed trips for supplemental model in h5 format
-*.json | File | coefficients for supplemental models
-
-### generation
-File Name|Type | Description|
-----|------|-------
-[ensembles](Inputs#ensembles) | Directory | 
-[landuse](Inputs#landuse) | Directory | 
-[pums](Inputs#pums) | Directory | 
-[rates](Inputs#rates) | Directory | 
-externals.csv | File | external production and attraction
-externals-2014.csv | File | external production and attraction for 2014
-*.json | File | model coefficients or specs
-pumshhxc_income_collegestudents.xlsx | File | household xross classification of college students
-
-### ensembles
-
-File Name|Type | Description|
-----|------|-------
-puma00.ens | File | ensemble puma - BKRCast TAZ
-
-### landuse
-
-File Name|Type | Description|
-----|------|-------
-tazdata.in | File | land use data in trip model format (for EE/EI/IE only), in EMME batch file format
-tazdata_2014.csv | File | 2014 land use data for trip model, full matrix in csv format
-tazdata_2014.in | File | 2014 land use data for trip model, in EMME batch file format
-updated_tazdata.csv | File | updated land use data (to the current horizon year), but in full matrix format
-
-
-The files can be generated by [`update_externals.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/supplemental/update_externals.py).
-
-### pums
-
-File Name|Type | Description|
-----|------|-------
-pumshhxc_income-collegestudents.in | File | household income xross classification of college students in EMME batchout format
-pumshhxc_income-k12students.in | File | household income xcross classification of K12 students in EMME batchout format
-pumshhxc_income-k12students.xlsx | File | household income xclass classification of K12 students, in Excel
-pumshhxc_income-size-workers.in | File | household income xcross classification of household size and number of workers, in EMME batchout format
-pumshhxc_income_size-workers-vehicles.in | File | household income xcross classification of hh size, number of workers, and vehicle ownership, in EMME batchout format
-
-### rates
-
-File Name|Type | Description|
-----|------|-------
-hh_triprates.in | File | trip generation rate in EMME batchout format
-nonhh_triprates.in | File | trip attraction rate in EMME batchout format
-
-### bikes
-
-File Name|Type | Description|
-----|------|-------
-bike_counts.csv | File | ??? Need to investigate
-bkwt.in | File | bike weight for ??? Need to investigate
-emme_attr.in | File | Need to investigate
+## bikes
+Click [here](https://github.com/bellevuewa/BKRCast/wiki/Non-motorized-Model#input-files) for bike model input files.  
 
 ### trucks
-
-Name|Description
-----|-----------
-[`tazdata.in`](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#tazdatain)|Zone land-use variables; households by income, employment, group quarter population, college (full-time) enrollment
-trucks.in|Zones with industrial use allowed
-district19_ga.ens|Zone partions: ga01(Bellevue), ga02(Kirkland), ga03(Redmond), ga04(Bellevue Fringe), ga05(Kirkland Fringe), ga06(Redmond Fringe), ga07(External), ga08(External Stations), ga09(Park and Ride)
-agshar.in|Agricultural/forestry/fishing employment share in TAZ
-equipshar.in|Manufacturing (equipment) employment share in TAZ
-minshar.in|Mining share in TAZ
-prodshar.in|Manufacturing (products) employment share in TAZ
-tcushar.in|Transportation/communication/utilities employment share in TAZ
-whlsshar.in|Wholesale employment share in TAZ
-const.in|Construction employment in TAZ
-medium_trucks_ee.in|External-external medium truck trip table for current horizon year
-medium_trucks_ei.in|External-internal medium truck trip table for current horizon year
-medium_trucks_ie.in|Internal-external medium truck trip table for current horizon year
-medium_trucks_ee_2014.in | medium truck ee, trip table, for 2014
-medium_trucks_ei_2014.in | medium truck ei, trip table, for 2014
-medium_trucks_ie_2014.in | medium truck ie, trip table, for 2014
-heavy_trucks_ee.in|External-external heavy truck trip table for current horizon year
-heavy_trucks_ei.in|External-internal heavy truck trip table for current horizon year
-heavy_trucks_ie.in|Internal-external heavy truck trip table for current horizon year
-heavy_trucks_ee_2014.in | heavy truck ee, trip table, for 2014
-heavy_trucks_ei_2014.in | heavy truck ei, trip table, for 2014
-heavy_trucks_ie_2014.in | heavy trucks ie, trip table, for 2014
-special_gen_light_trucks.in|Light-truck trips to special generators
-special_gen_medium_trucks.in|Medium-truck trips to special generators
-special_gen_heavy_trucks.in|Heavy-truck trips to special generators
-special_gen_heavy_trucks_2014.in | heavy truck special generator, for 2014
-special_gen_light_trucks_2014.in | light truck special generator, for 2014
-special_gen_medium_trucks_2014.in | medium truck special generator, for 2014
-truck_operating_costs.in|Truck operating cost (cents per mile) by truck type
-matrix_balancing_spec.txt|Matrix balancing specifications for Emme module
-matrix_calc_spec.txt|Matrix calculation specifications for Emme module
-origin_emp_dict.txt|
-parcels_allowable_lu.txt|
-truck_emp_dict.txt|
-truck_gen_calc_dict.txt|
-truck_matrices_dict.txt|
-truck_tod_factor_dict.txt|
+File|Description
+-----|--------
+districts19_ga.ens|
 input_skims.txt|
+truck_inputs.csv|
+truck_matrices.csv|
+truck_time_of_day_factors_bkr.csv|
 
-## 4k
-This directory contains truck model inputs based on estimates from the trip-based 4k model.
 
-|File Name|Description|
-|----|------|
-|auto.h5|Trips by four time periods|
+
 
 ### Shadow Pricing
 This directory contains "shadow_pricing.txt" file. This file, if `should_build_shadow_price` is set to `False`, is used as a starting point for shadow prices in order to obtain stable results. Fixed starting shadow prices is also helpful in replicating an activity-based run with the same inputs. The shadow prices are intermediate outputs of a DaySim run. In absence of initial shadow prices, set `should_build_shadow_price` is to `True` and the model will create shadow prices from scratch. **The shadow prices should be built from scratch when the model is run with new sets of inputs.** Once a model run produces satisfactory results, the shadow prices from that run can be used as starting shadow prices to future runs get stable results.
@@ -291,15 +194,15 @@ Name |Type |Description|Location
 -----|-----|-----------|---------
 |**DaySim**|
 |[parcels_urbansim.txt](Inputs#parcels_urbansimtxt)|File|Primary parcel file; this is an input to accessibility calculations that produces a buffered parcel file for DaySim|`parcels_file_folder`
-|[node_index_2014.txt](Inputs#node-index-file-node_index_2014txt)|File|Node index file|`inputs/`
-|[node_to_node_distance_2014.h5](Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node-to-node shortest distances|`inputs/`
-|[parcel_nodes_2014.txt](Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|`inputs/`
-|[bkr_worker_ixxifractions.dat](Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| `inputs/`
-|[TAZIndex.txt](Inputs#zone-file-tazindextxt)|File|Zone index file|`inputs/`
-|[hh_and_persons.h5](File-Formats#synthetic-population-hh_and_personsh5)|File|Synthetic population|`base_input/landuse`
-|[TAZ_District_CrossWalk.csv](Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|`inputs/`
-|[bkr_roster.csv](Inputs#daysim-roster-file-bkr_rostercsv)|File|DaySim impedance roster file|`inputs/`
-|[bkr-roster.combinations.csv](Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|`inputs/`
+|[node_index_2014.txt](Inputs#node-index-file-node_index_2014txt)|File|Node index file|`inputs/model`
+|[node_to_node_distance_2014.h5](Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node-to-node shortest distances|`inputs/model`
+|[parcel_nodes_2014.txt](Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|`inputs/model`
+|[bkr_worker_ixxifractions.dat](Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| `outputs/landuse`
+|[TAZIndex.txt](Inputs#zone-file-tazindextxt)|File|Zone index file|`inputs/model`
+|[hh_and_persons.h5](File-Formats#synthetic-population-hh_and_personsh5)|File|Synthetic population|`base_input/popsim`
+|[TAZ_District_CrossWalk.csv](Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|`inputs/model`
+|[bkr_roster.csv](Inputs#daysim-roster-file-bkr_rostercsv)|File|DaySim impedance roster file|`inputs/model`
+|[bkr-roster.combinations.csv](Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|`inputs/model`
 |[coefficients](Inputs#coefficients)|Directory|DaySim coefficient files|`inputs/`
 |[shadow_pricing](Inputs#shadow-pricing)|Directory|Starting shadow prices|`inputs/`
 |[etc](Inputs#etc)|Directory|Other inputs; see trips and household survey file|`inputs/`
