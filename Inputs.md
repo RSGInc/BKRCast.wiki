@@ -44,6 +44,9 @@ Name|Type| Description|Data Source
 vehicles.txt|File|List of transit vehicles and characteristics | `populate network` Modeller tool
 modes.txt|File|List of modes and their characteristics | `populate network` Modeller tool
 [sc_headways.csv](File-Formats#sc_headwayscsv)|File|Transit headways by route and time period | `populate network` Modeller tool
+[tod]_linkshapes.in|File|Link shapes by time of day (tod): am, md, pm, ni|`populate network` Modeller tool
+transit_stops.csv|File|Transit stop location file|`populate network` Modeller tool
+zone_partitions.txt|File|Partition file|`populate network` Modeller tool
 rdly|Directory|Contains `[tod]_rdly.txt` files; road delays by time of day (tod): am, md, pm, ni | `populate network` Modeller tool
 fixes|Directory|Contains a subdirectory `ferries` that contains `[tod]_roadway.in` files; roadway network changes for ferries by time of day (tod): am, md, pm, ni | manual edits
 
@@ -92,13 +95,20 @@ File Name|Description
 @slcnt_pm_2014.txt | 2014 screenline pm counts 
 @slcnt_md_2014.txt | 2014 screenline md counts
 @slcnt_am_2014.txt | 2014 screenline am counts
+@slcnt_pm_2018.txt | 2018 screenline pm counts
+@slcnt_am_2018.txt | 2018 screenline am counts
 @red_tubecnt_pm_2018.txt | 2018 Redmond PM tube counts
 @red_tubecnt_am_2018.txt | 2018 Redmond AM tube counts
 @red_tube_cnt_tag.txt | Redmond tube count location
 @local_cnts_pm_2014.txt | 2014 PM local counts 
 @local_cnts_md_2014.txt | 2014 MD local counts
 @local_cnts_am_2014.txt | 2014 AM local counts
+@local_cnts_am_2019.txt | 2019 AM local counts
+@local_cnts_pm_2019.txt | 2019 PM local counts
+@local_cnts_am_2018.txt | 2018 AM local counts
+@local_cnts_pm_2018.txt | 2018 PM local counts
 ScreenLine_ID.txt | Screenline locations 
+@kirkland_slid.txt|Screenline tags for Kirkland's screenlines.
 
 They are in EMME extra attribute batchout format, created by EMME modeler tool `ExportAllAttributes.py`.
 
