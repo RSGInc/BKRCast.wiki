@@ -23,27 +23,128 @@ For the tools below, use `-h` option to read short help description.
 1. `reset_project_folders.py`   
 located in project root folder. 
 
-1. `reset_model_structure.py`  
+2. `reset_model_structure.py`  
 located in project root folder. 
 
-1. `build_toolbox.py`  
-located in project root folder. 
-Build the modeller toolbox through the command line. 
+3. `build_toolbox.py`  
+located in project root folder.  
+Build the modeller toolbox through the command line. The toolbox may need to be manually linked to the Modeller.  
 
-1. `calculate_daily_VMT.py`  
-located in `scripts/summarize/standard` folder. 
+4. `calculate_daily_VMT.py`  
+located in `scripts/summarize/standard` folder.  
+This script is used to calculate VMT, VHT and VDT in different time of day and then aggregated to daily metrics. The metrics are aggregated to subareas flagged by an extra link attribute. The default attribute is `@bkrlink`. User can define own attribute to tag links.  
+In addition, VMT, VHT and VDT are also aggregated by link speed in 5mph interval, to match emission factors from Move. The output file is saved in `outputs/network/system_metrics.txt`.
+    ```
+    python calculate_daily_VMT.py -h -t extra_link_attribute_tag  
+    where:
+      -h: help  
+      -t: customized extra link attribute for link tagging
+    ```
 1. `landuse_summary.py`  
-located in `scripts/summarize/standard` folder. 
+located in `scripts/summarize/standard` folder.  
+Summarize number of jobs by category and jurisdiction, subarea, and BKRCastTAZ; summarize number of households and persons by jurisdiction, subarea, BKRCastTAZ, and census block group. The outputs are exported to land_use_summary_report.xlsx.
+    ```
+      landuse_summary.py -hp
+      where:
+        -h: help
+        -p: export households and persons to csv file
+    ```
+
 1. `network_volume_validation.py`  
-located in `scripts/summarize/standard` folder. 
+located in `scripts/summarize/standard` folder.  
+This program will save model volumes and counts at screenline locations to external Excel file, and save scatter plots and calculate linear regression as well. Screenlines and counts are defined in a json file, which usually resides in the root project folder.  
+Two predefined json files are for 2014 and 2018 base year.
+    ```
+    python network_volume_validation.py -h -i <input_json_file>')
+    where:
+      -h: help
+      -i: json file for screenline and count definition. Default is screenline_2014.json. 
+
 1. `pacalculator.py`  
-located in `scripts/summarize/standard` folder. 
+located in `scripts/summarize/standard` folder.  
+This program is used to calculate person trip ends aggregated by origin and destination taz. The results are saved in an outputs/named scenario_name_daily_person_trips_by_OD.txt.  
+    ```
+    Inside the output file:  
+      Three columns are associated with each purpose. They are production, attraction, and total trip ends for each purpose.
+        for example: 
+          all_prod: production of all purposes
+          all_attr: attraction of all purposes
+          all:      all_prod + all_attr
+          others: trip ends sum of four purposes: escort, shopping, personal_biz, social
+    ```
+    ```
+    python pacalculator.py -h -f <trip_filename.tsv>
+    where:
+      -h: help
+      -f: name of a file equivalent to _trip.tsv
+    ```
+
 1. `summarize_daysim_hhs_and_persons.py`  
-located in `scripts/summarize/standard` folder. 
+located in `scripts/summarize/standard` folder.  
+Summarize demographic information (household and person) in standard locations and customized locations using finalized synthetic population output from daysim.  
+Household summary always includes jurisdiction, subarea and TAZ level report. If any option is used, it is an addition to the household summary report. Person summary only includes regional and Bellevue, plus customized location if it is specified in the option.
+    ```
+    summarize_daysim_hhs_and_persons.py -h -f <file name> -m <subarea code> SubareaName
+    where:
+      -h: help
+      -f: customized location file path. It should have only one column named BKRCastTAZ
+      -m: subarea code (1-14)
+      SubareaName:
+            BelDT
+            Redmond
+            Kirkland
+    ```
 1. `tour_mode_share_calculator.py`  
-located in `scripts/summarize/standard` folder. 
+located in `scripts/summarize/standard` folder.  
+Calculate mode share from tours in a defined subarea and time period. Region wide is the default if no subarea is specified. Daily is the default if no time period is specified.  
+    ```
+    tour_mode_share_calculator.py -h -o <output_file> -s <subarea_definition_file> -t <time period> --stime <start_time> -- etime <end_time> subarea_code
+    where:
+       -h: help
+       -o: output file name. This file is saved in outputs folder.
+       -s: subarea definition file name. This file needs absolute file path.
+       -t: time period. Can only be either of 'daily, 'am', 'md', 'pm', 'ni'. This predefined time period is superior to the user defined time period.")
+       --stime: start time in number of minutes from midnight.
+       --etime: end time in number of minutes from midnight.
+       subarea_code: 
+          'Region':    the whole region
+          'Bellevue':  Bellevue
+          'BelDT':     Bellevue downtown
+          'Kirkland':  Kirkland
+          'Redmond':   Redmond
+    ```
 1. `trip_mode_share_calculator.py`  
-located in `scripts/summarize/standard` folder. 
+located in `scripts/summarize/standard` folder.  
+Calculate mode share from trips in a defined subarea and time period. Region wide is the default if no subarea is specified. Daily is the default if no time period is specified.
+    ```
+    trip_mode_share_calculator.py -h -i <input_file> -o <output_file> -s <subarea_definition_file> -t <time period> --stime <start_time> -- etime <end_time> subarea_code
+    where:
+      -h: help
+      -i: input file name. This file is saved in outputs folder.
+      -o: output file name. This file is saved in outputs folder.
+      -s: subarea definition file name. This file needs absolute file path.
+      -t: time period. Can only be either of 'daily, 'am', 'md', 'pm', 'ni'. This predefined time period is superior to the user defined time period.
+      --stime: start time in number of minutes from midnight.
+      --etime: end time in number of minutes from midnight.
+        subarea_code: 
+           'Region':   the whole region
+           'Bellevue': Bellevue
+           'BelDT':    Bellevue downtown
+           'Kirkland': Kirkland
+           'Redmond':  Redmond
+    ```
+
 
 1. `equity.py`  
-located in `scripts/summarize/calibration` folder. 
+located in `scripts/summarize/calibration` folder.  
+This script is used to generate demographic report and equity report. Demographic data is saved in demographic_report.xlsx. Equity data is saved in equity_report.xlsx. Both files are located in outputs/summary folder.  
+The following files are used in generating reports.  
+    *_household.tsv  
+    *_person.tsv  
+    *_trip.tsv   
+    ```    
+    scripts/summarize/calibration/equity.py -h -i trip_file_name
+    where:    
+      -h: help
+      -i: name of an alternative trip file to be used in this tool. Default file path is outputs/daysim.
+    ```
