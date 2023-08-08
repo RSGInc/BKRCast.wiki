@@ -14,6 +14,8 @@ Both BKRCast and SoundCast use EMME for network procedures, DaySim for resident 
   - BRKCast uses ESD employment data as parcel file input for the outside of BKR area. It uses converted jobs from King County Assessor's data with job conversion factors by job category and density. However, home based employment can not be captured by King County Assessor's data so ESD employment data is used to cover this category in BKR area.
   - BKRCast is locally calibrated/validated.  
 
+[Soundcast model documentation](https://www.psrc.org/activity-based-travel-model-soundcast) is valuable resource to help you understand the overall BKRCast model design and estimate.  
+
 ## Sections
 - Model System
   - [[Overview]]
