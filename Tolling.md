@@ -41,7 +41,7 @@ Values | `@tolllane`/`@exist_hot`/`@imp_hot`
 6| HOV2+ free (for SR167)
 
 
-Toll rate, set in `HOT_rate_dict` variable located in `emme_configuration.py`, varies by toll lane section, direction and time of day. 
+Toll rate, set in `HOT_rate_dict` variable located in `emme_configuration.py`, varies by toll lane section, direction, time of day, and horizon year. 
  
 
 ### Toll Rate by TOD and `@tolllane
