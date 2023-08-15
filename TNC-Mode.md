@@ -5,7 +5,7 @@ To understand the technical details in daysim regarding the AV and TNC mode, ple
 To activate this mode, in [`input_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/develop/input_configuration.py), set   
 `include_tnc == True`  
 
-**Trip tables with TNC mode will be saved in additional matrices. Then TNC trip tables will be merged into auto mode before assignment. Trip tables for auto mode include TNC mode.**
+**Trip tables with TNC mode are saved in additional matrices. Then TNC trip tables are merged into auto mode before assignment. Therefore, trip tables for auto mode include TNC mode.**
 
 
 
