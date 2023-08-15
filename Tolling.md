@@ -45,13 +45,21 @@ Toll rate, set in `HOT_rate_dict` variable located in `emme_configuration.py`, v
  
 
 ### Toll Rate by TOD and `@tolllane
-
+Before the year 2044, the rate is defined as follows.  
  TOD |  1  | 2 | 3 | 4 | 6
 -----|-----|---|---|---|---
 am   | 10  | 35 |10|35|35
 md   | 10  |10|10|10|10
 pm   | 35  |10|35|10|35
 ni   | 10  |10|10|10|10
+
+In or after the year 2044, the following toll rate is assumed.  
+ TOD |  1  | 2 | 3 | 4 | 6
+-----|-----|---|---|---|---
+am   | 15| 50|15|50|35
+md   | 15  |15|15|15|10
+pm   | 50  |15|50|15|35
+ni   | 15  |15|15|15|15
 
 _unit: cents/mile_  
 
