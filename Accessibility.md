@@ -59,10 +59,4 @@ The accessibility process requires all street network (all_streets_links_2014.cs
 
 The accessibility calculation is done by:  
 1. map each parcel to its nearest node (in all street network) including intersections and transit stops;
-1. calculate buffer variables **within half a mile and one mile** distance from each node. 
-
-
-
-
-
-
+1. calculate buffer variables **within half a mile and one mile** distance from each node. Attribute name with `_1` refers to sum within half a mile, while `_2` refers to within one mile.
