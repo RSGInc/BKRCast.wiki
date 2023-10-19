@@ -10,7 +10,7 @@ autoop | [`emme_configuration.py`](https://github.com/bellevuewa/BKRCast/blob/de
 PathImpedance_AutoOperatingCostPerMile | [`daysim_configuration.properties`](https://github.com/bellevuewa/BKRCast/blob/develop/daysim_configuration_template.properties)|daysim|$0.36 on or after year 2044, otherwise $0.20
 
 ## Value of Time
-In daysim, the following value of time are defined in its configuration file. They are assumed to be constant over time.  
+In daysim, the following value of time are defined in its [configuration file](https://github.com/bellevuewa/BKRCast/blob/2d7bbc8cdd6bc395ea8cc1d7dcc3cab36ed43480/daysim_configuration_template.properties#L44). They are assumed to be constant over time.  
 
 `VotVeryLowLow = 13.07 `  
 `VotLowMedium = 26.14 `  
