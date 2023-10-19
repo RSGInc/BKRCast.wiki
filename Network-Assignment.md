@@ -56,7 +56,7 @@ The multiclass assignment is performed for 21 vehicle classes (if tnc is turned 
 |mf27| commuter_rail | Commuter rail trips |NA
 |mf28| passenger_ferry | Passenger ferry trips | NA
 
-Value of time can be found [here](https://github.com/psrc/soundcast/wiki/Network#highway-assignment).  
+Value of time can be found [here](https://github.com/bellevuewa/BKRCast/wiki/Other-Assumptions#value-of-time).  
 
 ### perception_factor
 In EMME traffic assignment specification, `perception_factor` is set to the reciprocal of VOT converted to cents/minute. 
