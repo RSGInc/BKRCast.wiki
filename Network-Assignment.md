@@ -23,7 +23,7 @@ The highway assignment uses an equilibrium procedure to assign vehicle trips to 
 
 The multiclass assignment is performed for 21 vehicle classes (if tnc is turned off), which are developed based on mode and income group:
 
-**Highway Vehicle Classes**
+### Highway Vehicle Classes
 
 |Matrix|Name|Description|Value-of-Time (cents/hr)|
 |------|:------|:--------|:------------|
@@ -58,25 +58,27 @@ The multiclass assignment is performed for 21 vehicle classes (if tnc is turned 
 
 Value of time can be found [here](https://github.com/psrc/soundcast/wiki/Network#highway-assignment).  
 
-### `perception_factor`
-In EMME traffic assignment specification, perception_factor is set to the reciprocal of VOT converted to cents/minute. 
+### perception_factor
+In EMME traffic assignment specification, `perception_factor` is set to the reciprocal of VOT converted to cents/minute. 
 
+
+### Stopping Criteria
 The highway assignment procedure is applied iteratively; travel times are updated after each iteration to reflect congestion occurring on the network. These updates to travel time are based on a [volume-delay function](https://github.com/bellevuewa/BKRCast/wiki/Networks#vdf) for each link. The majority of roads use a derivative of the volume-delay function originally developed by the Bureau of Public Roads (BPR). The free-flow time is based initially on the network data provided for each link and then updated in each iteration to represent the travel time from the last iteration. This process continues until “equilibrium" is reached, which is based on achieving one of the following criteria:
 
 * The [best relative gap](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/emme_configuration.py#L83) is less than 0.01% (0.0001). This is the difference between the current assignment and a perfect equilibrium assignment.
 * The [normalized gap](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/emme_configuration.py#L85) or trip time difference is less than 0.01. This is the difference between the mean trip time of the current assignment and the mean minimal trip time.
 * The [relative gap](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/emme_configuration.py#L84) is the % difference between total travel time on network and that on the shortest paths. 
 
-All volume-delay functions use a time period factor (TPF) to convert daily volume-to-capacity ratios to time-period-specific ratios. The time period factors used for all modes are as follows:
-
-**Time Period Factors for Highway Assignment**
-
-|AM | MD | PM | NI|
-|-------|----|-----|------|
-|0.380| 0.184| 0.350| 0.354| 0.255
+### Turn Penalty
 
 Turn penalties are included in the trip assignment model to either prohibit certain turn movements or to penalize certain turn movements. These are included in the model by identifying specific turn movements by their node numbers, and then coding the penalty function that will apply to these turn movements. The current model includes [turn penalty functions](Networks#tpf) to prohibit turns that cannot be made under “real world” conditions and to prohibit direct access from interchanges to HOV lanes where direct access ramps do not exist. 
 
+### Time of Day (TOD)
+Use the following factors to convert period volume to peak hour volume.
+ 
+|AM | MD | PM | NI|
+|-------|----|-----|------|
+|0.380| 0.184| 0.350| 0.354| 0.255
 
 ## Transit Assignment
 The model system uses Emme to perform a frequency-based transit assignment using optimal strategies and variants. The assignment results are saved in Emme database. The following network results are available:
