@@ -21,11 +21,11 @@ Network assignment is performed separately for each mode (auto and transit) and 
 ## Highway Assignment
 The highway assignment uses an equilibrium procedure to assign vehicle trips to the roadway network for different time periods. This is a user-optimal procedure that is based on the assumption that each traveler chooses a route that is the shortest time path. The highway assignment is performed in the Emme software and utilizes the gradient-based path analysis.
 
-The multiclass assignment is performed for 21 vehicle classes, which are developed based on mode and income group:
+The multiclass assignment is performed for 21 vehicle classes (if tnc is turned off), which are developed based on mode and income group:
 
 **Highway Vehicle Classes**
 
-|Matrix|Name|Description|Value-of-Time (unit?)|
+|Matrix|Name|Description|Value-of-Time (cents/hr)|
 |------|:------|:--------|:------------|
 |mf1 | svtl1	 |SOV Toll Income Level 1	|1200
 |mf2 | svtl2	 |SOV Toll Income Level 2	|2400
@@ -48,15 +48,18 @@ The multiclass assignment is performed for 21 vehicle classes, which are develop
 |mf19| lttrk	 |Light Trucks	|4000
 |mf20| metrk	 |Medium Trucks	|4500
 |mf21| hvtrk	 |Heavy Trucks	|5000
-|mf22| walk | Walk Trips
-|mf23| bike | Bike Trips
-|mf24| trnst | Transit Trips (regular bus)
-|mf25| litrat| Light rail trips
-|mf26| ferry | Ferry trips
-|mf27| commuter_rail | Commuter rail trips
-|mf28| passenger_ferry | Passenger ferry trips
+|mf22| walk | Walk Trips | NA
+|mf23| bike | Bike Trips | NA
+|mf24| trnst | Transit Trips (regular bus) | NA
+|mf25| litrat| Light rail trips |NA
+|mf26| ferry | Ferry trips |NA
+|mf27| commuter_rail | Commuter rail trips |NA
+|mf28| passenger_ferry | Passenger ferry trips | NA
 
 Value of time can be found [here](https://github.com/psrc/soundcast/wiki/Network#highway-assignment).  
+
+### `perception_factor`
+In EMME traffic assignment specification, perception_factor is set to the reciprocal of VOT converted to cents/minute. 
 
 The highway assignment procedure is applied iteratively; travel times are updated after each iteration to reflect congestion occurring on the network. These updates to travel time are based on a [volume-delay function](https://github.com/bellevuewa/BKRCast/wiki/Networks#vdf) for each link. The majority of roads use a derivative of the volume-delay function originally developed by the Bureau of Public Roads (BPR). The free-flow time is based initially on the network data provided for each link and then updated in each iteration to represent the travel time from the last iteration. This process continues until “equilibrium" is reached, which is based on achieving one of the following criteria:
 
