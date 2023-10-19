@@ -67,4 +67,4 @@ VOT is defined in `emme_configuration.py`.
 `avotda = 0.0303`  
 This value is used in supplemental distribution.  
 
-Supplemental module has its own VOT values defined in [`mode_choice_parameters.csv`](https://github.com/bellevuewa/BKRCast/blob/develop/inputs/model/supplemental/mode_choice_parameters.csv). 
+Supplemental module has its own VOT values defined in [`mode_choice_parameters.csv`](https://github.com/bellevuewa/BKRCast/blob/develop/inputs/supplemental/mode_choice_parameters.csv). 
