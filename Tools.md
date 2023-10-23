@@ -1,19 +1,25 @@
 In general, you can use '-h' option to read short description of each python tool.  
 
 # EMME Modeller Tools
+## Assignment
 1. Path based assignment on multiple scenarios
 
 1. SOLA based assignment on multiple scenarios
 
-1. run transit assignment
+1. run transit assignment  
 based on current transit trip tables.
 
+## Model Outputs
 1. Export intersection plots  
 Export intersection volume plot in batch mode. Use a node file as the input file. This file has only one column, with attribute name `node`, one node id per line.
 
+## Matrix
+1. Compare Matrix  
+Compare one selected matrix in current databank with another selected matrix from an external databank. There is no need to import external matrix into current databank.
+1. Compare All Trip Tables  
+Compare all trip tables (mf1 .. mf25) between current databank and the selected external databank. There is no need to import external matrices into current databank. 
+## Network
 1. Generate a list of bus stop
-
-
 1. TM611
 Export turning movement volumes in table format, one intersection per line.
 
