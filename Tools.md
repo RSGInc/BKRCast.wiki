@@ -1,7 +1,7 @@
-If you do not have `BKRCast_Toolbox.mtbx` (EMME Modeller toolbox) in your model, you need to create one through the following command under the model's root directory.    
+If `BKRCast_Toolbox.mtbx` (EMME Modeller toolbox) does not exist (check the project folder), you need to create one through the following command under the model's root directory.    
 `python build_toolbox.py`  
 
-Then you can manually add `BKRCast_Toobox.mtbx` into your modeller. You only need to do it once.   
+Then you can manually add `BKRCast_Toobox.mtbx` into modeller. Only need to do it once.   
 
 # EMME Modeller Tools
 ## Assignment
