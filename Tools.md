@@ -18,7 +18,7 @@ Export intersection volume plot in batch mode. Use a node file as the input file
 
 ## Matrix
 1. **Compare Matrix**  
-Compare one selected matrix in current databank with another selected matrix from an external databank. There is no need to import external matrix into current databank.
+Compare one selected matrix in current databank with another selected matrix from an external databank. Importing external matrix into current databank is not necessary.
 1. **Compare All Trip Tables**  
 Compare all trip tables (mf1 .. mf25) between current databank and the selected external databank. There is no need to import external matrices into current databank. 
 1. **Export Matrices**  
