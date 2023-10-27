@@ -34,6 +34,7 @@ For the tools below, use `-h` option to read short help description.
   
 1. `reset_project_folders.py`   
 located in project root folder. 
+After a model is copied to different location, EMME databanks are still linked to the old locations in EMME project files. This tool is able to update project files with correct EMME databank locations by rebuilding project files.  
 
 2. `reset_model_structure.py`  
 located in project root folder. 
