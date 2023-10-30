@@ -89,17 +89,20 @@ The model system uses Emme to perform a frequency-based transit assignment using
 * Auxiliary transit volumes on links (`volax`)
 
 Transit Submodes in EMME
-|Sub-mode|Description|
-|----|-----------|
-|b| Local Bus
-|p| Passenger only Ferry
-|r| Light Rail
-|c| Commuter Rail
-|f| Ferry
-|n| BRT
-|o| Street Car
-|w| Walk
-|x| Walk Access
+|Sub-mode|Description|Assignment Specs|
+|----|-----------|-----
+|b| Local Bus | `extended_transit_assignment_bus.json` 
+|p| Passenger only Ferry | `extended_transit_assignment_passenger_ferry.json`
+|r| Light Rail | `extended_transit_assignment_light_rail.json`
+|c| Commuter Rail | `extended_transit_assignment_commuter_rail.json`
+|f| Ferry | `extended_transit_assignment_ferry.json`
+
+Assignmnet spec files (.json) are can be found in `inputs\skim_params` folder. Some values are further revised as follows:  
+spec attribute | extra attribute | initial value
+---------------|-----------------|--------------
+headway_fraction|`@hdwfr`|0.5
+wait_time_perception| `@wait`| 2
+in_vehicle_time | `@invt` | 1
 
 _BRT mode (n) is not activated yet._ 
 
