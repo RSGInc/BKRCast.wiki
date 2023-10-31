@@ -97,14 +97,12 @@ Transit Submodes in EMME
 |c| Commuter Rail | `extended_transit_assignment_commuter_rail.json`
 |f| Ferry | `extended_transit_assignment_ferry.json`
 
-Assignmnet spec files (.json) are can be found in `inputs\skim_params` folder. Some values are further revised as follows:  
+Assignmnet spec files (.json) are saved in `inputs\skim_params` folder. Some values are further revised as follows when `SkimsAndPaths.py` is running:  
 spec attribute | extra attribute | initial value
 ---------------|-----------------|--------------
 headway_fraction|`@hdwfr`|0.5
 wait_time_perception| `@wait`| 2
 in_vehicle_time | `@invt` | 1
-
-_BRT mode (n) is not activated yet._ 
 
 Travel time skims and demand for five transit submodes (given below) are generated in transit module. 
 
