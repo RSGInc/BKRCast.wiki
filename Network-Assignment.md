@@ -50,11 +50,7 @@ The multiclass assignment is performed for 21 vehicle classes (if tnc is turned 
 |mf21| hvtrk	 |Heavy Trucks	|5000
 |mf22| walk | Walk Trips | NA
 |mf23| bike | Bike Trips | NA
-|mf24| trnst | Transit Trips (regular bus) | NA
-|mf25| litrat| Light rail trips |NA
-|mf26| ferry | Ferry trips |NA
-|mf27| commuter_rail | Commuter rail trips |NA
-|mf28| passenger_ferry | Passenger ferry trips | NA
+
 
 Value of time can be found [here](https://github.com/bellevuewa/BKRCast/wiki/Other-Assumptions#value-of-time).  
 
@@ -89,13 +85,13 @@ The model system uses Emme to perform a frequency-based transit assignment using
 * Auxiliary transit volumes on links (`volax`)
 
 Transit Submodes in EMME
-|Sub-mode|Description|Assignment Specs|
-|----|-----------|-----
-|b| Local Bus | `extended_transit_assignment_bus.json` 
-|p| Passenger only Ferry | `extended_transit_assignment_passenger_ferry.json`
-|r| Light Rail | `extended_transit_assignment_light_rail.json`
-|c| Commuter Rail | `extended_transit_assignment_commuter_rail.json`
-|f| Ferry | `extended_transit_assignment_ferry.json`
+|Sub-mode|Description|Assignment Specs|Trip Table|Trip Table Name| Trip Table Description
+|----|-----------|-----|---------|---------|------
+|b| Local Bus | `extended_transit_assignment_bus.json` |mf24| trnst | Transit Trips (regular bus) | NA
+|p| Passenger only Ferry | `extended_transit_assignment_passenger_ferry.json`|mf28| passenger_ferry | Passenger ferry trips | NA
+|r| Light Rail | `extended_transit_assignment_light_rail.json`|mf25| litrat| Light rail trips |NA
+|c| Commuter Rail | `extended_transit_assignment_commuter_rail.json`|mf27| commuter_rail | Commuter rail trips |NA
+|f| Ferry | `extended_transit_assignment_ferry.json`|mf26| ferry | Ferry trips |NA
 
 Assignmnet spec files (.json) are saved in `inputs\skim_params` folder. Some values are further revised as follows when `SkimsAndPaths.py` is running:  
 spec attribute | extra attribute | initial value
@@ -103,16 +99,6 @@ spec attribute | extra attribute | initial value
 headway_fraction|`@hdwfr`|0.5
 wait_time_perception| `@wait`| 2
 in_vehicle_time | `@invt` | 1
-
-Travel time skims and demand for five transit submodes (given below) are generated in transit module. 
-
-|Sub-mode|Description|
-|----|-----------|
-|b| Local Bus
-|p| Passenger only Ferry
-|r| Light Rail
-|c| Commuter Rail
-|f| Ferry
 
 
 # Network Skimming
