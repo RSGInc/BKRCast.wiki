@@ -93,12 +93,12 @@ Transit Submodes in EMME
 |c| Commuter Rail | `extended_transit_assignment_commuter_rail.json`|mf27| commuter_rail | Commuter rail trips |NA
 |f| Ferry | `extended_transit_assignment_ferry.json`|mf26| ferry | Ferry trips |NA
 
-Assignmnet spec files (.json) are saved in `inputs\skim_params` folder. Some values are further revised as follows when `SkimsAndPaths.py` is running:  
-spec attribute | extra attribute | initial value
+Assignmnet spec files (.json) are saved in `inputs\skim_params` folder. Some factors are further revised as follows when `SkimsAndPaths.py` is running:  
+spec factor| extra attribute | initial value
 ---------------|-----------------|--------------
-headway_fraction|`@hdwfr`|0.5
-perception_factor| `@wait`| 2
-in_vehicle_time | `@invt` | 1
+waiting time headway_fraction|`@hdwfr`|0.5
+waiting time perception_factor| `@wait`| 2
+in_vehicle_time perception_factor | `@invt` | 1
 
 
 # Network Skimming
