@@ -97,7 +97,7 @@ Assignmnet spec files (.json) are saved in `inputs\skim_params` folder. Some val
 spec attribute | extra attribute | initial value
 ---------------|-----------------|--------------
 headway_fraction|`@hdwfr`|0.5
-wait_time_perception| `@wait`| 2
+perception_factor| `@wait`| 2
 in_vehicle_time | `@invt` | 1
 
 
@@ -156,6 +156,7 @@ Transit skims are produced for all four time periods by submodes and pathtype (e
 |ndbw[Journey-type]*	|Avg. boardings (all applicable mode) on specific journey-type
 |iwtw[Journey-type]*	|First wait time (all applicable modes) on specific journey-type
 |twtw[Journey-type]*	|Total wait time (all applicable modes) on specific journey-type
+|auxw[Journey-type]*    | Auxiliary transit time on specific journey-type
 |mfafarbx |Transit fare (generated only for AM period)
 
 *Journey-type: local bus (a), passenger ferry (p), commuter rail (c), light rail (r), and ferry (f).  
