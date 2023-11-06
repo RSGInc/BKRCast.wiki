@@ -54,6 +54,7 @@ The file is ASCII delimited with a header record.
 |pno	|1 – 99	|The person sequence number within the household; values must be unique positive integers within a household and match the hhno/pno combinations in the Person file  
 |day	|1 – 99	|The survey day sequence, if using multiday survey data, or if DaySim was programmed to simulate multiple days per household (which is not a current feature)
 |tour	|1 – 99	|The tour sequence within the person-day; must match a tour present for the person-day in the Tour file 
+|tour_id|> 0| identifier of the tour of which the trip is a part. 
 |half	|1 –2	|The half tour (1=to the destination, 2=from the destination)
 |tseg	|1 - 99	|The trip sequence number within the half tour
 |tsvid	|1 - 99	|Links to a travel survey trip ID (not relevant in application mode)
@@ -85,6 +86,7 @@ The file is ASCII delimited with a header record.
 
 |Field	        |Valid values	|Description|
 |:------        | :--------------:| :---------|
+|id     |> 0 | Unique value for each tour.
 |hhno	|1 - 9999999	|The household ID number; values must be unique positive integers and should be in ascending order; must be present in the Household file
 |pno	|1 – 99	|The person sequence number within the household; values must be unique positive integers within a household and match the hhno/pno combinations in the Person file  
 |day	|1 – 99	|The survey day sequence, if using multiday survey data, or if DaySim was programmed to simulate multiple days per household (which is not a current feature)
