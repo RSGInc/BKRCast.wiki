@@ -21,7 +21,7 @@ Food Service | 722 | 722 Food   Services and Drinking Places
 Government | 92,   6113, Gov, Public Educ (higher) | 92     Public Administration  <br> 6113 Colleges, Universities, and Professional Schools
 Industrial | 22,   31-33, 42, 48-49 | 22     Utilities <br>31-33     Manufacturing<br>42     Wholesale Trade<br>48-49     Transportation and Warehousing
 Medical | 62 | 62     Health Care and Social Assistance
-Office (other) | 51-56 | 51     Information<br>52     Finance and Insurance<br>53     Real Estate and Rental and Leasing<br>54     Professional, Scientific, and Technical Services<br>55     Management of Companies and Enterprises<br>56     Administrative and Support, Waste Management and Remediation   Services
+Office | 51-56 | 51     Information<br>52     Finance and Insurance<br>53     Real Estate and Rental and Leasing<br>54     Professional, Scientific, and Technical Services<br>55     Management of Companies and Enterprises<br>56     Administrative and Support, Waste Management and Remediation   Services
 Retail | 44-45 | 44-45     Retail Trade
 Service (other) | 71,721,81 | 71     Arts, Entertainment, and Recreation<br>721     Accommodation<br>81     Other Services (except Public Administration)
 Other Sector | 11,21,23 | 11     Agriculture, Forestry, Fishing and Hunting<br>21     Mining, Quarrying, and Oil and Gas Extraction<br>23     Construction
