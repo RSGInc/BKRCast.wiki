@@ -13,7 +13,7 @@ Then you can manually add `BKRCast_Toobox.mtbx` into modeller. Only need to do i
 based on current transit trip tables.
 
 ## Model Outputs
-1. **Export intersection plots**  
+1. **Export intersection plots**   
 Export intersection volume plot in batch mode. Use a node file as the input file. This file has only one column, with attribute name `node`, one node id per line.
 
 ## Matrix
