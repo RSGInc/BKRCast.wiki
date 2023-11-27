@@ -23,7 +23,7 @@ Compare one selected matrix in current databank with another selected matrix fro
 Compare all trip tables (mf1 .. mf25) between current databank and the selected external databank. There is no need to import external matrices into current databank. 
 1. **Export Matrices**  
 Export selected matrices to an external excel spreadsheet. Each matrix takes one worksheet. List of the matrices with descriptions are exported to readme tab as well.  
-1. ** Auto Trip Ends Density**  
+1. **Auto Trip Ends Density**  
 Calculate auto trip ends per square file. Generate worksheet to show the visual. Generate data table and `mo` matrices for easy data processing in EMME.  
 
 ## Network
