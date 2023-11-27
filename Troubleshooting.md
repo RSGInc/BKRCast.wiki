@@ -78,7 +78,7 @@ You need to make sure the synthetic population is not in 64-bit. Daysim only rea
 ## Daysim input string format error
 If Daysim is crashed when validating input files, you could see the similar error message below. Be aware that this error message looks very similar to the error message above but they are different.  
 ![image](https://github.com/bellevuewa/BKRCast/assets/23224185/7062efa3-7178-4e5b-9314-b56954e303a9)
-You need to make sure the parcel file attributes have correct data type. For example, all jobs, households, and TAZ should be integers.  
+You need to make sure the parcel file attributes have correct data type. For example, all jobs, households, and TAZ should be integers. After fix, rerun the accessibility.  
 
 ## Import error when running `update_data.py`
 When running `update_data.py` (a script inside daysim_summaries), it is possible to encounter a 'dll load failed' error.
