@@ -8,6 +8,7 @@ Here is list of some common problems faced by users:
 * [No_Flow_Change error in SkimsAndPaths.py](Troubleshooting#no_flow_change-error-in-skimsandpathspy)
 * [Modeller does not open](Troubleshooting#modeller-or-logbook-or-modeller-shell-does-not-open)
 * [Daysim memory access error](Troubleshooting#Daysim-memory-access-error)
+* [Daysim input string format error](Troubleshooting#daysim-input-string-format-error)
 * [Dll cannot be found when running update_data.py](Troubleshooting#import-error-when-running-update_datapy)
 
 ## Import Error: No module named inro.emme.desktop.app
@@ -73,6 +74,11 @@ In EMME 4.6.0, after pointing the python environment to anaconda, modeller or lo
 If Daysim is crashed because of memory access error when reading synthetic population file, you could see the similar error message as below. 
 ![daysim_memory_access_error](images/daysim_memory_access_error.png)
 You need to make sure the synthetic population is not in 64-bit. Daysim only reads 32-bit data from the synthetic population.  
+
+## Daysim input string format error
+If Daysim is crashed when validating input files, you could see the similar error message below. Be aware that this error message looks very similar to the error message above but they are different.  
+![image](https://github.com/bellevuewa/BKRCast/assets/23224185/7062efa3-7178-4e5b-9314-b56954e303a9)
+You need to make sure the parcel file attributes have correct data type. For example, all jobs, households, and TAZ should be integers.  
 
 ## Import error when running `update_data.py`
 When running `update_data.py` (a script inside daysim_summaries), it is possible to encounter a 'dll load failed' error.
