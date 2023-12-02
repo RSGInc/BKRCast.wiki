@@ -12,6 +12,10 @@ Then you can manually add `BKRCast_Toobox.mtbx` into modeller. Only need to do i
 1. **run transit assignment**  
 based on current transit trip tables.
 
+## Land Use
+1. **import land use**
+Import number of jobs and households by TAZ into mo matrices. Create a data table to present the total jobs, total hhs, job density and hh density. Meanwhile, four worksheets are created to visually display the four mo matrices.  
+
 ## Model Outputs
 1. **Export intersection plots**   
 Export intersection volume plot in batch mode. Use a node file as the input file. This file has only one column, with attribute name `node`, one node id per line.
@@ -58,7 +62,7 @@ In addition, VMT, VHT and VDT are also aggregated by link speed in 5mph interval
     ```
 1. `landuse_summary.py`  
 located in `scripts/summarize/standard` folder.  
-Summarize number of jobs by category and jurisdiction, subarea, and BKRCastTAZ; summarize number of households and persons by jurisdiction, subarea, BKRCastTAZ, and census block group. The outputs are exported to land_use_summary_report.xlsx.
+Summarize number of jobs by category and jurisdiction, subarea, and BKRCastTAZ; summarize number of households and persons by jurisdiction, subarea, BKRCastTAZ, and census block group. The outputs are exported to land_use_summary_report.xlsx. Summary of public off street parking spaces and cost are also generated.  
     ```
       landuse_summary.py -hp
       where:
