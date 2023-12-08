@@ -10,7 +10,7 @@ The BKRCast is more sensitive to land use density and mixed use than the old tri
 Both BKRCast and SoundCast use EMME for network procedures, DaySim for resident demand, and supplemental demand models for externals and trucks, among others. The BKRCast model differs from the SoundCast model in three ways:
   - BKRCast uses a BKR-specific zone system and networks; this zone system has more zones in the BKR region and fewer zones in the PSRC region.
   - BKRCast has four time periods (AM (6AM ~ 9 AM), MD (9AM ~ 330PM), PM(330PM ~ 630PM) , NT(630PM ~ 6AM)) for networks to reduce run times and data needs.
-  - BKRCast has more detailed auto and transit networks in BKR area.
+  - BKRCast has more detailed auto, transit, and bike networks in BKR area.
   - BRKCast uses ESD employment data as parcel file input for the outside of BKR area. It uses converted jobs from King County Assessor's data with job conversion factors by job category and density. However, home based employment can not be captured by King County Assessor's data so ESD employment data is used to cover this category in BKR area.
   - BKRCast is locally calibrated/validated.  
 
