@@ -1,4 +1,5 @@
-The BKRCast model geography is based on Soundcast regional travel demand model geography with focus on cities of Bellevue, Kirkland, and Redmond and their fringe area. Within BKR area, a PSRC TAZ is split into multiple smaller BKR TAZs; Outside of BKR area, multiple PSRC TAZs are aggregated into a bigger BKR TAZ. 
+The BKRCast model aligns its geographic scope with the Soundcast regional travel demand model, emphasizing the urban centers of Bellevue, Kirkland, and Redmond, along with their surrounding areas. In the BKR region, a PSRC TAZ is subdivided into several smaller BKR TAZs, while outside this region, multiple PSRC TAZs are combined into larger BKR TAZs.
+
 
 This section includes the following items:  
 - [TAZ Numbering](https://github.com/bellevuewa/BKRCast/wiki/TAZ-System#taz-numbering)
