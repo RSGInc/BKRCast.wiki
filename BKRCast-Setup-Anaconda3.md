@@ -16,6 +16,8 @@ b. Install pandana
 `conda install pandana --channel conda-forge`  
 c. Install service_identity  
 `conda install service_identity`  
+d. Install jenkspy  
+`conda install -c conda-forge jenkspy`  
 
 The BKRCast virtual environment folder is located in `[anaconda_installation_folder]\envs\BKRCast`.  
 
