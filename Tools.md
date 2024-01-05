@@ -15,6 +15,13 @@ based on current transit trip tables.
 ## Land Use
 1. **import land use**
 Import number of jobs and households by TAZ into mo matrices. Create a data table to present the total jobs, total hhs, job density and hh density. Meanwhile, four worksheets are created to visually display the four mo matrices.  
+Worksheets are saved in `Worksheets/Tables/Landuse` folder.
+
+2. **import land use growth**
+Import growth of jobs and household by TAZ into mo matrices. Create a data table to present the growth. Two worksheets (for jobs and households) are created to visually display growth.  
+Worksheets are saved in `Worksheets/Tables/Landuse Growth` folder.  
+![image](https://github.com/bellevuewa/BKRCast/assets/23224185/6db41849-1dc3-4005-ad0d-ecfd92de3cef)
+
 
 ## Model Outputs
 1. **Export intersection plots**   
