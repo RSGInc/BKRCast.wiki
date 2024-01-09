@@ -41,6 +41,8 @@ Calculate auto trip ends per square file. Generate worksheet to show the visual.
 1. **Generate a list of bus stop**
 1. **TM611**  
 Export turning movement volumes in table format, one intersection per line.
+1. **Auto Terminal Time**  
+Display auto terminal time at origin and destination. Terminal time are imported to mo and md matrices. Two worksheets are created and saved in `Worksheets/terminal_time/` folder.  
 
 # Scripts on Console Mode
 For the tools below, use `-h` option to read short help description.  
