@@ -26,7 +26,7 @@ d. Install jenkspy
 `conda install -c conda-forge jenkspy`  
 ![image](https://github.com/bellevuewa/BKRCast/assets/23224185/fdb64e26-f2ab-40ec-9d9f-c1e48b18c9b5)
 
-e. Install toml
+e. Install toml  
 `conda isntall -c conda-forge toml`  
 
 The BKRCast virtual environment folder is located in `[anaconda_installation_folder]\envs\BKRCast`.  
