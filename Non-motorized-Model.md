@@ -90,7 +90,9 @@ matrix name | Description |Data Source
 `mf'bkpt'`  |perceived travel time |bike model output
 `mf'bkat'`  |actual travel time    |bike model output
  
-The assigned link volume is saved in `@bvol`. 
+The assigned link volume is saved in `@bvol`.  
+**Bike mode is not available between 8PM and 7AM.**  
+
 
 
 
