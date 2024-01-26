@@ -80,7 +80,7 @@ type | Description
 40 |	Local
 50 |	Centroid connector
 60 |	Trail
-0  |	Others
+0  |	Others outside of BKR area
 
 ## @bkrlink
 @bkrlink flags links inside and outside of BKR area.  
