@@ -87,9 +87,12 @@ type | Description
 
 Value | Description
 ------|----------	
-0  |	Link not in BKR area
-1  |    Link in BKR area
-2  |	Link in BKR area and they are interfacing with PSRC's network 
+0  |	Link outside of BKR area
+1  |    Link in Bellevue
+2  |	Link in Kirkland
+3  |    Link in Redmond
+4  |    Link in BKR fringe area
+
 
 # Modes
 All SoundCast modes are transferred to BKRCast.  
