@@ -15,11 +15,11 @@ The following are recommended minimum software requirements for running the BKRC
 * Windows 7 or higher, 64-bit only
 
 ### Emme
-* Emme 4.2.3 or higher, with license capable of processing at least 1550 zones.
+* Emme 4.4 or higher, with license capable of processing at least 1550 zones.
 
 Emme is used to provide highway and transit network assignment and skimming procedures. Emme is also used to manipulate matrices of travel demand, and manage auto, transit and non-motorized networks.
 
-### Anaconda Python 2.7 or higher
+### Anaconda Python 3.7 or higher
 
 ### DaySim
 * Get the latest DaySim code from [here](https://github.com/bellevuewa/BKRCast)
