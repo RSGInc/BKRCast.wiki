@@ -8,7 +8,7 @@
 Save this [environment file](documents/BKRCast_py37_conda_environment.yml) to your current directory. Open the anaconda powershell prompt console from Start menu. Run the command line:  
 `conda env create --file BKRCast_py37_conda_environment.yml`  
 
-Installation from YML worked perfectly before. But recently it could create some potential issues. Based on our latest experience, we recommend the following procedure. Be aware that installations of 3b, 3c, and 3d could be slow. Be patient.  
+Installation from YML was previously seamlessly. But recent developments have introduced potential issues. Drawing from our latest experience, we  suggest adopting the following procedure. Note that the installations of 3b, 3c and 3d might exhibit slower speeds. Exercise patience during these steps.  
 
 a. Create virtual environment named BKRCast  
 `conda create --name BKRCast --clone base`  
@@ -46,7 +46,7 @@ If you want to exit the BKRCast virtual environment, run the command line:
 * Close Emme.
 
 ### Step 6: Change Windows system path environment variable.
-Right click the `Start` icon and choose `Settings`. To the right column, click `Advanced system settings`, then `Environment Variables`. Double click `Path` under `System variables` section.  Add the following paths to the path variable.  
+Right click the `Start` icon and select `Settings`. In the right column, click on `Advanced system settings`, followed by `Environment Variables`. Double click on `Path` under `System variables` section.  Incorporate the following paths into the path variable.  
         `C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin` 
 
 ![system_variable](images/system_variable.PNG)
@@ -76,10 +76,10 @@ If you encounter an error message saying **some dll is not loaded**, try this ad
 `set EMMEPATH=C:\Program Files\INRO\Emme\Emme 4\Emme-4.6.0`  
 `set PATH=%EMMEPATH%\programs;%EMMEPATH%\Python37\modeller;%PATH%`
 
-This batch file will enforce the python package search starts from emme installation otherwise some packages will not be found and unexpected errors will occur.  
+This batch file ensures that Python package search commence from EMME installation, preventing potential issues where certain packages might remain undiscovered, leading to unexpected errors.  
 
 
-Try to open emme modeler. If it opens without any issue, you have successfully set Ananconda BKRCast environmnet.
+Attempt to launch EMME modeler. If it opens smoothly without any complications, you have successfully configured teh Ananconda BKRCast environmnet.
 
 ## Optional software tools 
 ### Git 
