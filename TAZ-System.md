@@ -31,7 +31,7 @@ Station Dummy   |              |2        |1529..1530
 Total           |850           |1530     |
 
 ## TAZ Jurisdiction, Subarea, and Other Districts  
-**Subarea**1 to 14 represent subarea in Bellevue; 15 to 29 represent subarea in Kirkland; 30 to 40 represent subarea in Redmond, 41 to 50 represent fringe area.  
+**Subarea** 1 to 14 represent subareas in Bellevue; 15 to 29 represent subareas in Kirkland; 30 to 40 represent subareas in Redmond, 41 to 50 represent fringe area.  
 **Auto terminal** time is determined by subarea.  
 **BKRDistrict** is only used in **Daysim BKR customization**. See [BKR Customization](https://github.com/bellevuewa/DaySim/wiki/Daysim-Customization) for details.
 
