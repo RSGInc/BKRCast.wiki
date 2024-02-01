@@ -23,19 +23,21 @@ The following folders will be removed by this script.
 * `inputs/extra_attributes`
 * `inputs/observed`
 * `inputs/networks`
+* `inputs/landuse`
+* `inputs/pnr`
 * `projects`
 * `banks`
 * `daysim`
 * `working`
 * `inputs/popsim`
 
+
 The following files will be removed by the script.  
 * `inputs/6to9.h5`
 * `inputs/9to1530.h5`
 * `inputs/1530to1830.h5`
 * `inputs/1830to6.h5`
-* `inputs/buffered_parcels.txt`
-* `inputs/buffered_parcels.csv`
 
 ## Reset Project Folders
-When a model is copied to another location, the EMME model project files (`.imp`) are still linked to the databanks located in their original locations. To fix this issue, user can run `reset_project_folders.py` to rebuild EMME project folders, including relinking correct databanks to `.imp` files.  
+
+In situations where a model is duplicated to a different location, it is common for the EMME model project file (`.imp`) to maintain links to the original databank locations. To address this concern, user can execute the `reset_project_folders.py` script. This script is designed to reconstruct EMME project folders, ensuring the correct databanks are linked to the respective `*.imp` files. Running this script effectively resolves the issue of incorrect databank associations after the model has been copied.  
