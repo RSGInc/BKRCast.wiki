@@ -1,4 +1,4 @@
-BKRCast is based on PSRC's SoundCast and most of the inputs to BKRCast are borrowed from PSRC. The current synthetic population is also generated and provided by PSRC. The City will soon be able to run PopulationSim in house to generate synthetic population and allocate synthesized households to parcels through an in-house developed allocation tool. They are still in test stage.
+BKRCast is built on PSRC's SoundCast, leveraging many inputs borrowed from PSRC. the present synthetic population used in BKRCast is generated and supplied by PSRC. As part of future plan, the City is working towards the capability to independently run PopulationSim in-house. This would involve generating synthetic population and allocating synthesized households to parcels using in-house developed allocation tool. 
 
 * [Existing Process](https://github.com/RSGInc/BKRCast/wiki/Synthetic-Population#existing-process)
 * [Update Population](https://github.com/RSGInc/BKRCast/wiki/Synthetic-Population#update-population)
@@ -68,13 +68,12 @@ If SoundCast's zone system is used in re-generating the population, then the fin
 
 # PopulationSim
 
-[PopulationSim](https://github.com/RSGInc/populationsim), developed by RSG, is the latest implementation of population sythesizer. PSRC has its own forked version and our version is forked directly from RSG. PopulationSim will replace SynthPop as PSRC's primary population synthesizer and will be our primary synthesizer too.  
-  
-In BKRCast, PopulationSim is used to create synthetic population for not only base year, but also future years. We assume future population characteristics is same as of today. Although it is not as sophisticated as PSRC's approach, it does not require Urbansim modeling which simplifies overall synthesizing procedure.  
 
-Methodology-wise, there are some slight difference in creating a base year and future year synthetic population. In base year, households and population estimate from Small Area Estimates Program (SAEP) of State OFM is used as control totals, unless estimate is provided by local jurisdiction.   
+[PopulationSim](https://github.com/RSGInc/populationsim), developed by RSG, is the latest implementation of population sythesizer. PSRC has its own forked version and our implementation is forked directly from RSG. PopulationSim is set to replace SynthPop as primary population synthesizer for both SoundCast and BKRCast.  
 
-For a future year, we need to find out the household and population growth by parcel. Aggregate the growth to census block group level if necessary. From there run PopulationSim to create a set of synthesized population only for the growth. The newly created households can be easily allocated to parcels based on land use planning data. The future year synthetic population is formed by merging newly created population into base year population.   
+In BKRCast, PopulationSim takes on the role of generating synthetic population not only for the base year but also for future years. We make assumptions that future population characteristics remain consistent with the present. While our approach may not be as intricate as PSRC's, it eliminates the need for Urbansim modeling, streamlining the overall synthesizing procedure.  
+
+Methodologically, our approach involves deriving the number of household and persons by census blockgroup, drawing from SoundCast's base year and future year (RTP) synthetic population. Subsequently, we employ interpolation techniques on both ends to determine the number of household and persons for an intermediate horizon year. Inside BKR area, this interpolation is replaced with local housing estimates. Using this synthesized data as control total, we execute PopulationSim to generate a synthetic population that aligns with the characteristics of the intermediate horizon year. This method ensures a smooth and realistic transition between the base year and future year synthetic population, providing a coherent representation for the specified horizon year. Additionally, it remains consistent with our MPO assumptions for areas outside of BKR. 
 
 ## Synthetic Population for Base Year
 Below are the major steps to create a **base year** synthetic population from PopulationSim.  
