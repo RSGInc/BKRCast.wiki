@@ -1,8 +1,10 @@
-BKRCast creates EMME databanks for different time period from scratch through Python code. It creates EMME databanks, EMME project folders, and then constructs EMME models by importing networks and attributes into databanks. Basic extra attributes including traffic counts are also imported.  
+BKRCast employs Python scripts to generate EMME databanks for various time periods from the ground up. This process involves the creation of EMME databanks, the establishment of EMME project folders (and files), and the subsequent construction of EMME models. The code imports networks, attributes, and extra attributes, such as traffic counts, into the databanks to form a comprehensive modeling framework.  
 
-Network files including but not limited to attributes, functions and traffic counts, need to be created as part of network input files. Together with other files, they form BKRInputs to feed into BKRCast. All input files are saved in [`base_inputs`](https://github.com/bellevuewa/BKRCast/blob/63c1557c54985253f58144d72c08003c385c417e/input_configuration.py#L22) folder.  
+The network files, encompassing attributes, functions, and traffic counts, are essential components of the network input files. These files, in conjunction with other relevant data, collectively constitute BKRInputs, supplying the necessary input information to BKRCast. All input files are stored within [`base_inputs`](https://github.com/bellevuewa/BKRCast/blob/63c1557c54985253f58144d72c08003c385c417e/input_configuration.py#L22) folder.  
 
-To keep network consistent between different horizon years and scenarios, we decide to manage the auto, transit and non-motorized network in one EMME database named network master database. All future projects (with different opening year) are coded in one scenario. Project attributes are recorded as current values (prefix @exist_) and improved values (prefix @imp_). A EMME modeler tool named [Populate Network](https://github.com/bellevuewa/BKRCast_Tools/blob/master/PopulateNetworkV2.py) is used to generate networks input files and attributes for four different time periods. **That means if we need to modify model network, we always go to this master database for modification. Then run the utility tool to populate a new set of network files.** 
+To ensure consistency across different horizon year and scenarios, we have opted to manage the auto, transit, and non-motorized network within a centralized EMME database known as the 'network master database'. All upcoming projects, irrespective of their opening year, are categorized under a single scenario. Project attributes are meticulously documented, capturing both current values (prefixed with @exist_) and improved values (prefixed with @imp_).  
+
+For any modifications to the model network, the established protocol involves accessing the master database. Subsequently, the [`Populate Network`](https://github.com/bellevuewa/BKRCast/blob/develop/scripts/modeller/Master_network_only/PopulateNetwork2.py) and [`Export Extra Attributes`](https://github.com/bellevuewa/BKRCast/blob/develop/scripts/modeller/Master_network_only/ExportAllAttributes.py) tool, designated by EMME modeler, are employed. These utility tools effectively generate network input files and attribute files for various time periods. In essence, any modifications to the model network are centralized in the master database, and the `Population Network` tool is then executed and followed by `Export Extra Attributes` to produce a new set of network and attribute files accordingly. This streamlined process ensures that the network remains synchronized across different temporal scopes and scenarios. 
 
 # Network Master Database
 
@@ -26,21 +28,68 @@ Attribute | Description
 `@project_year`  | project year (for auto mode only)
 
 @tolllane/@exist_hot/@imp_hot values:  
-1:I405 north section, leaving Bel  
-2: I405 north section, going Bel  
-3: I405 south section, leaving Bel  
-4: I405 south section, going Bel  
+1: I405 north section, leaving Bellevue downtown  
+2: I405 north section, going Bellevue downtown  
+3: I405 south section, leaving Bellevue downtown  
+4: I405 south section, going Bellevue downtown  
 5: HOV  
 6: HOV2+ free (for SR167) 
 
-The existing condition refers to Year 2014. When a future project becomes available, it should be coded in the master database with the attributes listed above.  
+## Node
+When creating a new node, need to make sure the following attributes are correct:  
+`@bkrnode`
 
-VDF cannot be zero. Therefore, if a link is created for a future year, its @exist_vdf value should be set to 24. The function of vdf 24 makes sure the travel time is high enough so that no trip would be assigned on those links. 
+## Links
+When creating a new auto link, need to make sure the following attributes **shouldn't** be zeros, or have blanks or default values):  
+`@exist_vdf`, `@imp_vdf`, `length`, `mode`, `type`, `@class`      
+`@exist_lanes`, `@imp_vdf`
+`@exist_speed`, `@imp_speed`  
+`@exist_lanecap`, `@imp_lanecap`  
+`@exist_biketype`, `@imp_biketype`  
+ 
 
-Slight difference does exist in auto network between each time period, due to I-5 reversible lanes. @revlane is used to flag reversible lanes, where 1 is for northbound and 2 is for southbound.  
+the following attributes, in general, **should be zeros**, unless we have counts on that specific link:  
+`@slid`, `@slcnt_pm_2014`, `@slcnt_am_2014`, `@slcnt_pm_2018`, `@slcnt_am_2018`  
+`@local_cnts_pm_2014`, `@local_cnts_am_2014`, `@local_cnts_pm_2014`, `@local_cnts_am_2018`  
+`@slcnt_md_2014`, `@local_cnts_md_2014`  
+`@kirkland_slid`  
+`@red_tube_cnt_tag`, `@red_tubecnt_am_2018`, `@red_tubecnt_pm_2018`  
+`@revlane`, `@revlane_cap`  
+`@rdly`    
 
-Link shape should be coded as well.  
 
+values of the following attributes are dependent on locations:  
+`@bkrlink`, `@subarea`, `@belcbd`, `@exist_hot`, `@imp_hot`        
+
+## Transit Line
+A comparable approach is employed in transit line coding to encompass all forthcoming transit lines. The pertinent attributes for transit lines are outlined below. This ensures a consistent and systematic method for incorporating future transit developments into the modeling framework.  
+
+Attribute | Description
+----------|------------
+ut1 | AM headway
+ut2 | MD headway
+ut3 | PM headway
+@nihdwy | NI headway
+@tstart | start year
+@tend | end year
+
+
+@tactive is only used for flagging transit lines that would be active in horizon year when network is populated, and **there is no need to manually update its values**.   
+
+## Base Year
+The existing condition, denoted as Year 2014, serves as the reference point. As future projects emerge, they should be encoded in the master database, incorporating the specified attributes.  
+
+## VDF
+To ensure that VDF remains nonzero, the `@exist_vdf` value for a link created in a future year should be set to 24. VDF 24 guarantees a sufficiently high travel time, preventing any trips from being assigned to those links.  
+
+## Reversible Lanes on I-5
+It is important to note a slight variation in the auto network across each time of day, primarily attributed to the presence of I-5 reversible lanes, The attribute `@revlane` serves to flag these reversible lanes, with 1 indicating northbound and 2 indicating southbound. 
+
+## Link Shape 
+
+The coding of link shape is imperative for accurate representation in the model. All these considerations collectively contribute to a comprehensive and nuanced modeling approach.  
+
+## Network Files
 File  | Description| Inputs Folder
 ------|------------|------------ 
 am_transit.in | AM transit network | `[base_inputs]/networks`
@@ -72,46 +121,4 @@ Attributes can be exported by another utility [Export Attributes](https://github
 
 Exceptions:  
 1. As of EMME 4.3.5, outputs from function export tool cannot be imported back by import tool. INRO is aware of this problem and a fix is coming in the upcoming update. Before the fix, EMME console mode should be used to export functions.  
-
-## Transit Line Coding
-Similar approach is used in transit line coding to include all future transit lines. The relevant attributes are listed below.  
-
-Attribute | Description
-----------|------------
-ut1 | AM headway
-ut2 | MD headway
-ut3 | PM headway
-@nihdwy | NI headway
-@tstart | start year
-@tend | end year
-
-
-@tactive is only used for flagging transit lines that would be active in horizon year when network is populated, and **there is no need to manually update its values**.   
-
-# Key points in master database update  
-## Node
-When creating a new node, need to make sure the following attributes are correct:  
-`@bkrnode`
-
-## Links
-When creating a new auto link, need to make sure the following attributes **shouldn't** be zeros, or have blanks or default values):  
-`@exist_vdf`, `@imp_vdf`, `length`, `mode`, `type`, `@class`      
-`@exist_lanes`, `@imp_vdf`
-`@exist_speed`, `@imp_speed`  
-`@exist_lanecap`, `@imp_lanecap`  
-`@exist_biketype`, `@imp_biketype`  
- 
-
-the following attributes, in general, **should be zeros**, unless we have counts on that specific link:  
-`@slid`, `@slcnt_pm_2014`, `@slcnt_am_2014`, `@slcnt_pm_2018`, `@slcnt_am_2018`  
-`@local_cnts_pm_2014`, `@local_cnts_am_2014`, `@local_cnts_pm_2014`, `@local_cnts_am_2018`  
-`@slcnt_md_2014`, `@local_cnts_md_2014`  
-`@kirkland_slid`  
-`@red_tube_cnt_tag`, `@red_tubecnt_am_2018`, `@red_tubecnt_pm_2018`  
-`@revlane`, `@revlane_cap`  
-`@rdly`    
-
-
-values of the following attributes are dependent on locations:  
-`@bkrlink`, `@subarea`, `@belcbd`, `@exist_hot`, `@imp_hot`        
 
