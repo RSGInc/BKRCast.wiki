@@ -8,7 +8,7 @@
 Save this [environment file](documents/BKRCast_py37_conda_environment.yml) to your current directory. Open the anaconda powershell prompt console from Start menu. Run the command line:  
 `conda env create --file BKRCast_py37_conda_environment.yml`  
 
-Installation from YML was previously seamlessly. But recent developments have introduced potential issues. Drawing from our latest experience, we  suggest adopting the following procedure. Note that the installations of 3b, 3c and 3d might exhibit slower speeds. Exercise patience during these steps.  
+Installation from YML was previously seamlessly. But recent developments have introduced potential issues. From our latest experience, we suggest adopting the following procedure. Note that the installations of 3b, 3c and 3d might exhibit slower speeds. Exercise patience during these steps.  
 
 a. Create virtual environment named BKRCast  
 `conda create --name BKRCast --clone base`  
