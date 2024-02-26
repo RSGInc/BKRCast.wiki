@@ -174,7 +174,7 @@ Column | Description
 -------|--------------
 inode  | EMME link inode
 jnode  | EMME link jnode
-@bkfac | bike type `@biketype`
+@bkfac | bike type `@biketype`. This field will be updated in `bike_model.py`.
 @upslp | bike lane slope (+ uphill, - downhill)
 
 _Location: `[base_inputs]/bikes`_
