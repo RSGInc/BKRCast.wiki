@@ -63,6 +63,7 @@ The sip.pyd would create conflicts with emme 4.6 installation. As a workaround j
 
 ### Step 9: Test
 Open anaconda powershell prompt window.  Run the following command lines.  
+_Attention: Anaconda may automatically create a shortcut to the BKRCast virtual environment. Do not use it. It may or may not work. Always start from Anaconda prompt window._  
 `conda activate BKRCast`  
 `cd d:\`  
 `python`  
