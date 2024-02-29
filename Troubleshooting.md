@@ -10,6 +10,7 @@ Here is list of some common problems faced by users:
 * [Daysim memory access error](Troubleshooting#Daysim-memory-access-error)
 * [Daysim input string format error](Troubleshooting#daysim-input-string-format-error)
 * [Dll cannot be found when running update_data.py](Troubleshooting#import-error-when-running-update_datapy)
+* [How to debug an EMME modeller tool](Troubleshooting/#how-to-debug-an-emme-modeller-tool)
 
 ## Import Error: No module named inro.emme.desktop.app
 An incomplete Python setup is often the cause of this error. See python setup instructions [here](https://github.com/RSGInc/BKRCast/wiki/BKRCast%20Setup#anaconda-python).  
@@ -89,6 +90,17 @@ This is likely caused by pywin32 version conflict. The easy solution is run this
 
 Be sure to include version number when installing xlrd. Newer version of xlrd does not support Excel xlsx format.  
 
+## How to debug an EMME modeller tool
+Follow this steps to debug an EMME modeller tool.  
+Step 1:
+![image](https://github.com/bellevuewa/BKRCast/assets/23224185/7b714869-0948-479a-8d88-7078dd3dc211)
+Step 2: 
+![image](https://github.com/bellevuewa/BKRCast/assets/23224185/cadce45a-3d8c-4013-abad-c164fb88ab04)
+Step 3:
+![image](https://github.com/bellevuewa/BKRCast/assets/23224185/66de183b-54d3-40be-8e56-b6e31155546e)
+Step 4:  
+Open the tool you want to debug. Click the run button on VS IDE.  
+_You may need to set break point in your VS IDE._
 
 
 
