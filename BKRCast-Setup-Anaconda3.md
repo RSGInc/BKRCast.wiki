@@ -13,6 +13,9 @@ Installation from YML was previously seamlessly. But recent developments have in
 a. Create virtual environment named BKRCast  
 `conda create --name BKRCast --clone base`  
 `conda activate BKRCast`   
+
+The BKRCast virtual environment folder is located in `[anaconda_installation_folder]\envs\BKRCast`.  
+
 b. Install pandana  
 `conda install pandana --channel conda-forge`  
 ![image](https://github.com/bellevuewa/BKRCast/assets/23224185/0adc88d1-9f6e-4b40-a474-ecf9bd0293a9)
@@ -27,9 +30,10 @@ d. Install jenkspy
 ![image](https://github.com/bellevuewa/BKRCast/assets/23224185/fdb64e26-f2ab-40ec-9d9f-c1e48b18c9b5)
 
 e. Install toml  
-`conda isntall -c conda-forge toml`  
+`conda install -c conda-forge toml`  
 
-The BKRCast virtual environment folder is located in `[anaconda_installation_folder]\envs\BKRCast`.  
+f. Install pyright
+`conda install -c conda-forge pyright`  
 
 ### Step 4: Activate the virtual environment by using this command line:  
 `conda activate BKRCast`  
