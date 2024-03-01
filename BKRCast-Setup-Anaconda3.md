@@ -1,6 +1,6 @@
 
 ## System Setup
-### Step 1: Install EMME4.6 64-bit 
+### Step 1: Install EMME4.7 64-bit 
 ### Step 2: Install Anaconda 3
 * Download Anaconda 3 from [Anaconda3-2020.02-Windows-x86_64.exe](https://repo.anaconda.com/archive/Anaconda3-2020.02-Windows-x86_64.exe). 
 * Install Anaconda 3. 
