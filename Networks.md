@@ -21,6 +21,17 @@ PSRC Nodes (+10996) | New ID in BKRCast Model
 61814               |8397
 62152               |9590
 
+## @bkrnode
+Flag for nodes inside and outside of BKR area.
+
+value | description
+------|-------------
+1     | Bellevue
+2     | Kirkland
+3     | Redmond
+4     | Rest of King County
+0     | Outside of King County
+
 # Link
 Capacity per hour per lane is stored in ul1. Speed is saved in ul2. ul3 is not in use in BKRCast.  
 **Many link attributes are only available for BKR area. Do not apply these attributes to the external area.**  
