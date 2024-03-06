@@ -87,11 +87,12 @@ type | Description
 
 Value | Description
 ------|----------	
-0  |	Link outside of BKR area
+0  |	Link outside of King County
 1  |    Link in Bellevue
 2  |	Link in Kirkland
 3  |    Link in Redmond
 4  |    Link in BKR fringe area
+5  |    Link in rest of King County
 
 
 # Modes
