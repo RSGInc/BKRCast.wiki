@@ -188,10 +188,10 @@ The script generates intrazonal volumes, lane-miles/VMT/VHT/VHD by jurisdiction,
 Located in `scripts/summarize/standard` folder.  
 The script calculates vehicle emissions in Cities of Bellevue, Kirkland, Redmond and rest of King County area. Output files are saved in `outputs/emissions` folder. Need to run `network_summary.py` first to ensure model outputs are updated.
 
-```
+    ```
     scripts/summarize/standard/emissions.py -h -f
       -h: help
       -f: output file name (Excel file).
-```
+    ```
 
 
