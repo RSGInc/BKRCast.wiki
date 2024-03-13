@@ -33,6 +33,7 @@
   - [[Auxiliary Models]]
   - [[TNC Mode]]
   - [[Other Assumptions]]
+  - [[Emission Calculation]]
   - [[View Outputs]]
   - [[Upgrade to a New Base Year]]
 - Model Directory
