@@ -105,7 +105,15 @@ Value | Description
 4  |    Link in BKR fringe area
 5  |    Link in rest of King County
 
+## @facility_moves
+Used in emission calculation.
 
+Value | Description
+------|------------
+0 | all roadway segments outside of King County
+4 | highway with restricted access (`vdf <= 3`) 
+5 | highway open access (all other roadway segments inside King County)
+  
 # Modes
 All SoundCast modes are transferred to BKRCast.  
 
