@@ -48,19 +48,19 @@ Display auto terminal time at origin and destination. Terminal time are imported
 For the tools below, use `-h` option to read short help description.  
   
 1. `reset_project_folders.py`   
-located in project root folder. 
+Located in project root folder. 
 After a model is copied to different location, EMME databanks are still linked to the old locations in EMME project files. This tool is able to update project files with correct EMME databank locations by rebuilding project files.  
 
 2. `reset_model_structure.py`  
-located in project root folder.  
+Located in project root folder.  
 Reset the model file structure to the minimal by removing **all** files and folders created by model, 
 
 3. `build_toolbox.py`  
-located in project root folder.  
+Located in project root folder.  
 Build the modeller toolbox through the command line. The toolbox may need to be manually linked to the Modeller.  
 
 4. `calculate_daily_VMT.py`  
-located in `scripts/summarize/standard` folder.  
+Located in `scripts/summarize/standard` folder.  
 This script is used to calculate VMT, VHT and VDT in different time of day and then aggregated to daily metrics. The metrics are aggregated to subareas flagged by an extra link attribute. The default attribute is `@bkrlink`. User can define own attribute to tag links.  
 In addition, VMT, VHT and VDT are also aggregated by link speed in 5mph interval, to match emission factors from Move. The output file is saved in `outputs/network/system_metrics.txt`.
     ```
@@ -70,7 +70,7 @@ In addition, VMT, VHT and VDT are also aggregated by link speed in 5mph interval
       -t: customized extra link attribute for link tagging
     ```
 1. `landuse_summary.py`  
-located in `scripts/summarize/standard` folder.  
+Located in `scripts/summarize/standard` folder.  
 Summarize number of jobs by category and jurisdiction, subarea, and BKRCastTAZ; summarize number of households and persons by jurisdiction, subarea, BKRCastTAZ, and census block group. The outputs are exported to land_use_summary_report.xlsx. Summary of public off street parking spaces and cost are also generated.  
     ```
       landuse_summary.py -hp
@@ -80,7 +80,7 @@ Summarize number of jobs by category and jurisdiction, subarea, and BKRCastTAZ; 
     ```
 
 1. `network_volume_validation.py`  
-located in `scripts/summarize/standard` folder.  
+Located in `scripts/summarize/standard` folder.  
 This program will save model volumes and counts at screenline locations to external Excel file, and save scatter plots and calculate linear regression as well. Screenlines and counts are defined in a json file, which usually resides in the root project folder.  
 Two predefined json files are for 2014 and 2018 base year.
     ```
@@ -90,7 +90,7 @@ Two predefined json files are for 2014 and 2018 base year.
       -i: json file for screenline and count definition. Default is screenline_2014.json. 
 
 1. `pacalculator.py`  
-located in `scripts/summarize/standard` folder.  
+Located in `scripts/summarize/standard` folder.  
 This program is used to calculate person trip ends aggregated by origin and destination taz. The results are saved in an outputs/named scenario_name_daily_person_trips_by_OD.txt.  
     ```
     Inside the output file:  
@@ -109,7 +109,7 @@ This program is used to calculate person trip ends aggregated by origin and dest
     ```
 
 1. `summarize_daysim_hhs_and_persons.py`  
-located in `scripts/summarize/standard` folder.  
+Located in `scripts/summarize/standard` folder.  
 Summarize demographic information (household and person) in standard locations and customized locations using finalized synthetic population output from daysim.  
 Household summary always includes jurisdiction, subarea and TAZ level report. If any option is used, it is an addition to the household summary report. Person summary only includes regional and Bellevue, plus customized location if it is specified in the option.
     ```
@@ -124,7 +124,7 @@ Household summary always includes jurisdiction, subarea and TAZ level report. If
             Kirkland
     ```
 1. `tour_mode_share_calculator.py`  
-located in `scripts/summarize/standard` folder.  
+Located in `scripts/summarize/standard` folder.  
 Calculate mode share from tours in a defined subarea and time period. Region wide is the default if no subarea is specified. Daily is the default if no time period is specified.  
     ```
     tour_mode_share_calculator.py -h -o <output_file> -s <subarea_definition_file> -t <time period> --stime <start_time> -- etime <end_time> subarea_code
@@ -143,7 +143,7 @@ Calculate mode share from tours in a defined subarea and time period. Region wid
           'Redmond':   Redmond
     ```
 1. `trip_mode_share_calculator.py`  
-located in `scripts/summarize/standard` folder.  
+Located in `scripts/summarize/standard` folder.  
 Calculate mode share from trips in a defined subarea and time period. Region wide is the default if no subarea is specified. Daily is the default if no time period is specified.
     ```
     trip_mode_share_calculator.py -h -i <input_file> -o <output_file> -s <subarea_definition_file> -t <time period> --stime <start_time> -- etime <end_time> subarea_code
@@ -165,7 +165,7 @@ Calculate mode share from trips in a defined subarea and time period. Region wid
 
 
 1. `equity.py`  
-located in `scripts/summarize/calibration` folder.  
+Located in `scripts/summarize/calibration` folder.  
 This script is used to generate demographic report and equity report. Demographic data is saved in demographic_report.xlsx. Equity data is saved in equity_report.xlsx. Both files are located in outputs/summary folder.  
 The following files are used in generating reports.  
     *_household.tsv  
@@ -177,3 +177,21 @@ The following files are used in generating reports.
       -h: help
       -i: name of an alternative trip file to be used in this tool. Default file path is outputs/daysim.
     ```
+1. `network_summary.py`  
+Located in `scripts/summarize/standard` folder.  
+The script generates intrazonal volumes, lane-miles/VMT/VHT/VHD by jurisdiction, facility type, and user class. It also generates transit OD trip table for selected transit lines, daily boarding by stops and by selected lines, daily boarding by LRT, transit transfer, and number of household/jobs within  1/4 mile radius of transit stops.  
+    ```
+    scripts/summarize/standard/network_summary.py
+    ```
+
+1. `emissions.py`
+Located in `scripts/summarize/standard` folder.  
+The script calculates vehicle emissions in Cities of Bellevue, Kirkland, Redmond and rest of King County area. Output files are saved in `outputs/emissions` folder. Need to run `network_summary.py` first to ensure model outputs are updated.
+
+```
+    scripts/summarize/standard/emissions.py -h -f
+      -h: help
+      -f: output file name (Excel file).
+```
+
+
