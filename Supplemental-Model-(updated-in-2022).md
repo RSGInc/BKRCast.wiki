@@ -168,6 +168,8 @@ Operating cost for medium and heavy trucks are set to 99 cents per mile in 2010,
 
 Truck(medium and heavy trucks) daily generalized cost skim is computed by averaging am and pm truck generalized cost skims, and daily distance skim is by averaging am and pm distance skims. Both cost and distance are used in calculating impedance.  
 
+Light trucks is no longer included in the truck model. Instead, their activities are now covered by recent travel surveys. Light truck becomes part of daysim modeling.  
+
 Truck impedance is calculated using the following equation:  
 `impedance = exp(distribution_coeff * (generated_cost + distance * operating_cost + value_of_time)`  
 
