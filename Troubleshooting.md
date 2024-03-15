@@ -10,6 +10,7 @@ Here is list of some common problems faced by users:
 * [Daysim memory access error](Troubleshooting#Daysim-memory-access-error)
 * [Daysim input string format error](Troubleshooting#daysim-input-string-format-error)
 * [Dll cannot be found when running update_data.py](Troubleshooting#import-error-when-running-update_datapy)
+* [Daysim error object mf'bkpt' doesn't exist](Troubleshooting#daysim-error-object-mfbkpt-doesnt-exist)
 * [How to debug an EMME modeller tool](Troubleshooting/#how-to-debug-an-emme-modeller-tool)
 
 ## Import Error: No module named inro.emme.desktop.app
