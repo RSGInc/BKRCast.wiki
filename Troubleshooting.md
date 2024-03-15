@@ -90,6 +90,12 @@ This is likely caused by pywin32 version conflict. The easy solution is run this
 
 Be sure to include version number when installing xlrd. Newer version of xlrd does not support Excel xlsx format.  
 
+## Daysim error: object 'mfbkpt' doesn't exist
+![image](https://github.com/bellevuewa/BKRCast/assets/23224185/54dd0473-e763-4701-b1d2-c7194410bcf1)
+
+This error is caused by missing of matrix mf'bkpt'.  
+The general way to fix this error is to set [`run_skims_and_paths_seed_trips`](https://github.com/bellevuewa/BKRCast/blob/b03b374e2fb0f8cb1ab9d6659af23ff30e39f4d7/input_configuration.py#L43) to True and rerun `run_bkrcast.py`. If you are confident the model structure remains unchange, run `scripts/bikes/bike_model.py` before `run_bkrcast.py`. The bike model will generate the missing matrix `mf'bkpt'`.  
+
 ## How to debug an EMME modeller tool
 Follow this steps to debug an EMME modeller tool.  
 Step 1:
