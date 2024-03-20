@@ -93,7 +93,7 @@ The file is ASCII delimited with a header record.
 |tour	|1 – 99	|The tour sequence within the person-day 
 |jtindex	|0 – 99	|Links to the sequence number of the tour in the JointTour file records for the HouseholdDay; only relevant for the H version of the models
 |parent	|0 - 99	|If it is a work-based subtour, then the “tour” sequence number of the “parent” work tour, otherwise 0
-|subtours	|0 - 99	|For home-based work tours, the number of work-based subtours made from the work activity of that tour
+|subtrs	|0 - 99	|For home-based work tours, the number of work-based subtours made from the work activity of that tour
 |pdpurp	|1 - 9	|The tour primary destination purpose (1=work, 2=school, 3=escort, 4=personal business (& medical), 5=shopping, 6=meal, 7=social (& recreation), 8=recreation (H version only), and 9=medical (H version only)
 |tlvorig	|0 - 1439	|The time leaving the (sub)tour origin, in minutes after midnight
 |tardest	|0 - 1439	|The time arriving at the (sub)tour destination, in minutes after midnight
