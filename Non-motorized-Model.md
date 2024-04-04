@@ -87,8 +87,8 @@ Bike volume are assigned to bike network through EMME's extended transit assignm
 matrix name | Description |Data Source 
 ------------|-------------|------------
 `mf'bike'`  |bike demand  | Daysim output
-`mf'bkpt'`  |perceived travel time |bike model output
-`mf'bkat'`  |actual travel time    |bike model output
+`mf'bkpt'`  |perceived travel time |bike model output (from assignment)
+`mf'bkat'`  |actual travel time    |bike model output (from skimming)
  
 The assigned link volume is saved in `@bvol`.  
 **Bike mode is not available between 8PM and 7AM.**  
