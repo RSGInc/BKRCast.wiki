@@ -16,7 +16,7 @@ a. Create virtual environment named BKRCast
 
 The BKRCast virtual environment folder is located in `[anaconda_installation_folder]\envs\BKRCast`.  
 
-b. Install geopandas
+b. Install geopandas  
 `pip install geopandas`  
 Need to install `geopandas` through pip.  
 
