@@ -34,7 +34,9 @@
   - [[TNC Mode]]
   - [[Other Assumptions]]
   - [[Emission Calculation]]
-  - [[View Outputs]]
+  - View Outputs
+    - [[Tools]]
+    - [[EMME Databank]]
   - [[Upgrade to a New Base Year]]
 - Model Directory
   - [[Master Directory]]
@@ -52,7 +54,6 @@
 # Utilities
 - [[SoundCast to BKRCast]]
 - [Convert Markdown to MSWord](https://github.com/RSGInc/BKRCast/wiki/Markdown-to-MSWord )
-- [[Tools]]
 - [[Troubleshooting]]
 
 # Model Platforms
