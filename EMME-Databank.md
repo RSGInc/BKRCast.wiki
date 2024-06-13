@@ -1,0 +1,44 @@
+# Auto Traffic
+## Link Extra Attributes
+
+Field   Name | Description | Vehicle   Classification
+-- | -- | --
+@svtl1 | SOV toll income level 1 | passenger car
+@svtl2 | SOV toll income level 2 | passenger car
+@svtl3 | SOV toll income level 3 | passenger car
+@svnt1 | SOV no toll income level 1 | passenger car
+@svnt2 | SOV no toll income level 2 | passenger car
+@svnt3 | SOV no toll income level 3 | passenger car
+@h2tl1 | HOV2 toll income level 1 | passenger car
+@h2tl2 | HOV2 toll income level 2 | passenger car
+@h2tl3 | HOV2 toll income level 3 | passenger car
+@h2nt1 | HOV2 no toll income level 1 | passenger car
+@h2nt2 | HOV2 no toll income level 2 | passenger car
+@h2nt3 | HOV2 no toll income level 3 | passenger car
+@h3tl1 | HOV3+ toll income level 1 | passenger car
+@h3tl2 | HOV3+ toll income level 2 | passenger car
+@h3tl3 | HOV3+ toll income level 3 | passenger car
+@h3nt1 | HOV3+ no toll income level 1 | passenger car
+@h3nt2 | HOV3+ no toll income level 2 | passenger car
+@h3nt3 | HOV3+ no toll income level 3 | passenger car
+@lttrk | light truck volume (obsolete) (| light truck (obsolete)
+@mveh | medium truck volume | medium truck
+@hveh | heavy truck volume | heavy truck
+@tveh | total vehicle volume | all vehicles
+@metrk | medium truck in PCE | medium truck
+@hvtrk | heavy truck in PCE | heavy truck
+@trnv3 | bus in PCE | heavy truck
+@bveh  | bus volume | heavy truck
+@bvol | bike volume | bike
+
+### Total Vehicle Volume
+`@tveh = @svtl1 + @svtl2 + @svtl3 + @svnt1 + @svnt2 + @svnt3 + @h2tl1 + @h2tl2 + @h2tl3 + @h2nt1 + @h2nt2 + @h2nt3 + @h3tl1
+                                    + @h3tl2 + @h3tl3 + @h3nt1 + @h3nt2 + @h3nt3 + @lttrk + @mveh + @hveh + @bveh`  
+### Bus Volume
+`@bveh = @trnv3 / 2.0`  
+
+### Truck Volume
+`@mveh = @metrk / 1.5`  
+`@hveh = @hvtrk / 2.0`  
+
+
