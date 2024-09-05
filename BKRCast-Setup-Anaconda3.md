@@ -3,7 +3,7 @@
 ### Step 1: Install EMME4.7 64-bit 
 ### Step 2: Install Anaconda 3
 * Download Anaconda 3 from [Anaconda3-2020.02-Windows-x86_64.exe](https://repo.anaconda.com/archive/Anaconda3-2020.02-Windows-x86_64.exe). 
-* Install Anaconda 3. 
+* Install Anaconda 3. Use all default settings. 
 ### Step 3: create a virtual environment named BKRCast  
 Save this [environment file](documents/BKRCast_py37_conda_environment.yml) to your current directory. Open the anaconda powershell prompt console from Start menu. Run the command line:  
 `conda env create --file BKRCast_py37_conda_environment.yml`  
