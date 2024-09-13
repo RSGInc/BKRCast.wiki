@@ -5,9 +5,6 @@
 * Download Anaconda 3 from [Anaconda3-2020.02-Windows-x86_64.exe](https://repo.anaconda.com/archive/Anaconda3-2020.02-Windows-x86_64.exe). 
 * Install Anaconda 3. Use all default settings. 
 ### Step 3: create a virtual environment named BKRCast  
-Save this [environment file](documents/BKRCast_py37_conda_environment.yml) to your current directory. Open the anaconda powershell prompt console from Start menu. Run the command line:  
-`conda env create --file BKRCast_py37_conda_environment.yml`  
-
 We used to install from YML. But recent developments have introduced potential issues. **From our latest experience, we recommend the following procedure. Note that the installations of 3b, 3c and 3d might exhibit slower speeds.** Exercise patience during these steps.  
 
 a. Create virtual environment named BKRCast  
