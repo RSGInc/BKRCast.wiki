@@ -36,6 +36,9 @@ f. Install toml
 g. Install pyright
 `conda install -c conda-forge pyright`  
 
+h. Install PyQt  
+`conda install pyqt=5.9.2`  
+
 ### Step 4: Activate the virtual environment by using this command line:  
 `conda activate BKRCast`  
 If you want to exit the BKRCast virtual environment, run the command line:  
