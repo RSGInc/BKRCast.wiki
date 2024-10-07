@@ -76,9 +76,29 @@ _Attention: Anaconda may automatically create a shortcut to the BKRCast virtual 
 `cd d:\`  
 `python`  
 `import inro.emme.desktop.app`  
-`import inro.modeller`   
-If no error message is popped up, it means you have successfully installed emme packages in anaconda.  
+`import inro.modeller`  
+`import geopandas`  
+`import fiona`  
+If no error message appears, the Emme packages have been successfully installed in anaconda.  
 
+**Errors Related to "module os has no attribute 'add_dll_directory'"**  
+You might encounter an error similar to the following:  
+![image](https://github.com/user-attachments/assets/ce1f4ea6-50d8-425b-8aaa-95acdda036c1)  
+The error is most likely caused by incompatibility with fiona. The compatible version is 1.8.5. To verify, run the following command in BKRCast virtual environment.  
+`conda list fiona`  
+
+If fiona is version 1.9.6 or newer, it confirms the incompatibility. To resolve this issue, follow these steps:  
+`pip uninstall fiona`  
+`pip install fiona==1.8.5`
+
+If you see messages like the ones in this screenshot, it means fiona 1.8.5 is already installed somewhere (likely as part of EMME installation). In this case, you can skip the fiona installation step. 
+![image](https://github.com/user-attachments/assets/1c75f5fd-ea07-4d04-9393-7f7e2654db51)
+
+Now you can test it in BKRCast virtual environment again.  
+`python`
+`import fiona`
+
+**Errors Related to 'Some dll is not loaded'**  
 If you encounter an error message saying **some dll is not loaded**, try this additional step below:
 * Create a text file named `set_path_for_BKRCast.bat` in the root directory of D drive. 
 * Add the following two lines to this batch file.  
@@ -86,6 +106,7 @@ If you encounter an error message saying **some dll is not loaded**, try this ad
 `set PATH=%EMMEPATH%\programs;%EMMEPATH%\Python37\modeller;%PATH%`
 
 This batch file ensures that Python package search commence from EMME installation, preventing potential issues where certain packages might remain undiscovered, leading to unexpected errors.  
+
 
 
 Attempt to launch EMME modeler. If it opens smoothly without any complications, you have successfully configured teh Ananconda BKRCast environmnet.
