@@ -53,7 +53,7 @@ If you want to exit the BKRCast virtual environment, run the command line:
 * Go to BKRCast virutal environment `BKRCast\Lib\site-packages`. Verify emme.pth file has been copied to this location. Otherwise, manually copy this file [Emme Path]\emme.pth to `env\BKRCast\Lib\site-packages`.
 * Close Emme.
 
-### Step 6: Change Windows system path environment variable.
+### Step 6: Change Windows system path environment variable
 Right click the `Start` icon and select `Settings`. In the right column, click on `Advanced system settings`, followed by `Environment Variables`. Double click on `Path` under `System variables` section.  Incorporate the following paths into the path variable.  
         `C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin` 
 
@@ -99,7 +99,8 @@ Now you can test it in BKRCast virtual environment again.
 `import fiona`
 
 **Errors Related to 'Some dll is not loaded'**  
-If you encounter an error message saying **some dll is not loaded**, try this additional step below:
+If you encounter an error message saying **some dll is not loaded**, first make sure the environmental variables are configured correctly (e.g., _%EMMEPATH%\programs;%EMMEPATH%\Python37\modeller_ are included in PYTHONPATH, not in PATH). If the error still exists, try this additional step below:
+
 * Create a text file named `set_path_for_BKRCast.bat` in the root directory of D drive. 
 * Add the following two lines to this batch file.  
 `set EMMEPATH=C:\Program Files\INRO\Emme\Emme 4\Emme-4.6.0`  
