@@ -38,6 +38,9 @@ h. Install PyQt
 
 PyQt 5.15.10 is installed.  
 
+i. Install h5py   
+`conda install h5py`  
+
 ### Step 4: Activate the virtual environment by using this command line:  
 `conda activate BKRCast`  
 If you want to exit the BKRCast virtual environment, run the command line:  
