@@ -1,45 +1,50 @@
 
 ## System Setup
+IF you are using EMME 4.7, please follow instructions on this [page](https://github.com/bellevuewa/BKRCast/wiki/BKRCast-Setup-Anaconda3). Instructions on this page are only applicable to Bentley OpenPath EMME24.0 or above.  
+
 ### Step 1: Install Bentley OpenPath EMME24.00 64-bit 
 ### Step 2: Install Anaconda 3
 * Download Anaconda 3 from [Anaconda3-2024.10-1-Windows-x86_64](https://repo.anaconda.com/archive/Anaconda3-2024.10-1-Windows-x86_64.exe). 
-* Install Anaconda 3. Use all default settings except the installation location. 
+* Install Anaconda 3. Use all default settings except the installation location. Anaconda should be installed directly under `C:\Users\[user_name]`.
 ![image](https://github.com/user-attachments/assets/0fd651b0-d5c9-404b-be2f-b6a0cc1d17e6)
 
 ### Step 3: create a virtual environment named BKRCast  
 Exercise patience during these steps.  
 
 a. Create virtual environment named BKRCast  
-`conda create --name BKRCast python=3.11`  
+`conda create --name BKRCast python=3.11.7`  
 `conda activate BKRCast`   
 
 The BKRCast virtual environment folder is located in `[anaconda_installation_folder]\envs\BKRCast`.  
 
-b. Install geopandas  
-`conda install geopandas`  
+b. Install numpy 1.26.2  
+`conda install numpy=1.26.2`  
 
-c. Install pandana  
+c. Install pandas 2.0.2  
+`conda install pandas=2.0.2`  
+
+d. Install geopandas using pip.    
+`pip install geopandas`  
+The current geopandas is 1.0.1. Installation through conda does not work well with the conda virtual environment and EMME packages.   
+
+e. Install pandana  
 `conda install pandana`  
   
-d. Install service_identity  
-`conda install service_identity`  
-  
-e. Install jenkspy  
-`conda install jenkspy`  
-
-f. Install toml  
-`conda install toml`  
-
-g. Install pyright
-`conda install pyright`  
-
-h. Install PyQt  
-`conda install pyqt`  
-
-PyQt 5.15.10 is installed.  
-
-i. Install h5py   
+f. Install h5py   
 `conda install h5py`  
+
+g. Install toml  
+`conda install toml`   
+
+h. Install xlsxwriter  
+`conda install xlsxwriter`   
+
+i. Install openpyxl  
+`conda install openpyxl`  
+
+j. Install jenkspy  
+`conda install jenkspy`  
+  
 
 ### Step 4: Activate the virtual environment by using this command line:  
 `conda activate BKRCast`  
@@ -76,7 +81,7 @@ _Attention: Anaconda may automatically create a shortcut to the BKRCast virtual 
 `import inro.emme.desktop.app`  
 `import inro.modeller`  
 `import geopandas`  
-`import fiona`  S
+`import fiona`  
 If no error message appears, the Emme packages have been successfully installed in anaconda.  
 
 **Errors Related to "module os has no attribute 'add_dll_directory'"**  
