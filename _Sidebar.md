@@ -10,7 +10,7 @@
   - [Setup (Python 2.7 Platform)](BKRCast-Setup)
   - [Setup (pip virtual environment with Python 3)](BKRCast-Setup-(pip-virtual-environment-with-Python-3))
   - [Setup (Anaconda 3 platform)](BKRCast-Setup-Anaconda3)
-  - [Setup (with OpenPath)](Stepup-with-OpenPath)
+  - [Setup (for OpenPath)](Stepup-for-OpenPath)
   - [[Model Run Settings]]
   - [[Receive the Latest Code]]
   - [[Run Model]]
