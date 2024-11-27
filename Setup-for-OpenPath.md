@@ -69,7 +69,7 @@ Right click the `Start` icon and select `Settings`. In the right column, click o
 
 ### Step 7: Create `PYTHONPATH` system variable.  
 Set paths (similar as below) to `PYTHONPATH`. Your paths will be different.  
-`%EMMEPATH%\programs;%EMMEPATH%\Python37\modeller;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin;C:\Users\hdong\Anaconda3\envs\BKRCast;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\mingw-w64\bin;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\usr\bin;C:\Users\hdong\Anaconda3\envs\BKRCast\Scripts;C:\Users\hdong\Anaconda3\envs\BKRCast\bin;C:\Users\hdong\Anaconda3\condabin`
+`%EMMEPATH%\programs;%EMMEPATH%\Python311\modeller;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin;C:\Users\hdong\Anaconda3\envs\BKRCast;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\mingw-w64\bin;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\usr\bin;C:\Users\hdong\Anaconda3\envs\BKRCast\Scripts;C:\Users\hdong\Anaconda3\envs\BKRCast\bin;C:\Users\hdong\Anaconda3\condabin`
 ![PYTHONPATH](images/PYTHONPATH.png)
 
 ### Step 8: Test
