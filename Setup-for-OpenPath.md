@@ -21,29 +21,29 @@ b. Install numpy 1.26.2
 `conda install numpy=1.26.2`  
 
 c. Install pandas 2.0.2  
-`conda install pandas=2.0.2`  
+`conda install pandas=2.0.2 -c conda-forge`  
 
 d. Install geopandas using pip.    
 `pip install geopandas`  
 The current geopandas is 1.0.1. Installation through conda does not work well with the conda virtual environment and EMME packages.   
 
 e. Install pandana  
-`conda install pandana`  
+`conda install pandana -c conda-forge`  
   
 f. Install h5py   
-`conda install h5py`  
+`conda install h5py -c conda-forge`  
 
 g. Install toml  
-`conda install toml`   
+`conda install toml -c conda-forge`   
 
 h. Install xlsxwriter  
-`conda install xlsxwriter`   
+`conda install xlsxwriter -c conda-forge`   
 
 i. Install openpyxl  
-`conda install openpyxl`  
+`conda install openpyxl -c conda-forge`  
 
 j. Install jenkspy  
-`conda install jenkspy`  
+`conda install jenkspy -c conda-forge`  
   
 
 ### Step 4: Activate the virtual environment by using this command line:  
