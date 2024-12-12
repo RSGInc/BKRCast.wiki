@@ -34,11 +34,8 @@ Field   Name | Description | Vehicle   Classification
 ### Total Vehicle Volume
 `@tveh = @svtl1 + @svtl2 + @svtl3 + @svnt1 + @svnt2 + @svnt3 + @h2tl1 + @h2tl2 + @h2tl3 + @h2nt1 + @h2nt2 + @h2nt3 + @h3tl1
                                     + @h3tl2 + @h3tl3 + @h3nt1 + @h3nt2 + @h3nt3 + @lttrk + @mveh + @hveh + @bveh`  
-### Bus Volume
-`@bveh = @trnv3 / 2.0`  
-
-### Transit Volume
-#### Transit Activity at Stop
+# Transit 
+## Transit Activity at Stop
 attribute name in TOD | description  
 ----|--------------------------
 `@tboard_nde`|total boarding at stop 
@@ -48,7 +45,7 @@ attribute name in TOD | description
 `@finalight_nde`| final alighting at stop
 `@trsalight_nde`| transfer alighting at stop
 
-#### Transit Activity on Segment
+## Transit Activity on Segment
 attribute name in TOD | description  
 ----|--------------------------
 `@tboard`|total boarding
@@ -58,9 +55,12 @@ attribute name in TOD | description
 `@finalight`|final alighting
 `@trsalight`|transfer alighting
 
+## Bus Volume
+`@bveh = @trnv3 / 2.0`  
 
-### Truck Volume
+# Truck Volume
 `@mveh = @metrk / 1.5`  
 `@hveh = @hvtrk / 2.0`  
 
-
+# Bike
+`@bvol` 
