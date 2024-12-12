@@ -2,7 +2,7 @@
 ## System Setup
 IF you are using EMME 4.7, please follow instructions on this [page](https://github.com/bellevuewa/BKRCast/wiki/BKRCast-Setup-Anaconda3). Instructions on this page are only applicable to Bentley OpenPath EMME24.0 or above.  
 
-### Step 1: Install Bentley OpenPath EMME24.00 64-bit 
+### Step 1: Install Bentley OpenPath EMME24.01 64-bit 
 ### Step 2: Install Anaconda 3
 * Download Anaconda 3 from [Anaconda3-2024.10-1-Windows-x86_64](https://repo.anaconda.com/archive/Anaconda3-2024.10-1-Windows-x86_64.exe). 
 * Install Anaconda 3. Use all default settings except the installation location. Anaconda should be installed directly under `C:\Users\[user_name]`.
