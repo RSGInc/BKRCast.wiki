@@ -179,19 +179,31 @@ The following files are used in generating reports.
     ```
 1. `network_summary.py`  
 Located in `scripts/summarize/standard` folder.  
-The script generates intrazonal volumes, lane-miles/VMT/VHT/VHD by jurisdiction, facility type, and user class. It also generates transit OD trip table for selected transit lines, daily boarding by stops and by selected lines, daily boarding by LRT, transit transfer, and number of household/jobs within  1/4 mile radius of transit stops.  
+The script generates intrazonal volumes, lane-miles/VMT/VHT/VHD by jurisdiction, facility type, and user class. It also generates transit OD trip table for selected transit lines, daily boarding by stops and by selected lines, daily boarding by LRT, transit transfer, and number of household/jobs within  1/4 mile radius of transit stops. 
     ```
     scripts/summarize/standard/network_summary.py
     ```
 
-1. `emissions.py`
+1. `emissions.py`  
 Located in `scripts/summarize/standard` folder.  
-Vehicle emission calculation is only limited to the Cities of Bellevue, Kirkland, Redmond and rest of King County area. Output files are saved in `outputs/emissions` folder. Need to run `network_summary.py` first to ensure model outputs are updated.
+Vehicle emission calculation is only limited to the Cities of Bellevue, Kirkland, Redmond and rest of King County area. Output files are saved in `outputs/emissions` folder. **Need to run `network_summary.py` first** to ensure model outputs are updated. Link attribute `@facility_moves` is required for this script.  
 
     ```
     scripts/summarize/standard/emissions.py -h -f
       -h: help
       -f: output file name (Excel file).
     ```
+1. `create_extra_attributes.py`
+Located in `scripts/utils` folder.  
+This script adds extra attributes to all TOD databanks in LoadTripTables (EMME) project. The attributes are either specified in a JSON file, or attribute punchout file from EMME containing the attribute headers.  
 
+    ```
+    scripts/create_extra_attributes.py -h -s -d -f
+      -h: help
+      -s: scenario id. Default is 1002.
+      -d: dict file (json file)
+         [{'type':'LINK', 'name': '@studyarea', 'description': 'flag for study area', 'overwrite': 'True', 'file_name':'inputs/extra_attributes/@studyarea.txt'},
+          {'type':'LINK', 'name': '@studyarea405', 'description': 'flag for I405 and ramps in study area', 'overwrite': 'True', 'file_name':'inputs/extra_attributes/@studyarea405.txt'}]
+      -f: attribute punchout file from EMME with attribute headers.
+    ```
 
