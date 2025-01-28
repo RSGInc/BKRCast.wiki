@@ -46,14 +46,21 @@ attribute name in TOD | description
 `@trsalight_nde`| transfer alighting at stop
 
 ## Transit Activity on Segment
-attribute name in TOD | description  
-----|--------------------------
-`@tboard`|total boarding
-`@iboard`|initial boarding
-`@trsboard`|transfer boarding
-`@talight`|total alighting
-`@finalight`|final alighting
-`@trsalight`|transfer alighting
+attribute name in TOD | description | expression
+----|--------------------------|-----
+`voltr` | transit volume on segment
+`thrupass` | transit through passengers at i-node | `thrupass = voltr - board`
+`board` | total boarding at i-node | 
+`algiht` | total alighting at i-node | `alight = Pprev->voltr - voltr + board`
+`@tboard`|total boarding at i-node | `@tboard = board`
+`@iboard`|initial boarding at i-node
+`@trsboard`|transfer boarding at i-node | `@trsboard = @tboard - @iboard
+`@talight`|total alighting at i-node | `@talight = alight`  
+`@finalight`|final alighting at i-node
+`@trsalight`|transfer alighting at i-node | `@trsalight = @talight - @finalight
+
+  
+
 
 ## Bus Volume
 `@bveh = @trnv3 / 2.0`  
