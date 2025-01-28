@@ -54,10 +54,10 @@ attribute name in TOD | description | expression
 `algiht` | total alighting at i-node | `alight = Pprev->voltr - voltr + board`
 `@tboard`|total boarding at i-node | `@tboard = board`
 `@iboard`|initial boarding at i-node
-`@trsboard`|transfer boarding at i-node | `@trsboard = @tboard - @iboard
+`@trsboard`|transfer boarding at i-node | `@trsboard = @tboard - @iboard`
 `@talight`|total alighting at i-node | `@talight = alight`  
 `@finalight`|final alighting at i-node
-`@trsalight`|transfer alighting at i-node | `@trsalight = @talight - @finalight
+`@trsalight`|transfer alighting at i-node | `@trsalight = @talight - @finalight`
 
   
 
