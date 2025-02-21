@@ -57,7 +57,7 @@ Different facility weights are assigned to bike lanes or trails, categorized by 
 `@biketype` | `@bkfac`  | [facility_wt](https://github.com/bellevuewa/BKRCast/blob/7fd1d6fd6f489522088cea47c6bf82d0e845d587/input_configuration.py#L281) 
 ------------|-----------|--------------
 0 | `none`    | 0
-1 | `premium` | -0.860
+1, 10 | `premium` | -0.860
 2, 3, 4 | `standard` | -0.108
 
 
@@ -88,10 +88,11 @@ Bike volume are assigned to bike network through EMME's extended transit assignm
 matrix name | Description |Data Source 
 ------------|-------------|------------
 `mf'bike'`  |bike demand  | Daysim output
+`mf'recbike'`|recreational bike demand | outputs from rec bike model (supplemental)
 `mf'bkpt'`  |perceived travel time |bike model output (from assignment)
 `mf'bkat'`  |actual travel time    |bike model output (from skimming)
  
-The assigned link volume is saved in `@bvol`.  
+The assigned regular bike volume is saved in `@bvol`, and recreational bike volume in `@recbvol`.  
 **Bike mode is not available between 8PM and 7AM.**  
 
 
