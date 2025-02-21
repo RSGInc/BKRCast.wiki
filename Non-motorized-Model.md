@@ -16,8 +16,9 @@ Bike facility in EMME network is flagged in `@biketype` attribute.
 ### @biketype
 Value | Description
 ------|------------	
-1 |	Trail/Separated bike lane
-2 |	bike lane striped
+1 |	Separated bike lane
+10|     Bike trail
+2 |	Bike lane striped
 3 |	Bike shoulder (Kirkland does not have this category)
 4 |	Wider lane/shared shoulder (Redmond does not have this category)
 
