@@ -26,7 +26,7 @@ City of Bellevue uses more bike facility categories in bike lane planning. The l
 
 COB Bike Facility Code	| Description	| `@biketype`
 ------------------------|---------------|-------------
-O|Offstreet path - Bidirectional on one side of the street (e.g. NE 12th St) or independent of street network (e.g. ERC Trail), or one-way on both sides of the street (i.e., Spring Blvd raised bikeway) |1
+O|Offstreet path - Bidirectional on one side of the street (e.g. NE 12th St) or independent of street network (e.g. ERC Trail), or one-way on both sides of the street (i.e., Spring Blvd raised bikeway) |10
 AA|Two-way protected bikeway (on-street)|1
 A|Protected bikeway (on-street bike lane with vertical separation, e.g. posts and planter boxes)|1
 B|Bike lanes – striped (paint line) or buffered (painted horizontal separation only)|2
