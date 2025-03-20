@@ -44,6 +44,15 @@ i. Install openpyxl
 
 j. Install jenkspy  
 `conda install jenkspy -c conda-forge`  
+
+The packages to be installed below are only used when calculating cumulative slopes.  
+k. Install rasterio
+`pip install rasterio`  
+The tested version is 1.4.3.  
+
+l. Install rasterstats
+`pip install rasterstats`  
+The tested version is 0.20.0.  
   
 
 ### Step 4: Activate the virtual environment by using this command line:  
