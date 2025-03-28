@@ -61,6 +61,9 @@ the following attributes, in general, **should be zeros**, unless we have counts
 values of the following attributes are dependent on locations:  
 `@bkrlink`, `@subarea`, `@belcbd`, `@exist_hot`, `@imp_hot`        
 
+### Coding for bike trail  
+Mode of bike trail needs to be `wk`. `@exist_biketype` and `@imp_biketype` cannot be zero at the same time.  
+
 ## Transit Line
 A comparable approach is employed in transit line coding to encompass all forthcoming transit lines. The pertinent attributes for transit lines are outlined below. This ensures a consistent and systematic method for incorporating future transit developments into the modeling framework.  
 
@@ -70,8 +73,8 @@ ut1 | AM headway
 ut2 | MD headway
 ut3 | PM headway
 @nihdwy | NI headway
-@tstart | start year
-@tend | end year
+@tstart | start year (data valid from and including this year)
+@tend | end year (data valid up to but not including this year)
 
 
 @tactive is only used for flagging transit lines that would be active in horizon year when network is populated, and **there is no need to manually update its values**.   
