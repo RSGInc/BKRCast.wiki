@@ -4,9 +4,17 @@ Slope, adjacent traffic volume and bicycle provisions are three factors used to 
 For additional information on the Bike Model see the SoundCast Wiki: https://github.com/psrc/soundcast/wiki/Bike-Model   
 
 ## Slope Calculation
-The slope used in the model is cumulative slopes every 30 feet along a link. It is calculated in ArcGIS software through two utility tools [`bkr_slope.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/Network/bkr_slope.py) and [`bkr_slope_step2.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/Network/bkr_slope_step2.py), originally developed by PSRC.  
+The slope used in the model is named cumulative slopes. It refers to the total elevation change experienced along a bike facility, calculated by summing the elevation differences at 30-foot interval along the bike facility. This measure captures the overall uphill and downhill effort required for a cyclist to traverse a particular segment of the network.  
 
-Slope calculation will take hours to finish. There is no need to rerun the calculation unless a new link is added to the network.  
+The calculation uses USGS DEM 30-foot raster file. It is now integrated into BKRCast. Turn on the calculation by setting `run_cumulative_slopes = True`. Or run the following command.  
+`python scripts/bikes/calculate_cumulative_slopes_for_bike.py`  
+
+The following steps are taken to calculate cumulative elevation gains.  
+Step 1: convert EMME network (links) to shape file  
+Step 2: split the link shape file into points with 30-foot interval.  
+Step 3: overlay the points on the elevation raster (from USGS DEM with resolution 30-foot).  
+Step 4: calculate elevation at each point using rasterstats.point_query(). Use multi-processing technique to speed up the processing.   
+Step 5: calculate cumulative elevation gains on each bike facility, and cumulative slope as well.  
 
 Click [here](https://github.com/psrc/soundcast/wiki/Bike-Model#network-modification) to find more info regarding the slope calculation.  
 
