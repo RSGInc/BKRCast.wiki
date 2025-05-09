@@ -53,6 +53,10 @@ The tested version is 1.4.3.
 l. Install rasterstats
 `pip install rasterstats`  
 The tested version is 0.20.0.  
+
+m. Install PyQt6  
+`conda install pyqt`  
+The tested version is PyQt6 6.7.1.  
   
 
 ### Step 4: Activate the virtual environment by using this command line:  
