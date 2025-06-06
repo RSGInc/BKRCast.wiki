@@ -6,19 +6,24 @@ It is a separate set of tools from BKRCast.
 # Installation of R
 1. Install [R](https://cran.rstudio.org/bin/windows/base/old/4.1.1/) and [R Studio](https://www.rstudio.com/products/rstudio/download/). Use 64-bit version if possible.             
   Recommended version:  
-     * R: 4.1.1
-     * RStudio: 1.4.1717
-1. Install Java. If you are using 64-bit R, be sure to install 64-bit Java. If you are not sure which R you are using, install both 32-bit and 64-bit Java on your computer.
+     * R: 4.5.0
+     * RStudio: latest version
+1. Install [Java](https://www.oracle.com/java/technologies/downloads/?er=221886#jdk24-windows). If you are using 64-bit R, be sure to install 64-bit Java. If you are not sure which R you are using, install both 32-bit and 64-bit Java on your computer.
 1. Install [`Rtools`](https://cran.r-project.org/bin/windows/Rtools/rtools40.html). Be sure to install [`rtools40-x86_64.exe`](https://github.com/r-windows/rtools-installer/releases/download/2022-02-06/rtools40-x86_64.exe), which is compatible with R 4.1.1.   
 1. Install required R libraries by using the following commands in R console:  
+Manually create a folder `C:\Users\HDong\R\libs` on your local drive. Then in R studio console,  
+    `.libPaths('C:/Users/HDong/R/libs')`  
+This line will direct R to install libraries in the designated folder.  
     `install.packages("foreign")`  
     `install.packages("XLConnect")`  
     `install.packages("descr")`  
-    `install.packages("Hmisc")`  
+    `install.packages("remotes")`  
+    `remotes::install_github("harrelfe/Hmisc")`  
     `install.packages("data.table")`  
     `install.packages("plyr")`  
     `install.packages("reshape")`   
-    `install.packages("Rcpp")`
+    `install.packages("Rcpp")`  
+    `install.packages("sqlalchemy")`
  
      Note: Package `XLConnect` also installs dependency `XLConnectJars` which requires Java on the machine.
 # File Structure
