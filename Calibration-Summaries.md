@@ -4,7 +4,7 @@ It is a separate set of tools from BKRCast.
 
 
 # Installation of R
-1. Install [R](https://cran.revolutionanalytics.com/) and [R Studio](https://www.rstudio.com/products/rstudio/download/). Use 64-bit version if possible.             
+1. Install [R](https://cran.rstudio.org/bin/windows/base/old/4.1.1/) and [R Studio](https://www.rstudio.com/products/rstudio/download/). Use 64-bit version if possible.             
   Recommended version:  
      * R: 4.1.1
      * RStudio: 1.4.1717
