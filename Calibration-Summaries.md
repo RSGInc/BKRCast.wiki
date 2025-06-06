@@ -17,8 +17,7 @@ This line will direct R to install libraries in the designated folder.
     `install.packages("foreign")`  
     `install.packages("XLConnect")`  
     `install.packages("descr")`  
-    `install.packages("remotes")`  
-    `remotes::install_github("harrelfe/Hmisc")`  
+    `install.packages("Hmisc")`  
     `install.packages("data.table")`  
     `install.packages("plyr")`  
     `install.packages("reshape")`   
@@ -52,7 +51,8 @@ output | output files
 ![](images/Daysim_summary_setting_1.png)
     * Update “main.R” at Line 18 for the working directory
 ![](images/Daysim_summary_setting_2.png)
-1. Update `update_data.py` (under the root folder) by changing data folder path point to the right location of daysim_summaries folder. ![update_data](images/update_data.PNG)
+1. Update `update_data.py` (under the root folder) by changing data folder path point to the right location of daysim_summaries folder. ![update_data](images/update_data.PNG)  
+`xlrd=1.1.0` is required for `update_data.py`. 
 1. Run `runBKRCastSummaries.bat`.   
 
 output files can be found from output subfolder of BKRCast_all, BKRCast_inbkr, or BKRCast_outbkr folder. Comparison files can be found in daysim_summaries/compare folder.  
