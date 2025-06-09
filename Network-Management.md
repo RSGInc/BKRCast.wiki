@@ -18,6 +18,12 @@ vdf|`@exist_vdf`|`@imp_vdf`
 speed (ul2)|`@exist_speed`|`@imp_speed`
 `@tolllane`|`@exist_hot`|`@imp_hot` 
 [`@biketype`](https://github.com/bellevuewa/BKRCast/wiki/Non-motorized-Model#biketype)|`@exist_biketype`|`@imp_biketype`
+`tpf`|`@exist_tpf`|`@imp_tpf`
+`up1` (turn standard attribute1)|`@exist_turn_lanes`|`@imp_turn_lanes`
+`up2` (turn standard attribute 2)|`@exist_turn_factor`|`@imp_turn_factor`
+
+**_notes:_**  
+`up1` and `up2` are used in turn penalty functions.  
 
 Other relevant attributes are listed below.  
 
@@ -26,6 +32,7 @@ Attribute | Description
 `@bike_year` | bike facility project year (for non-motorized only)
 `@project_label` | project label
 `@project_year`  | project year (for auto mode only)
+`@turn_project_year`|turn project opening year
 
 @tolllane/@exist_hot/@imp_hot values:  
 1: I405 north section, leaving Bellevue downtown  
