@@ -23,7 +23,7 @@ speed (ul2)|`@exist_speed`|`@imp_speed`
 `up2` (turn standard attribute 2)|`@exist_turn_factor`|`@imp_turn_factor`
 
 **_notes:_**  
-`up1` and `up2` are used in turn penalty functions.  
+`up1` and `up2` are used in [turn penalty functions](https://github.com/bellevuewa/BKRCast/wiki/Networks#tpf).  
 
 Other relevant attributes are listed below.  
 
