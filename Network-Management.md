@@ -71,6 +71,11 @@ values of the following attributes are dependent on locations:
 ### Coding for bike trail  
 Mode of bike trail needs to be `wk`. `@exist_biketype` and `@imp_biketype` cannot be zero at the same time.  
 
+### Attribute for Flagging CIP & TFP Projects
+Attribute | Description
+----------|------------
+`@cip_tfp` | Flag for CIP&TFP Projects: CIP=1 & TFP=2 
+
 ## Transit Line
 A comparable approach is employed in transit line coding to encompass all forthcoming transit lines. The pertinent attributes for transit lines are outlined below. This ensures a consistent and systematic method for incorporating future transit developments into the modeling framework.  
 
