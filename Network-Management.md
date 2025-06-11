@@ -76,6 +76,8 @@ Attribute | Description
 ----------|------------
 `@cip_tfp` | Flag for CIP&TFP Projects: CIP=1 & TFP=2 
 
+**_notes:_** The project completion year can refer to @project_year for auto modes and @bike_year for bike facilities.
+
 ## Transit Line
 A comparable approach is employed in transit line coding to encompass all forthcoming transit lines. The pertinent attributes for transit lines are outlined below. This ensures a consistent and systematic method for incorporating future transit developments into the modeling framework.  
 
