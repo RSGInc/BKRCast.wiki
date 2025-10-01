@@ -72,9 +72,12 @@ values of the following attributes are dependent on locations:
 Mode of bike trail needs to be `wk`. `@exist_biketype` and `@imp_biketype` cannot be zero at the same time.  
 
 ### Attribute for Flagging CIP & TFP Projects
-Attribute | Description
+`@cip_tfp`| Description
 ----------|------------
-`@cip_tfp` | Flag for CIP&TFP Projects: CIP=1 & TFP=2 
+1 | CIP 
+2 | TFP 
+3 | unfunded projects
+99 | unfunded project but excluded when populating unfunded projects.
 
 **_notes:_** The project completion year can refer to @project_year for auto modes and @bike_year for bike facilities.
 
