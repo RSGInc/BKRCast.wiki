@@ -10,7 +10,7 @@ As of 9/26/2025,  BAT lanes is only planned inside COB limit. They are planning 
 
 ## Important Link Attributes
 `@bat_tod` indicates the operation TOD for a BAT lane. This attribute applies to **both GP and BAT lanes**.  
-Value |	Description
+`@bat_tod`|	Description
 -------|-------------
  1 |	AM only |
  2 |	PM only
@@ -25,7 +25,7 @@ Value |	Description
 `type = 70` indicates which links are BAT links. It only applies to **BAT lanes**.  
 
 `@tod_bat_conversion` specifies how a BAT lane is constructed -- either by converting an existing GP lane or a parking lane/shoulder. This attribute determines how the number of lanes should be adjusted once the BAT lane is open.  `@tod_bat_conversion` only applies to **GP lanes**.   
-Value |	Description	
+`@tod_bat_conversion`|	Description	
 ------|------------
 0	| NA	
 1	| Conversion from a GP lane	GP. Number of lanes are reduced by 1
