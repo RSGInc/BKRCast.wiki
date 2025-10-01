@@ -24,7 +24,7 @@ Value |	Description
 
 `type = 70` indicates which links are BAT links. It only applies to **BAT lanes**.  
 
-`@tod_bat_conversion` specifies how a BAT lane is constructed -- either by converting an existing GP lane or a parking lane/shoulder. This attribute determines how the number of lanes should be adjusted once the BAT lane is open.  @tod_bat_conversion only applies to **GP lanes**.   
+`@tod_bat_conversion` specifies how a BAT lane is constructed -- either by converting an existing GP lane or a parking lane/shoulder. This attribute determines how the number of lanes should be adjusted once the BAT lane is open.  `@tod_bat_conversion` only applies to **GP lanes**.   
 Value |	Description	
 ------|------------
 0	| NA	
@@ -92,5 +92,5 @@ Line ID	| Line Description | Action	| @tstart |	@tend |	AM	| MD |	PM	| NI
 6126 | M245_test_BAT_off | Copy 6025 to 6126. |	2030 | 9999 | 999 | 30 | 15 | 60
 
 notes:  
-1) @tstart and @tend control when a line is active.  
-2) Headways = 999 indicates the line is not in operation in that specific TOD .  
+1) `@tstart` and `@tend` control when a line is active.  
+2) `Headways = 999` indicates the line is not in operation in that specific TOD .  
