@@ -6,10 +6,10 @@ When coding a BAT lane, it is important to know:
 • the TOD during which the BAT lane will operate  
 • Whether the BAT lane is created by converting a GP lane or a parking lane/shoulder.  
 
-As of 9/26/2025,  BAT lanes exist only inside COB limit. They are planning to operate 24 hours a day in 2030, and will be restricted to transit vehicles (mode = 'bp').
+As of 9/26/2025,  BAT lanes is only planned inside COB limit. They are planning to operate 24 hours a day in 2030, and will be restricted to transit vehicles (mode = 'bp').
 
-## Important link attributes
-`@bat_tod` indicates the operation TOD for a BAT lane. This attribute applies to both GP and BAT lanes.  
+## Important Link Attributes
+`@bat_tod` indicates the operation TOD for a BAT lane. This attribute applies to **both GP and BAT lanes**.  
 Value |	Description
 -------|-------------
  1 |	AM only |
@@ -22,21 +22,22 @@ Value |	Description
 10 | Whole day
 0 | No BAT
 
-`type = 70` indicates which links are BAT links. It only applies to BAT lanes.  
+`type = 70` indicates which links are BAT links. It only applies to **BAT lanes**.  
 
-`@tod_bat_conversion` specifies how a BAT lane is constructed -- either by converting an existing GP lane or a parking lane/shoulder. This attribute determines how the number of lanes should be adjusted once the BAT lane is open.  @tod_bat_conversion only applies to GP lanes.   
+`@tod_bat_conversion` specifies how a BAT lane is constructed -- either by converting an existing GP lane or a parking lane/shoulder. This attribute determines how the number of lanes should be adjusted once the BAT lane is open.  @tod_bat_conversion only applies to **GP lanes**.   
 Value |	Description	
 ------|------------
 0	| NA	
-1	| Conversion from a GP lane	GP lane reduced by 1
-2	| Conversion from a parking lane	No change in GP lanes
+1	| Conversion from a GP lane	GP. Number of lanes are reduced by 1
+2	| Conversion from a parking lane. No change in number of GP lanes
 
-`@bat_year` indicates the year the BAT lane is scheduled to open. @bat_year applies to both GP lanes and BAT lanes.  
+`@bat_year` indicates the year the BAT lane is scheduled to open. `@bat_year` applies to **both GP lanes and BAT lanes**.  
 
-`@project_year` indicates the a project is scheduled to open.  If `@bat_year` is defined, `@project_year` must also be defined. If no other projects are planned for the link, `@project_year` should equal `@bat_year`. `@project_year` also applies to both GP lanes and BAT lanes.  
+`@project_year` indicates the a project is scheduled to open.  If `@bat_year` is defined, `@project_year` must also be defined. If no other projects are planned for the link, `@project_year` should equal `@bat_year`. `@project_year` also applies to **both GP lanes and BAT lanes**.  
 
 ## Example
 The easiest way to explain how to code inside the master network is through an example.  
+
 Assume:  
 Base year = 2024, horizon year = 2030  
 A BAT lane is planned to operate AM only in 2030. It will be constructed by converting a travel lane. The BAT lane is only open to transit vehicles. There are two travel lanes when BAT is close. No other capacity projects are planned except this BAT lane project.  
