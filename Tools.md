@@ -206,4 +206,7 @@ This script adds extra attributes to all TOD databanks in LoadTripTables (EMME) 
           {'type':'LINK', 'name': '@studyarea405', 'description': 'flag for I405 and ramps in study area', 'overwrite': 'True', 'file_name':'inputs/extra_attributes/@studyarea405.txt'}]
       -f: attribute punchout file from EMME with attribute headers.
     ```
+1. `csv_file_summary.py`  
+Located in `scripts/summarize/standard` folder.  
+This PyQt6 GUI loads and merges multiple CSV files with per-file separator and primary-key configuration, letting you apply pandas-style filters and preview up to 100 raw rows, validate column stats, configure group-by aggregation and view/export results to CSV. Users have an option to copy table contents to an external CSV file.  
 
