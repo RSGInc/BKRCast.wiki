@@ -78,6 +78,7 @@ type | Description
 40   | GP-HOV connection
 45   | Centroid connector
 50   | Non-motorized trail
+70   | BAT link
 99   | else
 
 ## Functional Classification
