@@ -39,6 +39,9 @@ g. Install pyright
 h. Install PyQt  
 `conda install pyqt=5.9.2`  
 
+i. Install Plotly
+`pip install plotly==5.24.1`
+
 ### Step 4: Activate the virtual environment by using this command line:  
 `conda activate BKRCast`  
 If you want to exit the BKRCast virtual environment, run the command line:  
