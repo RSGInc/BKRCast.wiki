@@ -45,16 +45,19 @@ i. Install openpyxl
 j. Install jenkspy  
 `conda install jenkspy -c conda-forge`  
 
+k. Install Plotly  
+`pip install plotly==5.24.1`  
+
 The packages to be installed below are only used when calculating cumulative slopes.  
-k. Install rasterio
+l. Install rasterio
 `pip install rasterio`  
 The tested version is 1.4.3.  
 
-l. Install rasterstats
+m. Install rasterstats
 `pip install rasterstats`  
 The tested version is 0.20.0.  
 
-m. Install PyQt6  
+n. Install PyQt6  
 `conda install pyqt`  
 The tested version is PyQt6 6.7.1.  
   
