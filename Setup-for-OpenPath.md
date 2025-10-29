@@ -11,6 +11,10 @@ IF you are using EMME 4.7, please follow instructions on this [page](https://git
 ### Step 3: create a virtual environment named BKRCast  
 Exercise patience during these steps.  
 
+### Step 4: Install Quarto
+* Download Quarto from [Quarto-1.8.25-win.msi](https://github.com/quarto-dev/quarto-cli/releases/download/v1.8.25/quarto-1.8.25-win.msi). 
+* Install Quarto. Use all default settings. 
+
 a. Create virtual environment named BKRCast  
 `conda create --name BKRCast python=3.11.7`  
 `conda activate BKRCast`   
@@ -62,12 +66,12 @@ n. Install PyQt6
 The tested version is PyQt6 6.7.1.  
   
 
-### Step 4: Activate the virtual environment by using this command line:  
+### Step 5: Activate the virtual environment by using this command line:  
 `conda activate BKRCast`  
 If you want to exit the BKRCast virtual environment, run the command line:  
 `conda deactivate`
 
-### Step 5: Change python path in EMME to the BKRCast virtual environment
+### Step 6: Change python path in EMME to the BKRCast virtual environment
 * Open EMME Desktop
 * Go to Tools → Application Options → Modeller
 ![Setup EMME](images/setup_emme.png)
@@ -76,19 +80,19 @@ If you want to exit the BKRCast virtual environment, run the command line:
 * Go to BKRCast virutal environment `BKRCast\Lib\site-packages`. Verify emme.pth file has been copied to this location. Otherwise, manually copy this file [Emme Path]\emme.pth to `env\BKRCast\Lib\site-packages`.
 * Close Emme.
 
-### Step 6: Change Windows system path environment variable
+### Step 7: Change Windows system path environment variable
 Right click the `Start` icon and select `Settings`. In the right column, click on `Advanced system settings`, followed by `Environment Variables`. Double click on `Path` under `System variables` section.  Incorporate the following paths into the path variable.  
         `C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin` 
 
 ![system_variable](images/system_variable.PNG)
 ![path_variable](images/path_variable.PNG)
 
-### Step 7: Create `PYTHONPATH` system variable.  
+### Step 8: Create `PYTHONPATH` system variable.  
 Set paths (similar as below) to `PYTHONPATH`. Your paths will be different.  
 `%EMMEPATH%\programs;%EMMEPATH%\Python311\modeller;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin;C:\Users\hdong\Anaconda3\envs\BKRCast;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\mingw-w64\bin;C:\Users\hdong\Anaconda3\envs\BKRCast\Library\usr\bin;C:\Users\hdong\Anaconda3\envs\BKRCast\Scripts;C:\Users\hdong\Anaconda3\envs\BKRCast\bin;C:\Users\hdong\Anaconda3\condabin`
 ![PYTHONPATH](images/PYTHONPATH.png)
 
-### Step 8: Test
+### Step 9: Test
 Open anaconda powershell prompt window.  Run the following command lines.  
 _Attention: Anaconda may automatically create a shortcut to the BKRCast virtual environment. Do not use it. It may or may not work. Always start from Anaconda prompt window._  
 `conda activate BKRCast`  
