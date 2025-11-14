@@ -87,9 +87,11 @@ For other facilities, total weight is calculated by:
 
 Total weight is used to model people's perception when comparing bike facilities, relative to a base of a separated bike trail (premium facility) with no slope. Weight calculation results are exported to `bike_attr.csv` for off model analysis. The total weight is exported to an EMME attribute file named `bkwt.in`.  
 
-## Delay at Signalized Intersection
-By default, all movements entering a signalized intersection coded with `ui3` incur a one-minute delay. During network construction, the link extra attribute `@bsigdelay` is created to store this delay. It is calculated as:    
+## Intersection Delay (for Bike Only)
+By default, all movements entering an intersection coded with `ui3` incur a one-minute delay. During network construction, the link extra attribute `@bsigdelay` is created to store this delay. It is calculated as:    
 `@bsigdelay = 1 * (1.max.up3)`  for incoming links uj3 = 1 to 999  
+
+This delay typically applies at signalized intersections, where `ui3` represents the intersection ID. To apply delay at a non-signalized intersection, set `ui3 = 999`.
 
 
 
