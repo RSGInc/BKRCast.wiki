@@ -221,7 +221,7 @@ Where:
 `up2`: capacity adjustment factor to account for exclusive right lane. Default value is 1.
 
 ## Turn Penalty for Bike
-User can set turn penalty for bike mode. `up3` is reserved to record the user defined turn penalty. The default value (also the minimum value) is 1 minute. User does not need to assign 1 to `up3` if the default value is deemed reasonable. Otherwise set `up3` to any reasonable value in minute.  
+Users can set a turn penalty for the bike mode. The attribute up3 is reserved for storing this user-defined turn penalty. The default—and minimum—value is 1 minute. If the default value is acceptable, no action is needed. Otherwise, users may assign any reasonable value (in minutes) to up3.
 
 # Transit Lines
 Transit lines running outside of BKR area are transferred from Soundcast. Transit lines running inside BKR area are updated based on the best information available. Headway for AM, MD and PM period are saved in ut1, ut2, and ut3, respectively. Headway for night period is saved in `@nihdwy` attribute.  
