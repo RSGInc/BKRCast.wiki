@@ -130,13 +130,13 @@ Calculate mode share from tours in a defined subarea and time period. Region wid
     tour_mode_share_calculator.py -h -o <output_file> -s <subarea_definition_file> -t <time period> --stime <start_time> -- etime <end_time> subarea_code
     where:
        -h: help
-       -o: output file name. This file is saved in outputs folder.
-       -s: subarea definition file name. This file needs absolute file path.
-       -t: time period. Can only be either of 'daily, 'am', 'md', 'pm', 'ni'. This predefined time period is superior to the user defined time period.")
+       -o: (optional) output file name. This file is saved in outputs folder.
+       -s: subarea definition file name. This file needs absolute file path. Default is regional.
+       -t: time period. Can only be either of 'daily, 'am', 'md', 'pm', 'ni'. This predefined time period is superior to the user defined time period. Default is daily.
        --stime: start time in number of minutes from midnight.
        --etime: end time in number of minutes from midnight.
        subarea_code: 
-          'Region':    the whole region
+          'Region':    the whole region (default)
           'Bellevue':  Bellevue
           'BelDT':     Bellevue downtown
           'Kirkland':  Kirkland
@@ -149,14 +149,14 @@ Calculate mode share from trips in a defined subarea and time period. Region wid
     trip_mode_share_calculator.py -h -i <input_file> -o <output_file> -s <subarea_definition_file> -t <time period> --stime <start_time> -- etime <end_time> subarea_code
     where:
       -h: help
-      -i: input file name. This file is saved in outputs folder.
-      -o: output file name. This file is saved in outputs folder.
-      -s: subarea definition file name. This file needs absolute file path.
-      -t: time period. Can only be either of 'daily, 'am', 'md', 'pm', 'ni'. This predefined time period is superior to the user defined time period.
+      -i: input file name. This file is saved in outputs folder. Default is _trips.tsv.
+      -o: (optional) output file name. This file is saved in outputs folder.
+      -s: subarea definition file name. This file needs absolute file path. Default is for regional.
+      -t: time period. Can only be either of 'daily, 'am', 'md', 'pm', 'ni'. This predefined time period is superior to the user defined time period. Default is daily. 
       --stime: start time in number of minutes from midnight.
       --etime: end time in number of minutes from midnight.
         subarea_code: 
-           'Region':   the whole region
+           'Region':   the whole region (default)
            'Bellevue': Bellevue
            'BelDT':    Bellevue downtown
            'Kirkland': Kirkland
