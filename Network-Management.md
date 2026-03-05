@@ -86,15 +86,13 @@ A comparable approach is employed in transit line coding to encompass all forthc
 
 Attribute | Description
 ----------|------------
-ut1 | AM headway
-ut2 | MD headway
-ut3 | PM headway
-@nihdwy | NI headway
 @tstart | start year (data valid from and including this year)
 @tend | end year (data valid up to but not including this year)
 
 
 @tactive is only used for flagging transit lines that would be active in horizon year when network is populated, and **there is no need to manually update its values**.   
+
+Headways are now managed in an external Excel spreadsheet.  
 
 ## Base Year
 The existing condition, denoted as Year 2014, serves as the reference point. As future projects emerge, they should be encoded in the master database, incorporating the specified attributes.  
