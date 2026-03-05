@@ -2,6 +2,8 @@ DaySim is an activity-based (AB) travel demand model. DaySim simulates 24-hour i
 
 DaySim comprises several subcomponents and is structured as a series of hierarchical or nested choice models. DaySim's hierarchy places the long-term models at the top of the choice hierarchy and places the short-term models at successively lower levels in the hierarchy.  The detailed hierarchy and flow through the model is illustrated in the figure below.  
 
+The [Bellevue version of Daysim](https://github.com/bellevuewa/DaySim) is used in the BKRCast. 
+
 ![DaySim Model Components](images/daysim_model_components.png)
 
 The flow generally proceeds in a linear fashion from the long-term models to the short-term models. The choices made in the long-term models influence or constrain the choices made in the lower-level models.  For example, household auto ownership affects both day pattern and tour (and trip) mode choice by including auto ownership variables in those component models.  In addition to these direct influences, utilities from lower-level models flow upward to higher-level models. “Logsums” (expected utilities) from tour destination and tour mode choice models affect other short-term models and also affect the upper-level, longer-term models.  Some of the logsums from lower-level models are aggregated for use in the long-term models in order to reduce the computational time required to use fully detailed disaggregate logsums in a complex nesting structure.
