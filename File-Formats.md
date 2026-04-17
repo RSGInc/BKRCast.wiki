@@ -441,6 +441,8 @@ year | data year
 _Location: `[base_inputs]/supplemental`_  
 
 ## Synthetic Population (hh_and_persons.h5)
+**If attributes are integers, use int32. Int64 is not allowed in daysim.**  
+
 **Household**
 
 Field	        |Valid Values	|Description
