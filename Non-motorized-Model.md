@@ -25,10 +25,12 @@ Bike facility in EMME network is flagged in `@biketype` attribute.
 Value | Description
 ------|------------	
 1 |	Separated bike lane
-10|     Bike trail
+10|     Bike trail (paved)
 2 |	Bike lane striped
 3 |	Bike shoulder (Kirkland does not have this category)
 4 |	Wider lane/shared shoulder (Redmond does not have this category)
+5 |     Multi-purpose path
+9 |     Unpaved trail 
 
 City of Bellevue uses more bike facility categories in bike lane planning. The lookup table is given below.  
 
