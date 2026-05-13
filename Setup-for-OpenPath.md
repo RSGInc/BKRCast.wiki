@@ -31,7 +31,11 @@ d. Install geopandas using pip.
 `pip install geopandas`  
 The current geopandas is 1.0.1. Installation through conda does not work well with the conda virtual environment and EMME packages.   
 
-e. Install pandana  
+e1. Install scipy  
+`conda install scipy=1.14.1`  
+Newer version of scipy could cause unexpected crash due to incompatible version with numpy 1.26.2.  
+
+e2. Install pandana  
 `conda install pandana -c conda-forge`  
   
 f. Install h5py   
