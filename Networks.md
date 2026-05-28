@@ -198,11 +198,11 @@ Notes:
 ## TTF
 All SoundCast TDF functions are transferred to BKRCast.  
 
-Name | Expression
----- | ------
-`ft4` | `(length * 60 / ul2)`  
-`ft11` | `1.03703 * timau .min. (length * 12)`  | for link speed >= 60 (freeway)
-`ft12` | `1.28557 * timau .min. (length * 12)`  | for link speed < 60 (local streets)
+Name | Expression | Notes
+---- | ------|--------
+`ft4` | `(length * 60 / ul2)` | fixed speed ul2  
+`ft11` | `1.03703 * timau .min. (length * 12)`  | for link speed >= 60 (freeway), minimum speed 5mph
+`ft12` | `1.28557 * timau .min. (length * 12)`  | for link speed < 60 (local streets), minimum speed 5mph
 `ft14` | `1.00584 * timau`  
 
 
