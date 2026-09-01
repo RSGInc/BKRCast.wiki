@@ -61,7 +61,7 @@ Build the modeller toolbox through the command line. The toolbox may need to be 
 
 4. `calculate_daily_VMT.py`  
 Located in `scripts/summarize/standard` folder.  
-This script is used to calculate VMT, VHT and VDT in different time of day and then aggregated to daily metrics. The metrics are aggregated to subareas flagged by an extra link attribute. The default attribute is `@bkrlink`. User can define own attribute to tag links.  
+This script is used to calculate VMT, VHT and VDT in different time of day and then aggregated to daily metrics. The metrics are aggregated to subareas flagged by an extra link attribute. The default attribute is `@bkrlink`. `@tveh` is used in VMT/VHT/VDT calculation. User can define own attribute to tag links.  
 In addition, VMT, VHT and VDT are also aggregated by link speed in 5mph interval, to match emission factors from Move. The output file is saved in `outputs/network/system_metrics.txt`.
     ```
     python calculate_daily_VMT.py -h -t extra_link_attribute_tag  
@@ -179,7 +179,7 @@ The following files are used in generating reports.
     ```
 1. `network_summary.py`  
 Located in `scripts/summarize/standard` folder.  
-The script generates intrazonal volumes, lane-miles/VMT/VHT/VHD by jurisdiction, facility type, and user class. It also generates transit OD trip table for selected transit lines, daily boarding by stops and by selected lines, daily boarding by LRT, transit transfer, and number of household/jobs within  1/4 mile radius of transit stops. 
+The script generates intrazonal volumes, lane-miles/VMT/VHT/VHD by jurisdiction, functional class, and user class. It also generates transit OD trip table for selected transit lines, daily boarding by stops and by selected lines, daily boarding by LRT, transit transfer, and number of household/jobs within  1/4 mile radius of transit stops. 
     ```
     scripts/summarize/standard/network_summary.py
     ```
