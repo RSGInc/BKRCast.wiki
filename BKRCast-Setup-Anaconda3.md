@@ -61,6 +61,8 @@ If you want to exit the BKRCast virtual environment, run the command line:
 * Go to BKRCast virutal environment `BKRCast\Lib\site-packages`. Verify emme.pth file has been copied to this location. Otherwise, manually copy this file [Emme Path]\emme.pth to `env\BKRCast\Lib\site-packages`.
 * Close Emme.
 
+## Step 7-9 are optional. Complete them only if Step 10 fails.  
+
 ### Step 7: Change Windows system path environment variable
 Right click the `Start` icon and select `Settings`. In the right column, click on `Advanced system settings`, followed by `Environment Variables`. Double click on `Path` under `System variables` section.  Incorporate the following paths into the path variable.  
         `C:\Users\hdong\Anaconda3\envs\BKRCast\Library\bin` 
