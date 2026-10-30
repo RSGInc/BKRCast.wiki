@@ -16,7 +16,8 @@ Travel is categorized into seven purposes: Work, social, shop, school, personal 
 
 A zoomed-in view of the BKR region:
 
-![BKR Region](images/region_BKR.png)
+<img width="660" height="656" alt="image" src="https://github.com/user-attachments/assets/9441c5b5-d378-4b67-8bb6-6ea4f8e74436" />
+
 
 ## Networks
 The BKRCast model contains highway and transit networks. The highway network comprises 55K+ links and 22K+ nodes. 
